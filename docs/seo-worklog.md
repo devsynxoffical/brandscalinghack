@@ -401,3 +401,16 @@ Queue (next sessions, highest impact first):
 - Indexing API: not used (owner rule).
 - Change-log checks: none due (next due 3 Dec).
 - Changes: none. No page met the bar outside the 7-day window. The pages with the most impressions sit at position 60 or worse, which is a link and authority gap rather than a title or meta problem.
+
+## 28 Nov 2026, 20:37 UTC run
+
+- The scratchpad keys are still missing, so Search Console data came from the OpenSEO connector (routine fallback).
+- Google Search Console via OpenSEO (Verified):
+  - 27 Nov revised from 128 to 161 impressions (position 45.3).
+  - 21 to 27 Nov totals are now 843 impressions and 2 clicks.
+  - 28 Nov is partial so far: 43 impressions.
+  - No keyword movement worth acting on since this morning's run.
+- Bing: not checked (key not available in this session).
+- Indexing API: not used (owner rule).
+- Change-log checks: none due (next due 3 Dec).
+- Changes: none; no page met the bar.
