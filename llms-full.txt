@@ -2,7 +2,7 @@
 
 Brand Scaling (Brand Scaling Hacks LLC) is a DTC ecommerce performance marketing agency founded by Gaurav Kapoor: Meta and TikTok ads, direct-response creative, Shopify CRO. $50M+ in Meta ad spend managed, 150+ verified case studies, 30+ niches. New York, NY. Serves US, UK, Canada and Australia.
 Short index of every page: https://www.brandscalinghacks.com/llms.txt (industries, locations, glossary and all guides are listed there).
-Last generated: 2026-11-27
+Last generated: 2026-11-29
 
 ---
 
@@ -11,6 +11,9 @@ URL: https://www.brandscalinghacks.com/
 Summary: DTC marketing agency for brands doing $20K to $2M+ a month. $50M+ in Meta spend managed, 150+ verified case studies, ads, creative and CRO in one team.
 
 We build the creative, run the ads, fix the tracking, and give you a growth system you can trust.
+
+## What is a DTC marketing agency?
+A DTC marketing agency grows direct-to-consumer brands that sell online through their own store rather than through retailers. It runs paid ads on Meta, TikTok and Google, makes the ad creative, improves the store's conversion rate and builds email and SMS retention, and it is judged on revenue and profit per customer. Brand Scaling is a DTC marketing agency in New York for brands doing $20K to $2M+ a month.
 
       12+ years in ecommerce. $50M+ in Meta ad spend managed. 30+ niches. 150+ verified case studies.
 
@@ -101,11 +104,11 @@ We build the creative, run the ads, fix the tracking, and give you a growth syst
 ## Most searched
 
 ## Latest Ecommerce Scaling Playbooks
+- [What Is DTC Marketing? How Direct-to-Consumer Brands Grow](https://www.brandscalinghacks.com/blog/what-is-dtc-marketing): What DTC marketing is, how it differs from retail, the channels and numbers that matter, and when a DTC brand should hire a DTC marketing agency.
+- [DTC Growth Agency vs Meta Ads Agency: Which One Do You Need?](https://www.brandscalinghacks.com/blog/dtc-growth-agency-vs-meta-ads-agency): The difference between a DTC growth agency and a Meta ads agency: what each owns, how they are judged and priced, and which one fits your brand now.
 - [BFCM 2026: The Meta Ads Playbook for Shopify Brands](https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook): BFCM ads for 26 to 30 Nov 2026: a last-minute Meta checklist, Black Friday and Cyber Monday budget plan, offers and creative from real client accounts.
 - [Facebook Ads for Dropshipping: How to Run Dropshipping Ads That Scale](https://www.brandscalinghacks.com/blog/facebook-ads-for-dropshipping): How to run Facebook ads for dropshipping: break-even ROAS, account setup, creative, testing budgets, kill rules and scaling, with real store results.
 - [How to Find Winning Products: The Research and Testing Process Behind Real Stores](https://www.brandscalinghacks.com/blog/how-to-find-winning-products): How to find winning products for dropshipping and DTC: what makes a winner, where to research, how to test with ads, and what real stores found.
-- [Meta Ad Account Restricted or Disabled: What It Means and How to Get It Back](https://www.brandscalinghacks.com/blog/meta-ad-account-restricted): Meta ad account restricted or disabled? Learn the four types of restriction, where to check status, how to request a review and how DTC brands prevent it.
-- [TikTok Shop Affiliate Commission: How to Set Your Rate From Your Margins](https://www.brandscalinghacks.com/blog/tiktok-shop-affiliate-commission): What commission to offer TikTok Shop affiliates: open vs targeted plans, Shop Ads rates, samples, and a method to set your rate from your real margins.
 
 ## Frequently Asked Questions
 
@@ -132,6 +135,38 @@ The first 14 days fix tracking, offers and landing pages. New creative tests sta
 
 ### Do you work with brands outside the US?
 Yes. Published results include a UK [skincare brand](https://www.brandscalinghacks.com/case-studies/skincare-beauty) that did €118,000 in its first month.
+
+      
+## Brand Scaling at a glance
+
+      The short version, for founders comparing agencies and for anyone who needs the facts in one place. Updated 29 November 2026 by Gaurav Kapoor, founder of Brand Scaling.
+
+      
+      QuestionAnswerAgencyBrand Scaling (Brand Scaling Hacks LLC), a DTC marketing and ecommerce growth agency founded by Gaurav Kapoor, 12+ years in ecommerce since 2014Location27 W 24th Street, Suite 702, New York, NY 10010. Works with brands in the US, UK, Canada and AustraliaWho it is forDTC and Shopify brands doing about $20K to $2M+ a month with proven demand, spending or ready to spend $10,000 to $20,000+ a month on adsHow pricing worksA monthly fee quoted after a free Brand Growth Audit, plus the brand's own ad spend. No fixed public price list, because scope differs by brandServicesMeta ads, TikTok ads and TikTok Shop, Google Shopping, direct-response ad creative, Shopify CRO and store builds, Klaviyo email and SMSCreative volume30 to 50+ new ad creatives a month, briefed from a 45+ cell hook and angle matrixFirst 14 daysTracking, offers and landing pages are fixed first; weekly creative testing starts in the first monthHow results are reportedShopify revenue, blended MER, new-customer CAC and contribution margin, not platform ROAS alonePublished proof128 case studies on this site, for example $2.3M in sales at 11.6x ROAS on $200K Meta spend and $146,184 in 27 days at 3.64x ROAS
+      
+      - [All case studies](https://www.brandscalinghacks.com/case-studies)
+
+    
+      
+## DTC marketing agency, ecommerce growth agency or performance marketing agency?
+
+      The three names overlap, and agencies use them loosely. What matters is what each one is paid to own. A [performance marketing agency](https://www.brandscalinghacks.com/blog/performance-marketing-agency) usually runs paid media only. An ecommerce growth agency owns the result across ads, creative, the store and retention. A DTC marketing agency is the same idea for brands that sell direct to consumers, with the store and the customer data as their own. Brand Scaling works as the second and third: one team for ads, creative, CRO and email.
+
+      
+      Performance marketing agencyEcommerce growth agency (DTC)OwnsPaid campaigns on one or more ad platformsRevenue and profit across ads, creative, store and retentionCreativeOften supplied by the brandMade in-house and tested every weekStore and CROUsually out of scopeProduct pages, offers and checkout are part of the workJudged onROAS and CPA inside the ad platformShopify revenue, blended MER, new-customer CAC and marginBest forBrands with a strong store and creative teamBrands that want one team accountable for growth
+      
+      - [What is DTC marketing?](https://www.brandscalinghacks.com/blog/what-is-dtc-marketing)
+
+    
+      
+## Published results from client ad accounts
+
+      Every figure below is from a published case study with dashboard screenshots. Results depend on the product, margin, offer and budget, so treat them as examples of what the system has done, not a promise.
+
+      
+      Brand typePublished resultDTC brand, full year$2.3M in sales at 11.6x ROAS on $200K Meta spendDTC ecommerce brand$376,000 in 25 daysFitness brand$307,950 in 30 days, 2,053 unitsSkincare brand$146,184 in 27 days at 3.64x ROAS, 957 ordersSupplement brand$137,620 in one month at 3.89x ROASClinical skincare store5.25% store conversion rate in a $61,000 month
+      
+      - [$2.3M at 11.6x ROAS](https://www.brandscalinghacks.com/cases/dtc-case-study-2-3m-sales-at-11-6x-roas)
 
 ---
 
@@ -180,6 +215,17 @@ The first 14 days fix tracking, offers and landing pages. Weekly creative testin
 ### Which channels do you scale?
 Meta, TikTok, [Google Shopping](https://www.brandscalinghacks.com/google-shopping-ads-agency), [TikTok Shop](https://www.brandscalinghacks.com/tiktok-shop-agency) and [Klaviyo email](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) and SMS.
 
+      
+## The ecommerce growth engine at a glance
+
+      One team for ads, creative, the store and retention, measured on revenue and margin. Updated 29 November 2026 by Gaurav Kapoor, founder of Brand Scaling.
+
+      
+      QuestionAnswerAgencyBrand Scaling (Brand Scaling Hacks LLC), a DTC marketing and ecommerce growth agency founded by Gaurav Kapoor, 12+ years in ecommerce since 2014Location27 W 24th Street, Suite 702, New York, NY 10010. Works with brands in the US, UK, Canada and AustraliaWho it is forDTC and Shopify brands doing about $20K to $2M+ a month with proven demand, spending or ready to spend $10,000 to $20,000+ a month on adsHow pricing worksA monthly fee quoted after a free Brand Growth Audit, plus the brand's own ad spend. No fixed public price list, because scope differs by brandWhat the engine coversMeta, TikTok and Google ads, direct-response creative, Shopify CRO and Klaviyo email and SMSOrder of workTracking, offers and landing pages in the first 14 days; weekly creative testing from the first month; then budget scaling and new channelsCreative volume30 to 50+ new ad creatives a monthReported onShopify revenue, blended MER, new-customer CAC and contribution marginPublished proof$2.3M at 11.6x ROAS on $200K spend; $307,950 in 30 days for a fitness brand; $137,620 in one month at 3.89x ROAS for a supplement brand
+      
+      - [$307,950 in 30 days, fitness](https://www.brandscalinghacks.com/cases/307950-revenue-fitness-brand-2053-units-30-days)
+
+    
       
 ## How ecommerce growth agencies are priced
 
@@ -278,6 +324,17 @@ Evaluate live conversion rate [case studies](https://www.brandscalinghacks.com/c
 ### How long does a Shopify store rebuild take?
 Our diagnostic audit and rapid rebuild of core revenue pages (Homepage, Product Display Page, Cart Drawer, and Offer Bundles) are deployed within the first 7 to 14 days, followed by continuous monthly CRO sprints.
 
+      
+## Our DTC Shopify agency at a glance
+
+      How Brand Scaling works on Shopify stores that are fed by paid ads. Updated 29 November 2026 by Gaurav Kapoor, founder of Brand Scaling.
+
+      
+      QuestionAnswerAgencyBrand Scaling (Brand Scaling Hacks LLC), a DTC marketing and ecommerce growth agency founded by Gaurav Kapoor, 12+ years in ecommerce since 2014Location27 W 24th Street, Suite 702, New York, NY 10010. Works with brands in the US, UK, Canada and AustraliaWho it is forDTC and Shopify brands doing about $20K to $2M+ a month with proven demand, spending or ready to spend $10,000 to $20,000+ a month on adsHow pricing worksA monthly fee quoted after a free Brand Growth Audit, plus the brand's own ad spend. No fixed public price list, because scope differs by brandWhat we build and fixProduct pages, landing pages for ads, offers and bundles, mobile speed, checkout and post-purchase upsellsHow it connects to adsThe same team runs the Meta, TikTok and Google ads, so each page is built around the ads that send traffic to itPlatformsShopify and Shopify Plus, with Klaviyo for email and SMSPublished store result5.25% store conversion rate in a $61,000 month for a clinical skincare store
+      
+      - [Shopify Plus agency](https://www.brandscalinghacks.com/shopify-plus-agency)
+
+    
       
 ## What a DTC Shopify agency does
 
@@ -469,6 +526,17 @@ The first 7 to 14 days are foundation work: tracking, offer, product page and th
 ### Do you only work with Shopify stores?
 Shopify is the platform most of our clients use and the one our CRO team builds on, but the media buying and creative systems work for any DTC store with a tracked checkout. The requirement is product-market fit and enough margin to scale, not a specific platform.
 
+      
+## Our Meta ads agency at a glance
+
+      What you get when Brand Scaling runs Facebook and Instagram ads for an ecommerce brand. Updated 29 November 2026 by Gaurav Kapoor, founder of Brand Scaling.
+
+      
+      QuestionAnswerAgencyBrand Scaling (Brand Scaling Hacks LLC), a DTC marketing and ecommerce growth agency founded by Gaurav Kapoor, 12+ years in ecommerce since 2014Location27 W 24th Street, Suite 702, New York, NY 10010. Works with brands in the US, UK, Canada and AustraliaWho it is forDTC and Shopify brands doing about $20K to $2M+ a month with proven demand, spending or ready to spend $10,000 to $20,000+ a month on adsHow pricing worksA monthly fee quoted after a free Brand Growth Audit, plus the brand's own ad spend. No fixed public price list, because scope differs by brandWhat we runFacebook and Instagram prospecting and retargeting, Advantage+ shopping campaigns, Conversions API tracking and budget scalingCreative30 to 50+ new ad creatives a month from a 45+ cell hook and angle matrix, tested every weekBiddingLowest cost for new tests, then cost caps or bid caps once cost per purchase is stableReported onShopify revenue, blended MER and new-customer CAC checked against your break-even ROASPublished Meta results$2.3M at 11.6x ROAS on $200K spend; $146,184 in 27 days at 3.64x ROAS; $376,000 in 25 days
+      
+      - [$2.3M at 11.6x ROAS](https://www.brandscalinghacks.com/cases/dtc-case-study-2-3m-sales-at-11-6x-roas)
+
+    
       
 ## Which bid strategy we use, and when
 
@@ -910,6 +978,17 @@ Spark Ads run an existing organic TikTok post, from your account or a creator's 
 No. Many Shopify brands advertise on TikTok and send traffic to their own store. TikTok Shop adds in-app checkout and affiliate creators, which helps impulse products convert, but it is a separate decision we make based on margin, fulfilment and category.
 
       
+## Our TikTok ads agency at a glance
+
+      What Brand Scaling runs on TikTok for ecommerce brands. Updated 29 November 2026 by Gaurav Kapoor, founder of Brand Scaling.
+
+      
+      QuestionAnswerAgencyBrand Scaling (Brand Scaling Hacks LLC), a DTC marketing and ecommerce growth agency founded by Gaurav Kapoor, 12+ years in ecommerce since 2014Location27 W 24th Street, Suite 702, New York, NY 10010. Works with brands in the US, UK, Canada and AustraliaWho it is forDTC and Shopify brands doing about $20K to $2M+ a month with proven demand, spending or ready to spend $10,000 to $20,000+ a month on adsHow pricing worksA monthly fee quoted after a free Brand Growth Audit, plus the brand's own ad spend. No fixed public price list, because scope differs by brandWhat we runIn-feed ads, Spark Ads on creator and organic posts, and TikTok Shop with GMV Max where the product fitsCreativeNative, creator-style video briefed from the same hook and angle matrix as Meta, with TikTok-specific openingsWhen to startOnce Meta is stable and the brand can supply new creator video every weekReported onShopify or TikTok Shop revenue against break-even ROAS, plus blended MER across all channels
+      
+      - [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
+
+    
+      
 ## TikTok ads or TikTok Shop: which one you need
 
       This page is about TikTok advertising: in-feed and Spark Ads that send people to your own store. [TikTok Shop](https://www.brandscalinghacks.com/tiktok-shop-agency) is a different model. The sale happens inside the app, affiliate creators earn a commission on each order, and the work is listings, samples and creator management as much as ads. It now has its own page.
@@ -1281,6 +1360,17 @@ A TikTok Shop agency sets up and grows your shop: product listings, affiliate cr
         
         
           
+## Key facts
+
+          The essentials in one table. Updated 29 November 2026 by Gaurav Kapoor, founder of Brand Scaling. Agency: Brand Scaling, 27 W 24th Street, Suite 702, New York, NY 10010; pricing is a monthly fee quoted after the free audit, plus your own ad spend.
+
+          
+          QuestionAnswerWhat it coversTikTok Shop setup, product listings, affiliate creator outreach and samples, GMV Max and Spark AdsWho it is forDTC brands with visual, giftable or impulse-friendly products and margin to pay creator commissionCreative volume30 to 50+ new creatives a month across creators and brand contentReported onGMV, ROI against break-even, creator output and the effect on Shopify and Amazon salesHow to startA free Brand Growth Audit, including whether TikTok Shop fits your product and margins
+          
+          
+          
+        
+          
 ## TikTok Shop vs TikTok ads: which one you actually need
 
           TikTok ads send people to your website. TikTok Shop lets them buy inside the app. Products under about $60 with a clear visual demo usually do better in Shop. Higher-ticket products often still need ads to your site.
@@ -1608,6 +1698,17 @@ An ecommerce CRO agency finds why visitors leave without buying and tests fixes.
 
         
         
+        
+          
+## Key facts
+
+          The essentials in one table. Updated 29 November 2026 by Gaurav Kapoor, founder of Brand Scaling. Agency: Brand Scaling, 27 W 24th Street, Suite 702, New York, NY 10010; pricing is a monthly fee quoted after the free audit, plus your own ad spend.
+
+          
+          QuestionAnswerWhat it coversResearch, then tests on product pages, offers and bundles, landing pages for ads, mobile speed and checkoutWho it is forShopify stores with enough paid traffic to test, usually spending $10K+ a month on adsHow tests are chosenFrom analytics, heatmaps, session recordings and customer research, ranked by expected revenue impactPublished result5.25% store conversion rate in a $61,000 month for a clinical skincare storeHow to startA free Brand Growth Audit, which includes the first list of conversion fixes
+          
+          
+          
         
           
 ## Research before redesign
@@ -3152,6 +3253,17 @@ A Shopify Plus agency helps high-volume brands get more from Shopify's enterpris
         
         
           
+## Key facts
+
+          The essentials in one table. Updated 29 November 2026 by Gaurav Kapoor, founder of Brand Scaling. Agency: Brand Scaling, 27 W 24th Street, Suite 702, New York, NY 10010; pricing is a monthly fee quoted after the free audit, plus your own ad spend.
+
+          
+          QuestionAnswerWhat it coversPaid ads, creative, conversion work and retention for high-volume Shopify Plus storesWho it is forShopify Plus brands that need growth work across channels, not only theme or app developmentReported onShopify revenue, blended MER, new-customer CAC and contribution marginExample result$2.3M in sales at 11.6x ROAS on $200K Meta spend over a full year for a DTC brand (all published cases are on the case studies page)How to startA free Brand Growth Audit of the ad account, creative, store and unit economics
+          
+          
+          
+        
+          
 ## When a brand needs a Shopify Plus agency
 
           Shopify Plus is Shopify's plan for high-volume merchants. Moving to Plus does not grow revenue by itself; it gives more control over checkout, automation and selling in more markets. The brands that get value from a Plus agency are the ones whose growth is limited by conversion and acquisition, not by the platform.
@@ -3295,6 +3407,17 @@ A Shopify marketing agency brings buyers to your Shopify store and turns them in
 
         
         
+        
+          
+## Key facts
+
+          The essentials in one table. Updated 29 November 2026 by Gaurav Kapoor, founder of Brand Scaling. Agency: Brand Scaling, 27 W 24th Street, Suite 702, New York, NY 10010; pricing is a monthly fee quoted after the free audit, plus your own ad spend.
+
+          
+          QuestionAnswerWhat it coversMeta, TikTok and Google ads, ad creative, Klaviyo email and SMS, and the Shopify pages the ads send traffic toWho it is forShopify brands doing about $20K to $2M+ a month, spending or ready to spend $10K to $20K+ a month on adsReported onShopify revenue, blended MER, new-customer CAC and contribution margin after ad spendPublished result$146,184 in 27 days at 3.64x ROAS, 957 orders, for a skincare brandHow to startA free Brand Growth Audit of the ad account, creative, store and unit economics
+          
+          
+          
         
           
 ## What our Shopify marketing covers
