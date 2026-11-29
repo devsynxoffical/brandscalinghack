@@ -538,9 +538,36 @@ Shopify is the platform most of our clients use and the one our CRO team builds 
 
     
       
+## What does a Meta ads agency for ecommerce do?
+
+      A Meta ads agency for ecommerce plans, launches and scales Facebook and Instagram ads that sell products from your store. In practice the work is a weekly cycle, and the agency is only as good as the creative and the tracking behind it.
+
+      - Tracking: Meta pixel and [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) set up, deduplicated and checked against Shopify orders.
+- Economics: [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) and target cost per purchase set from your real margins.
+- Account structure: a small number of broad campaigns, with testing kept apart from scaling.
+- Creative: new hooks, angles and formats every week, and fatigued ads replaced before costs rise.
+- Bidding and budgets: lowest cost to learn, cost or [bid caps](https://www.brandscalinghacks.com/cases/why-your-facebook-ads-aren-scaling-fix-these-manual-bidding) to protect margin, budget raised in steps.
+- Reporting: Shopify revenue, blended [MER](https://www.brandscalinghacks.com/glossary/mer) and new-customer CAC, not Meta-reported ROAS alone.
+
+      
+      
+      
+    
+      
+## Meta Andromeda: what changed for ecommerce ad accounts
+
+      [Meta Andromeda](https://www.brandscalinghacks.com/blog/meta-andromeda) is the AI retrieval system Meta uses to choose which ads could be shown to each person before the final auction ranking; Meta described it on its engineering blog in December 2024. For ecommerce brands, creative variety now decides reach. That is why we run fewer, broader campaigns with many genuinely different ads, rather than narrow audiences and near-duplicate creatives.
+
+      
+      
+      
+      - [Meta Andromeda explained](https://www.brandscalinghacks.com/blog/meta-andromeda)
+
+    
+      
 ## Which bid strategy we use, and when
 
-      New tests start on lowest cost bidding while we learn what works. Once cost per purchase is stable, cost controls come in. [Bid caps](https://www.brandscalinghacks.com/cases/why-your-facebook-ads-aren-scaling-fix-these-manual-bidding) and cost caps held a skincare account at 4.39x ROAS and a women's fashion account at 3.56x through [BFCM](https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook), and a [jewelry brand](https://www.brandscalinghacks.com/case-studies/apparel-fashion) drove $54K in 7 days on manual bid caps.
+      New tests start on lowest cost bidding while we learn what works. Once cost per purchase is stable, cost controls come in. Bid caps and cost caps held a skincare account at 4.39x ROAS and a women's fashion account at 3.56x through [BFCM](https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook), and a jewelry brand drove $54K in 7 days on manual bid caps.
 
       
       Bid strategyWhen we use itWatch out forLowest costNew tests, new products, limited dataCost per purchase drifts up as budget growsCost capProven ads where volume near a target cost mattersDelivery stops if the cap is set too lowBid capPeak periods and tight marginsNeeds daily adjustment or spend stalls
@@ -551,7 +578,7 @@ Shopify is the platform most of our clients use and the one our CRO team builds 
       
 ## What to have ready before you hire a Meta agency
 
-      Have three things ready on day one: admin access to the Business Manager, ad account, pixel and Shopify store; real product, shipping and fee costs so [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) can be set; and past creative with its results, failures included. Not ready to hand over the account? A one-off [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit) is a smaller first step.
+      Have three things ready on day one: admin access to the Business Manager, ad account, pixel and Shopify store; real product, shipping and fee costs so break-even ROAS can be set; and past creative with its results, failures included. Not ready to hand over the account? A one-off Meta ads audit is a smaller first step.
 
       
       
