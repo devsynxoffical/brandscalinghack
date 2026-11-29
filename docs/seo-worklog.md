@@ -461,3 +461,19 @@ Queue (next sessions, highest impact first):
   - Playwright, 11 pages on desktop and iPhone 13: all passed (one H1, title 60 characters or less, description 155 or less, valid JSON-LD, no overflow, new section present).
   - The prerendered HTML contains the new blocks.
   - Sitemap: 172 URLs.
+
+## 29 Nov 2026, 20:37 UTC run
+
+- Search Console via OpenSEO (Verified): 28 Nov revised to 152 impressions. 23 to 28 Nov: 819 impressions and 1 click; 29 Nov is partial.
+- Pages with the most impressions, 22 to 29 Nov:
+  - /blog/performance-marketing-agency: 187, position 39.9
+  - /case-studies: 109, position 19.6
+  - Home: 72, position 41.7
+  - /blog/meta-andromeda: 68, position 61.1
+  - /blog/meta-ads-library: 21, position 13.5
+- Bing: not checked (key not available).
+- Indexing API: not used.
+- Change-log checks: none due.
+- Daily blog: runs in the 08:37 run (2 posts published earlier today).
+- Landing page change, change-log row 37: /meta-ads-agency now has an answer-first "What does a Meta ads agency for ecommerce do?" section and a "Meta Andromeda: what changed" section.
+- Checks (Verified): build, seo:audit (0 problems), structured data (0 errors), oxlint (exit 0) and Playwright on desktop and iPhone all passed.

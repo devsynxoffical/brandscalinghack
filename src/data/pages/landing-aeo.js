@@ -113,6 +113,29 @@ export const LANDING_AEO = {
           { href: '/meta-ads-audit', text: 'Meta ads audit' },
           { href: '/blog/meta-andromeda', text: 'Meta Andromeda explained' }
         ]
+      },
+      {
+        id: 'what-a-meta-ads-agency-does',
+        h2: 'What does a Meta ads agency for ecommerce do?',
+        content: `A Meta ads agency for ecommerce plans, launches and scales Facebook and Instagram ads that sell products from your store. In practice the work is a weekly cycle, and the agency is only as good as the creative and the tracking behind it.`,
+        list: [
+          'Tracking: Meta pixel and Conversions API set up, deduplicated and checked against Shopify orders.',
+          'Economics: break-even ROAS and target cost per purchase set from your real margins.',
+          'Account structure: a small number of broad campaigns, with testing kept apart from scaling.',
+          'Creative: new hooks, angles and formats every week, and fatigued ads replaced before costs rise.',
+          'Bidding and budgets: lowest cost to learn, cost or bid caps to protect margin, budget raised in steps.',
+          'Reporting: Shopify revenue, blended MER and new-customer CAC, not Meta-reported ROAS alone.'
+        ]
+      },
+      {
+        id: 'meta-andromeda-what-changed',
+        h2: 'Meta Andromeda: what changed for ecommerce ad accounts',
+        content: `Meta Andromeda is the AI retrieval system Meta uses to choose which ads could be shown to each person before the final auction ranking; Meta described it on its engineering blog in December 2024. For ecommerce brands, creative variety now decides reach. That is why we run fewer, broader campaigns with many genuinely different ads, rather than narrow audiences and near-duplicate creatives.`,
+        links: [
+          { href: '/blog/meta-andromeda', text: 'Meta Andromeda explained' },
+          { href: '/blog/meta-ads-creative-testing', text: 'Creative testing framework' },
+          { href: '/blog/meta-advantage-plus-guide', text: 'Advantage+ shopping campaigns' }
+        ]
       }
     ]
   },

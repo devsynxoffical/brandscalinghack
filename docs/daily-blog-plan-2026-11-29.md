@@ -128,7 +128,7 @@ The Google Indexing API is not used (owner rule of 23 Nov).
 
 ### Next, in order (one or two pages a day, alongside the blog)
 
-1. **/meta-ads-agency:** an answer-first section "What does a Meta ads agency for ecommerce do?" and a "Meta Andromeda: what changed for our clients" section linking the Andromeda guides. Reason: "meta ads agency for ecommerce" has 28 impressions at position 62.
+1. **/meta-ads-agency (done 29 Nov, row 37):** an answer-first section "What does a Meta ads agency for ecommerce do?" and a "Meta Andromeda: what changed for our clients" section linking the Andromeda guides. Reason: "meta ads agency for ecommerce" has 28 impressions at position 62.
 2. **/shopify-agency:** one clear primary topic. Google shows it for 20+ "dtc shopify ..." variants at positions 34 to 76, which is a sign of a broad page. Add a table "DTC Shopify agency services" with one row per variant: CRO, SEO, migration, website design and development. Each row gets a 1 to 2 sentence answer and a link.
 3. **/cro-agency:** a "What we test first" table, with test, why and when, plus a link to the new CRO guide.
 4. **/tiktok-shop-agency:** a "TikTok Shop launch plan, first 30 days" section and links to the new TikTok Shop posts as they publish.
