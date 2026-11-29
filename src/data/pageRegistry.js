@@ -12,6 +12,7 @@ import tools from './pages/tools.js';
 import tools2 from './pages/tools-2.js';
 import locationsUs from './pages/locations-us.js';
 import locationsIntl from './pages/locations-intl.js';
+import { keyFactsSection } from './pages/landing-aeo.js';
 
 // Date each group of pages was published / last substantively updated (sitemap lastmod, schema dates)
 export const CONTENT_PUBLISHED = '2026-11-05';
@@ -31,7 +32,9 @@ const LEAF_PAGES = [...services1, ...services2, ...services3, ...industry1, ...i
   .map((p) => ({ ...p, published: p.published || CONTENT_PUBLISHED, updated: p.updated || CONTENT_PUBLISHED }))
   .map((p) => (p.path === '/tools/discount-break-even-calculator' || p.path === '/tools/profit-margin-calculator' ? { ...p, published: '2026-11-09', updated: p.updated > '2026-11-09' ? p.updated : '2026-11-09' } : p))
   .map((p) => (p.path === '/tools/tiktok-shop-break-even-roas-calculator' ? { ...p, published: '2026-11-12', updated: p.updated > '2026-11-12' ? p.updated : '2026-11-12' } : p))
-  .concat([...locationsUs, ...locationsIntl].map((p) => ({ ...p, published: p.published || '2026-11-06', updated: p.updated || '2026-11-06' })));
+  .concat([...locationsUs, ...locationsIntl].map((p) => ({ ...p, published: p.published || '2026-11-06', updated: p.updated || '2026-11-06' })))
+  // AEO key-facts table first on the main lane service pages (29 Nov 2026)
+  .map((p) => { const kf = keyFactsSection(p.path); return kf ? { ...p, updated: '2026-11-29', sections: [kf, ...(p.sections || [])] } : p; });
 
 const byKind = (kind) => LEAF_PAGES.filter((p) => p.kind === kind);
 const card = (p) => ({ href: p.path, title: p.term ? `${p.term.name}${p.term.alternateName && p.term.alternateName !== p.term.name ? ` (${p.term.alternateName})` : ''}` : p.h1, text: p.term ? p.term.shortDefinition : p.quickAnswer.answer.split(/(?<=\.)\s/)[0] });

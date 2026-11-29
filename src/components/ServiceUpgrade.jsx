@@ -5,7 +5,7 @@ import { newLinkState, pageIdFromHref } from '../data/internalLinks';
 import LinkedText from './LinkedText';
 
 const PAGE_PATHS = {
-  services: '/services', 'meta-ads-agency': '/meta-ads-agency', 'tiktok-ads-agency': '/tiktok-ads-agency',
+  home: '/', services: '/services', 'meta-ads-agency': '/meta-ads-agency', 'tiktok-ads-agency': '/tiktok-ads-agency',
   'shopify-agency': '/shopify-agency', growth: '/growth', 'viral-creatives': '/viral-creatives', 'roas-calculator': '/roas-calculator'
 };
 

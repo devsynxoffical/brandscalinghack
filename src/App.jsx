@@ -42,7 +42,7 @@ const ServiceUpgrade = lazy(() => import('./components/ServiceUpgrade'));
 import { SERVICE_GUIDES } from './data/internalLinks';
 
 // Original service pages that carry the extra quick answer / sections / FAQs block
-const UPGRADED_PAGES = new Set(['services', 'meta-ads-agency', 'tiktok-ads-agency', 'shopify-agency', 'growth', 'viral-creatives', 'roas-calculator']);
+const UPGRADED_PAGES = new Set(['home', 'services', 'meta-ads-agency', 'tiktok-ads-agency', 'shopify-agency', 'growth', 'viral-creatives', 'roas-calculator']);
 
 // Shown while a page's code loads: the same branded spinner as the first-load screen, never a blank page
 const PageFallback = () => (

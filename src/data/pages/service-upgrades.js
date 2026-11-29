@@ -1,8 +1,9 @@
+import { LANDING_AEO } from './landing-aeo.js';
 // Additional copy for the seven original service pages. Each entry adds a quick answer,
 // 2 to 4 new sections that do not repeat what the page already says, and (only where the
 // page had fewer than 5 FAQs) up to 2 new FAQs. Plain text only; paragraphs separated by
 // blank lines. Optional `links` on a section are internal pages the section points to.
-export default {
+const UPGRADES = {
   '/services': {
     quickAnswer: {
       question: 'What are DTC performance marketing services?',
@@ -491,3 +492,13 @@ That is the difference between a dashboard number and a decision. A 3x ROAS can 
     faqs: []
   }
 };
+
+// AEO/GEO "at a glance" blocks (29 Nov 2026): a new entry for the home page, and the facts
+// table first on the other landing pages
+for (const [path, add] of Object.entries(LANDING_AEO)) {
+  const cur = UPGRADES[path];
+  if (!cur) { UPGRADES[path] = add; continue; }
+  UPGRADES[path] = { ...cur, quickAnswer: cur.quickAnswer || add.quickAnswer, sections: [...(add.sections || []), ...(cur.sections || [])] };
+}
+
+export default UPGRADES;

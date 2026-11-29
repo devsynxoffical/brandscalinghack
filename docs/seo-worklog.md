@@ -436,3 +436,28 @@ Queue (next sessions, highest impact first):
 - Indexing API: not used (owner rule).
 - Change-log checks: none due (next due 3 Dec).
 - Changes: none; no page met the bar.
+
+## 29 Nov 2026, owner-requested work (afternoon)
+
+- The owner lifted the 7-day rule and asked for:
+  - a daily blog and indexing plan
+  - detailed landing page work
+  - SEO, AEO and GEO work now
+- Plan written: docs/daily-blog-plan-2026-11-29.md. It covers:
+  - publishing rules and the daily workflow
+  - a 30-day calendar
+  - the indexing steps
+  - the landing page order
+  - AEO and GEO actions, targets and owner actions
+- Landing pages (change-log rows 34 and 35):
+  - "At a glance" facts tables on /, /meta-ads-agency, /shopify-agency, /tiktok-ads-agency and /growth.
+  - Home also gets a "What is a DTC marketing agency?" answer, an agency-type comparison table and a results table with case links.
+  - "Key facts" tables on /shopify-marketing-agency, /cro-agency, /tiktok-shop-agency and /shopify-plus-agency.
+- Blog (change-log row 36): /blog/what-is-dtc-marketing and /blog/dtc-growth-agency-vs-meta-ads-agency published, with structured images and llms.txt entries.
+- Checks (Verified):
+  - The build passed.
+  - seo:audit: 0 problems. Structured data: 0 errors.
+  - oxlint: exit 0.
+  - Playwright, 11 pages on desktop and iPhone 13: all passed (one H1, title 60 characters or less, description 155 or less, valid JSON-LD, no overflow, new section present).
+  - The prerendered HTML contains the new blocks.
+  - Sitemap: 172 URLs.
