@@ -414,3 +414,25 @@ Queue (next sessions, highest impact first):
 - Indexing API: not used (owner rule).
 - Change-log checks: none due (next due 3 Dec).
 - Changes: none; no page met the bar.
+
+## 29 Nov 2026, 08:37 UTC run
+
+- The scratchpad keys are still missing, so Search Console, URL Inspection and GA4 data came from the OpenSEO connector (routine fallback).
+- Google Search Console via OpenSEO (Verified), 22 to 28 Nov: 886 impressions and 2 clicks.
+  - The previous run's window, 21 to 27 Nov, had 843.
+  - 28 Nov: 125 impressions at position 45.9.
+  - Searches in the top 10 include "best meta andromeda targeting for premium furniture ecommerce" (position 8.5) and "brandscaling" (7.7).
+  - Near the top 10: "dtc agency specializing in customer acquisition" (14) and "biggest dropshipping brands dtc" (11). Each had 1 impression, too few to act on.
+- URL Inspection, 10 more key URLs (Verified): 9 are indexed.
+  - Indexed: Austin, Dallas, /shopify-plus-agency, /meta-ads-agency, /shopify-agency, /for/apparel-fashion, /for/supplements, the $307,950 fitness case and /blog/meta-andromeda.
+  - Not indexed: /cases/skincare-case-study-146184-in-27-days is "Discovered, currently not indexed". This is a URL renamed on 26 Nov; the owner can request indexing for it by hand.
+- GA4, 22 to 28 Nov (Verified): 54 sessions and 0 key events.
+  - Direct 40
+  - Organic Social 6
+  - AI Assistant 4
+  - Organic Search 3
+  - Referral 1
+- Bing: not checked (key not available).
+- Indexing API: not used (owner rule).
+- Change-log checks: none due (next due 3 Dec).
+- Changes: none; no page met the bar.
