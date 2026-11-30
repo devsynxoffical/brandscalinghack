@@ -344,7 +344,7 @@ export default function RoasCalculatorPage({ onOpenBooking, onNavigate, onOpenVi
               Real Client Example: Skincare Brand Scaling at 3.64x ROAS
             </h2>
             <p style={{ color: '#475569', fontSize: '15px', lineHeight: 1.7, marginBottom: '36px' }}>
-              In our verified case study for a clinical skincare partner, the brand spent <strong>$40,123.73</strong> over 27 days on Meta Advantage+ campaigns, driving <strong>$146,184.00</strong> in attributed sales — delivering a <strong>3.64x ROAS</strong>. Because the store's gross margin was 68%, their break-even requirement was only 1.47x ROAS, resulting in over $59,000 in clean net contribution profit.
+              In our verified case study for a clinical skincare partner, the brand spent <strong>$40,123.73</strong> over 27 days on Meta Advantage+ campaigns, driving <strong>$146,184.00</strong> in attributed sales, delivering a <strong>3.64x ROAS</strong>. Because the store's gross margin was 68%, their break-even requirement was only 1.47x ROAS, resulting in over $59,000 in clean net contribution profit.
             </p>
 
             {/* FAQs */}

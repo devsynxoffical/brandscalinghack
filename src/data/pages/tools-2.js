@@ -254,6 +254,7 @@ A negative net profit does not always mean stop. A first order can lose a little
   },
   {
     path: '/tools/tiktok-shop-break-even-roas-calculator',
+    updated: '2026-11-30',
     kind: 'tool',
     tool: 'tiktok-shop-break-even',
     primaryKeyword: 'tiktok shop break even roas calculator',
@@ -333,6 +334,18 @@ If the calculator shows No margin, your fees, commission and costs already use u
           `If you want the shop and creator programme run for you, see our TikTok Shop agency at /tiktok-shop-agency. For in-feed ads that send traffic to your own store, see our TikTok ads agency at /tiktok-ads-agency.`,
         ],
       },
+      {
+        id: 'improve',
+        h2: 'How do you lower your TikTok Shop break-even ROAS?',
+        content: `A lower break-even ROAS gives GMV Max and Shop Ads more room to spend profitably. It falls when you keep more of each order after TikTok's fees and creator commission.`,
+        list: [
+          '1. Raise order value with bundles and multi-packs built for the Shop, so fixed costs per order shrink.',
+          '2. Set affiliate commission from your margin, not from what competitors offer, and review it by product.',
+          '3. Lower product and fulfilment cost per order with supplier terms and packaging.',
+          '4. Cut returns with clear listings, accurate video and honest claims.',
+          '5. Compare the result with your Shopify break-even ROAS and push volume to the channel that keeps more margin.'
+        ]
+      }
     ],
     proof: [
       { value: '30 to 50+', label: 'New ad creatives a month', note: 'Produced for partner brands, reusable as shop and Spark Ads creative', href: '/viral-creatives' },
@@ -361,10 +374,160 @@ If the calculator shows No margin, your fees, commission and costs already use u
         answer: `It is the most you can spend on ads to win one order without losing money. It equals your profit per order before ads. In the example, that is $12.95. If your cost per purchase is higher than that, each ad-driven order loses money.`,
       },
     ],
-    related: ['/tools', '/tools/break-even-roas-calculator', '/tiktok-shop-agency', '/tiktok-ads-agency', '/blog/tiktok-shop-strategy', '/blog/tiktok-shop-vs-shopify'],
+    related: ['/tools', '/tools/break-even-roas-calculator', '/tiktok-shop-agency', '/tiktok-ads-agency', '/blog/tiktok-shop-strategy', '/blog/tiktok-shop-vs-shopify', '/tools/break-even-cpa-calculator', '/tools/roas-to-acos-calculator'],
     cta: {
       heading: 'Selling on TikTok Shop but unsure about profit?',
       text: `Book a Brand Growth Audit. Gaurav reviews your shop, fees, creator commission and ad results with you and helps set a ROAS floor your margin can carry.`,
     },
   },
+
+  {
+    path: '/tools/roas-to-acos-calculator',
+    kind: 'tool',
+    tool: 'roas-acos',
+    published: '2026-11-30',
+    updated: '2026-11-30',
+    primaryKeyword: 'roas to acos calculator',
+    secondaryKeywords: ['acos to roas calculator', 'acos vs roas', 'break even acos'],
+    titleTag: 'ROAS to ACoS Calculator: Convert in One Step | Brand Scaling',
+    metaDescription: 'Free ROAS to ACoS calculator. Enter ad spend and sales to get ROAS and ACoS, then add your margin to see break-even ACoS and break-even ROAS.',
+    h1: 'ROAS to ACoS Calculator',
+    eyebrow: 'Free Ecommerce Tool',
+    quickAnswer: {
+      question: 'How do you convert ROAS to ACoS?',
+      answer: `ACoS is 1 divided by ROAS, and ROAS is 1 divided by ACoS. A ROAS of 4x is an ACoS of 25%, because $1 of ad spend for every $4 of sales is 25%. To know if that is profitable, compare ACoS with your contribution margin before ads: the margin is your break-even ACoS.`
+    },
+    intro: `This ROAS to ACoS calculator converts between the two ways ad platforms report the same thing. Amazon and many marketplace tools report ACoS (advertising cost of sale), while Meta, TikTok and Google report ROAS (return on ad spend). Enter your ad spend and the sales your ads produced, and the calculator returns both.
+
+Add your contribution margin before ads and it also shows your break-even ACoS and break-even ROAS, so you can see at a glance whether the campaign makes or loses money on each sale.`,
+    sections: [
+      {
+        id: 'formula',
+        h2: 'What is the formula for ROAS and ACoS?',
+        content: `ROAS = sales from ads / ad spend
+
+ACoS = ad spend / sales from ads = 1 / ROAS
+
+Break-even ACoS = contribution margin before ads, as a share of price
+
+Break-even ROAS = 1 / break-even ACoS
+
+Contribution margin before ads is the price minus product cost, shipping, payment fees and returns, divided by the price.`
+      },
+      {
+        id: 'worked-example',
+        h2: 'Worked example: is 4x ROAS profitable?',
+        content: `A brand spends $2,000 on ads and the ads bring in $8,000 of sales. ROAS is $8,000 / $2,000 = 4.00x. ACoS is $2,000 / $8,000 = 25%.
+
+The brand keeps 35% of each sale after product cost, shipping, fees and returns. That 35% is its break-even ACoS, and 1 / 0.35 = 2.86x is its break-even ROAS. At 25% ACoS the ads spend less than the margin on each sale, so each order makes about 10% of its value in profit before fixed costs.`,
+        table: {
+          headers: ['ROAS', 'ACoS'],
+          rows: [['2x', '50%'], ['2.5x', '40%'], ['3x', '33.3%'], ['4x', '25%'], ['5x', '20%'], ['8x', '12.5%']]
+        }
+      },
+      {
+        id: 'acos-vs-roas',
+        h2: 'ACoS vs ROAS: which should you use?',
+        content: `They carry the same information, so use the one your team and platforms already report in. Marketplace sellers usually think in ACoS because Amazon reports it; DTC brands usually think in ROAS because Meta, TikTok and Google report it. What matters is comparing either number with the right break-even point, and judging the whole account on blended numbers (total sales divided by total ad spend), because each platform counts its own conversions.`
+      },
+      {
+        id: 'improve',
+        h2: 'How to improve your ACoS or ROAS',
+        content: `Both move for the same reasons: more sales from the same spend, or the same sales for less spend.`,
+        list: [
+          '1. Raise your margin: better supplier pricing, bundles and fewer returns all raise your break-even ACoS.',
+          '2. Raise order value with bundles and post-purchase offers, so each click is worth more.',
+          '3. Improve the page the ads land on: speed, proof and a clear offer raise conversion rate.',
+          '4. Refresh creative every week on Meta and TikTok, so spend moves to new winners before ads fatigue.',
+          '5. Cut campaigns and search terms that spend past your break-even point without converting.'
+        ]
+      }
+    ],
+    faqs: [
+      { question: 'What is a good ACoS?', answer: 'A good ACoS is one below your break-even ACoS, which equals your contribution margin before ads. A product that keeps 40% of its price after costs breaks even at 40% ACoS, so 25% leaves real profit. A product with a 20% margin loses money at the same 25%. There is no single good number for every product.' },
+      { question: 'How do I convert ACoS to ROAS?', answer: 'Divide 1 by ACoS written as a decimal. An ACoS of 20% is 0.20, and 1 divided by 0.20 is 5, so the ROAS is 5x. To go the other way, divide 1 by ROAS: a ROAS of 2.5x is an ACoS of 40%. The calculator above does both at once.' },
+      { question: 'What is break-even ACoS?', answer: 'Break-even ACoS is the ACoS at which ad spend uses up all the margin on a sale, so the order makes no profit and no loss. It equals your contribution margin before ads as a share of price. If you keep $30 of a $100 sale after product, shipping, fees and returns, your break-even ACoS is 30%.' },
+      { question: 'Is ROAS the same as ACoS?', answer: 'They measure the same relationship between ad spend and sales, turned upside down. ROAS divides sales by spend and is shown as a multiple, such as 4x. ACoS divides spend by sales and is shown as a percentage, such as 25%. A higher ROAS always means a lower ACoS.' },
+      { question: 'Why does my blended ROAS differ from platform ROAS?', answer: 'Each ad platform counts the sales it believes it caused, and several platforms can claim the same order. Blended ROAS, also called MER, divides total store revenue by total ad spend across all channels, so nothing is counted twice. Use platform ROAS to manage campaigns and blended ROAS to judge the business.' }
+    ],
+    related: ['/tools', '/roas-calculator', '/tools/break-even-roas-calculator', '/tools/break-even-cpa-calculator', '/tools/mer-calculator', '/ecommerce-advertising', '/blog/what-is-roas', '/cases/dtc-case-study-16k-in-one-day'],
+    cta: {
+      heading: 'Want ads that clear your break-even ROAS?',
+      text: 'Book a free Brand Growth Audit. We set your break-even ROAS from your real margins and show which campaigns are above and below it.'
+    }
+  },
+
+  {
+    path: '/tools/break-even-cpa-calculator',
+    kind: 'tool',
+    tool: 'break-even-cpa',
+    published: '2026-11-30',
+    updated: '2026-11-30',
+    primaryKeyword: 'break even cpa calculator',
+    secondaryKeywords: ['break even cpa', 'target cpa calculator', 'max cpa ecommerce'],
+    titleTag: 'Break Even CPA Calculator for Ecommerce | Brand Scaling',
+    metaDescription: 'Free break even CPA calculator for ecommerce. Find the most you can pay per order in ads, a target CPA for your profit goal and your break-even ROAS.',
+    h1: 'Break Even CPA Calculator',
+    eyebrow: 'Free Ecommerce Tool',
+    quickAnswer: {
+      question: 'How do you calculate break-even CPA?',
+      answer: `Break-even CPA is your contribution margin per order: order value minus product cost, shipping, payment fees and returns. On a $60 order with $18 product cost, $7 shipping, 3% fees and 5% returns, the margin is $30.20, so paying more than $30.20 in ads for that order loses money.`
+    },
+    intro: `This break even CPA calculator tells you the most you can pay in ad spend to win one order without losing money. Enter your average order value, product cost, shipping, payment fee and return rate, and it returns your break-even CPA (cost per acquisition), a target CPA that leaves the profit you want, and the break-even ROAS that matches it.
+
+Use the target CPA as the number your media buyer manages to. Cost per purchase in Meta, TikTok or Google Ads above it means each order is less profitable than planned; above the break-even CPA, each order loses money.`,
+    sections: [
+      {
+        id: 'formula',
+        h2: 'What is the break-even CPA formula?',
+        content: `Contribution margin per order = order value - product cost - shipping - (order value x payment fee %) - (order value x returns %)
+
+Break-even CPA = contribution margin per order
+
+Target CPA = contribution margin per order - (order value x target profit %)
+
+Break-even ROAS = order value / break-even CPA`
+      },
+      {
+        id: 'worked-example',
+        h2: 'Worked example: a $60 order',
+        content: `A store with a $60 average order pays $18 for the product and $7 for shipping and fulfilment. Payment fees take 3% ($1.80) and returns cost 5% of sales ($3.00). Contribution margin is $60 - $18 - $7 - $1.80 - $3.00 = $30.20. That is the break-even CPA.
+
+If the brand wants 10% of each order ($6.00) as profit, its target CPA is $30.20 - $6.00 = $24.20. Break-even ROAS is $60 / $30.20 = 1.99x.`,
+        table: {
+          headers: ['Input or output', 'Example value'],
+          rows: [['Average order value', '$60'], ['Product, shipping, fees, returns', '$29.80'], ['Break-even CPA', '$30.20'], ['Target CPA at 10% profit', '$24.20'], ['Break-even ROAS', '1.99x']]
+        }
+      },
+      {
+        id: 'cpa-vs-cac',
+        h2: 'Break-even CPA vs CAC: what is the difference?',
+        content: `CPA in an ad platform is the ad cost of each purchase it reports, including repeat buyers. CAC (customer acquisition cost) is total acquisition spend, including agency, creative and tools, divided by new customers only. Break-even CPA tells you whether a single order pays for its ads; CAC tells you whether winning a new customer pays back over time. Use the CAC calculator alongside this one.`
+      },
+      {
+        id: 'improve',
+        h2: 'How to raise your break-even CPA',
+        content: `A higher break-even CPA gives your ads more room to find customers. You raise it by keeping more of each order.`,
+        list: [
+          '1. Raise order value with bundles, quantity breaks and post-purchase upsells.',
+          '2. Lower product and shipping cost per order: supplier terms, packaging and carrier rates.',
+          '3. Cut returns with clearer product pages, sizing help and honest ad claims.',
+          '4. Bring customers back through email and SMS, so the first order can run closer to break-even.',
+          '5. Test new creative every week to bring actual CPA down towards the target.'
+        ]
+      }
+    ],
+    faqs: [
+      { question: 'What is a good CPA for ecommerce?', answer: 'A good CPA is one below your target CPA, which is your contribution margin per order minus the profit you want to keep. A store with $30 of margin per order and a 10% profit goal on a $60 order should aim for about $24. There is no universal good CPA because margins differ so much by product.' },
+      { question: 'Should I include returns in break-even CPA?', answer: 'Yes. A returned order still cost you the ad spend and often shipping, but you refund the sale. Include an allowance for returns and refunds as a percentage of order value, based on your own history. Leaving it out makes your break-even CPA look higher than it really is.' },
+      { question: 'Can I run ads above my break-even CPA?', answer: 'Only on purpose, when you know repeat purchases will pay back the loss on the first order. Brands with strong repeat rates sometimes accept a first-order loss. Measure it with lifetime value and new-customer CAC, and set a limit on how far above break-even you will go.' },
+      { question: 'How is break-even CPA related to break-even ROAS?', answer: 'They describe the same point. Break-even ROAS is order value divided by break-even CPA. A $60 order with a $30.20 break-even CPA has a break-even ROAS of 1.99x. Use CPA if you manage campaigns by cost per purchase, and ROAS if you manage by return on spend.' },
+      { question: 'Which costs should not go into break-even CPA?', answer: 'Leave out fixed costs such as salaries, rent and software that do not change with each order. Break-even CPA is about the cost of each extra order. Fixed costs are covered by the profit left after ads, which is why a target CPA below break-even matters.' }
+    ],
+    related: ['/tools', '/tools/break-even-roas-calculator', '/tools/cac-calculator', '/tools/roas-to-acos-calculator', '/tools/profit-margin-calculator', '/ecommerce-advertising', '/meta-ads-agency'],
+    cta: {
+      heading: 'Need ads that stay under your target CPA?',
+      text: 'Book a free Brand Growth Audit. We work out your break-even and target CPA from your real numbers and show what to change first.'
+    }
+  }
 ];

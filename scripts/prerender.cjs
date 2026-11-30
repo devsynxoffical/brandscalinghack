@@ -75,13 +75,13 @@ const routes = [
     content: `
       <p>Brand Scaling is an ecommerce growth agency that runs paid acquisition, creative, the store and retention together, so the fixes in one area do not get lost in another. Over $50M+ in ad spend managed across 150+ verified case studies.</p>
       <h2>What an Ecommerce Growth Agency Does</h2>
-      <p>A growth agency is measured on business outcomes — revenue, cost per acquisition (CAC), and net contribution margin. Traditional agencies manage dashboards in isolation; we align creative volume, media buying, and Shopify checkout speed into a single feedback loop.</p>
+      <p>A growth agency is measured on business outcomes, revenue, cost per acquisition (CAC), and net contribution margin. Traditional agencies manage dashboards in isolation; we align creative volume, media buying, and Shopify checkout speed into a single feedback loop.</p>
       <h2>The Four Phases of Our Growth Engine</h2>
       <ol>
-        <li><strong>Phase 1 — Foundation:</strong> Offer setup, sub-1s mobile Shopify, unit margin economics.</li>
-        <li><strong>Phase 2 — Test:</strong> Weekly UGC ad cadence, 45+ hook and angle matrix, Advantage+ audience testing.</li>
-        <li><strong>Phase 3 — Optimize:</strong> Conversion rate, ROAS and margin health, checkout friction removal.</li>
-        <li><strong>Phase 4 — Scale:</strong> High-volume creative lab (40+ assets a month), global market expansion.</li>
+        <li><strong>Phase 1: Foundation:</strong> Offer setup, sub-1s mobile Shopify, unit margin economics.</li>
+        <li><strong>Phase 2: Test:</strong> Weekly UGC ad cadence, 45+ hook and angle matrix, Advantage+ audience testing.</li>
+        <li><strong>Phase 3: Optimize:</strong> Conversion rate, ROAS and margin health, checkout friction removal.</li>
+        <li><strong>Phase 4: Scale:</strong> High-volume creative lab (40+ assets a month), global market expansion.</li>
       </ol>
     `
   },
@@ -239,7 +239,7 @@ const routes = [
     outPath: 'privacy-policy/index.html',
     title: 'Privacy Policy | Brand Scaling',
     description: 'How Brand Scaling Hacks LLC collects, uses, shares and protects personal data on brandscalinghacks.com, including analytics cookies, retention and contact.',
-    h1: 'Privacy Policy — Brand Scaling Hacks LLC',
+    h1: 'Privacy Policy: Brand Scaling Hacks LLC',
     content: `
       <p>Last Updated: October 22, 2026. Brand Scaling Hacks LLC respects your privacy and protects your personal data.</p>
       <h2>1. Introduction</h2>
@@ -251,7 +251,7 @@ const routes = [
     outPath: 'terms/index.html',
     title: 'Terms of Service | Brand Scaling',
     description: 'Terms of service for brandscalinghacks.com and Brand Scaling Hacks LLC engagements: services, intellectual property, earnings disclaimer and governing law.',
-    h1: 'Terms of Service — Brand Scaling Hacks LLC',
+    h1: 'Terms of Service: Brand Scaling Hacks LLC',
     content: `
       <p>Effective Date: October 22, 2026. By accessing brandscalinghacks.com or engaging our consulting services, you agree to these Terms of Service.</p>
       <h2>Services &amp; Engagements</h2>
@@ -264,7 +264,7 @@ const routes = [
     noindex: true,
     title: 'Page Not Found (404) | Brand Scaling',
     description: 'The requested page was not found. Browse verified DTC case studies or calculate your break-even ROAS.',
-    h1: '404 — Page Not Found',
+    h1: '404: Page Not Found',
     content: `
       <p>The page you are looking for has moved or does not exist. Browse our verified case studies or book a Brand Growth Audit.</p>
       <ul>
@@ -363,8 +363,8 @@ function writeLlmsFull(allRoutes) {
   // The pages AI assistants should cite: core and service pages, guides, tools, benchmarks,
   // comparisons and industries. Glossary and location pages stay in llms.txt and the sitemap;
   // keeping this file near 500 KB makes it practical for engines that fetch it whole.
-  const KEY_GUIDES = ['what-is-roas', 'good-roas-for-ecommerce', 'how-much-does-a-dtc-agency-cost', 'performance-marketing-agency', 'questions-to-ask-meta-ads-agency', 'meta-ads-learning-phase', 'how-to-scale-facebook-ads', 'meta-ads-library', 'tiktok-shop-vs-shopify', 'tiktok-shop-strategy', 'tiktok-gmv-max', 'how-to-scale-a-dtc-brand', 'shopify-conversion-rate-optimization', 'ecommerce-profit-margin', 'meta-ad-account-restricted'].map((s) => `/blog/${s}`);
-  const KEY_TOOLS = ['/tools', '/roas-calculator', '/tools/break-even-roas-calculator', '/tools/tiktok-shop-break-even-roas-calculator'];
+  const KEY_GUIDES = ['what-is-roas', 'good-roas-for-ecommerce', 'how-much-does-a-dtc-agency-cost', 'performance-marketing-agency', 'questions-to-ask-meta-ads-agency', 'meta-ads-learning-phase', 'how-to-scale-facebook-ads', 'meta-ads-library', 'tiktok-shop-vs-shopify', 'tiktok-shop-strategy', 'tiktok-gmv-max', 'how-to-scale-a-dtc-brand', 'shopify-conversion-rate-optimization', 'ecommerce-profit-margin', 'meta-ad-account-restricted', 'what-is-dtc-marketing', 'dtc-growth-agency-vs-meta-ads-agency', 'how-long-do-facebook-ads-take-to-work', 'shopify-sales-dropped', 'meta-andromeda-creative-strategy'].map((s) => `/blog/${s}`);
+  const KEY_TOOLS = ['/tools', '/roas-calculator', '/tools/break-even-roas-calculator', '/tools/tiktok-shop-break-even-roas-calculator', '/tools/break-even-cpa-calculator', '/tools/roas-to-acos-calculator', '/tools/conversion-rate-calculator'];
   const skip = (p) => /^\/(cases|glossary|locations|case-studies|for|blog|tools)\//.test(p) || ['/privacy-policy', '/terms', '/404', '/tools', '/blog', '/for', '/glossary', '/locations'].includes(p);
   const keep = (p) => !skip(p) || KEY_GUIDES.includes(p) || KEY_TOOLS.includes(p);
   const core = allRoutes.filter((r) => !r.noindex && !r.path.startsWith('/cases/') && keep(r.path));

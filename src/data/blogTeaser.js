@@ -10,6 +10,24 @@ export const BLOG_TEASER = [
     "updatedDate": "2026-11-30"
   },
   {
+    "slug": "how-long-do-facebook-ads-take-to-work",
+    "title": "How Long Do Facebook Ads Take to Work for an Ecommerce Store?",
+    "metaDescription": "How long Facebook ads take to work for ecommerce: the learning phase, the first 30 days, when to judge results and what slows them down.",
+    "readTime": "8 min read",
+    "category": "Meta Ads",
+    "publishDate": "2026-11-30",
+    "updatedDate": "2026-11-30"
+  },
+  {
+    "slug": "shopify-sales-dropped",
+    "title": "Shopify Sales Dropped? A Step-by-Step Checklist to Find the Cause",
+    "metaDescription": "Shopify sales dropped? Work through tracking, traffic, conversion rate, order value and ads in order to find the cause before you change anything.",
+    "readTime": "9 min read",
+    "category": "Shopify & CRO",
+    "publishDate": "2026-11-30",
+    "updatedDate": "2026-11-30"
+  },
+  {
     "slug": "what-is-dtc-marketing",
     "title": "What Is DTC Marketing? How Direct-to-Consumer Brands Grow",
     "metaDescription": "What DTC marketing is, how it differs from retail, the channels and numbers that matter, and when a DTC brand should hire a DTC marketing agency.",
@@ -17,23 +35,5 @@ export const BLOG_TEASER = [
     "category": "Strategy & Scaling",
     "publishDate": "2026-11-29",
     "updatedDate": "2026-11-29"
-  },
-  {
-    "slug": "dtc-growth-agency-vs-meta-ads-agency",
-    "title": "DTC Growth Agency vs Meta Ads Agency: Which One Do You Need?",
-    "metaDescription": "The difference between a DTC growth agency and a Meta ads agency: what each owns, how they are judged and priced, and which one fits your brand now.",
-    "readTime": "8 min read",
-    "category": "Strategy & Scaling",
-    "publishDate": "2026-11-29",
-    "updatedDate": "2026-11-29"
-  },
-  {
-    "slug": "bfcm-meta-ads-playbook",
-    "title": "BFCM 2026: The Meta Ads Playbook for Shopify Brands",
-    "metaDescription": "BFCM ads for 26 to 30 Nov 2026: a last-minute Meta checklist, Black Friday and Cyber Monday budget plan, offers and creative from real client accounts.",
-    "readTime": "16 min read",
-    "category": "Strategy & Scaling",
-    "publishDate": "2026-10-22",
-    "updatedDate": "2026-11-22"
   }
 ];

@@ -5,6 +5,7 @@ export default [
   // 1. Agency vs in-house media buyer
   {
     path: '/compare/agency-vs-in-house-media-buyer',
+    updated: '2026-11-30',
     kind: 'comparison',
     primaryKeyword: 'ecommerce agency vs in house',
     titleTag: 'Ecommerce Agency vs In House Media Buyer | Brand Scaling',
@@ -114,6 +115,23 @@ An agency spreads those skills across specialists. As a reference point, Brand S
           'Audit then decide: start with an account audit, fix the foundation, then choose who runs it.',
         ],
       },
+      {
+        id: 'decision-steps',
+        h2: 'How do you decide between an agency and an in-house media buyer?',
+        content: `Use these steps to make the choice on facts rather than on the monthly fee alone.`,
+        list: [
+          '1. Write down monthly ad spend and how many channels you run.',
+          '2. Count the new ad creatives you launch each month and who makes them.',
+          '3. List the skills you need in the next 6 months: buying, creative, tracking, CRO, email.',
+          '4. Price the in-house option fully: salary, tools, creative production and management time.',
+          '5. Compare it with agency proposals for the same scope, and ask both for results at your revenue level.'
+        ]
+      },
+      {
+        id: 'freelancer-option',
+        h2: 'What about hiring a freelance media buyer instead?',
+        content: `A freelancer sits between the two: usually cheaper than an agency and quicker to start than a full-time hire, but one person covering the ad account rather than a team. It works well when creative, store and tracking are already strong. Our agency vs freelancer media buyer comparison covers that choice in detail.`
+      }
     ],
     proof: [
       { value: '$50M+', label: 'Meta ad spend managed', note: 'Across our client accounts over 12+ years in ecommerce', href: '/about' },
@@ -142,8 +160,9 @@ An agency spreads those skills across specialists. As a reference point, Brand S
         question: 'What should I check before hiring an ecommerce agency?',
         answer: `Look for published results in brands like yours, a clear process with timelines, who will actually work on your account, how much creative they produce each month, and whether you keep ownership of the ad account and data. Ask how they report on blended results, not only platform ROAS.`,
       },
+      { question: 'Should I hire a freelancer instead of an agency or an in-house buyer?', answer: 'A freelance media buyer suits brands whose creative, store and tracking already work and who need a skilled person to run campaigns. If growth depends on new creative every week, landing pages and several channels, an agency or a fuller in-house team usually covers more ground.' }
     ],
-    related: ['/blog/how-much-does-a-dtc-agency-cost', '/blog/performance-marketing-agency', '/compare/brand-scaling-hacks-alternatives', '/meta-ads-agency', '/services', '/case-studies'],
+    related: ['/blog/how-much-does-a-dtc-agency-cost', '/blog/performance-marketing-agency', '/compare/brand-scaling-hacks-alternatives', '/meta-ads-agency', '/services', '/case-studies', '/compare/agency-vs-freelancer-media-buyer'],
     cta: {
       heading: 'Not sure which setup fits your brand?',
       text: `Book a Brand Growth Audit. We review your ad account, creative, store and unit economics with you, and tell you honestly whether an agency, an in-house hire or a hybrid makes more sense at your spend level.`,
@@ -688,4 +707,167 @@ Use platform ROAS to make decisions inside a platform, such as which creative or
       text: `In a Brand Growth Audit we work out your break-even ROAS and blended MER from your real margins and show you where your account stands.`,
     },
   },
+
+  {
+    path: '/compare/shopify-vs-woocommerce',
+    kind: 'comparison',
+    published: '2026-11-30',
+    updated: '2026-11-30',
+    primaryKeyword: 'shopify vs woocommerce',
+    secondaryKeywords: ['shopify vs woocommerce for dtc', 'woocommerce or shopify', 'should i move from woocommerce to shopify'],
+    titleTag: 'Shopify vs WooCommerce for DTC Brands | Brand Scaling',
+    metaDescription: 'Shopify vs WooCommerce for DTC brands that run paid ads: hosting, speed, checkout, apps, tracking and upkeep compared, and when a move makes sense.',
+    h1: 'Shopify vs WooCommerce for DTC Brands Running Paid Ads',
+    eyebrow: 'Shopify vs WooCommerce',
+    quickAnswer: {
+      question: 'Is Shopify or WooCommerce better for a DTC brand?',
+      answer: `For most DTC brands that grow through paid ads, Shopify is the simpler choice: hosting, security, checkout and updates are handled for you, and ad and email tracking apps install in minutes. WooCommerce suits teams that want full control of the code and have a developer to manage hosting, plugins and speed.`
+    },
+    intro: `Shopify and WooCommerce can both run a successful DTC store. The difference is who carries the work of keeping the store fast, secure and connected to your ads. Shopify is a hosted platform you pay for monthly. WooCommerce is a free, open-source plugin for WordPress that you host and maintain yourself, or pay someone to.
+
+This comparison looks at the platforms from the point of view of a brand that spends on Meta, TikTok and Google ads every month, where a slow page, a broken pixel or a failed plugin update costs money every day it goes unnoticed. For current platform prices, check each provider's own pricing page; they change and are not repeated here.`,
+    sections: [
+      {
+        id: 'side-by-side',
+        h2: 'Shopify vs WooCommerce: side by side',
+        content: `How the two platforms compare on the things that matter most once paid traffic is flowing.`,
+        table: {
+          headers: ['', 'Shopify', 'WooCommerce'],
+          rows: [
+            ['What it is', 'Hosted ecommerce platform, monthly plan', 'Free open-source plugin for WordPress'],
+            ['Hosting and security', 'Included and managed by Shopify', 'Your own hosting; you manage updates and security'],
+            ['Checkout', 'Shopify checkout with Shop Pay', 'WooCommerce checkout, extended with plugins'],
+            ['Apps and extensions', 'Shopify App Store', 'WordPress and WooCommerce plugins'],
+            ['Code control', 'Themes and apps, within Shopify rules', 'Full control of the code and database'],
+            ['Upkeep', 'Low: platform updates are automatic', 'Ongoing: core, theme and plugin updates and testing']
+          ]
+        }
+      },
+      {
+        id: 'who-each-is-for',
+        h2: 'Who should choose Shopify, and who should choose WooCommerce?',
+        content: `Choose Shopify if your team is built around marketing rather than development, you want checkout and hosting handled for you, and you plan to scale paid ads and email without adding technical staff.
+
+Choose WooCommerce if you already run a content-heavy WordPress site, need custom features that Shopify apps cannot provide, and have a developer who owns hosting, speed and updates. It can be cheaper in platform fees, but the time and hosting it needs are real costs.`
+      },
+      {
+        id: 'paid-ads',
+        h2: 'Which platform is better for running Meta and TikTok ads?',
+        content: `Both can run Meta, TikTok and Google ads well. The practical difference is setup and upkeep. On Shopify, the Meta and TikTok sales channel apps connect the pixel, server-side events and product catalogue in one place. On WooCommerce, the same tracking usually needs plugins or custom code that must be re-checked after every update. For a brand spending every day on ads, fewer moving parts means fewer days of broken tracking.`
+      },
+      {
+        id: 'when-to-move',
+        h2: 'When should you move from WooCommerce to Shopify?',
+        content: `A move is worth considering when the platform itself starts to cost you sales or time.`,
+        list: [
+          '1. Mobile pages are slow and plugin conflicts keep returning after fixes.',
+          '2. Tracking breaks after updates, so ad platforms optimise on missing or wrong purchase data.',
+          '3. Checkout changes need a developer every time you want to test an offer.',
+          '4. More of the team\'s week goes to keeping the store running than to growing it.',
+          '5. You are about to scale ad spend and need the store to hold up under more traffic.'
+        ]
+      },
+      {
+        id: 'migration',
+        h2: 'How a WooCommerce to Shopify migration works',
+        content: `A safe move maps every old URL to its new Shopify URL with 301 redirects, imports products, customers and order history, and rebuilds ad and email tracking before launch. Our Shopify migration agency page walks through the full process, including how rankings and ad tracking are protected on launch day.`
+      }
+    ],
+    faqs: [
+      { question: 'Is Shopify easier than WooCommerce?', answer: 'For most brands, yes. Shopify handles hosting, security, checkout and platform updates, so the team works on products and marketing. WooCommerce gives more control, but someone has to manage hosting, plugin updates, speed and security. If you do not have a developer, Shopify is usually the easier platform to run.' },
+      { question: 'Is WooCommerce cheaper than Shopify?', answer: 'WooCommerce itself is free, but hosting, premium plugins, security and developer time all cost money, and those costs grow with traffic. Shopify charges a monthly plan plus apps. Compare the full monthly cost of each, including your team\'s time, using the current prices on each provider\'s own pricing page.' },
+      { question: 'Will I lose SEO rankings if I move from WooCommerce to Shopify?', answer: 'Not if the migration is planned well. Shopify uses fixed URL patterns, so most WooCommerce URLs change. Every URL with search traffic or links needs a 301 redirect to its new page, and pages that rank should keep their titles and main copy. Missed redirects are the main cause of lost rankings.' },
+      { question: 'Can I run Facebook ads on WooCommerce?', answer: 'Yes. You can install the Meta pixel and send server-side events from WooCommerce through plugins or custom code. The work is in keeping it accurate: check purchase events against real orders after every theme or plugin update, because broken tracking makes good ads look bad.' },
+      { question: 'Which is better for a fast-growing DTC brand?', answer: 'Shopify, for most brands whose growth comes from paid ads, email and new products rather than custom software. It lets a small team scale traffic without scaling technical upkeep. WooCommerce makes sense when custom features or an existing WordPress content site matter more than simplicity.' }
+    ],
+    related: ['/shopify-migration-agency', '/shopify-agency', '/shopify-plus-agency', '/cro-agency', '/shopify-marketing-agency', '/blog/facebook-ads-for-shopify'],
+    cta: {
+      heading: 'Thinking about moving to Shopify?',
+      text: 'Book a free Brand Growth Audit. We review your store, traffic and tracking and tell you whether a move is worth it and what it has to protect.'
+    }
+  },
+
+  {
+    path: '/compare/agency-vs-freelancer-media-buyer',
+    kind: 'comparison',
+    published: '2026-11-30',
+    updated: '2026-11-30',
+    primaryKeyword: 'agency vs freelancer media buyer',
+    secondaryKeywords: ['facebook ads agency vs freelancer', 'hire a freelance media buyer or agency', 'freelance media buyer for ecommerce'],
+    titleTag: 'Agency vs Freelancer Media Buyer for DTC | Brand Scaling',
+    metaDescription: 'Agency vs freelancer media buyer for DTC brands: what each covers, how risk and creative differ, and which one fits your stage and ad spend.',
+    h1: 'Agency vs Freelancer Media Buyer: Which Fits Your DTC Brand?',
+    eyebrow: 'Agency vs Freelancer',
+    quickAnswer: {
+      question: 'Should a DTC brand hire a freelance media buyer or an agency?',
+      answer: `Hire a freelance media buyer when your creative, store and tracking already work and you need someone to run the ad account. Hire an agency when growth depends on several things at once: new creative every week, landing pages, tracking and more than one ad channel. The freelancer is cheaper; the agency covers more ground.`
+    },
+    intro: `A good freelance media buyer and a good agency can both run profitable Meta and TikTok ads. They differ in how much of the growth problem they can carry. A freelancer is usually one skilled person working on the ad account. An agency is a team that can add creative production, store and landing page work, tracking and reporting around the account.
+
+This page compares the two so you can choose based on what is actually holding your brand back, not on the monthly fee alone. It sits alongside our comparison of an agency and an in-house media buyer.`,
+    sections: [
+      {
+        id: 'side-by-side',
+        h2: 'Agency vs freelancer: side by side',
+        content: `What you typically get from each.`,
+        table: {
+          headers: ['', 'Freelance media buyer', 'Agency'],
+          rows: [
+            ['Who does the work', 'One person', 'A team: strategy, buying, creative, CRO, tracking'],
+            ['Ad creative', 'Usually supplied by you', 'Often made in-house and tested weekly'],
+            ['Store and landing pages', 'Usually out of scope', 'Often part of the work'],
+            ['Cover for holidays and sick days', 'Limited', 'Built into the team'],
+            ['Cost', 'Usually lower monthly fee', 'Usually higher fee, wider scope'],
+            ['Best fit', 'Working account that needs a skilled operator', 'Growth limited by several things at once']
+          ]
+        }
+      },
+      {
+        id: 'when-freelancer',
+        h2: 'When is a freelance media buyer the right choice?',
+        content: `A freelancer fits when the rest of the machine already works. You have a steady flow of new creative, a store that converts paid traffic, clean tracking, and one main channel. What you need is someone experienced to structure campaigns, manage budgets and bids, and read the numbers every day. It is also a sensible first hire when ad spend is still modest and a full agency scope would be more than the account needs.`
+      },
+      {
+        id: 'when-agency',
+        h2: 'When is an agency the right choice?',
+        content: `An agency fits when the bottleneck is not only media buying. Common signs: ads fatigue faster than you can make new ones, costs rise every time you raise budget, the store converts paid traffic poorly, tracking is unreliable, or you want to add TikTok or Google without hiring more people. One team that can change the ads, the landing page and the email flow in the same week usually fixes those faster than several freelancers coordinated by the founder.`
+      },
+      {
+        id: 'how-to-decide',
+        h2: 'How to decide in five steps',
+        content: `Work through these before you take sales calls.`,
+        list: [
+          '1. Write down your monthly ad spend and how much of it is on one channel.',
+          '2. Count how many new ad creatives you launched last month, and who made them.',
+          '3. Check mobile conversion rate and whether purchase tracking matches your Shopify orders.',
+          '4. List the problems you want solved in the next 90 days.',
+          '5. If most of the list is campaign management, start with a freelancer; if it spans creative, store and tracking, choose an agency.'
+        ]
+      },
+      {
+        id: 'questions',
+        h2: 'What should you ask either one before hiring?',
+        content: `Ask the same questions of a freelancer and an agency, and compare the answers.`,
+        list: [
+          'Can you show results from brands at my revenue level, with ad spend visible?',
+          'Who makes the creative, and how many new ads will we test each month?',
+          'Will the ad accounts, pixel and data stay in my business\'s name?',
+          'Which numbers will you report: platform ROAS only, or Shopify revenue, blended MER and new-customer CAC?',
+          'What happens in the first 30 days?'
+        ]
+      }
+    ],
+    faqs: [
+      { question: 'Is a freelance media buyer cheaper than an agency?', answer: 'Usually the monthly fee is lower, because you pay one person rather than a team. The total cost depends on what else you have to buy separately: ad creative, landing page work and tracking fixes. Compare the full cost of reaching your goal, not the headline fee.' },
+      { question: 'Can a freelancer scale a DTC brand?', answer: 'Yes, when creative, store and tracking are already strong and the main job is running the ad account well. Many brands scale with a skilled freelancer. The limit usually appears when creative volume or store conversion becomes the bottleneck, because one person cannot do everything at once.' },
+      { question: 'What does an agency do that a freelancer does not?', answer: 'An agency can usually add a team around the ad account: creative strategists and editors, landing page and CRO work, tracking setup and someone to cover when a person is away. It can also run several channels together. Whether that is worth the higher fee depends on what is holding your growth back.' },
+      { question: 'Should I own my ad accounts if I hire a freelancer or agency?', answer: 'Yes, always. The Business Manager, ad accounts, pixel, product catalogue and creative should stay in your business\'s name, with the freelancer or agency given access. That way you keep all the data and history if you change partners later.' },
+      { question: 'Does Brand Scaling work as an agency or a freelancer?', answer: 'Brand Scaling is a DTC growth agency. One team runs Meta, TikTok and Google ads, makes 30 to 50+ new ad creatives a month, works on the Shopify store and builds email, all reported on Shopify revenue and blended MER. If the audit shows you only need media buying, we will say so.' }
+    ],
+    related: ['/compare/agency-vs-in-house-media-buyer', '/meta-ads-agency', '/blog/questions-to-ask-meta-ads-agency', '/blog/how-much-does-a-dtc-agency-cost', '/blog/dtc-growth-agency-vs-meta-ads-agency', '/'],
+    cta: {
+      heading: 'Not sure which one you need?',
+      text: 'Book a free Brand Growth Audit. We review your account, creative and store and tell you honestly whether you need an agency, a freelancer or neither yet.'
+    }
+  }
 ];

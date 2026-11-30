@@ -125,6 +125,7 @@ We quote after a Brand Growth Audit, a 1-on-1 review with Gaurav of your margins
 
   {
     path: '/google-shopping-ads-agency',
+    updated: '2026-11-30',
     kind: 'service',
     primaryKeyword: 'google shopping ads agency',
     titleTag: 'Google Shopping Ads Agency for DTC | Brand Scaling',
@@ -205,6 +206,38 @@ We report blended MER and new-customer CAC across all channels weekly, so you ca
         content: `Google Shopping agencies usually charge a monthly retainer, a percentage of ad spend, a performance fee, or a mix. Feed work is sometimes billed as a separate setup project. We quote after a Brand Growth Audit with Gaurav, which covers your ad accounts, feed, store and unit economics.
 
 We have not published Google Shopping case studies, so we will not promise you a Google ROAS. What we will show you in the audit is where your current Google spend is going, how much of it is branded, and what the feed changes and structure would be.`
+      },
+      {
+        id: 'who-its-for',
+        h2: 'Who is a Google Shopping ads agency for?',
+        content: `It fits DTC brands that already create demand on Meta or TikTok and want to capture the searches those ads produce: people looking for the brand, the product type or a solution to the problem it solves. It suits stores with a clean product catalogue in Shopify and margins that can carry a target ROAS set per product group. Brands with very few products or little search demand for what they sell usually get more from paid social first.`
+      },
+      {
+        id: 'how-it-works',
+        h2: 'How does a Google Shopping engagement work?',
+        content: `The work follows the same order for every account, because each step depends on the one before.`,
+        list: [
+          '1. Feed audit: titles, product types, attributes, images and disapprovals in Merchant Center.',
+          '2. Tracking check: Google Ads conversions matched against Shopify orders.',
+          '3. Structure: brand and non-brand split, then Performance Max and Standard Shopping by product group.',
+          '4. Targets: target ROAS set from each product group\'s margin, not one number for the whole store.',
+          '5. Weekly optimisation: search terms, feed changes, budget moves and creative assets for Performance Max.',
+          '6. Monthly review against blended revenue across Google, Meta and TikTok.'
+        ]
+      },
+      {
+        id: 'agency-vs-in-house',
+        h2: 'Google Shopping agency vs managing it in-house',
+        content: `Both can work. The question is who has the time and experience to keep the feed and the structure right as the catalogue changes.`,
+        table: {
+          headers: ['', 'In-house', 'Google Shopping agency'],
+          rows: [
+            ['Feed upkeep', 'Done when someone has time', 'Checked and improved every week'],
+            ['Brand vs non-brand split', 'Often missing, so results look better than they are', 'Set up from the start'],
+            ['Target ROAS', 'Often one number for the whole store', 'Set per product group from real margins'],
+            ['Link to Meta and TikTok', 'Managed separately', 'Planned as one budget with paid social']
+          ]
+        }
       }
     ],
     proof: [
@@ -233,9 +266,11 @@ We have not published Google Shopping case studies, so we will not promise you a
       {
         question: 'What target ROAS should I set on Google Shopping?',
         answer: 'Start from break-even: 1 divided by your contribution margin percentage. A product with 40% margin breaks even at 2.5x. Set your target above break-even for the profit you want, and use different targets per margin tier. Avoid one account-wide target, which over-bids on low-margin products and under-bids on high-margin ones.'
-      }
+      },
+      { question: 'How much does a Google Shopping ads agency cost?', answer: 'Brand Scaling charges a monthly fee quoted after a free Brand Growth Audit, and your ad spend is paid directly to Google. We do not publish fixed prices because a store with a clean feed and a handful of products needs far less work than a large catalogue with feed and tracking problems.' },
+      { question: 'How long does Google Shopping take to work?', answer: 'It depends on how much search demand exists for your products and how good the feed is. Fixing the feed and tracking comes first, then campaigns need time to gather conversions before targets are tightened. Judge the first month on conversion data quality and cost per order, not on ROAS alone.' }
     ],
-    related: ['/ecommerce-advertising', '/meta-ads-agency', '/compare/meta-ads-vs-google-ads', '/tools/break-even-roas-calculator', '/glossary/blended-roas', '/services'],
+    related: ['/ecommerce-advertising', '/meta-ads-agency', '/compare/meta-ads-vs-google-ads', '/tools/break-even-roas-calculator', '/glossary/blended-roas', '/services', '/tools/break-even-cpa-calculator'],
     cta: {
       heading: 'See where your Google Shopping budget really goes',
       text: 'Book a Brand Growth Audit. We will review your feed, split your branded and non-branded spend and set a target ROAS from your actual margins.'
@@ -367,6 +402,7 @@ CRO agencies usually charge a monthly retainer, a fixed project fee for an audit
 
   {
     path: '/klaviyo-email-sms-agency',
+    updated: '2026-11-30',
     kind: 'service',
     primaryKeyword: 'klaviyo agency',
     titleTag: 'Klaviyo Agency for Email and SMS | Brand Scaling',
@@ -440,6 +476,20 @@ We report email and SMS in three ways so the numbers are not flattering by accid
         content: `Klaviyo agencies usually charge a monthly retainer, a project fee for the initial flow build, a share of email and SMS revenue, or a mix. Klaviyo's own subscription is billed separately by Klaviyo. We quote after a Brand Growth Audit with Gaurav.
 
 This service fits brands with a product people buy more than once, or a range wide enough to cross-sell, typically doing about $20K to $2M+ a month. We have not published email or SMS case studies, so we will not promise you a percentage of revenue from Klaviyo. In the audit we show you what your current flows are missing and what we would build first.`
+      },
+      {
+        id: 'agency-vs-alternatives',
+        h2: 'Klaviyo agency vs freelancer vs in-house',
+        content: `Each option can build good flows. They differ in how much of the work they cover and how closely email is planned with your ads.`,
+        table: {
+          headers: ['', 'Freelancer', 'In-house marketer', 'Klaviyo agency'],
+          rows: [
+            ['Flow builds', 'Yes', 'Yes, if experienced', 'Yes'],
+            ['Design and copy', 'Sometimes', 'Often shared with other work', 'Included'],
+            ['Deliverability and list health', 'Varies', 'Varies', 'Monitored as part of the work'],
+            ['Link to paid ads', 'Rare', 'Depends on the team', 'Planned with the ad account']
+          ]
+        }
       }
     ],
     proof: [
@@ -468,9 +518,11 @@ This service fits brands with a product people buy more than once, or a range wi
       {
         question: 'How often should a DTC brand send email campaigns?',
         answer: 'There is no single right number. Many DTC brands send several campaigns a week to engaged subscribers and less often to the wider list. The rule we use is to send as often as you have something useful to say, segment by engagement, and watch unsubscribes and spam complaints as the limit.'
-      }
+      },
+      { question: 'How much does a Klaviyo agency cost?', answer: 'Brand Scaling quotes a monthly fee after a free Brand Growth Audit, based on how many flows need building, how often you send campaigns and whether SMS is included. Klaviyo charges separately for the platform. We do not publish fixed prices because a new account and a mature list need very different amounts of work.' },
+      { question: 'How long does it take to set up Klaviyo flows?', answer: 'The core flows come first: welcome, abandoned cart and checkout, browse abandonment and post-purchase. How long they take depends on your products, how much design is needed and the state of your list. Campaigns, segmentation and SMS are layered on once the core flows are live and tested.' }
     ],
-    related: ['/ecommerce-email-marketing', '/retention-marketing-agency', '/blog/ecommerce-email-flows', '/tools/ltv-calculator', '/glossary/ltv', '/services'],
+    related: ['/ecommerce-email-marketing', '/retention-marketing-agency', '/blog/ecommerce-email-flows', '/tools/ltv-calculator', '/glossary/ltv', '/services', '/tools/break-even-cpa-calculator'],
     cta: {
       heading: 'See what your Klaviyo account is missing',
       text: 'Book a Brand Growth Audit. We will review your flows, segments and deliverability and show you how retention changes the CAC your ads can afford.'

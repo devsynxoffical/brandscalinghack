@@ -516,3 +516,18 @@ Queue (next sessions, highest impact first):
   - Referral 1
 - Daily blog: /blog/meta-andromeda-creative-strategy published (change-log row 42). Priority-queue posts 1 to 5 are on hold, because the TikTok, Shopify and competitor pages they must cite cannot be reached from this environment.
 - Bing: not checked (key not available).
+
+## 30 Nov 2026, DEVSYNX site build (owner brief)
+
+- Change-log rows 43 to 45.
+- Technical fixes, all verified on the build:
+  - Dashes removed sitewide.
+  - Visible "Updated" dates added to service pages.
+  - llms-full.txt now covers 69 pages.
+  - The one case page with fewer than 3 inbound links now has 4.
+  - Full crawl: 0 broken links, 0 duplicates, 0 schema errors.
+- 6 new pages and 6 upgraded pages. Pages edited in the previous 7 days were skipped.
+- Lab test on a phone: home page LCP 0.7s, CLS 0.001; /meta-ads-agency LCP 0.6s, CLS 0.
+- Bots on the live site:
+  - Googlebot, OAI-SearchBot, ChatGPT-User, ClaudeBot, PerplexityBot and Google-Extended user agents get a 200 with full content.
+  - Bingbot and GPTBot user agents sent from this server got 403 and 429. This is likely the host's bot verification blocking impostor agents, not tested with real crawler IPs. Bing Webmaster Tools reported 0 crawl errors on 27 Nov.

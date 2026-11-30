@@ -26,7 +26,7 @@ const req = https.request(
     let data = '';
     res.on('data', (c) => (data += c));
     res.on('end', () => {
-      console.log(`IndexNow: HTTP ${res.statusCode} for ${urls.length} URLs${data ? ' — ' + data : ''}`);
+      console.log(`IndexNow: HTTP ${res.statusCode} for ${urls.length} URLs${data ? ', ' + data : ''}`);
       console.log(res.statusCode === 200 || res.statusCode === 202 ? 'Accepted.' : 'Not accepted: check the key file is live at /' + KEY + '.txt');
     });
   }

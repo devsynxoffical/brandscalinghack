@@ -219,7 +219,7 @@ export const bookFaqs = [
 export const aboutFaqs = [
   {
     question: "How is Brand Scaling Hacks different from typical marketing agencies?",
-    answer: "Most traditional agencies delegate your brand to junior media buyers who simply cycle through basic interest targeting. Brand Scaling Hacks is a complete, connected eCommerce Growth Engine. We don't just tweak ad accounts — we engineer your entire revenue ecosystem: paid traffic, creative production, offer economics, CRO, and post-purchase retention systems backed by $50M+ in real ad spend experience."
+    answer: "Most traditional agencies delegate your brand to junior media buyers who simply cycle through basic interest targeting. Brand Scaling Hacks is a complete, connected eCommerce Growth Engine. We don't just tweak ad accounts, we engineer your entire revenue ecosystem: paid traffic, creative production, offer economics, CRO, and post-purchase retention systems backed by $50M+ in real ad spend experience."
   },
   {
     question: "What types of eCommerce brands do you work with?",
@@ -231,11 +231,11 @@ export const aboutFaqs = [
   },
   {
     question: "Do you handle creative scripting, UGC production, and video editing?",
-    answer: "Yes, 100%. Direct-response creative is the #1 lever for Meta and TikTok ad performance. We write the data-backed scripts, source and manage vetted creators, produce high-converting UGC and motion design assets, and deploy 30–50+ angle iterations each month so your ad accounts never hit fatigue."
+    answer: "Yes, 100%. Direct-response creative is the #1 lever for Meta and TikTok ad performance. We write the data-backed scripts, source and manage vetted creators, produce high-converting UGC and motion design assets, and deploy 30 to 50+ angle iterations each month so your ad accounts never hit fatigue."
   },
   {
     question: "How quickly do we see results after launching?",
-    answer: "During the first 7–14 days, we execute our Deep Diagnostic Audit, restructure ad accounts, rebuild high-converting PDPs/offers, and install our tracking infrastructure. We typically begin seeing measurable improvements in CPA, AOV, and ROAS within the first 2 to 4 weeks of launching our initial creative wave."
+    answer: "During the first 7 to 14 days, we execute our Deep Diagnostic Audit, restructure ad accounts, rebuild high-converting PDPs/offers, and install our tracking infrastructure. We typically begin seeing measurable improvements in CPA, AOV, and ROAS within the first 2 to 4 weeks of launching our initial creative wave."
   },
   {
     question: "How does the initial Brand Growth Audit work?",

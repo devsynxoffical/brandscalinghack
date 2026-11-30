@@ -33,7 +33,7 @@ export const journeyTimelineData = {
   heading: 'It Started With A Simple Obsession:',
   headingLines: ['It Started With A Simple Obsession:', 'Understanding What Makes A Brand Grow.'],
   intro:
-    "In 2014, I started my journey in eCommerce and paid advertising. I didn't have a playbook. I learned by doing — testing products, studying consumer behavior, launching campaigns, analyzing data, making mistakes, and figuring out what actually moves the needle. And that journey never stopped.",
+    "In 2014, I started my journey in eCommerce and paid advertising. I didn't have a playbook. I learned by doing, testing products, studying consumer behavior, launching campaigns, analyzing data, making mistakes, and figuring out what actually moves the needle. And that journey never stopped.",
   closingBadge: 'AND THAT BRINGS US HERE.',
   closingTitle: 'BRAND SCALING HACKS',
   closing: [
@@ -46,19 +46,19 @@ export const journeyTimelineData = {
     {
       year: "'14",
       fullYear: '2014',
-      title: '2014 — THE BEGINNING',
+      title: '2014, THE BEGINNING',
       teaser:
-        'I entered the world of eCommerce and performance marketing. The early years were all about learning the fundamentals — offers, creatives, audiences, funnels, and customer psychology.',
+        'I entered the world of eCommerce and performance marketing. The early years were all about learning the fundamentals, offers, creatives, audiences, funnels, and customer psychology.',
       full:
-        'I entered the world of eCommerce and performance marketing. The early years were all about learning the fundamentals — offers, creatives, audiences, funnels, customer psychology and, most importantly, what makes people buy. Every campaign became a lesson. Every failure became data. Every win gave me another piece of the puzzle.',
+        'I entered the world of eCommerce and performance marketing. The early years were all about learning the fundamentals, offers, creatives, audiences, funnels, customer psychology and, most importantly, what makes people buy. Every campaign became a lesson. Every failure became data. Every win gave me another piece of the puzzle.',
       attribution: '@gauravecomm',
       timeAgo: 'the beginning',
       side: 'right',
     },
     {
-      year: '15–17',
-      fullYear: '2015–2017',
-      title: '2015–2017 — LEARNING THE GAME',
+      year: '15 to 17',
+      fullYear: '2015 to 2017',
+      title: '2015 to 2017, LEARNING THE GAME',
       teaser:
         'I started working across different eCommerce models, products and markets. Different niches. Different audiences. Different challenges.',
       full:
@@ -68,21 +68,21 @@ export const journeyTimelineData = {
       side: 'left',
     },
     {
-      year: '18–20',
-      fullYear: '2018–2020',
-      title: '2018–2020 — FROM CAMPAIGNS TO BRANDS',
+      year: '18 to 20',
+      fullYear: '2018 to 2020',
+      title: '2018 to 2020, FROM CAMPAIGNS TO BRANDS',
       teaser:
-        'This is where things started changing. I was looking at the bigger picture — how acquisition, offers, creatives, funnels and customer behavior work together.',
+        'This is where things started changing. I was looking at the bigger picture, how acquisition, offers, creatives, funnels and customer behavior work together.',
       full:
-        "This is where things started changing. I wasn't just running ads anymore. I was looking at the bigger picture — how acquisition, offers, creatives, funnels and customer behavior work together to create a scalable brand. I began working with increasingly established businesses and helping them move beyond simply getting sales… toward building predictable growth.",
+        "This is where things started changing. I wasn't just running ads anymore. I was looking at the bigger picture, how acquisition, offers, creatives, funnels and customer behavior work together to create a scalable brand. I began working with increasingly established businesses and helping them move beyond simply getting sales… toward building predictable growth.",
       attribution: '@gauravecomm',
       timeAgo: 'from campaigns to brands',
       side: 'left',
     },
     {
-      year: '20–22',
-      fullYear: '2020–2022',
-      title: '2020–2022 — SCALING AT A DIFFERENT LEVEL',
+      year: '20 to 22',
+      fullYear: '2020 to 2022',
+      title: '2020 to 2022, SCALING AT A DIFFERENT LEVEL',
       teaser:
         'The brands got bigger. The budgets got bigger. Working with 8-figure and 9-figure eCommerce brands to solve creative fatigue and scaling bottlenecks.',
       full:
@@ -92,21 +92,21 @@ export const journeyTimelineData = {
       side: 'right',
     },
     {
-      year: '22–24',
-      fullYear: '2022–2024',
-      title: "2022–2024 — BRANDS YOU'VE PROBABLY HEARD OF",
+      year: '22 to 24',
+      fullYear: '2022 to 2024',
+      title: "2022 to 2024, BRANDS YOU'VE PROBABLY HEARD OF",
       teaser:
-        'Working with brands that had earned significant recognition — including businesses that appeared on Shark Tank and Forbes.',
+        'Working with brands that had earned significant recognition, including businesses that appeared on Shark Tank and Forbes.',
       full:
-        "Over the years, I had the opportunity to work with brands that had already earned significant recognition — including businesses that had appeared on platforms like Shark Tank and Forbes. That experience taught me an important lesson: Big brands don't necessarily need more traffic. They need better systems for turning attention into customers and customers into long-term growth. That's when my approach to scaling became even more data-driven, systematic and focused on the entire customer journey.",
+        "Over the years, I had the opportunity to work with brands that had already earned significant recognition, including businesses that had appeared on platforms like Shark Tank and Forbes. That experience taught me an important lesson: Big brands don't necessarily need more traffic. They need better systems for turning attention into customers and customers into long-term growth. That's when my approach to scaling became even more data-driven, systematic and focused on the entire customer journey.",
       attribution: '@gauravecomm',
       timeAgo: 'shark tank & forbes brands',
       side: 'left',
     },
     {
-      year: '24–25',
-      fullYear: '2024–2025',
-      title: "2024–2025 — SHARING WHAT I'VE LEARNED",
+      year: '24 to 25',
+      fullYear: '2024 to 2025',
+      title: "2024 to 2025, SHARING WHAT I'VE LEARNED",
       teaser:
         'Taking what I learned behind the scenes and sharing it publicly through live sessions, masterminds and training.',
       full:
@@ -118,11 +118,11 @@ export const journeyTimelineData = {
     {
       year: "'26",
       fullYear: '2026',
-      title: '2026 — 12 YEARS LATER',
+      title: '2026, 12 YEARS LATER',
       teaser:
         'Today, $50M+ spent in advertising and 12+ years of experience scaling eCommerce brands across countless niches and business models.',
       full:
-        "Today, I've spent $50M+ in advertising and accumulated 12+ years of experience scaling eCommerce brands across countless niches, products, markets and business models. I've worked with brands at completely different stages of the journey — from businesses trying to find product-market fit… to established companies doing millions in revenue… to 8- and 9-figure brands looking for their next level of growth. I've seen what works. I've seen what doesn't. I've made the mistakes. I've found the patterns. And I've spent years turning those experiences into repeatable systems.",
+        "Today, I've spent $50M+ in advertising and accumulated 12+ years of experience scaling eCommerce brands across countless niches, products, markets and business models. I've worked with brands at completely different stages of the journey, from businesses trying to find product-market fit… to established companies doing millions in revenue… to 8- and 9-figure brands looking for their next level of growth. I've seen what works. I've seen what doesn't. I've made the mistakes. I've found the patterns. And I've spent years turning those experiences into repeatable systems.",
       attribution: '@gauravecomm',
       timeAgo: '12 years later',
       side: 'left',

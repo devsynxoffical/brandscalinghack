@@ -269,6 +269,7 @@ Agencies usually price creative strategy as a monthly retainer, either on its ow
   },
   {
     path: '/meta-ads-audit',
+    updated: '2026-11-30',
     kind: 'service',
     primaryKeyword: 'meta ads audit',
     titleTag: 'Meta Ads Audit for Ecommerce Brands | Brand Scaling',
@@ -362,6 +363,33 @@ We do not publish a price for the audit or for ongoing management. The scope dep
           'Your current target ROAS or CAC, and how it was set',
           'Any recent changes: new offers, price changes, site rebuilds or tracking apps'
         ]
+      },
+      {
+        id: 'audit-steps',
+        h2: 'How does the Meta ads audit work?',
+        content: `The audit follows the same steps every time, so nothing is missed.`,
+        list: [
+          '1. You book a time and share view access to the ad account and Shopify.',
+          '2. Before the call we review account structure, tracking, creative and your unit economics.',
+          '3. We set your break-even ROAS from your real margins.',
+          '4. On the call, Gaurav walks you through the three biggest bottlenecks we found.',
+          '5. You leave with a 90-day plan in the order we would fix things, whether or not you hire us.'
+        ]
+      },
+      {
+        id: 'audit-vs-diy',
+        h2: 'Meta ads audit vs checking the account yourself',
+        content: `You can check much of an account yourself with Ads Manager and Events Manager. An outside audit adds a fresh view and comparison with many other DTC accounts.`,
+        table: {
+          headers: ['', 'Self-check', 'Meta ads audit'],
+          rows: [
+            ['Tracking and event match quality', 'Possible with Events Manager', 'Checked against Shopify orders'],
+            ['Account structure', 'Hard to judge from inside', 'Compared with what works in other DTC accounts'],
+            ['Creative fatigue', 'Visible in frequency and cost trends', 'Reviewed by concept, with next tests suggested'],
+            ['Break-even ROAS', 'Often not calculated', 'Set from your real margins'],
+            ['Plan', 'Up to you', 'A 90-day plan in priority order']
+          ]
+        }
       }
     ],
     proof: [
@@ -396,7 +424,7 @@ We do not publish a price for the audit or for ongoing management. The scope dep
         answer: `No. The 90-day plan is written so your team or another agency can run it. Many brands do hire us afterwards because the audit shows exactly what the work involves, but the audit is meant to be useful on its own, including a clear break-even ROAS to judge any future media buyer against.`
       }
     ],
-    related: ['/contact', '/meta-ads-agency', '/roas-improvement-agency', '/tools/break-even-roas-calculator', '/glossary/conversions-api', '/blog/how-to-scale-facebook-ads', '/services'],
+    related: ['/contact', '/meta-ads-agency', '/roas-improvement-agency', '/tools/break-even-roas-calculator', '/glossary/conversions-api', '/blog/how-to-scale-facebook-ads', '/services', '/tools/break-even-cpa-calculator', '/blog/how-long-do-facebook-ads-take-to-work'],
     cta: {
       heading: 'Book your Meta ads audit',
       text: 'Start with a call. Gaurav will review your ad account, creative, store and unit economics, then walk you through a 90-day plan, scoped after the review.'

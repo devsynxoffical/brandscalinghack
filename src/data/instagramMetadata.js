@@ -14,13 +14,13 @@ export const instagramProofData = {
     badge: 'INSTAGRAM REEL',
     caption: `Another Massive Win of One of Our E-commerce Agency Clients
 
-One thing that is hard to find in this industry is genuine care for the client, consistent success, & scale that matters — that’s our only mission here.
+One thing that is hard to find in this industry is genuine care for the client, consistent success, & scale that matters, that’s our only mission here.
 
 A satisfied and happy customer is the best business strategy for a successful business🚀
 
 This Is what I do every day for my clients no matter whether you are an e-commerce agency owner or an ecommerce brand owner... I can help you out just like I did for this SMMA client🤑 
 
-🚀 It’s time to get the engine running on your store for Q3 and Q4 especially – with BFCM, the biggest sales event of the entire year. 
+🚀 It’s time to get the engine running on your store for Q3 and Q4 especially, with BFCM, the biggest sales event of the entire year. 
 
 Scaling is Just a Fun🚀When your core foundation is Strong💪
 
@@ -394,7 +394,7 @@ Never look at your friend's pocket thinking that you deserve it. You really need
 
 If you’re reading this right now, know that I always have your back, I am honored to be a part of your family to help you motivated during this IOS phase so you guys can keep scaling the things...
 
-🤑 All we have is memories - what does that mean time is? — cherish your days and enrich your opportunities with ACTION.
+🤑 All we have is memories - what does that mean time is?, cherish your days and enrich your opportunities with ACTION.
 
 Have a Nice Day!
 
@@ -1130,14 +1130,14 @@ Turn your dreams into reality by staying true to your ambition
 
 What’s ambition, really?
 
-Inside every one of us is a dreamer — a part of us that thinks big and wants amazing things to happen by our own doing. We all believe we’re capable of more at some point in our lives like
+Inside every one of us is a dreamer, a part of us that thinks big and wants amazing things to happen by our own doing. We all believe we’re capable of more at some point in our lives like
 we’ve got something to prove and have bigger things waiting for us. 
 
-But more often than not, people experience these lofty feelings as they come and go — a reality check that leaves us content with the attainable and simply settling for what’s in reach.
+But more often than not, people experience these lofty feelings as they come and go, a reality check that leaves us content with the attainable and simply settling for what’s in reach.
 
 Ambitious people say NO to this reality check.
 
-When someone is ambitious, their dreams are always mingling with reality. They’re out seeking inspiration and the path of least resistance to achieving something—anything—that puts them on
+When someone is ambitious, their dreams are always mingling with reality. They’re out seeking inspiration and the path of least resistance to achieving something, anything, that puts them on
 the path to fulfilment. 
 
 Ambition takes many forms, but it has to have a material basis to justify the longing that you feel. So how do you give justice to your ambition?
@@ -1151,7 +1151,7 @@ This really cannot be stressed enough. If you’re worried about what other peop
 To level the playing field, you have to remember that it’s literally your life and most people don’t care if you succeed or if you fail.
 
 When you begin to envision success on your own terms, on personal and measurable terms, you’ll be giving yourself positive reinforcement every time you achieve a goal that you gave
-yourself. Think about that for a moment. Because in other words, you are your own inspiration — which is the way it should be.
+yourself. Think about that for a moment. Because in other words, you are your own inspiration, which is the way it should be.
 
 If you enjoyed reading this, and want me to continue to write these passages for yall, please leave a LIKE & COMMENT on this post!`,
     instagramUrl: 'https://www.instagram.com/reel/CkdyaHbst7s/'
@@ -1311,15 +1311,15 @@ Your Ecom Guy
     badge: 'INSTAGRAM REEL',
     caption: `𝗙𝗶𝗻𝗮𝗹𝗹𝘆, 𝗪𝗲 𝗯𝘂𝗶𝗹𝘁 𝗮𝗻𝗼𝘁𝗵𝗲𝗿 𝗠𝗶𝗹𝗹𝗶𝗼𝗻 𝗗𝗼𝗹𝗹𝗮𝗿 𝗕𝗿𝗮𝗻𝗱 𝘁𝗵𝗶𝘀 𝟮𝟬𝟮𝟮, 𝗲𝗻𝗱𝗶𝗻𝗴 𝘄𝗶𝘁𝗵 $𝟮.𝟯 𝗠𝗶𝗹𝗹𝗶𝗼𝗻 𝗶𝗻 𝘀𝗮𝗹𝗲𝘀 & 𝟭𝟭.𝟲𝗫 𝗥𝗢𝗔𝗦 𝗮𝗳𝘁𝗲𝗿 𝘀𝘂𝗰𝗰𝗲𝘀𝘀𝗳𝘂𝗹𝗹𝘆 𝘀𝗽𝗲𝗻𝗱𝗶𝗻𝗴 $𝟮𝟬𝟬𝗞 𝘁𝗵𝗶𝘀 𝘆𝗲𝗮𝗿!
 
-At Elite Shopify Dropshipping Mastermind, we take ambitious people who know an opportunity when they see one and give them everything they need—knowledge, resources and technology—to make a name for themselves.
+At Elite Shopify Dropshipping Mastermind, we take ambitious people who know an opportunity when they see one and give them everything they need, knowledge, resources and technology, to make a name for themselves.
 
-E-commerce is getting fast-paced and nuanced — but that's EXACTLY where we excel.
+E-commerce is getting fast-paced and nuanced, but that's EXACTLY where we excel.
 
-The ESDM Mentorship program is years in the making — and designed to temper all your doubt and worry into confidence, ambition and ability.
+The ESDM Mentorship program is years in the making, and designed to temper all your doubt and worry into confidence, ambition and ability.
 
-This isn't a gimmick or a get-rich-quick scheme — this is an INDUSTRY PATHWAY through a proven and highly acclaimed entrepreneurial program boasting millions of dollars in client sales.
+This isn't a gimmick or a get-rich-quick scheme, this is an INDUSTRY PATHWAY through a proven and highly acclaimed entrepreneurial program boasting millions of dollars in client sales.
 
-On the road of life, there always comes a fork where one decision leads to where you now stand. And at ESDM, we take great pride in giving everyday people that option — and making a turn that changes how they see themselves.
+On the road of life, there always comes a fork where one decision leads to where you now stand. And at ESDM, we take great pride in giving everyday people that option, and making a turn that changes how they see themselves.
 
 If you like what you see here and are interested in having the opportunity to work with me 1-ON-1, send me a message & we'll see if you are the proper fit to join ESDM.
 
@@ -1648,7 +1648,7 @@ This Q4 I am committed again to massive over delivery and going above and beyond
     badge: 'INSTAGRAM REEL',
     caption: `Happy Monday, everyone! 🌟 Let’s kick off the week with some serious momentum. 
 
-I’ve spent millions of dollars on ads, testing, refining, and optimizing—so you don’t have to! 
+I’ve spent millions of dollars on ads, testing, refining, and optimizing, so you don’t have to! 
 
 Imagine getting $$43,970 in sales from $10,077 in a fucking single day, hitting a 4.36 ROAS. This isn’t just theory; it’s a system built on real results.
 
@@ -1658,7 +1658,7 @@ We don’t do quick, flash-in-the-pan campaigns; we build valuable, lasting asse
 
 I’m bringing you the best of my 9 years in this game, so you can skip the trial-and-error and jump right into success. 
 
-To this powerful community that keeps pushing forward with me—thank you. Let’s keep building greatness, together. 🏆
+To this powerful community that keeps pushing forward with me, thank you. Let’s keep building greatness, together. 🏆
 
 #shopify #facebookads #dropshipping #ecommerce #q4 #scaling #bfcm #blackfriday #cybermonday #apparelbrand`,
     instagramUrl: 'https://www.instagram.com/reel/DB8LF0QyepD/'
@@ -1700,13 +1700,13 @@ I’m laser-focused on making sure each one of you gets the insights, strategies
 
 Got any questions on how we’re achieving this or how you can?
 
-Drop them below—I’m here to help! 👇
+Drop them below, I’m here to help! 👇
 
 Another Catch: How many of you want me to break down a detailed case study on this $53K Day? 🔥💰
 
 If you’re interested, comment “$53K” below. The more comments we get, the faster I’ll get it prepared for you!
 
-🎖️This is a massive win, and I’d love to share exactly how we did it—from the ad strategy, targeting, offer, and everything in between.
+🎖️This is a massive win, and I’d love to share exactly how we did it, from the ad strategy, targeting, offer, and everything in between.
 
 Let’s make sure you can replicate these kinds of days for your business.
 
@@ -1729,13 +1729,13 @@ Gaurav Kapoor (AKA Gaurav Ecom)
     badge: 'INSTAGRAM REEL',
     caption: `🚀 After 8 months of optimizing, testing, and refining strategies, we helped a client hit $68,510 in a single day with just $17,764 in ad spend. 
 
-😤 If you’re tired of agencies overpromising and underdelivering, this is your chance to finally take control and make the most of Q4—the most profitable time of the year. 
+😤 If you’re tired of agencies overpromising and underdelivering, this is your chance to finally take control and make the most of Q4, the most profitable time of the year. 
 
 🤨 Black Friday is around the corner, many of our clients are already positioned to crush it, and you could be next.
 
 👉So If you’re really serious about taking your store to the next level this Q4 like countless others or wanna start your Dropshipping Store, DM me “Q4” , and let’s get things rolling for you too.
 
-🎯 P.S. Only 5 spots available for me personally to work on your store—no one from my team, just myself.
+🎯 P.S. Only 5 spots available for me personally to work on your store, no one from my team, just myself.
 
 Yours Truly 
 
@@ -1752,7 +1752,7 @@ Gaurav Ecom
     revenue: '$32,857',
     roas: '4.2x ROAS',
     badge: 'INSTAGRAM REEL',
-    caption: `🎖️ Q4 is shaping up to be incredible! While many slow down for the weekend, we’ve been grinding hard—and it’s paying off. Over the past 7 days, we spent $32,857 for one of our dropshipping clients and generated $133,420 in revenue, with a ROAS of 4.06!
+    caption: `🎖️ Q4 is shaping up to be incredible! While many slow down for the weekend, we’ve been grinding hard, and it’s paying off. Over the past 7 days, we spent $32,857 for one of our dropshipping clients and generated $133,420 in revenue, with a ROAS of 4.06!
 
 👉 It’s proof that weekend hustle during Q4 can make all the difference. This is when the big wins happen, but only if you’re willing to outwork the competition. 
 
@@ -1771,7 +1771,7 @@ How are you capitalizing on this high-traffic season? If you’re not going all 
     revenue: '$32,857',
     roas: '4.2x ROAS',
     badge: 'INSTAGRAM REEL',
-    caption: `🎖️ Q4 is shaping up to be incredible! While many slow down for the weekend, we’ve been grinding hard—and it’s paying off. Over the past 7 days, we spent $32,857 for one of our dropshipping clients and generated $133,420 in revenue, with a ROAS of 4.06!
+    caption: `🎖️ Q4 is shaping up to be incredible! While many slow down for the weekend, we’ve been grinding hard, and it’s paying off. Over the past 7 days, we spent $32,857 for one of our dropshipping clients and generated $133,420 in revenue, with a ROAS of 4.06!
 
 👉 It’s proof that weekend hustle during Q4 can make all the difference. This is when the big wins happen, but only if you're willing to outwork the competition. 
 
@@ -1792,7 +1792,7 @@ How are you capitalizing on this high-traffic season? If you’re not going all 
 
 What’s the Secret to Scaling in Q4?
 
-👉 It’s not about throwing money at ads and hoping for the best—it’s about having proven offers and systems that work like clockwork. Once those are in place, scaling becomes a breeze, and that’s exactly what we’re doing for our clients right now. 🚀
+👉 It’s not about throwing money at ads and hoping for the best, it’s about having proven offers and systems that work like clockwork. Once those are in place, scaling becomes a breeze, and that’s exactly what we’re doing for our clients right now. 🚀
 
 🎯 We’re laser-focused on scaling the number of orders, not testing anymore. Our systems are dialed in, and clients are seeing massive results week after week.
 
@@ -1815,7 +1815,7 @@ DM me Q4 , and I’ll get you all the info you need to start scaling. Let’s cr
     badge: 'INSTAGRAM REEL',
     caption: `What’s up, everyone? Are You BFCM Ready?! 😉 I hope you’re all having a super productive weekend! 💪
 
-We just helped another dropshipping client scaled his store beyond $150,000 in sales over the last 30 days—spending $42,766.59 and achieving an incredible 3.51 ROAS! 🚀💰
+We just helped another dropshipping client scaled his store beyond $150,000 in sales over the last 30 days, spending $42,766.59 and achieving an incredible 3.51 ROAS! 🚀💰
 
 We are into Q4, it's crunch time. This is when businesses make their BIGGEST gains.
 
@@ -1827,16 +1827,16 @@ Drop a comment or DM me if you want to learn how to scale your business to new h
   // Reel DCGFd2wShEV
   'DCGFd2wShEV': {
     shortcode: 'DCGFd2wShEV',
-    title: '🚀 $24,846 in 1Day – The Exact Strategy That Turned $8K Ad Spen...',
+    title: '🚀 $24,846 in 1Day, The Exact Strategy That Turned $8K Ad Spen...',
     subtitle: 'eCommerce Performance Reel',
     revenue: '$24,846',
     roas: '4.2x ROAS',
     badge: 'INSTAGRAM REEL',
-    caption: `🚀 $24,846 in 1Day – The Exact Strategy That Turned $8K Ad Spend into Massive Profits in the Nutra Market!
+    caption: `🚀 $24,846 in 1Day, The Exact Strategy That Turned $8K Ad Spend into Massive Profits in the Nutra Market!
 
 DM Me “Nutra” & I will share with you right away!!
 
-From hyper targeted audiences to high-converting creatives, ad copy secrets, and powerful scaling strategies – you’ll have exactly what you need to fuel explosive growth in your Nutra brand.
+From hyper targeted audiences to high-converting creatives, ad copy secrets, and powerful scaling strategies, you’ll have exactly what you need to fuel explosive growth in your Nutra brand.
 
 Dm Me “ Nutra” & I will share them your way :)
 
@@ -1857,7 +1857,7 @@ Happy Scaling
 
 📌Today’s goal: smash $100,000 in sales! Orders are flooding in, maxing out the supply chain. 
 
-😅Let’s see how long they can keep up—let’s crush it!`,
+😅Let’s see how long they can keep up, let’s crush it!`,
     instagramUrl: 'https://www.instagram.com/reel/DCIbOc6SN5I/'
   },
   // Reel DPI2h3TARq_
@@ -2084,7 +2084,7 @@ Scaling 7 & 8-figure eCommerce stores with high-converting creative engines, cas
 • Total Orders: 669 Orders (↗ 77%)
 • Store Sessions: 35.48K (↗ 71%)
 
-Another Six-Figure Dropshipping Client Wins in the Books! 🏆 Running ads for your dropshipping brand can be a goldmine—if done right.`,
+Another Six-Figure Dropshipping Client Wins in the Books! 🏆 Running ads for your dropshipping brand can be a goldmine, if done right.`,
     instagramUrl: 'https://www.instagram.com/p/C8lyJ6VSyTy/'
   },
 
@@ -2225,7 +2225,7 @@ If you don't dial your unit economics, scale breaks. When you fix the offer, sca
     revenue: '$68,679 in 18 Days',
     roas: '4.25x ROAS ($16.1K Spend)',
     badge: '18-DAY SPRINT',
-    caption: `💥 In the last 18 days, we turned one of those struggling dropshipping stores into a DTC powerhouse — generating $68,679 in revenue with just $16,172 in ad spend.
+    caption: `💥 In the last 18 days, we turned one of those struggling dropshipping stores into a DTC powerhouse, generating $68,679 in revenue with just $16,172 in ad spend.
 
 • Revenue Generated: $68,679.29 (Apr 1 - Apr 18)
 • Ad Spend: $16,172.78
@@ -2243,7 +2243,7 @@ If you don't dial your unit economics, scale breaks. When you fix the offer, sca
     badge: '7-DAY SCALE',
     caption: `How We Drove $54K in 7 Days Using Manual Bidding Campaigns for This Jewelry Brand:
 
-We recently helped a jewelry brand hit $54,552 in revenue within just 7 days, spending only $13,195 — that's over 4.13x ROAS!`,
+We recently helped a jewelry brand hit $54,552 in revenue within just 7 days, spending only $13,195, that's over 4.13x ROAS!`,
     instagramUrl: 'https://www.instagram.com/p/DH_aKQ6BttH/'
   },
 
@@ -2297,7 +2297,7 @@ We just helped a DFY client hit $21K in a single day with a brand-new dropshippi
     revenue: '$1,500+ / Day ($45K/mo Pace)',
     roas: '3.40x ROAS',
     badge: 'REEL BREAKDOWN',
-    caption: `I started this dropshipping brand for a client 4 weeks ago — this was just an idea. 
+    caption: `I started this dropshipping brand for a client 4 weeks ago, this was just an idea. 
 
 Today, it's doing over $1.5K/day! 🚀 Small win? Maybe. But every 6-figure brand I've built started right here.`,
     instagramUrl: 'https://www.instagram.com/p/DGgDlA1ybHG/'
@@ -2353,7 +2353,7 @@ Why do people start a business and only put half the effort into researching the
     revenue: '$100K+/Mo Scaling System',
     roas: '4.00x ROAS',
     badge: 'REEL BREAKDOWN',
-    caption: `⚠️ The Truth Hurts: Dropshipping isn't dead – YOU are doing it wrong!
+    caption: `⚠️ The Truth Hurts: Dropshipping isn't dead, YOU are doing it wrong!
 
 You're thinking: "Dropshipping is dead in 2025", "Facebook ads don't work anymore". The real secret is structured creative testing and backend monetization.`,
     instagramUrl: 'https://www.instagram.com/p/DExlLMQS3cs/'
@@ -2369,19 +2369,19 @@ You're thinking: "Dropshipping is dead in 2025", "Facebook ads don't work anymor
     badge: 'REEL BREAKDOWN',
     caption: `Most people running Facebook Ads have no idea their biggest enemy is audience overlap.
 
-If your ads are competing against each other, it's not Facebook's fault – it's your targeting. Clean your ad account structure for instant profit lift.`,
+If your ads are competing against each other, it's not Facebook's fault, it's your targeting. Clean your ad account structure for instant profit lift.`,
     instagramUrl: 'https://www.instagram.com/p/DExsvYaI5Kc/'
   },
 
   // 22. DFDod10oz-k - Reel Video: 99% of Meta advertisers burning money fix
   'DFDod10oz-k': {
     shortcode: 'DFDod10oz-k',
-    title: '99% of Meta Advertisers Burn Money — The Fix',
+    title: '99% of Meta Advertisers Burn Money, The Fix',
     subtitle: 'Proven Scaling System & Budget Rules',
     revenue: '3.8x+ ROAS Framework',
     roas: '4.20x ROAS',
     badge: 'REEL BREAKDOWN',
-    caption: `99% of Meta Advertisers Are Burning Money—Here's the Fix 👇
+    caption: `99% of Meta Advertisers Are Burning Money, Here's the Fix 👇
 
 Scaling Meta ads isn't about increasing budgets blindly. The real problem? Most advertisers don't have a proven scaling system and kill winners too early.`,
     instagramUrl: 'https://www.instagram.com/p/DFDod10oz-k/'
@@ -2395,7 +2395,7 @@ Scaling Meta ads isn't about increasing budgets blindly. The real problem? Most 
     revenue: '$45,000 / Mo Scale',
     roas: '3.60x ROAS',
     badge: 'BIDDING STRATEGY',
-    caption: `🔥 Why Your Facebook Ads Aren't Scaling – Fix These Manual Bidding Mistakes NOW 👇
+    caption: `🔥 Why Your Facebook Ads Aren't Scaling, Fix These Manual Bidding Mistakes NOW 👇
 
 ❌ Small Budgets Don't Work with Manual Bidding. Manual bidding with low budgets is like bringing a knife to a gunfight. Set proper floors and let high-intent buyers convert.`,
     instagramUrl: 'https://www.instagram.com/p/DEW9sESBL38/'
@@ -2409,7 +2409,7 @@ Scaling Meta ads isn't about increasing budgets blindly. The real problem? Most 
     revenue: '$12,496 in 24 Hours',
     roas: '5.65x ROAS',
     badge: 'DAILY SCALE',
-    caption: `🔒 This Fashion Apparel Brand Just Cracked the Code: $2,210 in ad spend turned into $12,496 in sales – in ONE SINGLE DAY.
+    caption: `🔒 This Fashion Apparel Brand Just Cracked the Code: $2,210 in ad spend turned into $12,496 in sales, in ONE SINGLE DAY.
 
 Most brands are stuck spending more and seeing less. We implemented dynamic broad offer testing with instant traction.`,
     instagramUrl: 'https://www.instagram.com/p/DEW_V11BhkT/'
@@ -2423,7 +2423,7 @@ Most brands are stuck spending more and seeing less. We implemented dynamic broa
     revenue: '$115,416 in 20 Days',
     roas: '4.39x ROAS',
     badge: '20-DAY SPRINT',
-    caption: `📊 $26,271 spent, $115,416 generated, 4.39 ROAS—this skincare brand crushed it in just 20 days.
+    caption: `📊 $26,271 spent, $115,416 generated, 4.39 ROAS, this skincare brand crushed it in just 20 days.
 
 Sounds unreal, right? Scaling a brand to these numbers is about dialing in creative testing, subscription upsells, and cash-flow positive unit economics.`,
     instagramUrl: 'https://www.instagram.com/p/DD6Q21fh3oi/'
@@ -2439,7 +2439,7 @@ Sounds unreal, right? Scaling a brand to these numbers is about dialing in creat
     badge: 'VERIFIED DASHBOARD',
     caption: `Rule of thumb for Scaling Facebook Ads: How We Hit 3.77 ROAS for a Body Contouring Brand.
 
-Scaling ads isn't just about raising budgets – it's about positioning your offer with multiple angles that hit customer pain points relentlessly.`,
+Scaling ads isn't just about raising budgets, it's about positioning your offer with multiple angles that hit customer pain points relentlessly.`,
     instagramUrl: 'https://www.instagram.com/p/DD9QNibynah/'
   },
 
@@ -2453,7 +2453,7 @@ Scaling ads isn't just about raising budgets – it's about positioning your off
     badge: 'REEL BREAKDOWN',
     caption: `What if I told you $14,669 could turn into $62,889 in just 3 days? 💰💰
 
-Sounds impossible? It's not—it's a proven system. In the last 3 days, we used this exact strategy to generate these numbers for a client brand.`,
+Sounds impossible? It's not, it's a proven system. In the last 3 days, we used this exact strategy to generate these numbers for a client brand.`,
     instagramUrl: 'https://www.instagram.com/p/DDpjtXUo-ZA/'
   },
 
@@ -2465,7 +2465,7 @@ Sounds impossible? It's not—it's a proven system. In the last 3 days, we used 
     revenue: '$34,506 in 24 Hours',
     roas: '5.49x ROAS',
     badge: 'REEL BREAKDOWN',
-    caption: `📈 When you understand the numbers, you don't just guess—you grow.
+    caption: `📈 When you understand the numbers, you don't just guess, you grow.
 
 🤑 Today, we've already hit $34,506 in sales in a Single Day with a 5.49 ROAS for this Women clothing brand, and we're on track to close even higher.`,
     instagramUrl: 'https://www.instagram.com/p/DDrymP4oSh7/'
@@ -2495,7 +2495,7 @@ Dialed hooks and dynamic creative testing unlock massive scale during high-traff
     badge: '24-HOUR RECORD',
     caption: `How We Generated $61,960 with a 3.80 ROAS in a Single Day (And What You Can Learn From It) 💡
 
-Scaling to big numbers isn't magic—it's strategy. Broad targeting, aggressive creative testing, and cash-flow positive acquisition.`,
+Scaling to big numbers isn't magic, it's strategy. Broad targeting, aggressive creative testing, and cash-flow positive acquisition.`,
     instagramUrl: 'https://www.instagram.com/p/DDSbgXjB5Ll/'
   },
 
@@ -2507,7 +2507,7 @@ Scaling to big numbers isn't magic—it's strategy. Broad targeting, aggressive 
     revenue: '$250K+ Monthly Run-Rate',
     roas: '3.95x ROAS',
     badge: 'VERIFIED DASHBOARD',
-    caption: `Just another day in the office—success stories like these have become the norm around here. 😎
+    caption: `Just another day in the office, success stories like these have become the norm around here. 😎
 
 🚀 Scroll through and immerse yourself in the journeys of our client brands turning paid traffic into serious equity.`,
     instagramUrl: 'https://www.instagram.com/p/DDTcV4-hyrQ/'
@@ -2563,7 +2563,7 @@ Want to scale your campaigns to $50K+ per day in profit, just like we did for on
     revenue: '$59,241 in BFCM',
     roas: '3.56x ROAS',
     badge: 'BFCM CAMPAIGN',
-    caption: `📊 $16,630 spent, $59,241 generated, 3.56 ROAS—even in the chaos of BFCM for this women's fashion brand.
+    caption: `📊 $16,630 spent, $59,241 generated, 3.56 ROAS, even in the chaos of BFCM for this women's fashion brand.
 
 Sounds like a dream, right? Scaling during the holiday frenzy requires disciplined bidding caps and resilient creative hooks.`,
     instagramUrl: 'https://www.instagram.com/p/DC_4HWphVxX/'
@@ -2579,7 +2579,7 @@ Sounds like a dream, right? Scaling during the holiday frenzy requires disciplin
     badge: '21-DAY BREAKTHROUGH',
     caption: `$185,936 in 21 Days with 56% Profit Margin: Scaled Another Dropshipping Store Beyond 6-Figure Month.
 
-Let's be real—e-commerce isn't about chasing shiny tactics. It's about getting the basics right and executing with speed.`,
+Let's be real, e-commerce isn't about chasing shiny tactics. It's about getting the basics right and executing with speed.`,
     instagramUrl: 'https://www.instagram.com/p/DCpIoi0hNhx/'
   },
 
@@ -2621,7 +2621,7 @@ We're ready to take this to the next level, focusing on the 5th product we've te
     badge: 'HIGH TICKET 7-DAYS',
     caption: `🚨 POV: Curious how we pulled off $40,669 in sales in just 7 days with a $134 high-ticket product?
 
-Scaling a new e-commerce brand doesn't happen by chance—it's all about strategy and execution.`,
+Scaling a new e-commerce brand doesn't happen by chance, it's all about strategy and execution.`,
     instagramUrl: 'https://www.instagram.com/p/C_MqSqcSpUb/'
   },
 

@@ -17,7 +17,7 @@ import GrowthPlanQuiz from '../components/seo/GrowthPlanQuiz';
 export default function HomePage({ onOpenBooking, onNavigate, onOpenVideo, onOpenInstagramModal }) {
   return (
     <div className="page-wrapper">
-      {/* 01 — HERO (High-Impact Header & Interactive Video Showcase) */}
+      {/* 01, HERO (High-Impact Header & Interactive Video Showcase) */}
       <HeroSection
         onOpenBooking={onOpenBooking}
         onNavigate={onNavigate}
@@ -60,7 +60,7 @@ export default function HomePage({ onOpenBooking, onNavigate, onOpenVideo, onOpe
         <LiveSessionsSection onOpenVideo={onOpenVideo} />
       </div>
 
-      {/* 04 — CASE STUDIES & LIVE INSTAGRAM REELS */}
+      {/* 04, CASE STUDIES & LIVE INSTAGRAM REELS */}
       <div className="cv-auto">
         <ClientCaseStudiesSection
           isHomePage={true}
@@ -77,7 +77,7 @@ export default function HomePage({ onOpenBooking, onNavigate, onOpenVideo, onOpe
         </div>
       </section>
 
-      {/* 08 — EXPERIENCE + FINAL CTA (Light Theme with 3D Flip Cards & Final CTA) */}
+      {/* 08, EXPERIENCE + FINAL CTA (Light Theme with 3D Flip Cards & Final CTA) */}
       <div className="cv-auto">
         <ExperienceCtaSection onOpenBooking={onOpenBooking} />
       </div>
@@ -95,7 +95,7 @@ export default function HomePage({ onOpenBooking, onNavigate, onOpenVideo, onOpe
         <MostSearchedSection onNavigate={onNavigate} />
       </div>
 
-      {/* 10 — FREQUENTLY ASKED QUESTIONS (Interactive Accordion) */}
+      {/* 10, FREQUENTLY ASKED QUESTIONS (Interactive Accordion) */}
       <div className="cv-auto">
         <FaqSection onOpenBooking={onOpenBooking} onNavigate={onNavigate} />
       </div>

@@ -789,7 +789,7 @@ export default function ViralCreativesPage({ onOpenBooking, onNavigate }) {
           </h2>
 
           <p style={{ color: '#94a3b8', fontSize: '1.08rem', lineHeight: 1.6, marginBottom: '32px' }}>
-            We script, produce, and iterate 15–30 authentic video hooks monthly, analyze second-by-second viewer drop-off, and supply your ad accounts with continuous high-ROAS creative winners.
+            We script, produce, and iterate 15 to 30 authentic video hooks monthly, analyze second-by-second viewer drop-off, and supply your ad accounts with continuous high-ROAS creative winners.
           </p>
 
           <button 

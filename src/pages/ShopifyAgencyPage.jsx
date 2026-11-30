@@ -162,7 +162,7 @@ export default function ShopifyAgencyPage({ onNavigate, onOpenBooking }) {
                 </tr>
                 <tr style={{ borderBottom: '1px solid #1c1c26' }}>
                   <td style={{ padding: '14px 18px', fontWeight: 600, color: '#ffffff' }}>Ad Account Integration</td>
-                  <td style={{ padding: '14px 18px', color: '#ff5722', fontWeight: 700 }}>Yes — Media buyers &amp; CRO devs work as one</td>
+                  <td style={{ padding: '14px 18px', color: '#ff5722', fontWeight: 700 }}>Yes: media buyers &amp; CRO devs work as one</td>
                   <td style={{ padding: '14px 18px', color: '#cbd5e1' }}>No ad knowledge</td>
                   <td style={{ padding: '14px 18px', color: '#cbd5e1' }}>Disconnected from ad spend</td>
                 </tr>

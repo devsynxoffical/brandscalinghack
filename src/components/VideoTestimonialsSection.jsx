@@ -586,7 +586,7 @@ export default function VideoTestimonialsSection({ onOpenBooking }) {
                 <span className="vt-modal-stats">{selectedVideoModal.stats}</span>
               </div>
 
-              <h3 className="vt-modal-title">{selectedVideoModal.name} — {selectedVideoModal.role}</h3>
+              <h3 className="vt-modal-title">{selectedVideoModal.name}, {selectedVideoModal.role}</h3>
               <p className="vt-modal-quote">"{selectedVideoModal.quote}"</p>
 
               {selectedVideoModal.url && (

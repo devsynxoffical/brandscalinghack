@@ -260,8 +260,8 @@ export const allCaseStudies = [
     "system": "Meta Performance & Creative Engine",
     "badge": "IMAGE PROOF",
     "badgeColor": "#00e676",
-    "summary": "New DTC client results (last 16 days): 💸 $132,832 ad spend → 💰 $374,103 in revenue 📦 6,687 units sold 🔥 ROAS: 2.82\n\nWe’ve been working with this brand for 5 months —\nand now, it’s scaling like a machine.\n\nWhat changed?\nWe stopped doing what...",
-    "fullCaption": "New DTC client results (last 16 days): 💸 $132,832 ad spend → 💰 $374,103 in revenue 📦 6,687 units sold 🔥 ROAS: 2.82\n\nWe’ve been working with this brand for 5 months —\nand now, it’s scaling like a machine.\n\nWhat changed?\nWe stopped doing what everyone else was doing.\n\nNo gimmicks.\nNo “winning product” hype.\nNo crazy discounts.\n\nJust a real offer, scroll-breaking creatives,\nand a scaling system that prints consistent results.\n\nMost brands throw money at ads,\nburn out their creatives in 3 days,\nand blame the algorithm when nothing converts.\n\nThis client did the opposite.\nThey stayed patient.\nFollowed the system.\nAnd now, they’re in beast mode. 🚀\n\nWe haven’t even started heavy optimization yet…\nand we’re already seeing numbers most brands dream about.\n\nIf you're a DTC founder tired of wasting money on broken funnels and “ad fatigue” excuses…\nthis is your wake-up call.\n\nIt’s not the market.\nIt’s your system.\n\n#DTCBrand #EcomGrowth #ROAS #ScalingEcommerce #PaidAds #FacebookAds #PerformanceMarketing #EcomResults #EcommerceTips #DTCMarketing #AdStrategy #EcomWins #ShopifyStore #DigitalGrowth #EcomFounders",
+    "summary": "New DTC client results (last 16 days): 💸 $132,832 ad spend → 💰 $374,103 in revenue 📦 6,687 units sold 🔥 ROAS: 2.82\n\nWe’ve been working with this brand for 5 months, \nand now, it’s scaling like a machine.\n\nWhat changed?\nWe stopped doing what...",
+    "fullCaption": "New DTC client results (last 16 days): 💸 $132,832 ad spend → 💰 $374,103 in revenue 📦 6,687 units sold 🔥 ROAS: 2.82\n\nWe’ve been working with this brand for 5 months, \nand now, it’s scaling like a machine.\n\nWhat changed?\nWe stopped doing what everyone else was doing.\n\nNo gimmicks.\nNo “winning product” hype.\nNo crazy discounts.\n\nJust a real offer, scroll-breaking creatives,\nand a scaling system that prints consistent results.\n\nMost brands throw money at ads,\nburn out their creatives in 3 days,\nand blame the algorithm when nothing converts.\n\nThis client did the opposite.\nThey stayed patient.\nFollowed the system.\nAnd now, they’re in beast mode. 🚀\n\nWe haven’t even started heavy optimization yet…\nand we’re already seeing numbers most brands dream about.\n\nIf you're a DTC founder tired of wasting money on broken funnels and “ad fatigue” excuses…\nthis is your wake-up call.\n\nIt’s not the market.\nIt’s your system.\n\n#DTCBrand #EcomGrowth #ROAS #ScalingEcommerce #PaidAds #FacebookAds #PerformanceMarketing #EcomResults #EcommerceTips #DTCMarketing #AdStrategy #EcomWins #ShopifyStore #DigitalGrowth #EcomFounders",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -281,7 +281,7 @@ export const allCaseStudies = [
       }
     ],
     "growthPoints": [
-      "We’ve been working with this brand for 5 months —",
+      "We’ve been working with this brand for 5 months, ",
       "and now, it’s scaling like a machine.",
       "We stopped doing what everyone else was doing."
     ],
@@ -309,7 +309,7 @@ export const allCaseStudies = [
     "badge": "VIDEO BREAKDOWN",
     "badgeColor": "#ff9100",
     "summary": "𝗙𝗶𝗻𝗮𝗹𝗹𝘆, 𝗪𝗲 𝗯𝘂𝗶𝗹𝘁 𝗮𝗻𝗼𝘁𝗵𝗲𝗿 𝗠𝗶𝗹𝗹𝗶𝗼𝗻 𝗗𝗼𝗹𝗹𝗮𝗿 𝗕𝗿𝗮𝗻𝗱 𝘁𝗵𝗶𝘀 𝟮𝟬𝟮𝟮, 𝗲𝗻𝗱𝗶𝗻𝗴 𝘄𝗶𝘁𝗵 $𝟮.𝟯 𝗠𝗶𝗹𝗹𝗶𝗼𝗻 𝗶𝗻 𝘀𝗮𝗹𝗲𝘀 & 𝟭𝟭.𝟲𝗫 𝗥𝗢𝗔𝗦 𝗮𝗳𝘁𝗲𝗿 𝘀𝘂𝗰𝗰𝗲𝘀𝘀𝗳𝘂𝗹𝗹𝘆 𝘀𝗽𝗲𝗻𝗱𝗶𝗻𝗴 $𝟮𝟬𝟬𝗞 𝘁𝗵𝗶𝘀 𝘆𝗲𝗮𝗿!\n\nAt Elite Shopify Dropshipping Mastermind, we take ambitious people who know an opportunit...",
-    "fullCaption": "𝗙𝗶𝗻𝗮𝗹𝗹𝘆, 𝗪𝗲 𝗯𝘂𝗶𝗹𝘁 𝗮𝗻𝗼𝘁𝗵𝗲𝗿 𝗠𝗶𝗹𝗹𝗶𝗼𝗻 𝗗𝗼𝗹𝗹𝗮𝗿 𝗕𝗿𝗮𝗻𝗱 𝘁𝗵𝗶𝘀 𝟮𝟬𝟮𝟮, 𝗲𝗻𝗱𝗶𝗻𝗴 𝘄𝗶𝘁𝗵 $𝟮.𝟯 𝗠𝗶𝗹𝗹𝗶𝗼𝗻 𝗶𝗻 𝘀𝗮𝗹𝗲𝘀 & 𝟭𝟭.𝟲𝗫 𝗥𝗢𝗔𝗦 𝗮𝗳𝘁𝗲𝗿 𝘀𝘂𝗰𝗰𝗲𝘀𝘀𝗳𝘂𝗹𝗹𝘆 𝘀𝗽𝗲𝗻𝗱𝗶𝗻𝗴 $𝟮𝟬𝟬𝗞 𝘁𝗵𝗶𝘀 𝘆𝗲𝗮𝗿!\n\nAt Elite Shopify Dropshipping Mastermind, we take ambitious people who know an opportunity when they see one and give them everything they need—knowledge, resources and technology—to make a name for themselves.\n\nE-commerce is getting fast-paced and nuanced — but that's EXACTLY where we excel.\n\nThe ESDM Mentorship program is years in the making — and designed to temper all your doubt and worry into confidence, ambition and ability.\n\nThis isn't a gimmick or a get-rich-quick scheme — this is an INDUSTRY PATHWAY through a proven and highly acclaimed entrepreneurial program boasting millions of dollars in client sales.\n\nOn the road of life, there always comes a fork where one decision leads to where you now stand. And at ESDM, we take great pride in giving everyday people that option — and making a turn that changes how they see themselves.\n\nIf you like what you see here and are interested in having the opportunity to work with me 1-ON-1, send me a message & we'll see if you are the proper fit to join ESDM.\n\nI'm legit obsessed with results like these.\n\nI love what we do here at ESDM.\n\nWe're pumped to serve you.\n\nTalk soon,\n\nGaurav Ecom",
+    "fullCaption": "𝗙𝗶𝗻𝗮𝗹𝗹𝘆, 𝗪𝗲 𝗯𝘂𝗶𝗹𝘁 𝗮𝗻𝗼𝘁𝗵𝗲𝗿 𝗠𝗶𝗹𝗹𝗶𝗼𝗻 𝗗𝗼𝗹𝗹𝗮𝗿 𝗕𝗿𝗮𝗻𝗱 𝘁𝗵𝗶𝘀 𝟮𝟬𝟮𝟮, 𝗲𝗻𝗱𝗶𝗻𝗴 𝘄𝗶𝘁𝗵 $𝟮.𝟯 𝗠𝗶𝗹𝗹𝗶𝗼𝗻 𝗶𝗻 𝘀𝗮𝗹𝗲𝘀 & 𝟭𝟭.𝟲𝗫 𝗥𝗢𝗔𝗦 𝗮𝗳𝘁𝗲𝗿 𝘀𝘂𝗰𝗰𝗲𝘀𝘀𝗳𝘂𝗹𝗹𝘆 𝘀𝗽𝗲𝗻𝗱𝗶𝗻𝗴 $𝟮𝟬𝟬𝗞 𝘁𝗵𝗶𝘀 𝘆𝗲𝗮𝗿!\n\nAt Elite Shopify Dropshipping Mastermind, we take ambitious people who know an opportunity when they see one and give them everything they need, knowledge, resources and technology, to make a name for themselves.\n\nE-commerce is getting fast-paced and nuanced, but that's EXACTLY where we excel.\n\nThe ESDM Mentorship program is years in the making, and designed to temper all your doubt and worry into confidence, ambition and ability.\n\nThis isn't a gimmick or a get-rich-quick scheme, this is an INDUSTRY PATHWAY through a proven and highly acclaimed entrepreneurial program boasting millions of dollars in client sales.\n\nOn the road of life, there always comes a fork where one decision leads to where you now stand. And at ESDM, we take great pride in giving everyday people that option, and making a turn that changes how they see themselves.\n\nIf you like what you see here and are interested in having the opportunity to work with me 1-ON-1, send me a message & we'll see if you are the proper fit to join ESDM.\n\nI'm legit obsessed with results like these.\n\nI love what we do here at ESDM.\n\nWe're pumped to serve you.\n\nTalk soon,\n\nGaurav Ecom",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -330,8 +330,8 @@ export const allCaseStudies = [
     ],
     "growthPoints": [
       "At Elite Shopify Dropshipping Mastermind, we take ambitious people who know an opportunity when they see one and give th",
-      "E-commerce is getting fast-paced and nuanced — but that's EXACTLY where we excel.",
-      "This isn't a gimmick or a get-rich-quick scheme — this is an INDUSTRY PATHWAY through a proven and highly acclaimed entr"
+      "E-commerce is getting fast-paced and nuanced, but that's EXACTLY where we excel.",
+      "This isn't a gimmick or a get-rich-quick scheme, this is an INDUSTRY PATHWAY through a proven and highly acclaimed entr"
     ],
     "instagramUrl": "https://www.instagram.com/reel/Cm_skHlDG4T/",
     "index": 5
@@ -356,8 +356,8 @@ export const allCaseStudies = [
     "system": "Meta Performance & Creative Engine",
     "badge": "IMAGE PROOF",
     "badgeColor": "#00e676",
-    "summary": "$185,936 in 21 Days with 56% Profit Margin: Scaled Another Dropshipping Store Beyond 6-Figure Month\n\nLet’s be real—e-commerce isn’t about chasing shiny tactics. It’s about getting the basics right. This brand hit $185,936 in just 21 days by...",
-    "fullCaption": "$185,936 in 21 Days with 56% Profit Margin: Scaled Another Dropshipping Store Beyond 6-Figure Month\n\nLet’s be real—e-commerce isn’t about chasing shiny tactics. It’s about getting the basics right. This brand hit $185,936 in just 21 days by focusing on what matters most:\n\n1️⃣ The Product – A solution people need. Forget trying to find “unsaturated” or “hidden” gems. If it solves a problem, it sells.\n\n2️⃣ The Ads – Messaging that grabs attention and speaks to the customer’s pain points. Creatives do the heavy lifting here.\n\n3️⃣ The Funnel – A seamless process that turns interest into action. Simplicity always wins.\n\nHere’s the mistake I see so often:\n\n❌ Overthinking targeting.\n❌ Obsessing over “secret” strategies.\n❌ Reinventing the wheel instead of perfecting the essentials.\n\nThis client didn’t waste time chasing myths. We executed a clear, simplified strategy—and the results speak for themselves.\n\nIf you’re ready to ditch the fluff and focus on what truly works, 👉 DM me ECOM, and I’ll share the exact system we used.\n\nEcom isn’t complicated when you focus on what works. 🚀",
+    "summary": "$185,936 in 21 Days with 56% Profit Margin: Scaled Another Dropshipping Store Beyond 6-Figure Month\n\nLet’s be real, e-commerce isn’t about chasing shiny tactics. It’s about getting the basics right. This brand hit $185,936 in just 21 days by...",
+    "fullCaption": "$185,936 in 21 Days with 56% Profit Margin: Scaled Another Dropshipping Store Beyond 6-Figure Month\n\nLet’s be real, e-commerce isn’t about chasing shiny tactics. It’s about getting the basics right. This brand hit $185,936 in just 21 days by focusing on what matters most:\n\n1️⃣ The Product, A solution people need. Forget trying to find “unsaturated” or “hidden” gems. If it solves a problem, it sells.\n\n2️⃣ The Ads, Messaging that grabs attention and speaks to the customer’s pain points. Creatives do the heavy lifting here.\n\n3️⃣ The Funnel, A seamless process that turns interest into action. Simplicity always wins.\n\nHere’s the mistake I see so often:\n\n❌ Overthinking targeting.\n❌ Obsessing over “secret” strategies.\n❌ Reinventing the wheel instead of perfecting the essentials.\n\nThis client didn’t waste time chasing myths. We executed a clear, simplified strategy, and the results speak for themselves.\n\nIf you’re ready to ditch the fluff and focus on what truly works, 👉 DM me ECOM, and I’ll share the exact system we used.\n\nEcom isn’t complicated when you focus on what works. 🚀",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -377,9 +377,9 @@ export const allCaseStudies = [
       }
     ],
     "growthPoints": [
-      "Let’s be real—e-commerce isn’t about chasing shiny tactics. It’s about getting the basics right. This brand hit $185,936",
-      "1️⃣ The Product – A solution people need. Forget trying to find “unsaturated” or “hidden” gems. If it solves a problem, ",
-      "2️⃣ The Ads – Messaging that grabs attention and speaks to the customer’s pain points. Creatives do the heavy lifting he"
+      "Let’s be real, e-commerce isn’t about chasing shiny tactics. It’s about getting the basics right. This brand hit $185,936",
+      "1️⃣ The Product, A solution people need. Forget trying to find “unsaturated” or “hidden” gems. If it solves a problem, ",
+      "2️⃣ The Ads, Messaging that grabs attention and speaks to the customer’s pain points. Creatives do the heavy lifting he"
     ],
     "instagramUrl": "https://www.instagram.com/p/DCpIoi0hNhx/",
     "index": 6
@@ -437,8 +437,8 @@ export const allCaseStudies = [
     "slug": "skincare-case-study-115416-in-20-days",
     "shortcode": "DD6Q21fh3oi",
     "type": "image",
-    "title": "📊 $26,271 spent, $115,416 generated, 4.39 ROAS—this skincare brand crushed it in just 20 days. Sounds unreal, right? ...",
-    "headline": "📊 $26,271 spent, $115,416 generated, 4.39 ROAS—this skincare brand crushed it in just 20 days. Sounds unreal, right? ...",
+    "title": "📊 $26,271 spent, $115,416 generated, 4.39 ROAS, this skincare brand crushed it in just 20 days. Sounds unreal, right? ...",
+    "headline": "📊 $26,271 spent, $115,416 generated, 4.39 ROAS, this skincare brand crushed it in just 20 days. Sounds unreal, right? ...",
     "brand": "Beauty & Skincare",
     "niche": "Beauty & Skincare",
     "category": "Direct-Response DTC",
@@ -452,8 +452,8 @@ export const allCaseStudies = [
     "system": "Meta Performance & Creative Engine",
     "badge": "IMAGE PROOF",
     "badgeColor": "#00e676",
-    "summary": "📊 $26,271 spent, $115,416 generated, 4.39 ROAS—this skincare brand crushed it in just 20 days. Sounds unreal, right? But let's be honest: scaling a brand to these numbers isn’t as easy as it looks. \n\nAd costs rise, competition intensifies, ...",
-    "fullCaption": "📊 $26,271 spent, $115,416 generated, 4.39 ROAS—this skincare brand crushed it in just 20 days. Sounds unreal, right? But let's be honest: scaling a brand to these numbers isn’t as easy as it looks. \n\nAd costs rise, competition intensifies, and it can feel like you’re throwing money into the void. Most brands would’ve stopped at \"good enough.\"\n\nHere’s how we took this skincare brand from good to great with a massive return👇\n\n✅ Strategic Scaling: We didn’t just increase the budget—we focused on cost-controlled campaigns (bid caps + cost caps) that kept the ROAS high and allowed the algorithm to work without wasting a cent.\n\n✅ Creative Strategy 2.0: We didn’t just speak to skincare benefits; we spoke to emotions. Understanding the “why” behind a purchase is key. We created tailored ads for different customer segments, using everything from educational content to urgency-based offers. By showing the right message at the right time, we saw much higher engagement and conversions.\n\n✅ Laser-Focused Optimization: Every campaign was monitored daily, with adjustments made in real-time—winning ads were scaled fast, while underperforming ones were paused immediately. No wasted spend, just focused growth.\n\n💡 Takeaway: Scaling isn’t about just pouring more money into ads—it’s about strategizing smarter, testing harder, and never settling. \n\n📌 Goal: $200,000 in sales! Orders flooding in, maxing out supply.\n\n😅 Let’s crush it!\n\n#morning #grinding #ecom #skincare #newyear2025 #scalingstrategy #mediabuying",
+    "summary": "📊 $26,271 spent, $115,416 generated, 4.39 ROAS, this skincare brand crushed it in just 20 days. Sounds unreal, right? But let's be honest: scaling a brand to these numbers isn’t as easy as it looks. \n\nAd costs rise, competition intensifies, ...",
+    "fullCaption": "📊 $26,271 spent, $115,416 generated, 4.39 ROAS, this skincare brand crushed it in just 20 days. Sounds unreal, right? But let's be honest: scaling a brand to these numbers isn’t as easy as it looks. \n\nAd costs rise, competition intensifies, and it can feel like you’re throwing money into the void. Most brands would’ve stopped at \"good enough.\"\n\nHere’s how we took this skincare brand from good to great with a massive return👇\n\n✅ Strategic Scaling: We didn’t just increase the budget, we focused on cost-controlled campaigns (bid caps + cost caps) that kept the ROAS high and allowed the algorithm to work without wasting a cent.\n\n✅ Creative Strategy 2.0: We didn’t just speak to skincare benefits; we spoke to emotions. Understanding the “why” behind a purchase is key. We created tailored ads for different customer segments, using everything from educational content to urgency-based offers. By showing the right message at the right time, we saw much higher engagement and conversions.\n\n✅ Laser-Focused Optimization: Every campaign was monitored daily, with adjustments made in real-time, winning ads were scaled fast, while underperforming ones were paused immediately. No wasted spend, just focused growth.\n\n💡 Takeaway: Scaling isn’t about just pouring more money into ads, it’s about strategizing smarter, testing harder, and never settling. \n\n📌 Goal: $200,000 in sales! Orders flooding in, maxing out supply.\n\n😅 Let’s crush it!\n\n#morning #grinding #ecom #skincare #newyear2025 #scalingstrategy #mediabuying",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -475,7 +475,7 @@ export const allCaseStudies = [
     "growthPoints": [
       "Ad costs rise, competition intensifies, and it can feel like you’re throwing money into the void. Most brands would’ve s",
       "Here’s how we took this skincare brand from good to great with a massive return👇",
-      "Strategic Scaling: We didn’t just increase the budget—we focused on cost-controlled campaigns (bid caps + cost caps) tha"
+      "Strategic Scaling: We didn’t just increase the budget, we focused on cost-controlled campaigns (bid caps + cost caps) tha"
     ],
     "instagramUrl": "https://www.instagram.com/p/DD6Q21fh3oi/",
     "index": 8
@@ -644,8 +644,8 @@ export const allCaseStudies = [
     "system": "Meta Performance & Creative Engine",
     "badge": "IMAGE PROOF",
     "badgeColor": "#00e676",
-    "summary": "Just scaled another DTC fitness brand to $102,000 in May.\n\nIf you're sitting there on a Sunday wondering why your numbers don't look like this yet...\n\nDon't quit brotha.\n\nThe ones who figure it out are just the ones who didn't stop.\n\n— Keep...",
-    "fullCaption": "Just scaled another DTC fitness brand to $102,000 in May.\n\nIf you're sitting there on a Sunday wondering why your numbers don't look like this yet...\n\nDon't quit brotha.\n\nThe ones who figure it out are just the ones who didn't stop.\n\n— Keep pushing.",
+    "summary": "Just scaled another DTC fitness brand to $102,000 in May.\n\nIf you're sitting there on a Sunday wondering why your numbers don't look like this yet...\n\nDon't quit brotha.\n\nThe ones who figure it out are just the ones who didn't stop.\n\n, Keep...",
+    "fullCaption": "Just scaled another DTC fitness brand to $102,000 in May.\n\nIf you're sitting there on a Sunday wondering why your numbers don't look like this yet...\n\nDon't quit brotha.\n\nThe ones who figure it out are just the ones who didn't stop.\n\n, Keep pushing.",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -740,8 +740,8 @@ export const allCaseStudies = [
     "system": "Meta Performance & Creative Engine",
     "badge": "IMAGE PROOF",
     "badgeColor": "#00e676",
-    "summary": "Another Six-Figure Dropshipping Client Wins in the Books!!🏆\n\nRunning ads for your dropshipping brand can be a goldmine—if done right. Unfortunately, many entrepreneurs make critical mistakes, leading to poor performance and the mistaken bel...",
-    "fullCaption": "Another Six-Figure Dropshipping Client Wins in the Books!!🏆\n\nRunning ads for your dropshipping brand can be a goldmine—if done right. Unfortunately, many entrepreneurs make critical mistakes, leading to poor performance and the mistaken belief that “dropshipping doesn’t work.” \n\nHere’s why:\n\n❌Picking Over Saturated Products\n❌ Targeting the Wrong Audience\n❌ Weak Ad Copy and Creatives\n❌ Ignoring Data and Analytics\n❌ Poor Landing Pages\n\n👉 If you have gone through any of these stages and end up saying “Dropshipping Doesn’t Work for Me” then You should give it one more chance!\n\n🏆 Then You should definitely Join my Ecom Inner Circle for Free where you can get access to all those hacks that I have been using for my 6 & &Figure clients:\n\n🔥Picking the trending products\n🎥Creating jaw-dropping video ads\n😎Framing high-converting landing pages \n🎯Scaling it with meta ads profitably!\n\nRemember, it’s not that dropshipping doesn’t work—it’s that running ads successfully requires careful strategy, ongoing optimization, and a deep understanding of your market.\n\nIf you have not joined our group exclusively for Dropshipping and E-Commerce, you miss the gold!\n\nIt’s FREE to Join for now!\n\nWant in?\n\nNO B.S. = 100% Value\n\n👉Join the League of Extra Ordinary E-commerce Entrepreneurs : Link is in the BIO!",
+    "summary": "Another Six-Figure Dropshipping Client Wins in the Books!!🏆\n\nRunning ads for your dropshipping brand can be a goldmine, if done right. Unfortunately, many entrepreneurs make critical mistakes, leading to poor performance and the mistaken bel...",
+    "fullCaption": "Another Six-Figure Dropshipping Client Wins in the Books!!🏆\n\nRunning ads for your dropshipping brand can be a goldmine, if done right. Unfortunately, many entrepreneurs make critical mistakes, leading to poor performance and the mistaken belief that “dropshipping doesn’t work.” \n\nHere’s why:\n\n❌Picking Over Saturated Products\n❌ Targeting the Wrong Audience\n❌ Weak Ad Copy and Creatives\n❌ Ignoring Data and Analytics\n❌ Poor Landing Pages\n\n👉 If you have gone through any of these stages and end up saying “Dropshipping Doesn’t Work for Me” then You should give it one more chance!\n\n🏆 Then You should definitely Join my Ecom Inner Circle for Free where you can get access to all those hacks that I have been using for my 6 & &Figure clients:\n\n🔥Picking the trending products\n🎥Creating jaw-dropping video ads\n😎Framing high-converting landing pages \n🎯Scaling it with meta ads profitably!\n\nRemember, it’s not that dropshipping doesn’t work, it’s that running ads successfully requires careful strategy, ongoing optimization, and a deep understanding of your market.\n\nIf you have not joined our group exclusively for Dropshipping and E-Commerce, you miss the gold!\n\nIt’s FREE to Join for now!\n\nWant in?\n\nNO B.S. = 100% Value\n\n👉Join the League of Extra Ordinary E-commerce Entrepreneurs : Link is in the BIO!",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -761,7 +761,7 @@ export const allCaseStudies = [
       }
     ],
     "growthPoints": [
-      "Running ads for your dropshipping brand can be a goldmine—if done right. Unfortunately, many entrepreneurs make critical",
+      "Running ads for your dropshipping brand can be a goldmine, if done right. Unfortunately, many entrepreneurs make critical",
       "Picking Over Saturated Products",
       "If you have gone through any of these stages and end up saying “Dropshipping Doesn’t Work for Me” then You should give i"
     ],
@@ -821,8 +821,8 @@ export const allCaseStudies = [
     "slug": "last-18-days-turned-those-struggling-dropshipping-stores-into",
     "shortcode": "DIpxfULBj7r",
     "type": "image",
-    "title": "💥 In the last 18 days, we turned one of those struggling dropshipping stores into a DTC powerhouse — generating $68,6...",
-    "headline": "💥 In the last 18 days, we turned one of those struggling dropshipping stores into a DTC powerhouse — generating $68,6...",
+    "title": "💥 In the last 18 days, we turned one of those struggling dropshipping stores into a DTC powerhouse, generating $68,6...",
+    "headline": "💥 In the last 18 days, we turned one of those struggling dropshipping stores into a DTC powerhouse, generating $68,6...",
     "brand": "Direct-Response eCommerce",
     "niche": "Direct-Response eCommerce",
     "category": "Direct-Response DTC",
@@ -836,8 +836,8 @@ export const allCaseStudies = [
     "system": "Meta Performance & Creative Engine",
     "badge": "IMAGE PROOF",
     "badgeColor": "#00e676",
-    "summary": "💥 In the last 18 days, we turned one of those struggling dropshipping stores into a DTC powerhouse — generating $68,679 in revenue with just $16,172 in ad spend.\n\nNow, we’re on track to cross $100K+ this month profitably.\n\nNo magic. No fluf...",
-    "fullCaption": "💥 In the last 18 days, we turned one of those struggling dropshipping stores into a DTC powerhouse — generating $68,679 in revenue with just $16,172 in ad spend.\n\nNow, we’re on track to cross $100K+ this month profitably.\n\nNo magic. No fluff. Just a real system that works.\n\n👇 Want to see exactly how we did it?\n\nComment “Dropship” and I’ll send you the full breakdown.\n\n#dropshipping #ecommerce #shopify #dropshippingbusiness #shopifydropshipping #onlinebusiness #digitalmarketing #entrepreneur #ecommercebusiness #shopifystore",
+    "summary": "💥 In the last 18 days, we turned one of those struggling dropshipping stores into a DTC powerhouse, generating $68,679 in revenue with just $16,172 in ad spend.\n\nNow, we’re on track to cross $100K+ this month profitably.\n\nNo magic. No fluf...",
+    "fullCaption": "💥 In the last 18 days, we turned one of those struggling dropshipping stores into a DTC powerhouse, generating $68,679 in revenue with just $16,172 in ad spend.\n\nNow, we’re on track to cross $100K+ this month profitably.\n\nNo magic. No fluff. Just a real system that works.\n\n👇 Want to see exactly how we did it?\n\nComment “Dropship” and I’ll send you the full breakdown.\n\n#dropshipping #ecommerce #shopify #dropshippingbusiness #shopifydropshipping #onlinebusiness #digitalmarketing #entrepreneur #ecommercebusiness #shopifystore",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -933,7 +933,7 @@ export const allCaseStudies = [
     "badge": "IMAGE PROOF",
     "badgeColor": "#00e676",
     "summary": "🔥 $21K IN ONE DAY WITH A 4MONTH-OLD DROPSHIPPING STORE! HERE’S HOW WE DID IT… 🔥\n\nWe just helped a DFY client hit $21K in a single day with a brand-new dropshipping store. 💰 Now, we’re taking things to the next level!\n\nWe’ve been pulling mul...",
-    "fullCaption": "🔥 $21K IN ONE DAY WITH A 4MONTH-OLD DROPSHIPPING STORE! HERE’S HOW WE DID IT… 🔥\n\nWe just helped a DFY client hit $21K in a single day with a brand-new dropshipping store. 💰 Now, we’re taking things to the next level!\n\nWe’ve been pulling multi-six figures with this store in the last month, and now it’s time to BRAND & SCALE. 💰\n\n🔹 Scaling Strategy: Running high-budget manual bids, CBOs, & a slow-cooked Micro Scaler campaign.\n\n🔹 Profit Margins: Averaging 30% with daily fluctuations between 25-40%.\n\n🔹 Next Moves: Strengthening customer support, optimizing product pages, and rolling out in-depth retargeting videos to convert hesitant buyers.\n\nBig goal? $100K in a single day. But first, infrastructure must be solid. 🏗️\n\n💡 Key Takeaway: Retarget smarter, don’t just show the same ad again. Go deeper into product benefits, culture, and why they NEED it.\n\nI’ll be sharing the full scaling + branding blueprint soon. Stay tuned. 🔥\n\n💬 Drop your questions below—I’ll answer! 👇",
+    "fullCaption": "🔥 $21K IN ONE DAY WITH A 4MONTH-OLD DROPSHIPPING STORE! HERE’S HOW WE DID IT… 🔥\n\nWe just helped a DFY client hit $21K in a single day with a brand-new dropshipping store. 💰 Now, we’re taking things to the next level!\n\nWe’ve been pulling multi-six figures with this store in the last month, and now it’s time to BRAND & SCALE. 💰\n\n🔹 Scaling Strategy: Running high-budget manual bids, CBOs, & a slow-cooked Micro Scaler campaign.\n\n🔹 Profit Margins: Averaging 30% with daily fluctuations between 25-40%.\n\n🔹 Next Moves: Strengthening customer support, optimizing product pages, and rolling out in-depth retargeting videos to convert hesitant buyers.\n\nBig goal? $100K in a single day. But first, infrastructure must be solid. 🏗️\n\n💡 Key Takeaway: Retarget smarter, don’t just show the same ad again. Go deeper into product benefits, culture, and why they NEED it.\n\nI’ll be sharing the full scaling + branding blueprint soon. Stay tuned. 🔥\n\n💬 Drop your questions below, I’ll answer! 👇",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -1508,8 +1508,8 @@ export const allCaseStudies = [
     "system": "Meta Performance & Creative Engine",
     "badge": "IMAGE PROOF",
     "badgeColor": "#00e676",
-    "summary": "What if I told you $14,669 could turn into $62,889 in just 3 days?💰💰\n\nSounds impossible? It’s not—it’s a proven system. In the last 3 days, we used this exact strategy to generate these numbers for a dropshipping brand.\n\n🔥 And here’s the ki...",
-    "fullCaption": "What if I told you $14,669 could turn into $62,889 in just 3 days?💰💰\n\nSounds impossible? It’s not—it’s a proven system. In the last 3 days, we used this exact strategy to generate these numbers for a dropshipping brand.\n\n🔥 And here’s the kicker: this is just the beginning. I always overdeliver, and stories like this happen in our community every single day.\n\nIf you’re not part of our Brand Scaling Hacks Community yet, you’re leaving growth on the table.\n\nI’ve broken down the entire process—from product selection to audience targeting, testing, and scaling. \n\nDM me “SCALE” and I’ll share the full strategy with you.\n\n#facebookads #shopify #dropshipping #scaling #ecommerce #q4 #christmas",
+    "summary": "What if I told you $14,669 could turn into $62,889 in just 3 days?💰💰\n\nSounds impossible? It’s not, it’s a proven system. In the last 3 days, we used this exact strategy to generate these numbers for a dropshipping brand.\n\n🔥 And here’s the ki...",
+    "fullCaption": "What if I told you $14,669 could turn into $62,889 in just 3 days?💰💰\n\nSounds impossible? It’s not, it’s a proven system. In the last 3 days, we used this exact strategy to generate these numbers for a dropshipping brand.\n\n🔥 And here’s the kicker: this is just the beginning. I always overdeliver, and stories like this happen in our community every single day.\n\nIf you’re not part of our Brand Scaling Hacks Community yet, you’re leaving growth on the table.\n\nI’ve broken down the entire process, from product selection to audience targeting, testing, and scaling. \n\nDM me “SCALE” and I’ll share the full strategy with you.\n\n#facebookads #shopify #dropshipping #scaling #ecommerce #q4 #christmas",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -1529,7 +1529,7 @@ export const allCaseStudies = [
       }
     ],
     "growthPoints": [
-      "Sounds impossible? It’s not—it’s a proven system. In the last 3 days, we used this exact strategy to generate these numb",
+      "Sounds impossible? It’s not, it’s a proven system. In the last 3 days, we used this exact strategy to generate these numb",
       "And here’s the kicker: this is just the beginning. I always overdeliver, and stories like this happen in our community e",
       "If you’re not part of our Brand Scaling Hacks Community yet, you’re leaving growth on the table."
     ],
@@ -1604,8 +1604,8 @@ export const allCaseStudies = [
     "system": "Meta Performance & Creative Engine",
     "badge": "IMAGE PROOF",
     "badgeColor": "#00e676",
-    "summary": "How We Generated $61,960 with a 3.80 ROAS in a Single Day (And What You Can Learn From It) 💡\n\nScaling to big numbers isn’t magic—it’s strategy. Let’s break down the three key tactics we used so you can apply them to your campaigns too:\n\n✅ C...",
-    "fullCaption": "How We Generated $61,960 with a 3.80 ROAS in a Single Day (And What You Can Learn From It) 💡\n\nScaling to big numbers isn’t magic—it’s strategy. Let’s break down the three key tactics we used so you can apply them to your campaigns too:\n\n✅ Creative Strategy: Test for Volume, Scale for Impact\n\nMost advertisers under-test. We flipped the script by testing 20+ variations of creatives weekly and scaled only those with a high CTR above 2.5% and the lowest CPA.\n\n Top styles included UGC testimonials, problem-solution videos, and lifestyle visuals that hit emotions hard.\n\n👉 Don’t guess—let the data tell you which creatives will scale profitably.\n\n✅ Targeting Smart Segments for Maximum ROI\n\nRetargeted abandoned carts with urgency, upsold to repeat customers, and created lookalike audiences of highest-value buyers.\n\n 👉 Targeting isn’t just about “who.” It’s about timing, intent, and relevance.\n\n✅ Scaling Strategy: Gradual and Controlled Growth\n\nScaling too fast is the #1 way to kill your ROAS. Instead of doubling budgets, we increased by 20% daily on winning campaigns, ensuring ROAS stayed consistent while scaling profitably. \n\n👉 Because Profitable scaling isn’t about spending more—it’s about creative precision, strategic targeting, and disciplined scaling.\n\nSeeing how it works.\n\n3 tips, hope one helps. Let's go ✊🏻\n \nWant to learn more about implementing this in your own campaigns? Let’s connect—I’m here to help! ✊\n\n#creativetesting #mediabuying #scalingstrategies #fbads #optimisationhacks #ecommerce #facebookadstips",
+    "summary": "How We Generated $61,960 with a 3.80 ROAS in a Single Day (And What You Can Learn From It) 💡\n\nScaling to big numbers isn’t magic, it’s strategy. Let’s break down the three key tactics we used so you can apply them to your campaigns too:\n\n✅ C...",
+    "fullCaption": "How We Generated $61,960 with a 3.80 ROAS in a Single Day (And What You Can Learn From It) 💡\n\nScaling to big numbers isn’t magic, it’s strategy. Let’s break down the three key tactics we used so you can apply them to your campaigns too:\n\n✅ Creative Strategy: Test for Volume, Scale for Impact\n\nMost advertisers under-test. We flipped the script by testing 20+ variations of creatives weekly and scaled only those with a high CTR above 2.5% and the lowest CPA.\n\n Top styles included UGC testimonials, problem-solution videos, and lifestyle visuals that hit emotions hard.\n\n👉 Don’t guess, let the data tell you which creatives will scale profitably.\n\n✅ Targeting Smart Segments for Maximum ROI\n\nRetargeted abandoned carts with urgency, upsold to repeat customers, and created lookalike audiences of highest-value buyers.\n\n 👉 Targeting isn’t just about “who.” It’s about timing, intent, and relevance.\n\n✅ Scaling Strategy: Gradual and Controlled Growth\n\nScaling too fast is the #1 way to kill your ROAS. Instead of doubling budgets, we increased by 20% daily on winning campaigns, ensuring ROAS stayed consistent while scaling profitably. \n\n👉 Because Profitable scaling isn’t about spending more, it’s about creative precision, strategic targeting, and disciplined scaling.\n\nSeeing how it works.\n\n3 tips, hope one helps. Let's go ✊🏻\n \nWant to learn more about implementing this in your own campaigns? Let’s connect, I’m here to help! ✊\n\n#creativetesting #mediabuying #scalingstrategies #fbads #optimisationhacks #ecommerce #facebookadstips",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -1625,7 +1625,7 @@ export const allCaseStudies = [
       }
     ],
     "growthPoints": [
-      "Scaling to big numbers isn’t magic—it’s strategy. Let’s break down the three key tactics we used so you can apply them t",
+      "Scaling to big numbers isn’t magic, it’s strategy. Let’s break down the three key tactics we used so you can apply them t",
       "Creative Strategy: Test for Volume, Scale for Impact",
       "Most advertisers under-test. We flipped the script by testing 20+ variations of creatives weekly and scaled only those w"
     ],
@@ -1700,8 +1700,8 @@ export const allCaseStudies = [
     "system": "Meta Performance & Creative Engine",
     "badge": "IMAGE PROOF",
     "badgeColor": "#00e676",
-    "summary": "𝐇𝐨𝐰 𝐖𝐞 𝐃𝐫𝐨𝐯𝐞 $𝟓𝟒𝐊 𝐢𝐧 𝟕 𝐃𝐚𝐲𝐬 𝐔𝐬𝐢𝐧𝐠 𝐌𝐚𝐧𝐮𝐚𝐥 𝐁𝐢𝐝𝐝𝐢𝐧𝐠 𝐂𝐚𝐦𝐩𝐚𝐢𝐠𝐧𝐬 𝐟𝐨𝐫 𝐓𝐡𝐢𝐬 𝐉𝐞𝐰𝐞𝐥𝐫𝐲 𝐁𝐫𝐚𝐧𝐝💎𝐒𝐭𝐞𝐩 𝐛𝐲 𝐒𝐭𝐞𝐩\n\nWe recently helped a jewelry brand hit $54,552 in revenue within just 7 days, spending only $13,195 — that’s a 4.43 ROAS! Here’s how we did it u...",
-    "fullCaption": "𝐇𝐨𝐰 𝐖𝐞 𝐃𝐫𝐨𝐯𝐞 $𝟓𝟒𝐊 𝐢𝐧 𝟕 𝐃𝐚𝐲𝐬 𝐔𝐬𝐢𝐧𝐠 𝐌𝐚𝐧𝐮𝐚𝐥 𝐁𝐢𝐝𝐝𝐢𝐧𝐠 𝐂𝐚𝐦𝐩𝐚𝐢𝐠𝐧𝐬 𝐟𝐨𝐫 𝐓𝐡𝐢𝐬 𝐉𝐞𝐰𝐞𝐥𝐫𝐲 𝐁𝐫𝐚𝐧𝐝💎𝐒𝐭𝐞𝐩 𝐛𝐲 𝐒𝐭𝐞𝐩\n\nWe recently helped a jewelry brand hit $54,552 in revenue within just 7 days, spending only $13,195 — that’s a 4.43 ROAS! Here’s how we did it using manual bidding strategies:\n\n𝐒𝐜𝐚𝐥𝐢𝐧𝐠 𝐭𝐡𝐞 𝐖𝐢𝐧𝐧𝐞𝐫𝐬:\n\n👉 Once we spotted profitable 4-5 ad sets (ROAS above 3) across on our ads account in last 30days\n\n👉 We duplicated those 4-5 winning ad sets into new campaign with 20% higher bid caps to ensure consistent delivery while maximizing profitability.\n\n👉 Gradually increased budgets by 50% every 2-3 days to maintain stability while pushing for more volume.\n\n👉 Introduced fresh creatives to keep engagement high without ad fatigue.\n\n𝐊𝐢𝐥𝐥𝐢𝐧𝐠 𝐭𝐡𝐞 𝐋𝐨𝐬𝐞𝐫𝐬 𝐅𝐀𝐒𝐓:\n\n👉 Didn’t hit break-even ROAS within 24-48 hours.\n\n👉 Had CTR drop below 1% or CPM spike significantly.\n\n👉 Showed cost per purchase higher than our target.\n\n𝐌𝐚𝐢𝐧𝐭𝐚𝐢𝐧𝐢𝐧𝐠 𝐌𝐨𝐦𝐞𝐧𝐭𝐮𝐦:\n\n👉 Scaled horizontally by introducing new audiences and interest groups using the same winning creatives.\n\n👉 Adjusted bid caps daily to stay competitive and prevent overspending.\n\n👉 Stayed aggressive with scaling but cautious enough to protect profitability.\n\n🔥 Final Thoughts: Manual bidding is not for the faint-hearted. It’s a game of precision, quick adjustments, and relentless monitoring. But when done right, the results speak for themselves.\n\nCurious about how manual bidding could skyrocket your brand’s profitability? Drop a “Let’s Scale” in the comments, and I’ll share more insights! 💬\n\n#EcomSuccess #ROASMastery #ManualBiddingStrategy #FacebookAdsStrategy #EcommerceGrowth #AdScalingSecrets #JewelryBrandSuccess #ProfitabilityHacks #DTCBrandWins #ManualBiddingMagic #AdScalingExpert #PaidTrafficResults #MarketingCaseStudy #ScaleYourBrand #roasboost",
+    "summary": "𝐇𝐨𝐰 𝐖𝐞 𝐃𝐫𝐨𝐯𝐞 $𝟓𝟒𝐊 𝐢𝐧 𝟕 𝐃𝐚𝐲𝐬 𝐔𝐬𝐢𝐧𝐠 𝐌𝐚𝐧𝐮𝐚𝐥 𝐁𝐢𝐝𝐝𝐢𝐧𝐠 𝐂𝐚𝐦𝐩𝐚𝐢𝐠𝐧𝐬 𝐟𝐨𝐫 𝐓𝐡𝐢𝐬 𝐉𝐞𝐰𝐞𝐥𝐫𝐲 𝐁𝐫𝐚𝐧𝐝💎𝐒𝐭𝐞𝐩 𝐛𝐲 𝐒𝐭𝐞𝐩\n\nWe recently helped a jewelry brand hit $54,552 in revenue within just 7 days, spending only $13,195, that’s a 4.43 ROAS! Here’s how we did it u...",
+    "fullCaption": "𝐇𝐨𝐰 𝐖𝐞 𝐃𝐫𝐨𝐯𝐞 $𝟓𝟒𝐊 𝐢𝐧 𝟕 𝐃𝐚𝐲𝐬 𝐔𝐬𝐢𝐧𝐠 𝐌𝐚𝐧𝐮𝐚𝐥 𝐁𝐢𝐝𝐝𝐢𝐧𝐠 𝐂𝐚𝐦𝐩𝐚𝐢𝐠𝐧𝐬 𝐟𝐨𝐫 𝐓𝐡𝐢𝐬 𝐉𝐞𝐰𝐞𝐥𝐫𝐲 𝐁𝐫𝐚𝐧𝐝💎𝐒𝐭𝐞𝐩 𝐛𝐲 𝐒𝐭𝐞𝐩\n\nWe recently helped a jewelry brand hit $54,552 in revenue within just 7 days, spending only $13,195, that’s a 4.43 ROAS! Here’s how we did it using manual bidding strategies:\n\n𝐒𝐜𝐚𝐥𝐢𝐧𝐠 𝐭𝐡𝐞 𝐖𝐢𝐧𝐧𝐞𝐫𝐬:\n\n👉 Once we spotted profitable 4-5 ad sets (ROAS above 3) across on our ads account in last 30days\n\n👉 We duplicated those 4-5 winning ad sets into new campaign with 20% higher bid caps to ensure consistent delivery while maximizing profitability.\n\n👉 Gradually increased budgets by 50% every 2-3 days to maintain stability while pushing for more volume.\n\n👉 Introduced fresh creatives to keep engagement high without ad fatigue.\n\n𝐊𝐢𝐥𝐥𝐢𝐧𝐠 𝐭𝐡𝐞 𝐋𝐨𝐬𝐞𝐫𝐬 𝐅𝐀𝐒𝐓:\n\n👉 Didn’t hit break-even ROAS within 24-48 hours.\n\n👉 Had CTR drop below 1% or CPM spike significantly.\n\n👉 Showed cost per purchase higher than our target.\n\n𝐌𝐚𝐢𝐧𝐭𝐚𝐢𝐧𝐢𝐧𝐠 𝐌𝐨𝐦𝐞𝐧𝐭𝐮𝐦:\n\n👉 Scaled horizontally by introducing new audiences and interest groups using the same winning creatives.\n\n👉 Adjusted bid caps daily to stay competitive and prevent overspending.\n\n👉 Stayed aggressive with scaling but cautious enough to protect profitability.\n\n🔥 Final Thoughts: Manual bidding is not for the faint-hearted. It’s a game of precision, quick adjustments, and relentless monitoring. But when done right, the results speak for themselves.\n\nCurious about how manual bidding could skyrocket your brand’s profitability? Drop a “Let’s Scale” in the comments, and I’ll share more insights! 💬\n\n#EcomSuccess #ROASMastery #ManualBiddingStrategy #FacebookAdsStrategy #EcommerceGrowth #AdScalingSecrets #JewelryBrandSuccess #ProfitabilityHacks #DTCBrandWins #ManualBiddingMagic #AdScalingExpert #PaidTrafficResults #MarketingCaseStudy #ScaleYourBrand #roasboost",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -1721,7 +1721,7 @@ export const allCaseStudies = [
       }
     ],
     "growthPoints": [
-      "We recently helped a jewelry brand hit $54,552 in revenue within just 7 days, spending only $13,195 — that’s a 4.43 ROAS",
+      "We recently helped a jewelry brand hit $54,552 in revenue within just 7 days, spending only $13,195, that’s a 4.43 ROAS",
       "Once we spotted profitable 4-5 ad sets (ROAS above 3) across on our ads account in last 30days",
       "We duplicated those 4-5 winning ad sets into new campaign with 20% higher bid caps to ensure consistent delivery while m"
     ],
@@ -1845,7 +1845,7 @@ export const allCaseStudies = [
     "badge": "VIDEO BREAKDOWN",
     "badgeColor": "#ff9100",
     "summary": "🔈 Another Massive Fitness Client win: $69,513 in just 6.5 hours of heavy spending ($15,919) and already hitting a 4.37 ROAS. It’s 6:29 AM, and we’re scaling at full speed. \n\n📌Today’s goal: smash $100,000 in sales! Orders are flooding in, ma...",
-    "fullCaption": "🔈 Another Massive Fitness Client win: $69,513 in just 6.5 hours of heavy spending ($15,919) and already hitting a 4.37 ROAS. It’s 6:29 AM, and we’re scaling at full speed. \n\n📌Today’s goal: smash $100,000 in sales! Orders are flooding in, maxing out the supply chain. \n\n😅Let’s see how long they can keep up—let’s crush it!",
+    "fullCaption": "🔈 Another Massive Fitness Client win: $69,513 in just 6.5 hours of heavy spending ($15,919) and already hitting a 4.37 ROAS. It’s 6:29 AM, and we’re scaling at full speed. \n\n📌Today’s goal: smash $100,000 in sales! Orders are flooding in, maxing out the supply chain. \n\n😅Let’s see how long they can keep up, let’s crush it!",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -1866,7 +1866,7 @@ export const allCaseStudies = [
     ],
     "growthPoints": [
       "Today’s goal: smash $100,000 in sales! Orders are flooding in, maxing out the supply chain.",
-      "Let’s see how long they can keep up—let’s crush it!",
+      "Let’s see how long they can keep up, let’s crush it!",
       "Restructured checkout architecture, offer bundles, and post-purchase upsells to maximize AOV."
     ],
     "instagramUrl": "https://www.instagram.com/reel/DCIbOc6SN5I/",
@@ -2421,7 +2421,7 @@ export const allCaseStudies = [
     "badge": "VIDEO BREAKDOWN",
     "badgeColor": "#ff9100",
     "summary": "Grind, grind, grind - Woke up today with some value bombs in mind, I thought I’d share with y’all because you all really need that in your e-commerce journey...🏆\n\n🤜 A mental and physical dedication to the task at hand is what it takes to tr...",
-    "fullCaption": "Grind, grind, grind - Woke up today with some value bombs in mind, I thought I’d share with y’all because you all really need that in your e-commerce journey...🏆\n\n🤜 A mental and physical dedication to the task at hand is what it takes to trump your competition.\n\nTrue effort and true passion are always going to be noticed among fake emotions.\n\n🏅 View every negative as a golden opportunity to grow which makes it a positive.\n\nNever look at your friend's pocket thinking that you deserve it. You really need to achieve It!!\n\n Enable yourself to go into nature and to enjoy the true fruits of life - too much Internet and too much Wi-Fi is never good, make sure to distance yourself in nature this will help you find a home.\n\n💞 Make sure You should Treat every single person who treats you with respect with the same level of respect you treat your parents.\n\n💪 If you have a targeted goal in mind - wake up every morning and reverse engineer the process of becoming who you truly want to be - simply make sure your actions represent the true path that someone of that nature would take, then rinse and repeat. - simple.Thats why I say Grind, grind, grind\n\nIf you’re reading this right now, know that I always have your back, I am honored to be a part of your family to help you motivated during this IOS phase so you guys can keep scaling the things...\n\n🤑 All we have is memories - what does that mean time is? — cherish your days and enrich your opportunities with ACTION.\n\nHave a Nice Day!\n\nGaurav Ecom\n\n#gauravecomm #entrepreneurlife #shopify #entrepreneurlifestyle #shopifypicks #onlinebusiness #ecom #dropshipping #makemoneyonline #ecommercebusiness #shopifyseller #shopifyexperts #shopifystore #shopifytips #shopifysales #facebookads",
+    "fullCaption": "Grind, grind, grind - Woke up today with some value bombs in mind, I thought I’d share with y’all because you all really need that in your e-commerce journey...🏆\n\n🤜 A mental and physical dedication to the task at hand is what it takes to trump your competition.\n\nTrue effort and true passion are always going to be noticed among fake emotions.\n\n🏅 View every negative as a golden opportunity to grow which makes it a positive.\n\nNever look at your friend's pocket thinking that you deserve it. You really need to achieve It!!\n\n Enable yourself to go into nature and to enjoy the true fruits of life - too much Internet and too much Wi-Fi is never good, make sure to distance yourself in nature this will help you find a home.\n\n💞 Make sure You should Treat every single person who treats you with respect with the same level of respect you treat your parents.\n\n💪 If you have a targeted goal in mind - wake up every morning and reverse engineer the process of becoming who you truly want to be - simply make sure your actions represent the true path that someone of that nature would take, then rinse and repeat. - simple.Thats why I say Grind, grind, grind\n\nIf you’re reading this right now, know that I always have your back, I am honored to be a part of your family to help you motivated during this IOS phase so you guys can keep scaling the things...\n\n🤑 All we have is memories - what does that mean time is?, cherish your days and enrich your opportunities with ACTION.\n\nHave a Nice Day!\n\nGaurav Ecom\n\n#gauravecomm #entrepreneurlife #shopify #entrepreneurlifestyle #shopifypicks #onlinebusiness #ecom #dropshipping #makemoneyonline #ecommercebusiness #shopifyseller #shopifyexperts #shopifystore #shopifytips #shopifysales #facebookads",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -2469,7 +2469,7 @@ export const allCaseStudies = [
     "badge": "IMAGE PROOF",
     "badgeColor": "#00e676",
     "summary": "One Winning Product Can Change Everything. 🚀 Here’s How We Made One Product a 5-Figure Winner in 24 Hours for this Dropshipping client:\n\nMost dropshippers are stuck testing dozens of products, hoping for a winner. But the truth? \n\nYou don’t...",
-    "fullCaption": "One Winning Product Can Change Everything. 🚀 Here’s How We Made One Product a 5-Figure Winner in 24 Hours for this Dropshipping client:\n\nMost dropshippers are stuck testing dozens of products, hoping for a winner. But the truth? \n\nYou don’t need 10 winners—you just need ONE.\n\nOne high-demand, conversion-optimized product can completely flip your business from struggling to scaling. That’s exactly what happened here…\n\n💰 We took a single product, spent $2,882, and generated $10,809 TODAY (3.75 ROAS).\n\nWhat changed? Not luck. Not some secret hack. Just smart execution.\n\nThis can happen for ANY brand with the right execution.\n\nI’ve documented everything—from the exact ad creatives, winning copy, and landing page structure that made this product take off.\n\n👉 If you wanna start your own dropshipping brand and actually make it work—DM me \"DROPSHIP\" and I’ll send it your way. 🚀🔥",
+    "fullCaption": "One Winning Product Can Change Everything. 🚀 Here’s How We Made One Product a 5-Figure Winner in 24 Hours for this Dropshipping client:\n\nMost dropshippers are stuck testing dozens of products, hoping for a winner. But the truth? \n\nYou don’t need 10 winners, you just need ONE.\n\nOne high-demand, conversion-optimized product can completely flip your business from struggling to scaling. That’s exactly what happened here…\n\n💰 We took a single product, spent $2,882, and generated $10,809 TODAY (3.75 ROAS).\n\nWhat changed? Not luck. Not some secret hack. Just smart execution.\n\nThis can happen for ANY brand with the right execution.\n\nI’ve documented everything, from the exact ad creatives, winning copy, and landing page structure that made this product take off.\n\n👉 If you wanna start your own dropshipping brand and actually make it work, DM me \"DROPSHIP\" and I’ll send it your way. 🚀🔥",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -2490,7 +2490,7 @@ export const allCaseStudies = [
     ],
     "growthPoints": [
       "Most dropshippers are stuck testing dozens of products, hoping for a winner. But the truth?",
-      "You don’t need 10 winners—you just need ONE.",
+      "You don’t need 10 winners, you just need ONE.",
       "One high-demand, conversion-optimized product can completely flip your business from struggling to scaling. That’s exact"
     ],
     "instagramUrl": "https://www.instagram.com/p/DGSpTQEBodh/",
@@ -2565,7 +2565,7 @@ export const allCaseStudies = [
     "badge": "IMAGE PROOF",
     "badgeColor": "#00e676",
     "summary": "Why Do Fitness Brands Struggle to Scale? (Hint: It’s Not Just About Ads)\n\nWhy do people start a business and only put half the effort into researching their market and competitors?\n\nHalf the effort compared to how much energy their ideal cu...",
-    "fullCaption": "Why Do Fitness Brands Struggle to Scale? (Hint: It’s Not Just About Ads)\n\nWhy do people start a business and only put half the effort into researching their market and competitors?\n\nHalf the effort compared to how much energy their ideal customer puts into making a buying decision... For me, it’s mind-blowing.\n\nThis is exactly why most brands burn ad spend without results—they don’t fully understand:\n❌ Who their customer really is\n❌ What messaging actually converts\n❌ How to structure an offer that makes buying a no-brainer\n\n💡 But when you get this right? Scaling becomes predictable.\n\nI took this fitness brand from struggling to $19,167 in a SINGLE day with just $5,310 in ad spend (3.61 ROAS)\n\nI’ve documented the entire strategy—what creative styles we used, which ad copies converted best, and the exact landing page designs that made this a massive success.\n\nDM me \"Fitness\" and I’ll send it your way. 🚀💰",
+    "fullCaption": "Why Do Fitness Brands Struggle to Scale? (Hint: It’s Not Just About Ads)\n\nWhy do people start a business and only put half the effort into researching their market and competitors?\n\nHalf the effort compared to how much energy their ideal customer puts into making a buying decision... For me, it’s mind-blowing.\n\nThis is exactly why most brands burn ad spend without results, they don’t fully understand:\n❌ Who their customer really is\n❌ What messaging actually converts\n❌ How to structure an offer that makes buying a no-brainer\n\n💡 But when you get this right? Scaling becomes predictable.\n\nI took this fitness brand from struggling to $19,167 in a SINGLE day with just $5,310 in ad spend (3.61 ROAS)\n\nI’ve documented the entire strategy, what creative styles we used, which ad copies converted best, and the exact landing page designs that made this a massive success.\n\nDM me \"Fitness\" and I’ll send it your way. 🚀💰",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -2587,7 +2587,7 @@ export const allCaseStudies = [
     "growthPoints": [
       "Why do people start a business and only put half the effort into researching their market and competitors?",
       "Half the effort compared to how much energy their ideal customer puts into making a buying decision... For me, it’s mind",
-      "This is exactly why most brands burn ad spend without results—they don’t fully understand:"
+      "This is exactly why most brands burn ad spend without results, they don’t fully understand:"
     ],
     "instagramUrl": "https://www.instagram.com/p/DGSmcZRBic3/",
     "index": 52
@@ -2645,8 +2645,8 @@ export const allCaseStudies = [
     "slug": "truth-hurts-dropshipping-isn-dead-you-are-doing-it-wrong",
     "shortcode": "DExlLMQS3cs",
     "type": "image",
-    "title": "⚠️ The Truth Hurts: Dropshipping isn’t dead – YOU are doing it wrong!",
-    "headline": "⚠️ The Truth Hurts: Dropshipping isn’t dead – YOU are doing it wrong!",
+    "title": "⚠️ The Truth Hurts: Dropshipping isn’t dead, YOU are doing it wrong!",
+    "headline": "⚠️ The Truth Hurts: Dropshipping isn’t dead, YOU are doing it wrong!",
     "brand": "Direct-Response eCommerce",
     "niche": "Direct-Response eCommerce",
     "category": "Direct-Response DTC",
@@ -2660,8 +2660,8 @@ export const allCaseStudies = [
     "system": "Meta Performance & Creative Engine",
     "badge": "IMAGE PROOF",
     "badgeColor": "#00e676",
-    "summary": "⚠️ The Truth Hurts: Dropshipping isn’t dead – YOU are doing it wrong!\n\n🔥 Let me guess...\nYou’re thinking:\n❌ “Dropshipping is dead in 2025.”\n❌ “Facebook ads don’t work anymore.”\n❌ “It’s impossible to stay profitable!”\n\nHere’s the hard truth:...",
-    "fullCaption": "⚠️ The Truth Hurts: Dropshipping isn’t dead – YOU are doing it wrong!\n\n🔥 Let me guess...\nYou’re thinking:\n❌ “Dropshipping is dead in 2025.”\n❌ “Facebook ads don’t work anymore.”\n❌ “It’s impossible to stay profitable!”\n\nHere’s the hard truth: It’s NOT the business model or the platform that’s failing – it’s the strategy you’re using.\n\n👉 In 2025, the rules have changed, and only those who adapt are winning.\n🚀 They’re finding winning products faster than ever.\n🚀 They’re scaling with profitable Facebook ad strategies that WORK.\n🚀 They’re achieving consistent results without burning cash.\n\nThe good news? I’ve created a detailed guide that reveals:\n✅ How to find winning products in 2025\n✅ The exact Facebook ad system that drives results\n✅ A step-by-step roadmap to scale profitably\n\n💬 Drop a “Dropshipping” in the comments, and I’ll send the guide directly to you.\n\nIt’s time to stop blaming the game and start playing it right. The question is – are you ready to win?\n\n#dropshipping #facebookads #scaling #strategies #winningproducts",
+    "summary": "⚠️ The Truth Hurts: Dropshipping isn’t dead, YOU are doing it wrong!\n\n🔥 Let me guess...\nYou’re thinking:\n❌ “Dropshipping is dead in 2025.”\n❌ “Facebook ads don’t work anymore.”\n❌ “It’s impossible to stay profitable!”\n\nHere’s the hard truth:...",
+    "fullCaption": "⚠️ The Truth Hurts: Dropshipping isn’t dead, YOU are doing it wrong!\n\n🔥 Let me guess...\nYou’re thinking:\n❌ “Dropshipping is dead in 2025.”\n❌ “Facebook ads don’t work anymore.”\n❌ “It’s impossible to stay profitable!”\n\nHere’s the hard truth: It’s NOT the business model or the platform that’s failing, it’s the strategy you’re using.\n\n👉 In 2025, the rules have changed, and only those who adapt are winning.\n🚀 They’re finding winning products faster than ever.\n🚀 They’re scaling with profitable Facebook ad strategies that WORK.\n🚀 They’re achieving consistent results without burning cash.\n\nThe good news? I’ve created a detailed guide that reveals:\n✅ How to find winning products in 2025\n✅ The exact Facebook ad system that drives results\n✅ A step-by-step roadmap to scale profitably\n\n💬 Drop a “Dropshipping” in the comments, and I’ll send the guide directly to you.\n\nIt’s time to stop blaming the game and start playing it right. The question is, are you ready to win?\n\n#dropshipping #facebookads #scaling #strategies #winningproducts",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -2756,8 +2756,8 @@ export const allCaseStudies = [
     "system": "Meta Performance & Creative Engine",
     "badge": "IMAGE PROOF",
     "badgeColor": "#00e676",
-    "summary": "Most people running Facebook Ads have no idea their biggest enemy is audience overlap.\n\nIf your ads are competing against each other, it’s not Facebook’s fault – it’s your targeting.\n\n❌ Stacking similar interests?\n❌ Running multiple ad sets...",
-    "fullCaption": "Most people running Facebook Ads have no idea their biggest enemy is audience overlap.\n\nIf your ads are competing against each other, it’s not Facebook’s fault – it’s your targeting.\n\n❌ Stacking similar interests?\n❌ Running multiple ad sets for the same niche?\n❌ Overloading your campaigns with retargeting?\n\nYou’re creating audience overlap.\n\nWhat does that mean? Your ads are fighting for the same eyeballs in the auction, driving up costs and killing your ROAS.\n\nDon’t believe me?\n\n1️⃣ Go to Ads Manager.\n2️⃣ Select two or more of your saved audiences.\n3️⃣ Click “Show Audience Overlap.”\n\nYou’ll see how much overlap exists between your audiences – sometimes up to 100%! That’s why your ads feel inconsistent no matter how many you launch.\n\nWant to know how to fix this and scale without wasting a single dollar? \n\n💬 Drop “Overlap” in the comments, and I’ll send you my step-by-step guide to eliminate overlap and unlock stable, profitable ad performance.\n\nLet’s fix this together. 🚀\n\n#audinceoverlap #facebookads #shopify #dropshipping",
+    "summary": "Most people running Facebook Ads have no idea their biggest enemy is audience overlap.\n\nIf your ads are competing against each other, it’s not Facebook’s fault, it’s your targeting.\n\n❌ Stacking similar interests?\n❌ Running multiple ad sets...",
+    "fullCaption": "Most people running Facebook Ads have no idea their biggest enemy is audience overlap.\n\nIf your ads are competing against each other, it’s not Facebook’s fault, it’s your targeting.\n\n❌ Stacking similar interests?\n❌ Running multiple ad sets for the same niche?\n❌ Overloading your campaigns with retargeting?\n\nYou’re creating audience overlap.\n\nWhat does that mean? Your ads are fighting for the same eyeballs in the auction, driving up costs and killing your ROAS.\n\nDon’t believe me?\n\n1️⃣ Go to Ads Manager.\n2️⃣ Select two or more of your saved audiences.\n3️⃣ Click “Show Audience Overlap.”\n\nYou’ll see how much overlap exists between your audiences, sometimes up to 100%! That’s why your ads feel inconsistent no matter how many you launch.\n\nWant to know how to fix this and scale without wasting a single dollar? \n\n💬 Drop “Overlap” in the comments, and I’ll send you my step-by-step guide to eliminate overlap and unlock stable, profitable ad performance.\n\nLet’s fix this together. 🚀\n\n#audinceoverlap #facebookads #shopify #dropshipping",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -2777,7 +2777,7 @@ export const allCaseStudies = [
       }
     ],
     "growthPoints": [
-      "If your ads are competing against each other, it’s not Facebook’s fault – it’s your targeting.",
+      "If your ads are competing against each other, it’s not Facebook’s fault, it’s your targeting.",
       "Running multiple ad sets for the same niche?",
       "Overloading your campaigns with retargeting?"
     ],
@@ -2837,8 +2837,8 @@ export const allCaseStudies = [
     "slug": "99-meta-advertisers-are-burning-money-here-fix",
     "shortcode": "DFDod10oz-k",
     "type": "image",
-    "title": "99% of Meta Advertisers Are Burning Money—Here’s the Fix👇",
-    "headline": "99% of Meta Advertisers Are Burning Money—Here’s the Fix👇",
+    "title": "99% of Meta Advertisers Are Burning Money, Here’s the Fix👇",
+    "headline": "99% of Meta Advertisers Are Burning Money, Here’s the Fix👇",
     "brand": "DTC Supplements & Nutrition",
     "niche": "DTC Supplements & Nutrition",
     "category": "Direct-Response DTC",
@@ -2852,8 +2852,8 @@ export const allCaseStudies = [
     "system": "Meta Performance & Creative Engine",
     "badge": "IMAGE PROOF",
     "badgeColor": "#00e676",
-    "summary": "99% of Meta Advertisers Are Burning Money—Here’s the Fix👇\n\nScaling Meta ads isn’t about increasing budgets blindly. The real problem? Most advertisers don’t have a proven scaling system.\n\n🔥We scaled a supplement brand to $71,788 in ONE day—...",
-    "fullCaption": "99% of Meta Advertisers Are Burning Money—Here’s the Fix👇\n\nScaling Meta ads isn’t about increasing budgets blindly. The real problem? Most advertisers don’t have a proven scaling system.\n\n🔥We scaled a supplement brand to $71,788 in ONE day—spending $17,548 profitably with a 4.09 ROAS—using a simple, repeatable strategy.\n\nWant the exact SOP we’ve used to crush it for 9+ years?\n\nDrop “SUPPLEMENT” below, and I’ll send it to your DM—for FREE.\n\nLet me show you the scaling secret 99% of people don’t even know exists. 💡👇\n\n#shopify #facebookads #ecommerce #scaling #supplement",
+    "summary": "99% of Meta Advertisers Are Burning Money, Here’s the Fix👇\n\nScaling Meta ads isn’t about increasing budgets blindly. The real problem? Most advertisers don’t have a proven scaling system.\n\n🔥We scaled a supplement brand to $71,788 in ONE day, ...",
+    "fullCaption": "99% of Meta Advertisers Are Burning Money, Here’s the Fix👇\n\nScaling Meta ads isn’t about increasing budgets blindly. The real problem? Most advertisers don’t have a proven scaling system.\n\n🔥We scaled a supplement brand to $71,788 in ONE day, spending $17,548 profitably with a 4.09 ROAS, using a simple, repeatable strategy.\n\nWant the exact SOP we’ve used to crush it for 9+ years?\n\nDrop “SUPPLEMENT” below, and I’ll send it to your DM, for FREE.\n\nLet me show you the scaling secret 99% of people don’t even know exists. 💡👇\n\n#shopify #facebookads #ecommerce #scaling #supplement",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -2874,7 +2874,7 @@ export const allCaseStudies = [
     ],
     "growthPoints": [
       "Scaling Meta ads isn’t about increasing budgets blindly. The real problem? Most advertisers don’t have a proven scaling ",
-      "We scaled a supplement brand to $71,788 in ONE day—spending $17,548 profitably with a 4.09 ROAS—using a simple, repeatab",
+      "We scaled a supplement brand to $71,788 in ONE day, spending $17,548 profitably with a 4.09 ROAS, using a simple, repeatab",
       "Want the exact SOP we’ve used to crush it for 9+ years?"
     ],
     "instagramUrl": "https://www.instagram.com/p/DFDod10oz-k/",
@@ -2933,8 +2933,8 @@ export const allCaseStudies = [
     "slug": "why-your-facebook-ads-aren-scaling-fix-these-manual-bidding",
     "shortcode": "DEW9sESBL38",
     "type": "image",
-    "title": "🔥 Why Your Facebook Ads Aren’t Scaling – Fix These Manual Bidding Mistakes NOW 👇",
-    "headline": "🔥 Why Your Facebook Ads Aren’t Scaling – Fix These Manual Bidding Mistakes NOW 👇",
+    "title": "🔥 Why Your Facebook Ads Aren’t Scaling, Fix These Manual Bidding Mistakes NOW 👇",
+    "headline": "🔥 Why Your Facebook Ads Aren’t Scaling, Fix These Manual Bidding Mistakes NOW 👇",
     "brand": "DTC Performance Brand",
     "niche": "DTC Performance Brand",
     "category": "Direct-Response DTC",
@@ -2948,8 +2948,8 @@ export const allCaseStudies = [
     "system": "Meta Performance & Creative Engine",
     "badge": "IMAGE PROOF",
     "badgeColor": "#00e676",
-    "summary": "🔥 Why Your Facebook Ads Aren’t Scaling – Fix These Manual Bidding Mistakes NOW 👇\n\n❌ Small Budgets Don’t Work with Manual Bidding\n\nManual bidding with low budgets is like bringing a knife to a gunfight. Facebook won’t even enter auctions if ...",
-    "fullCaption": "🔥 Why Your Facebook Ads Aren’t Scaling – Fix These Manual Bidding Mistakes NOW 👇\n\n❌ Small Budgets Don’t Work with Manual Bidding\n\nManual bidding with low budgets is like bringing a knife to a gunfight. Facebook won’t even enter auctions if your bid isn’t competitive. \n\nIf your CPA goal is $30 and you’re spending $50/day, you’re invisible. Manual bidding thrives with scale, not hesitation.\n\nStart with 5-10x your CPA. If your goal is $40, your daily budget should be $200-$400. This gives Facebook room to optimize aggressively.\n\n❌ You’re Treating Manual Bidding Like a Shortcut\n\nHere’s the truth – manual bidding won’t fix bad campaigns. If your ads aren’t converting with lowest-cost bidding, manual won’t magically save them. \n\nYou’re just spending more to lose faster. Manual bidding works when your pixel has at least 200 purchases in the last 30 days. \n\nAnything less and you’re burning cash. Focus on creative testing and audience refinement before even thinking about manual bids. Nail your winning ads first. \n\n❌ You’re Playing It Too Safe with Bids\n\nMost advertisers bid at their CPA target – and that’s why they lose. Facebook prioritizes higher bids. If you’re wondering why your ads aren’t delivering, it’s because someone else is outbidding you.\n\nBid 20-30% above your CPA goal. A $50 CPA? Start bidding at $65. Facebook won’t overspend if the conversion isn’t there – but you’ll dominate auctions when it counts.\n\n💡 Use cost caps to control risk and maintain profitability. Let Facebook handle the scaling – your job is to give it strong data and budget firepower. Manual bidding isn’t the problem. The wrong timing and setup is.\n\nFeel free to ask questions in comments 👇\n\n#manualbidding #facebookads #mediabuying #shopify #scaling #strategy",
+    "summary": "🔥 Why Your Facebook Ads Aren’t Scaling, Fix These Manual Bidding Mistakes NOW 👇\n\n❌ Small Budgets Don’t Work with Manual Bidding\n\nManual bidding with low budgets is like bringing a knife to a gunfight. Facebook won’t even enter auctions if ...",
+    "fullCaption": "🔥 Why Your Facebook Ads Aren’t Scaling, Fix These Manual Bidding Mistakes NOW 👇\n\n❌ Small Budgets Don’t Work with Manual Bidding\n\nManual bidding with low budgets is like bringing a knife to a gunfight. Facebook won’t even enter auctions if your bid isn’t competitive. \n\nIf your CPA goal is $30 and you’re spending $50/day, you’re invisible. Manual bidding thrives with scale, not hesitation.\n\nStart with 5-10x your CPA. If your goal is $40, your daily budget should be $200-$400. This gives Facebook room to optimize aggressively.\n\n❌ You’re Treating Manual Bidding Like a Shortcut\n\nHere’s the truth, manual bidding won’t fix bad campaigns. If your ads aren’t converting with lowest-cost bidding, manual won’t magically save them. \n\nYou’re just spending more to lose faster. Manual bidding works when your pixel has at least 200 purchases in the last 30 days. \n\nAnything less and you’re burning cash. Focus on creative testing and audience refinement before even thinking about manual bids. Nail your winning ads first. \n\n❌ You’re Playing It Too Safe with Bids\n\nMost advertisers bid at their CPA target, and that’s why they lose. Facebook prioritizes higher bids. If you’re wondering why your ads aren’t delivering, it’s because someone else is outbidding you.\n\nBid 20-30% above your CPA goal. A $50 CPA? Start bidding at $65. Facebook won’t overspend if the conversion isn’t there, but you’ll dominate auctions when it counts.\n\n💡 Use cost caps to control risk and maintain profitability. Let Facebook handle the scaling, your job is to give it strong data and budget firepower. Manual bidding isn’t the problem. The wrong timing and setup is.\n\nFeel free to ask questions in comments 👇\n\n#manualbidding #facebookads #mediabuying #shopify #scaling #strategy",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -3029,8 +3029,8 @@ export const allCaseStudies = [
     "slug": "fashion-apparel-brand-cracked-code-2210-ad-spend-turned-into",
     "shortcode": "DEW_V11BhkT",
     "type": "image",
-    "title": "🔒 This Fashion Apparel Brand Just Cracked the Code…$2,210 in ad spend turned into $12,496 in sales – in ONE DAY.",
-    "headline": "🔒 This Fashion Apparel Brand Just Cracked the Code…$2,210 in ad spend turned into $12,496 in sales – in ONE DAY.",
+    "title": "🔒 This Fashion Apparel Brand Just Cracked the Code…$2,210 in ad spend turned into $12,496 in sales, in ONE DAY.",
+    "headline": "🔒 This Fashion Apparel Brand Just Cracked the Code…$2,210 in ad spend turned into $12,496 in sales, in ONE DAY.",
     "brand": "Apparel & Fashion DTC",
     "niche": "Apparel & Fashion DTC",
     "category": "Direct-Response DTC",
@@ -3044,8 +3044,8 @@ export const allCaseStudies = [
     "system": "Meta Performance & Creative Engine",
     "badge": "IMAGE PROOF",
     "badgeColor": "#00e676",
-    "summary": "🔒 This Fashion Apparel Brand Just Cracked the Code…$2,210 in ad spend turned into $12,496 in sales – in ONE DAY.\n\nMost brands are stuck spending more and seeing less…\n\n👉 What did we do differently?\n\nLet’s just say manual bidding + cost caps...",
-    "fullCaption": "🔒 This Fashion Apparel Brand Just Cracked the Code…$2,210 in ad spend turned into $12,496 in sales – in ONE DAY.\n\nMost brands are stuck spending more and seeing less…\n\n👉 What did we do differently?\n\nLet’s just say manual bidding + cost caps = game changer.\n\nWant the full breakdown? 😏\n\nIt’s not as complicated as you think… but most brands miss it.\n\nComment \"Manual\" & I will share the entire breakdown strategy for Manual Bidding (Father of All Scaling Strategies)\n\n#manualbidding #facebookads #mediabuying #shopify #scaling #strategy #apparel #DTC",
+    "summary": "🔒 This Fashion Apparel Brand Just Cracked the Code…$2,210 in ad spend turned into $12,496 in sales, in ONE DAY.\n\nMost brands are stuck spending more and seeing less…\n\n👉 What did we do differently?\n\nLet’s just say manual bidding + cost caps...",
+    "fullCaption": "🔒 This Fashion Apparel Brand Just Cracked the Code…$2,210 in ad spend turned into $12,496 in sales, in ONE DAY.\n\nMost brands are stuck spending more and seeing less…\n\n👉 What did we do differently?\n\nLet’s just say manual bidding + cost caps = game changer.\n\nWant the full breakdown? 😏\n\nIt’s not as complicated as you think… but most brands miss it.\n\nComment \"Manual\" & I will share the entire breakdown strategy for Manual Bidding (Father of All Scaling Strategies)\n\n#manualbidding #facebookads #mediabuying #shopify #scaling #strategy #apparel #DTC",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -3140,8 +3140,8 @@ export const allCaseStudies = [
     "system": "Meta Performance & Creative Engine",
     "badge": "IMAGE PROOF",
     "badgeColor": "#00e676",
-    "summary": "Rule of thumb for Scaling Facebook Ads: How We Hit 3.77 ROAS for a Body Contouring Brand\n\nScaling ads isn’t just about raising budgets – it’s about positioning your offer with multiple angles that hit home with your audience.\n\nHere’s how we...",
-    "fullCaption": "Rule of thumb for Scaling Facebook Ads: How We Hit 3.77 ROAS for a Body Contouring Brand\n\nScaling ads isn’t just about raising budgets – it’s about positioning your offer with multiple angles that hit home with your audience.\n\nHere’s how we spent $5,294 and generated $19,977 – achieving a 3.77 ROAS in a day:\n\n👉 The Secret: Don’t sell the same way to everyone. Different segments = different needs.\n\nProblem-solver? Show how body contouring reshapes confidence.\n\nStatus-seeker? Highlight the luxury and premium experience.\n\nBudget-conscious? Emphasize long-term value and results.\n\n👉 How We Crushed It:\n\nIdentified Personas – Mapped out different client types (postpartum moms, fitness enthusiasts, and career professionals).\n\nTailored Messaging – Created ad sets with unique angles for each persona.\n\nAggressive Testing – Ran multiple creatives and hooks to discover top performers.\n\nScaled Winners – Doubled down on ads that delivered, scaling fast without losing profitability.\n\n👉 Real Talk: One product. Three angles. $19,977 generated from $5,294 spent. Position right, and scaling becomes a formula for success.",
+    "summary": "Rule of thumb for Scaling Facebook Ads: How We Hit 3.77 ROAS for a Body Contouring Brand\n\nScaling ads isn’t just about raising budgets, it’s about positioning your offer with multiple angles that hit home with your audience.\n\nHere’s how we...",
+    "fullCaption": "Rule of thumb for Scaling Facebook Ads: How We Hit 3.77 ROAS for a Body Contouring Brand\n\nScaling ads isn’t just about raising budgets, it’s about positioning your offer with multiple angles that hit home with your audience.\n\nHere’s how we spent $5,294 and generated $19,977, achieving a 3.77 ROAS in a day:\n\n👉 The Secret: Don’t sell the same way to everyone. Different segments = different needs.\n\nProblem-solver? Show how body contouring reshapes confidence.\n\nStatus-seeker? Highlight the luxury and premium experience.\n\nBudget-conscious? Emphasize long-term value and results.\n\n👉 How We Crushed It:\n\nIdentified Personas, Mapped out different client types (postpartum moms, fitness enthusiasts, and career professionals).\n\nTailored Messaging, Created ad sets with unique angles for each persona.\n\nAggressive Testing, Ran multiple creatives and hooks to discover top performers.\n\nScaled Winners, Doubled down on ads that delivered, scaling fast without losing profitability.\n\n👉 Real Talk: One product. Three angles. $19,977 generated from $5,294 spent. Position right, and scaling becomes a formula for success.",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -3161,8 +3161,8 @@ export const allCaseStudies = [
       }
     ],
     "growthPoints": [
-      "Scaling ads isn’t just about raising budgets – it’s about positioning your offer with multiple angles that hit home with",
-      "Here’s how we spent $5,294 and generated $19,977 – achieving a 3.77 ROAS in a day:",
+      "Scaling ads isn’t just about raising budgets, it’s about positioning your offer with multiple angles that hit home with",
+      "Here’s how we spent $5,294 and generated $19,977, achieving a 3.77 ROAS in a day:",
       "The Secret: Don’t sell the same way to everyone. Different segments = different needs."
     ],
     "instagramUrl": "https://www.instagram.com/p/DD9QNibynah/",
@@ -3221,8 +3221,8 @@ export const allCaseStudies = [
     "slug": "day-office-success-stories-like-these-have-become-norm-around",
     "shortcode": "DDTcV4-hyrQ",
     "type": "image",
-    "title": "Just another day in the office—success stories like these have become the norm around here. 😎",
-    "headline": "Just another day in the office—success stories like these have become the norm around here. 😎",
+    "title": "Just another day in the office, success stories like these have become the norm around here. 😎",
+    "headline": "Just another day in the office, success stories like these have become the norm around here. 😎",
     "brand": "Direct-Response eCommerce",
     "niche": "Direct-Response eCommerce",
     "category": "Direct-Response DTC",
@@ -3236,8 +3236,8 @@ export const allCaseStudies = [
     "system": "Meta Performance & Creative Engine",
     "badge": "IMAGE PROOF",
     "badgeColor": "#00e676",
-    "summary": "Just another day in the office—success stories like these have become the norm around here. 😎\n\n 🚀 If you haven’t yet, take a moment to scroll through and immerse yourself in the journeys of our clients achieving extraordinary results.\n\nThes...",
-    "fullCaption": "Just another day in the office—success stories like these have become the norm around here. 😎\n\n 🚀 If you haven’t yet, take a moment to scroll through and immerse yourself in the journeys of our clients achieving extraordinary results.\n\nThese aren’t just stories; they’re proof of what’s possible when you take action, stay consistent, and lean into the power of Dropshipping.\n\nReady to make 2025 your year? 🚀\n\n#weekend #sunday #grind #facebookads #dropshipping #scaling #shopify #mediabuying #scalingstrategies #fbads #optimisationhacks #ecommerce",
+    "summary": "Just another day in the office, success stories like these have become the norm around here. 😎\n\n 🚀 If you haven’t yet, take a moment to scroll through and immerse yourself in the journeys of our clients achieving extraordinary results.\n\nThes...",
+    "fullCaption": "Just another day in the office, success stories like these have become the norm around here. 😎\n\n 🚀 If you haven’t yet, take a moment to scroll through and immerse yourself in the journeys of our clients achieving extraordinary results.\n\nThese aren’t just stories; they’re proof of what’s possible when you take action, stay consistent, and lean into the power of Dropshipping.\n\nReady to make 2025 your year? 🚀\n\n#weekend #sunday #grind #facebookads #dropshipping #scaling #shopify #mediabuying #scalingstrategies #fbads #optimisationhacks #ecommerce",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -3332,8 +3332,8 @@ export const allCaseStudies = [
     "system": "Meta Performance & Creative Engine",
     "badge": "IMAGE PROOF",
     "badgeColor": "#00e676",
-    "summary": "If you’re a brand owner or a media buyer looking for that ONE VIRAL strategy to make your campaigns wildly profitable, this is it. We cracked the code with a Pre-Christmas Sales Offer that turned this Sneaker Brand to $79,859 in Sales—With ...",
-    "fullCaption": "If you’re a brand owner or a media buyer looking for that ONE VIRAL strategy to make your campaigns wildly profitable, this is it. We cracked the code with a Pre-Christmas Sales Offer that turned this Sneaker Brand to $79,859 in Sales—With a 4.41 ROAS in Just ONE Day! 🔥.\n\nAnd no, this wasn’t luck. It was strategy. Here’s exactly how we did it so you can apply it to YOUR campaigns.\n\nThe Pre-Sale Hype Engine 🔥\n\nMost brands wait until the sale goes live to start promoting. That’s a rookie move.\n\nHere’s what we did instead:\n\n3 Days Before Launch: We teased the offer with email and ad campaigns featuring lines like, “The biggest drop of the season is almost here… Are you ready?”\n\nVIP Access: We gave our best customers early access, making them feel like insiders. This generated MASSIVE FOMO among regular buyers.\n\nResult? By the time the sale started, we had 300+ VIPs ready to purchase.\n\nAds That Did the Heavy Lifting 💪\n\n1️⃣ Ad Copy:\n\nOur hook? “What’s the one gift everyone will remember this Christmas? These sneakers.”\nWe didn’t sell a product—we sold a feeling.\n\n2️⃣ Creative:\n\nA nostalgic unboxing video showing the sneakers as “the perfect holiday surprise.”\nUGC-style testimonials: “These sneakers are the only gift I needed this year!”\n\n3️⃣ Audience Targeting:\n\nWarm audiences from past purchases and engagement.\nLookalike audiences based on our VIP buyers\n\nScarcity + Urgency = Sales Explosion 💣\n\nHere’s where the magic happened:\nWe ran a 24-hour flash sale with limited discounts, paired with a countdown timer on every product page.\n\nRetargeting ads hit abandoned cart users with, “You’re THIS close to owning the ultimate holiday gift!”\n\nThe holidays are your golden opportunity—but only if you have the RIGHT strategy. What do you think of his viral strategy? \n\nIf you want to scale your brand like this—turning ad spend into serious profit—drop a 🔥 in the comments or DM me.\n\n#sneakers #fashionbrand #ilovesneakers #scaling #metaads #investors #entrepreneur",
+    "summary": "If you’re a brand owner or a media buyer looking for that ONE VIRAL strategy to make your campaigns wildly profitable, this is it. We cracked the code with a Pre-Christmas Sales Offer that turned this Sneaker Brand to $79,859 in Sales, With ...",
+    "fullCaption": "If you’re a brand owner or a media buyer looking for that ONE VIRAL strategy to make your campaigns wildly profitable, this is it. We cracked the code with a Pre-Christmas Sales Offer that turned this Sneaker Brand to $79,859 in Sales, With a 4.41 ROAS in Just ONE Day! 🔥.\n\nAnd no, this wasn’t luck. It was strategy. Here’s exactly how we did it so you can apply it to YOUR campaigns.\n\nThe Pre-Sale Hype Engine 🔥\n\nMost brands wait until the sale goes live to start promoting. That’s a rookie move.\n\nHere’s what we did instead:\n\n3 Days Before Launch: We teased the offer with email and ad campaigns featuring lines like, “The biggest drop of the season is almost here… Are you ready?”\n\nVIP Access: We gave our best customers early access, making them feel like insiders. This generated MASSIVE FOMO among regular buyers.\n\nResult? By the time the sale started, we had 300+ VIPs ready to purchase.\n\nAds That Did the Heavy Lifting 💪\n\n1️⃣ Ad Copy:\n\nOur hook? “What’s the one gift everyone will remember this Christmas? These sneakers.”\nWe didn’t sell a product, we sold a feeling.\n\n2️⃣ Creative:\n\nA nostalgic unboxing video showing the sneakers as “the perfect holiday surprise.”\nUGC-style testimonials: “These sneakers are the only gift I needed this year!”\n\n3️⃣ Audience Targeting:\n\nWarm audiences from past purchases and engagement.\nLookalike audiences based on our VIP buyers\n\nScarcity + Urgency = Sales Explosion 💣\n\nHere’s where the magic happened:\nWe ran a 24-hour flash sale with limited discounts, paired with a countdown timer on every product page.\n\nRetargeting ads hit abandoned cart users with, “You’re THIS close to owning the ultimate holiday gift!”\n\nThe holidays are your golden opportunity, but only if you have the RIGHT strategy. What do you think of his viral strategy? \n\nIf you want to scale your brand like this, turning ad spend into serious profit, drop a 🔥 in the comments or DM me.\n\n#sneakers #fashionbrand #ilovesneakers #scaling #metaads #investors #entrepreneur",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -3429,7 +3429,7 @@ export const allCaseStudies = [
     "badge": "IMAGE PROOF",
     "badgeColor": "#00e676",
     "summary": "How to Structure Campaigns for $50,000+/Day Profits 🚀\n\nWant to scale your campaigns to $50K+ per day in profit, just like we did for one of our clients who spent $19,118 and made back $66,168 in a single day? \n\nHere’s the exact structure we...",
-    "fullCaption": "How to Structure Campaigns for $50,000+/Day Profits 🚀\n\nWant to scale your campaigns to $50K+ per day in profit, just like we did for one of our clients who spent $19,118 and made back $66,168 in a single day? \n\nHere’s the exact structure we used to make it happen:\n\n💡 Start with a Strong Foundation: Campaign Structure:\n\nTop-of-Funnel (TOF): Target new, high-intent audiences (Lookalikes, broad interests) **ABO with atleast $10Per Adset Min.**\n\nMiddle-of-Funnel (MOF): Retarget warm audiences (Add-to-Cart, 50%+ video viewers). \n\nBottom-of-Funnel (BOF): Engage your most high-intent audience (past purchasers, 75%+ video watchers).\n\n💡 Utilize Advantage+ Campaigns (ASC)\n\nStart at $100/day for testing, then gradually scale by 20%-30% every 3-5 days as performance stabilizes. Be patient—this takes time, but the rewards are worth it.\n\n💡 Aggressively Scaling with Manual Bidding \n\nOnce your pixel has gathered enough purchase data (300-400 conversions), Facebook’s algorithm has a solid understanding of your audience. \n\nGo to Manual Bidding and set your bid cap slightly higher than your average Cost Per Purchase (CPP). \n\nLet's say, If your average CPP is $25, set your bid cap at $30-$35 to ensure you're competitive in the auction without overspending.\n\nNow, let’s hear it! Have you tried these strategies yet? What results have you seen? Or, are you ready to dive in and test it out? \n\nDrop your thoughts or questions in the comments below—let's get the conversation going! 💬👇\n\n#creativetesting #mediabuying #scalingstrategies #fbads #optimisationhacks #ecommerce #facebookads",
+    "fullCaption": "How to Structure Campaigns for $50,000+/Day Profits 🚀\n\nWant to scale your campaigns to $50K+ per day in profit, just like we did for one of our clients who spent $19,118 and made back $66,168 in a single day? \n\nHere’s the exact structure we used to make it happen:\n\n💡 Start with a Strong Foundation: Campaign Structure:\n\nTop-of-Funnel (TOF): Target new, high-intent audiences (Lookalikes, broad interests) **ABO with atleast $10Per Adset Min.**\n\nMiddle-of-Funnel (MOF): Retarget warm audiences (Add-to-Cart, 50%+ video viewers). \n\nBottom-of-Funnel (BOF): Engage your most high-intent audience (past purchasers, 75%+ video watchers).\n\n💡 Utilize Advantage+ Campaigns (ASC)\n\nStart at $100/day for testing, then gradually scale by 20%-30% every 3-5 days as performance stabilizes. Be patient, this takes time, but the rewards are worth it.\n\n💡 Aggressively Scaling with Manual Bidding \n\nOnce your pixel has gathered enough purchase data (300-400 conversions), Facebook’s algorithm has a solid understanding of your audience. \n\nGo to Manual Bidding and set your bid cap slightly higher than your average Cost Per Purchase (CPP). \n\nLet's say, If your average CPP is $25, set your bid cap at $30-$35 to ensure you're competitive in the auction without overspending.\n\nNow, let’s hear it! Have you tried these strategies yet? What results have you seen? Or, are you ready to dive in and test it out? \n\nDrop your thoughts or questions in the comments below, let's get the conversation going! 💬👇\n\n#creativetesting #mediabuying #scalingstrategies #fbads #optimisationhacks #ecommerce #facebookads",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -3605,8 +3605,8 @@ export const allCaseStudies = [
     "slug": "fashion-case-study-59241-bfcm-at-3-56x-roas",
     "shortcode": "DC_4HWphVxX",
     "type": "image",
-    "title": "📊 $16,630 spent, $59,241 generated, 3.56 ROAS—even in the chaos of BFCM for this women’s fashion brand.",
-    "headline": "📊 $16,630 spent, $59,241 generated, 3.56 ROAS—even in the chaos of BFCM for this women’s fashion brand.",
+    "title": "📊 $16,630 spent, $59,241 generated, 3.56 ROAS, even in the chaos of BFCM for this women’s fashion brand.",
+    "headline": "📊 $16,630 spent, $59,241 generated, 3.56 ROAS, even in the chaos of BFCM for this women’s fashion brand.",
     "brand": "Apparel & Fashion DTC",
     "niche": "Apparel & Fashion DTC",
     "category": "Direct-Response DTC",
@@ -3620,8 +3620,8 @@ export const allCaseStudies = [
     "system": "Meta Performance & Creative Engine",
     "badge": "IMAGE PROOF",
     "badgeColor": "#00e676",
-    "summary": "📊 $16,630 spent, $59,241 generated, 3.56 ROAS—even in the chaos of BFCM for this women’s fashion brand.\n\nSounds like a dream, right? But let’s be real: scaling during the holiday frenzy isn’t for the faint-hearted. CPMs spike, bid caps refu...",
-    "fullCaption": "📊 $16,630 spent, $59,241 generated, 3.56 ROAS—even in the chaos of BFCM for this women’s fashion brand.\n\nSounds like a dream, right? But let’s be real: scaling during the holiday frenzy isn’t for the faint-hearted. CPMs spike, bid caps refuse to spend, and creative fatigue sets in faster than ever. Most media buyers panic, blame the algorithm, and settle for “good enough.”\n\nHere’s what we did differently to keep scaling this women’s fashion brand with insane ROAS👇\n\n✅ Taming the Meta Beast: Cost-controlled campaigns (bid caps + cost caps) plus ASC campaigns ensured profitability while giving Meta the room to work its magic, even in volatile conditions.\n\n✅ Mastering Creative Velocity: Instead of letting ads fatigue, we unleashed a storm of fresh creatives—eye-catching visuals, relatable messaging, and irresistible offers tailored for holiday shoppers.\n\n✅ Ruthless Optimization: Every campaign was audited daily, with quick pivots based on performance—scaling winners fast and pulling the plug on underperformers before they drained budgets.\n\n💡 Takeaway: Scaling isn’t just about spending more; it’s about playing smarter, testing harder, and iterating relentlessly. Even on November’s last day, our strategy delivered—$16,630 spent, $59,241 generated, 3.56 ROAS.\n\nIf your campaigns are stalling this season, maybe it’s time for a fresh approach. 🚀",
+    "summary": "📊 $16,630 spent, $59,241 generated, 3.56 ROAS, even in the chaos of BFCM for this women’s fashion brand.\n\nSounds like a dream, right? But let’s be real: scaling during the holiday frenzy isn’t for the faint-hearted. CPMs spike, bid caps refu...",
+    "fullCaption": "📊 $16,630 spent, $59,241 generated, 3.56 ROAS, even in the chaos of BFCM for this women’s fashion brand.\n\nSounds like a dream, right? But let’s be real: scaling during the holiday frenzy isn’t for the faint-hearted. CPMs spike, bid caps refuse to spend, and creative fatigue sets in faster than ever. Most media buyers panic, blame the algorithm, and settle for “good enough.”\n\nHere’s what we did differently to keep scaling this women’s fashion brand with insane ROAS👇\n\n✅ Taming the Meta Beast: Cost-controlled campaigns (bid caps + cost caps) plus ASC campaigns ensured profitability while giving Meta the room to work its magic, even in volatile conditions.\n\n✅ Mastering Creative Velocity: Instead of letting ads fatigue, we unleashed a storm of fresh creatives, eye-catching visuals, relatable messaging, and irresistible offers tailored for holiday shoppers.\n\n✅ Ruthless Optimization: Every campaign was audited daily, with quick pivots based on performance, scaling winners fast and pulling the plug on underperformers before they drained budgets.\n\n💡 Takeaway: Scaling isn’t just about spending more; it’s about playing smarter, testing harder, and iterating relentlessly. Even on November’s last day, our strategy delivered, $16,630 spent, $59,241 generated, 3.56 ROAS.\n\nIf your campaigns are stalling this season, maybe it’s time for a fresh approach. 🚀",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -3717,7 +3717,7 @@ export const allCaseStudies = [
     "badge": "IMAGE PROOF",
     "badgeColor": "#00e676",
     "summary": "Another new store/pixel with huge potential after 1.5 months of grinding from scratch!\n\nWe’re ready to take this to the next level, focusing on the 5th product we’ve tested so far. It’s all about how your market responds to the offer!\n\nThis...",
-    "fullCaption": "Another new store/pixel with huge potential after 1.5 months of grinding from scratch!\n\nWe’re ready to take this to the next level, focusing on the 5th product we’ve tested so far. It’s all about how your market responds to the offer!\n\nThis rapid scaling success is thanks to our Hyper-Targeted Market Segmentation.\n\nI’ll be sharing more on this in Saturday’s LIVE, along with some bigger-picture thoughts.\n\nRemember, always test for at least 3 days—this is just another case where my ads crushed it with minor tweaks to demographics, budget, and location after day 3.\n\nLet’s see how far this one goes! 😃\n\nIf you’re curious about how we find winning products, just drop a comment below! I’ll send over the document with all the details right away. 😃\n\nComment “Q4”\n\n#dropshipping #facebookads #ecommerce #shopify",
+    "fullCaption": "Another new store/pixel with huge potential after 1.5 months of grinding from scratch!\n\nWe’re ready to take this to the next level, focusing on the 5th product we’ve tested so far. It’s all about how your market responds to the offer!\n\nThis rapid scaling success is thanks to our Hyper-Targeted Market Segmentation.\n\nI’ll be sharing more on this in Saturday’s LIVE, along with some bigger-picture thoughts.\n\nRemember, always test for at least 3 days, this is just another case where my ads crushed it with minor tweaks to demographics, budget, and location after day 3.\n\nLet’s see how far this one goes! 😃\n\nIf you’re curious about how we find winning products, just drop a comment below! I’ll send over the document with all the details right away. 😃\n\nComment “Q4”\n\n#dropshipping #facebookads #ecommerce #shopify",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -3765,7 +3765,7 @@ export const allCaseStudies = [
     "badge": "VIDEO BREAKDOWN",
     "badgeColor": "#ff9100",
     "summary": "🔥𝟏𝐬𝐭 𝐃𝐚𝐲 𝐨𝐟 𝐍𝐨𝐯𝐞𝐦𝐛𝐞𝐫 𝐒𝐞𝐞𝐦𝐬 𝐕𝐞𝐫𝐲 𝐆𝐫𝐞𝐚𝐭..$𝟒𝟐𝐊 𝐚 𝐃𝐚𝐲 🔥\n\nQ4 IS GOING ON!!!!! - Don’t WASTE IT!  WOOOOOOOO\n\nAs you know we are absolutely crushing this Q4 with massive clients success, so I thought it would be fitting to write a small passage, r...",
-    "fullCaption": "🔥𝟏𝐬𝐭 𝐃𝐚𝐲 𝐨𝐟 𝐍𝐨𝐯𝐞𝐦𝐛𝐞𝐫 𝐒𝐞𝐞𝐦𝐬 𝐕𝐞𝐫𝐲 𝐆𝐫𝐞𝐚𝐭..$𝟒𝟐𝐊 𝐚 𝐃𝐚𝐲 🔥\n\nQ4 IS GOING ON!!!!! - Don’t WASTE IT!  WOOOOOOOO\n\nAs you know we are absolutely crushing this Q4 with massive clients success, so I thought it would be fitting to write a small passage, regarding what it REALLY takes to make this whole success thing work.\n\nHope you guys & gals enjoy it!\n Harnessing Ambition to the Fullest\n\nTurn your dreams into reality by staying true to your ambition\n\nWhat’s ambition, really?\n\nInside every one of us is a dreamer — a part of us that thinks big and wants amazing things to happen by our own doing. We all believe we’re capable of more at some point in our lives like\nwe’ve got something to prove and have bigger things waiting for us. \n\nBut more often than not, people experience these lofty feelings as they come and go — a reality check that leaves us content with the attainable and simply settling for what’s in reach.\n\nAmbitious people say NO to this reality check.\n\nWhen someone is ambitious, their dreams are always mingling with reality. They’re out seeking inspiration and the path of least resistance to achieving something—anything—that puts them on\nthe path to fulfilment. \n\nAmbition takes many forms, but it has to have a material basis to justify the longing that you feel. So how do you give justice to your ambition?\n\nKeep reading.\n\nYour Only Competition is You\n\nThis really cannot be stressed enough. If you’re worried about what other people are doing or what they think, you’ll be second-guessing everything you do from the moment you set out on your goals. \n\nTo level the playing field, you have to remember that it’s literally your life and most people don’t care if you succeed or if you fail.\n\nWhen you begin to envision success on your own terms, on personal and measurable terms, you’ll be giving yourself positive reinforcement every time you achieve a goal that you gave\nyourself. Think about that for a moment. Because in other words, you are your own inspiration — which is the way it should be.\n\nIf you enjoyed reading this, and want me to continue to write these passages for yall, please leave a LIKE & COMMENT on this post!",
+    "fullCaption": "🔥𝟏𝐬𝐭 𝐃𝐚𝐲 𝐨𝐟 𝐍𝐨𝐯𝐞𝐦𝐛𝐞𝐫 𝐒𝐞𝐞𝐦𝐬 𝐕𝐞𝐫𝐲 𝐆𝐫𝐞𝐚𝐭..$𝟒𝟐𝐊 𝐚 𝐃𝐚𝐲 🔥\n\nQ4 IS GOING ON!!!!! - Don’t WASTE IT!  WOOOOOOOO\n\nAs you know we are absolutely crushing this Q4 with massive clients success, so I thought it would be fitting to write a small passage, regarding what it REALLY takes to make this whole success thing work.\n\nHope you guys & gals enjoy it!\n Harnessing Ambition to the Fullest\n\nTurn your dreams into reality by staying true to your ambition\n\nWhat’s ambition, really?\n\nInside every one of us is a dreamer, a part of us that thinks big and wants amazing things to happen by our own doing. We all believe we’re capable of more at some point in our lives like\nwe’ve got something to prove and have bigger things waiting for us. \n\nBut more often than not, people experience these lofty feelings as they come and go, a reality check that leaves us content with the attainable and simply settling for what’s in reach.\n\nAmbitious people say NO to this reality check.\n\nWhen someone is ambitious, their dreams are always mingling with reality. They’re out seeking inspiration and the path of least resistance to achieving something, anything, that puts them on\nthe path to fulfilment. \n\nAmbition takes many forms, but it has to have a material basis to justify the longing that you feel. So how do you give justice to your ambition?\n\nKeep reading.\n\nYour Only Competition is You\n\nThis really cannot be stressed enough. If you’re worried about what other people are doing or what they think, you’ll be second-guessing everything you do from the moment you set out on your goals. \n\nTo level the playing field, you have to remember that it’s literally your life and most people don’t care if you succeed or if you fail.\n\nWhen you begin to envision success on your own terms, on personal and measurable terms, you’ll be giving yourself positive reinforcement every time you achieve a goal that you gave\nyourself. Think about that for a moment. Because in other words, you are your own inspiration, which is the way it should be.\n\nIf you enjoyed reading this, and want me to continue to write these passages for yall, please leave a LIKE & COMMENT on this post!",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -3813,7 +3813,7 @@ export const allCaseStudies = [
     "badge": "IMAGE PROOF",
     "badgeColor": "#00e676",
     "summary": "Finally, This is How Our Monday Starts👉Scaling This Puppy to the Moon >>>> It’s just a matter of one hour & we have already crossed $1.2K with this brand...🔥🔥\n\nThis is why we do what we do here at Brand Scaling Hacks.\n\n👉 There is a reason w...",
-    "fullCaption": "Finally, This is How Our Monday Starts👉Scaling This Puppy to the Moon >>>> It’s just a matter of one hour & we have already crossed $1.2K with this brand...🔥🔥\n\nThis is why we do what we do here at Brand Scaling Hacks.\n\n👉 There is a reason why our clients continually rave about the experience here with us.\n\n👉 There is a reason why we have been doing this for years and years.\n\n👉 There’s a reason why our clients continually stay in our program month after month.\n\n👉 There is a reason that you see CONTINUALLY DAILY SUCCESS posts here, each day, talking about the success, achievement, and amazing experiences a client has encountered while working with us.\n\n👉 There is a reason that I have attempted to create one of the greatest, legitimate mentorship solutions for e-commerce marketers & all digital marketers alike...\n\nIt’s because we ACTUALLY care about you, & your business, and our work ethic toward the bettering of our clients shows it.\n\n ❤️ It’s a blessing to have created such an incredible, passionate, & successful community - we will continually better ourselves and our people, and that’s a PROMISE.\n\nRemember, it’s not that dropshipping doesn’t work—it’s that running ads successfully requires careful strategy, ongoing optimization, and a deep understanding of your market.\n\nIf you have not joined our group exclusively for Dropshipping and E-Commerce, you miss the gold!\n\nIt’s FREE to Join for now!\n\nWant in?\n\nNO B.S. = 100% Value\n\nLink is In the Bio⬆️\n\nP.S. *** If you own a store under $1k/day or want to start a store and grow it to 1k/day in revenue, write “SCALING” and I’ll send you the info for our DFY & DWY Programs!!\n\n#ecommerce #shopify #dropshipping",
+    "fullCaption": "Finally, This is How Our Monday Starts👉Scaling This Puppy to the Moon >>>> It’s just a matter of one hour & we have already crossed $1.2K with this brand...🔥🔥\n\nThis is why we do what we do here at Brand Scaling Hacks.\n\n👉 There is a reason why our clients continually rave about the experience here with us.\n\n👉 There is a reason why we have been doing this for years and years.\n\n👉 There’s a reason why our clients continually stay in our program month after month.\n\n👉 There is a reason that you see CONTINUALLY DAILY SUCCESS posts here, each day, talking about the success, achievement, and amazing experiences a client has encountered while working with us.\n\n👉 There is a reason that I have attempted to create one of the greatest, legitimate mentorship solutions for e-commerce marketers & all digital marketers alike...\n\nIt’s because we ACTUALLY care about you, & your business, and our work ethic toward the bettering of our clients shows it.\n\n ❤️ It’s a blessing to have created such an incredible, passionate, & successful community - we will continually better ourselves and our people, and that’s a PROMISE.\n\nRemember, it’s not that dropshipping doesn’t work, it’s that running ads successfully requires careful strategy, ongoing optimization, and a deep understanding of your market.\n\nIf you have not joined our group exclusively for Dropshipping and E-Commerce, you miss the gold!\n\nIt’s FREE to Join for now!\n\nWant in?\n\nNO B.S. = 100% Value\n\nLink is In the Bio⬆️\n\nP.S. *** If you own a store under $1k/day or want to start a store and grow it to 1k/day in revenue, write “SCALING” and I’ll send you the info for our DFY & DWY Programs!!\n\n#ecommerce #shopify #dropshipping",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -4181,8 +4181,8 @@ export const allCaseStudies = [
     "slug": "when-you-understand-numbers-you-don-guess-you-grow",
     "shortcode": "DDrymP4oSh7",
     "type": "image",
-    "title": "📈 When you understand the numbers, you don’t just guess—you grow.",
-    "headline": "📈 When you understand the numbers, you don’t just guess—you grow.",
+    "title": "📈 When you understand the numbers, you don’t just guess, you grow.",
+    "headline": "📈 When you understand the numbers, you don’t just guess, you grow.",
     "brand": "Apparel & Fashion DTC",
     "niche": "Apparel & Fashion DTC",
     "category": "Direct-Response DTC",
@@ -4196,8 +4196,8 @@ export const allCaseStudies = [
     "system": "Meta Performance & Creative Engine",
     "badge": "IMAGE PROOF",
     "badgeColor": "#00e676",
-    "summary": "📈 When you understand the numbers, you don’t just guess—you grow.\n\n🤑 Today, we’ve already hit $34,506 in sales in Single Day with a 5.49 ROAS for this Women clothing brand, and we’re on track to close the day at $40KDay. \n\n📈 Play the game r...",
-    "fullCaption": "📈 When you understand the numbers, you don’t just guess—you grow.\n\n🤑 Today, we’ve already hit $34,506 in sales in Single Day with a 5.49 ROAS for this Women clothing brand, and we’re on track to close the day at $40KDay. \n\n📈 Play the game right, and the results will follow.\n\n#numbersgame #facebookads #mediabuying #womenclothing #brand #tuesdaygrind",
+    "summary": "📈 When you understand the numbers, you don’t just guess, you grow.\n\n🤑 Today, we’ve already hit $34,506 in sales in Single Day with a 5.49 ROAS for this Women clothing brand, and we’re on track to close the day at $40KDay. \n\n📈 Play the game r...",
+    "fullCaption": "📈 When you understand the numbers, you don’t just guess, you grow.\n\n🤑 Today, we’ve already hit $34,506 in sales in Single Day with a 5.49 ROAS for this Women clothing brand, and we’re on track to close the day at $40KDay. \n\n📈 Play the game right, and the results will follow.\n\n#numbersgame #facebookads #mediabuying #womenclothing #brand #tuesdaygrind",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -4292,8 +4292,8 @@ export const allCaseStudies = [
     "system": "Meta Performance & Creative Engine",
     "badge": "IMAGE PROOF",
     "badgeColor": "#00e676",
-    "summary": "🚨 POV: Curious how we pulled off $40,669 in sales in just 7 days with a $134 high-ticket product.\n\nScaling a new e-commerce brand doesn’t happen by chance—it’s all about strategy and execution. \n\n👉 It’s all about focusing on visuals and mes...",
-    "fullCaption": "🚨 POV: Curious how we pulled off $40,669 in sales in just 7 days with a $134 high-ticket product.\n\nScaling a new e-commerce brand doesn’t happen by chance—it’s all about strategy and execution. \n\n👉 It’s all about focusing on visuals and messaging that resonate with your target audience.\n\n👉 Plus, identifying the most profitable audience and refining our targeting to hit the sweet spot.\n\n👉 Most importantly, experiment with pricing tiers and bundles, testing what resonates best with our audience. \n\nQ4 is where sales go bananas. If you’re not leveraging this time to scale, you’re leaving serious money on the table. \n\n🤑 When you have true systems, & own your assets; you can pull launch numbers on the weekly. \n\n⚙️Gearing up. \n\n🔥Get ready",
+    "summary": "🚨 POV: Curious how we pulled off $40,669 in sales in just 7 days with a $134 high-ticket product.\n\nScaling a new e-commerce brand doesn’t happen by chance, it’s all about strategy and execution. \n\n👉 It’s all about focusing on visuals and mes...",
+    "fullCaption": "🚨 POV: Curious how we pulled off $40,669 in sales in just 7 days with a $134 high-ticket product.\n\nScaling a new e-commerce brand doesn’t happen by chance, it’s all about strategy and execution. \n\n👉 It’s all about focusing on visuals and messaging that resonate with your target audience.\n\n👉 Plus, identifying the most profitable audience and refining our targeting to hit the sweet spot.\n\n👉 Most importantly, experiment with pricing tiers and bundles, testing what resonates best with our audience. \n\nQ4 is where sales go bananas. If you’re not leveraging this time to scale, you’re leaving serious money on the table. \n\n🤑 When you have true systems, & own your assets; you can pull launch numbers on the weekly. \n\n⚙️Gearing up. \n\n🔥Get ready",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -4313,7 +4313,7 @@ export const allCaseStudies = [
       }
     ],
     "growthPoints": [
-      "Scaling a new e-commerce brand doesn’t happen by chance—it’s all about strategy and execution.",
+      "Scaling a new e-commerce brand doesn’t happen by chance, it’s all about strategy and execution.",
       "It’s all about focusing on visuals and messaging that resonate with your target audience.",
       "Plus, identifying the most profitable audience and refining our targeting to hit the sweet spot."
     ],
@@ -4485,7 +4485,7 @@ export const allCaseStudies = [
     "badge": "IMAGE PROOF",
     "badgeColor": "#00e676",
     "summary": "The ecom world is split into two groups.\n\nThere's a small handful doing real numbers who help each other, support each other, and they're all winning.\n\nThen there's a bunch of people in an echo chamber telling each other why Meta ads are de...",
-    "fullCaption": "The ecom world is split into two groups.\n\nThere's a small handful doing real numbers who help each other, support each other, and they're all winning.\n\nThen there's a bunch of people in an echo chamber telling each other why Meta ads are dead, why dropshipping is over, why it can't be done.\n\nI just did $80,227 in 7 days. One dropshipping brand. 3.97 ROAS. Meta ads.\n\nNah. It's not dead. You're just bad at it.\n\nBut my community? More than a decade now in ecom space. Building, sharing the real stuff, and helping each other win. No gatekeeping. No stepping on each other.\n\nBecause you're never going to grab 100% of the market. There's plenty of ocean out there. The people who act like they have to destroy everyone to survive have it completely backwards.\n\nThat's why I'm doing this.\n\nI'll look at your store and tell you exactly why you're stuck under $10K.\n\nBrutally honest. No pitch. Just answers.\n\nFirst 10 who message me. That's it.\n\n— Message me here\n\n#dropshipping #metaads #ecommerce #facebookads #dropshippinglife #ecommercemarketing #scalingbrands #paidads #onlinebusiness #ecomfounder",
+    "fullCaption": "The ecom world is split into two groups.\n\nThere's a small handful doing real numbers who help each other, support each other, and they're all winning.\n\nThen there's a bunch of people in an echo chamber telling each other why Meta ads are dead, why dropshipping is over, why it can't be done.\n\nI just did $80,227 in 7 days. One dropshipping brand. 3.97 ROAS. Meta ads.\n\nNah. It's not dead. You're just bad at it.\n\nBut my community? More than a decade now in ecom space. Building, sharing the real stuff, and helping each other win. No gatekeeping. No stepping on each other.\n\nBecause you're never going to grab 100% of the market. There's plenty of ocean out there. The people who act like they have to destroy everyone to survive have it completely backwards.\n\nThat's why I'm doing this.\n\nI'll look at your store and tell you exactly why you're stuck under $10K.\n\nBrutally honest. No pitch. Just answers.\n\nFirst 10 who message me. That's it.\n\n, Message me here\n\n#dropshipping #metaads #ecommerce #facebookads #dropshippinglife #ecommercemarketing #scalingbrands #paidads #onlinebusiness #ecomfounder",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -4868,8 +4868,8 @@ export const allCaseStudies = [
     "system": "Meta Video Ads & Scaling Systems",
     "badge": "VIDEO BREAKDOWN",
     "badgeColor": "#ff9100",
-    "summary": "Another Massive Win of One of Our E-commerce Agency Clients\n\nOne thing that is hard to find in this industry is genuine care for the client, consistent success, & scale that matters — that’s our only mission here.\n\nA satisfied and happy cus...",
-    "fullCaption": "Another Massive Win of One of Our E-commerce Agency Clients\n\nOne thing that is hard to find in this industry is genuine care for the client, consistent success, & scale that matters — that’s our only mission here.\n\nA satisfied and happy customer is the best business strategy for a successful business🚀\n\nThis Is what I do every day for my clients no matter whether you are an e-commerce agency owner or an ecommerce brand owner... I can help you out just like I did for this SMMA client🤑 \n\n🚀 It’s time to get the engine running on your store for Q3 and Q4 especially – with BFCM, the biggest sales event of the entire year. \n\nScaling is Just a Fun🚀When your core foundation is Strong💪\n\n🚀 If you’ve been following our amazing e-com community for a while, you know success comes from year-round consistency and building the foundations and systems that keep your business running.\n\nSuccess loves MOMENTUM, so get up, get at it, get uncomfortable, & make a MOVE today. \n\nYour Ecom Guy\n\nGaurav Ecom🤠\n\n#shopify #facebookads #ecommerce #clientswin",
+    "summary": "Another Massive Win of One of Our E-commerce Agency Clients\n\nOne thing that is hard to find in this industry is genuine care for the client, consistent success, & scale that matters, that’s our only mission here.\n\nA satisfied and happy cus...",
+    "fullCaption": "Another Massive Win of One of Our E-commerce Agency Clients\n\nOne thing that is hard to find in this industry is genuine care for the client, consistent success, & scale that matters, that’s our only mission here.\n\nA satisfied and happy customer is the best business strategy for a successful business🚀\n\nThis Is what I do every day for my clients no matter whether you are an e-commerce agency owner or an ecommerce brand owner... I can help you out just like I did for this SMMA client🤑 \n\n🚀 It’s time to get the engine running on your store for Q3 and Q4 especially, with BFCM, the biggest sales event of the entire year. \n\nScaling is Just a Fun🚀When your core foundation is Strong💪\n\n🚀 If you’ve been following our amazing e-com community for a while, you know success comes from year-round consistency and building the foundations and systems that keep your business running.\n\nSuccess loves MOMENTUM, so get up, get at it, get uncomfortable, & make a MOVE today. \n\nYour Ecom Guy\n\nGaurav Ecom🤠\n\n#shopify #facebookads #ecommerce #clientswin",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -4965,7 +4965,7 @@ export const allCaseStudies = [
     "badge": "VIDEO BREAKDOWN",
     "badgeColor": "#ff9100",
     "summary": "🚨Massive Alert Guys: It’s 9:11 PM, and we’ve already crossed $53,387.33 in sales on $12,943.33 in ad spend with a ROAS of 4.12! 🔥💰\n\n👊 Q4 is shaping up to be an absolute game-changer for us. I can’t thank this incredible eCom fam enough for ...",
-    "fullCaption": "🚨Massive Alert Guys: It’s 9:11 PM, and we’ve already crossed $53,387.33 in sales on $12,943.33 in ad spend with a ROAS of 4.12! 🔥💰\n\n👊 Q4 is shaping up to be an absolute game-changer for us. I can’t thank this incredible eCom fam enough for your loyalty, engagement, and continued support. You guys are the reason we push harder every day.\n\nI’m laser-focused on making sure each one of you gets the insights, strategies, and tools you need to level up your financial game this season.\n\n🎯This year is ours, and the momentum is only growing.\n\nGot any questions on how we’re achieving this or how you can?\n\nDrop them below—I’m here to help! 👇\n\nAnother Catch: How many of you want me to break down a detailed case study on this $53K Day? 🔥💰\n\nIf you’re interested, comment “$53K” below. The more comments we get, the faster I’ll get it prepared for you!\n\n🎖️This is a massive win, and I’d love to share exactly how we did it—from the ad strategy, targeting, offer, and everything in between.\n\nLet’s make sure you can replicate these kinds of days for your business.\n\nDrop “$53K” and let’s make it happen! 💥\n\nYour Favourite\n\nGaurav Kapoor (AKA Gaurav Ecom)\n\n#shopify #facebookads #dropshipping #ecommerce #scaling #q4 #bfcm #blackfriday #cybermonday",
+    "fullCaption": "🚨Massive Alert Guys: It’s 9:11 PM, and we’ve already crossed $53,387.33 in sales on $12,943.33 in ad spend with a ROAS of 4.12! 🔥💰\n\n👊 Q4 is shaping up to be an absolute game-changer for us. I can’t thank this incredible eCom fam enough for your loyalty, engagement, and continued support. You guys are the reason we push harder every day.\n\nI’m laser-focused on making sure each one of you gets the insights, strategies, and tools you need to level up your financial game this season.\n\n🎯This year is ours, and the momentum is only growing.\n\nGot any questions on how we’re achieving this or how you can?\n\nDrop them below, I’m here to help! 👇\n\nAnother Catch: How many of you want me to break down a detailed case study on this $53K Day? 🔥💰\n\nIf you’re interested, comment “$53K” below. The more comments we get, the faster I’ll get it prepared for you!\n\n🎖️This is a massive win, and I’d love to share exactly how we did it, from the ad strategy, targeting, offer, and everything in between.\n\nLet’s make sure you can replicate these kinds of days for your business.\n\nDrop “$53K” and let’s make it happen! 💥\n\nYour Favourite\n\nGaurav Kapoor (AKA Gaurav Ecom)\n\n#shopify #facebookads #dropshipping #ecommerce #scaling #q4 #bfcm #blackfriday #cybermonday",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -5013,7 +5013,7 @@ export const allCaseStudies = [
     "badge": "VIDEO BREAKDOWN",
     "badgeColor": "#ff9100",
     "summary": "🚀 After 8 months of optimizing, testing, and refining strategies, we helped a client hit $68,510 in a single day with just $17,764 in ad spend. \n\n😤 If you’re tired of agencies overpromising and underdelivering, this is your chance to finall...",
-    "fullCaption": "🚀 After 8 months of optimizing, testing, and refining strategies, we helped a client hit $68,510 in a single day with just $17,764 in ad spend. \n\n😤 If you’re tired of agencies overpromising and underdelivering, this is your chance to finally take control and make the most of Q4—the most profitable time of the year. \n\n🤨 Black Friday is around the corner, many of our clients are already positioned to crush it, and you could be next.\n\n👉So If you’re really serious about taking your store to the next level this Q4 like countless others or wanna start your Dropshipping Store, DM me “Q4” , and let’s get things rolling for you too.\n\n🎯 P.S. Only 5 spots available for me personally to work on your store—no one from my team, just myself.\n\nYours Truly \n\nGaurav Ecom \n\n#shopify #facebookads #dropshipping #ecommerce #scaling #q4 #blackfriday #cybermonday",
+    "fullCaption": "🚀 After 8 months of optimizing, testing, and refining strategies, we helped a client hit $68,510 in a single day with just $17,764 in ad spend. \n\n😤 If you’re tired of agencies overpromising and underdelivering, this is your chance to finally take control and make the most of Q4, the most profitable time of the year. \n\n🤨 Black Friday is around the corner, many of our clients are already positioned to crush it, and you could be next.\n\n👉So If you’re really serious about taking your store to the next level this Q4 like countless others or wanna start your Dropshipping Store, DM me “Q4” , and let’s get things rolling for you too.\n\n🎯 P.S. Only 5 spots available for me personally to work on your store, no one from my team, just myself.\n\nYours Truly \n\nGaurav Ecom \n\n#shopify #facebookads #dropshipping #ecommerce #scaling #q4 #blackfriday #cybermonday",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -5035,7 +5035,7 @@ export const allCaseStudies = [
     "growthPoints": [
       "If you’re tired of agencies overpromising and underdelivering, this is your chance to finally take control and make the ",
       "Black Friday is around the corner, many of our clients are already positioned to crush it, and you could be next.",
-      "P.S. Only 5 spots available for me personally to work on your store—no one from my team, just myself."
+      "P.S. Only 5 spots available for me personally to work on your store, no one from my team, just myself."
     ],
     "instagramUrl": "https://www.instagram.com/reel/DBJ9ZuTIgnG/",
     "index": 103
@@ -5060,8 +5060,8 @@ export const allCaseStudies = [
     "system": "Meta Video Ads & Scaling Systems",
     "badge": "VIDEO BREAKDOWN",
     "badgeColor": "#ff9100",
-    "summary": "🎖️ Q4 is shaping up to be incredible! While many slow down for the weekend, we’ve been grinding hard—and it’s paying off. Over the past 7 days, we spent $32,857 for one of our dropshipping clients and generated $133,420 in revenue, with a R...",
-    "fullCaption": "🎖️ Q4 is shaping up to be incredible! While many slow down for the weekend, we’ve been grinding hard—and it’s paying off. Over the past 7 days, we spent $32,857 for one of our dropshipping clients and generated $133,420 in revenue, with a ROAS of 4.06!\n\n👉 It’s proof that weekend hustle during Q4 can make all the difference. This is when the big wins happen, but only if you’re willing to outwork the competition. \n\nHow are you capitalizing on this high-traffic season? If you’re not going all in, you’re leaving money on the table.\n\n👊 Let’s keep grinding and make every day count!\n\n#facebookads #shopify #dropshipping #ecommerce #q4 #scaling #bfcm #blackfriday #cybermonday",
+    "summary": "🎖️ Q4 is shaping up to be incredible! While many slow down for the weekend, we’ve been grinding hard, and it’s paying off. Over the past 7 days, we spent $32,857 for one of our dropshipping clients and generated $133,420 in revenue, with a R...",
+    "fullCaption": "🎖️ Q4 is shaping up to be incredible! While many slow down for the weekend, we’ve been grinding hard, and it’s paying off. Over the past 7 days, we spent $32,857 for one of our dropshipping clients and generated $133,420 in revenue, with a ROAS of 4.06!\n\n👉 It’s proof that weekend hustle during Q4 can make all the difference. This is when the big wins happen, but only if you’re willing to outwork the competition. \n\nHow are you capitalizing on this high-traffic season? If you’re not going all in, you’re leaving money on the table.\n\n👊 Let’s keep grinding and make every day count!\n\n#facebookads #shopify #dropshipping #ecommerce #q4 #scaling #bfcm #blackfriday #cybermonday",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -5108,8 +5108,8 @@ export const allCaseStudies = [
     "system": "Meta Video Ads & Scaling Systems",
     "badge": "VIDEO BREAKDOWN",
     "badgeColor": "#ff9100",
-    "summary": "🎖️ Q4 is shaping up to be incredible! While many slow down for the weekend, we’ve been grinding hard—and it’s paying off. Over the past 7 days, we spent $32,857 for one of our dropshipping clients and generated $133,420 in revenue, with a R...",
-    "fullCaption": "🎖️ Q4 is shaping up to be incredible! While many slow down for the weekend, we’ve been grinding hard—and it’s paying off. Over the past 7 days, we spent $32,857 for one of our dropshipping clients and generated $133,420 in revenue, with a ROAS of 4.06!\n\n👉 It’s proof that weekend hustle during Q4 can make all the difference. This is when the big wins happen, but only if you're willing to outwork the competition. \n\nHow are you capitalizing on this high-traffic season? If you’re not going all in, you’re leaving money on the table.\n\n👊 Let’s keep grinding and make every day count!",
+    "summary": "🎖️ Q4 is shaping up to be incredible! While many slow down for the weekend, we’ve been grinding hard, and it’s paying off. Over the past 7 days, we spent $32,857 for one of our dropshipping clients and generated $133,420 in revenue, with a R...",
+    "fullCaption": "🎖️ Q4 is shaping up to be incredible! While many slow down for the weekend, we’ve been grinding hard, and it’s paying off. Over the past 7 days, we spent $32,857 for one of our dropshipping clients and generated $133,420 in revenue, with a ROAS of 4.06!\n\n👉 It’s proof that weekend hustle during Q4 can make all the difference. This is when the big wins happen, but only if you're willing to outwork the competition. \n\nHow are you capitalizing on this high-traffic season? If you’re not going all in, you’re leaving money on the table.\n\n👊 Let’s keep grinding and make every day count!",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -5156,8 +5156,8 @@ export const allCaseStudies = [
     "system": "Meta Video Ads & Scaling Systems",
     "badge": "VIDEO BREAKDOWN",
     "badgeColor": "#ff9100",
-    "summary": "These 5days has been on fire! 🚀Spent: $26,594 💵 Generated: $99,576 🔥 Profit Margin: 67%\n\nWhat’s the Secret to Scaling in Q4?\n\n👉 It’s not about throwing money at ads and hoping for the best—it’s about having proven offers and systems that wo...",
-    "fullCaption": "These 5days has been on fire! 🚀Spent: $26,594 💵 Generated: $99,576 🔥 Profit Margin: 67%\n\nWhat’s the Secret to Scaling in Q4?\n\n👉 It’s not about throwing money at ads and hoping for the best—it’s about having proven offers and systems that work like clockwork. Once those are in place, scaling becomes a breeze, and that’s exactly what we’re doing for our clients right now. 🚀\n\n🎯 We’re laser-focused on scaling the number of orders, not testing anymore. Our systems are dialed in, and clients are seeing massive results week after week.\n\nAnd here’s the best part: you can leverage exactly what other clients are doing right now in Q4 to skyrocket your own growth.\n\nIf you’re ready to take advantage of this momentum and get an insane deal, now’s the time to join me at Brand Scaling Hacks\n\n🧑‍🍳 We’re cooking with 🔥FIRE🔥, and if you’re serious about building a REAL business, this is your shot.\n\nDM me Q4 , and I’ll get you all the info you need to start scaling. Let’s crush Q4 together! 💥#facebookads #shopify #dropshipping #ecommerce #q4 #scaling #blackfriday #bfcm #cybermonday",
+    "summary": "These 5days has been on fire! 🚀Spent: $26,594 💵 Generated: $99,576 🔥 Profit Margin: 67%\n\nWhat’s the Secret to Scaling in Q4?\n\n👉 It’s not about throwing money at ads and hoping for the best, it’s about having proven offers and systems that wo...",
+    "fullCaption": "These 5days has been on fire! 🚀Spent: $26,594 💵 Generated: $99,576 🔥 Profit Margin: 67%\n\nWhat’s the Secret to Scaling in Q4?\n\n👉 It’s not about throwing money at ads and hoping for the best, it’s about having proven offers and systems that work like clockwork. Once those are in place, scaling becomes a breeze, and that’s exactly what we’re doing for our clients right now. 🚀\n\n🎯 We’re laser-focused on scaling the number of orders, not testing anymore. Our systems are dialed in, and clients are seeing massive results week after week.\n\nAnd here’s the best part: you can leverage exactly what other clients are doing right now in Q4 to skyrocket your own growth.\n\nIf you’re ready to take advantage of this momentum and get an insane deal, now’s the time to join me at Brand Scaling Hacks\n\n🧑‍🍳 We’re cooking with 🔥FIRE🔥, and if you’re serious about building a REAL business, this is your shot.\n\nDM me Q4 , and I’ll get you all the info you need to start scaling. Let’s crush Q4 together! 💥#facebookads #shopify #dropshipping #ecommerce #q4 #scaling #blackfriday #bfcm #cybermonday",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -5178,7 +5178,7 @@ export const allCaseStudies = [
     ],
     "growthPoints": [
       "What’s the Secret to Scaling in Q4?",
-      "It’s not about throwing money at ads and hoping for the best—it’s about having proven offers and systems that work like ",
+      "It’s not about throwing money at ads and hoping for the best, it’s about having proven offers and systems that work like ",
       "We’re laser-focused on scaling the number of orders, not testing anymore. Our systems are dialed in, and clients are see"
     ],
     "instagramUrl": "https://www.instagram.com/reel/DBWiTtwSvgw/",
@@ -5204,8 +5204,8 @@ export const allCaseStudies = [
     "system": "Meta Video Ads & Scaling Systems",
     "badge": "VIDEO BREAKDOWN",
     "badgeColor": "#ff9100",
-    "summary": "What’s up, everyone? Are You BFCM Ready?! 😉 I hope you’re all having a super productive weekend! 💪\n\nWe just helped another dropshipping client scaled his store beyond $150,000 in sales over the last 30 days—spending $42,766.59 and achieving...",
-    "fullCaption": "What’s up, everyone? Are You BFCM Ready?! 😉 I hope you’re all having a super productive weekend! 💪\n\nWe just helped another dropshipping client scaled his store beyond $150,000 in sales over the last 30 days—spending $42,766.59 and achieving an incredible 3.51 ROAS! 🚀💰\n\nWe are into Q4, it's crunch time. This is when businesses make their BIGGEST gains.\n\nDrop a comment or DM me if you want to learn how to scale your business to new heights! \n\n📩 Let’s make this Q4 the most profitable one yet! 💥",
+    "summary": "What’s up, everyone? Are You BFCM Ready?! 😉 I hope you’re all having a super productive weekend! 💪\n\nWe just helped another dropshipping client scaled his store beyond $150,000 in sales over the last 30 days, spending $42,766.59 and achieving...",
+    "fullCaption": "What’s up, everyone? Are You BFCM Ready?! 😉 I hope you’re all having a super productive weekend! 💪\n\nWe just helped another dropshipping client scaled his store beyond $150,000 in sales over the last 30 days, spending $42,766.59 and achieving an incredible 3.51 ROAS! 🚀💰\n\nWe are into Q4, it's crunch time. This is when businesses make their BIGGEST gains.\n\nDrop a comment or DM me if you want to learn how to scale your business to new heights! \n\n📩 Let’s make this Q4 the most profitable one yet! 💥",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -5225,7 +5225,7 @@ export const allCaseStudies = [
       }
     ],
     "growthPoints": [
-      "We just helped another dropshipping client scaled his store beyond $150,000 in sales over the last 30 days—spending $42,",
+      "We just helped another dropshipping client scaled his store beyond $150,000 in sales over the last 30 days, spending $42,",
       "We are into Q4, it's crunch time. This is when businesses make their BIGGEST gains.",
       "Let’s make this Q4 the most profitable one yet! 💥"
     ],
@@ -5300,8 +5300,8 @@ export const allCaseStudies = [
     "system": "Meta Video Ads & Scaling Systems",
     "badge": "VIDEO BREAKDOWN",
     "badgeColor": "#ff9100",
-    "summary": "Happy Monday, everyone! 🌟 Let’s kick off the week with some serious momentum. \n\nI’ve spent millions of dollars on ads, testing, refining, and optimizing—so you don’t have to! \n\nImagine getting $$43,970 in sales from $10,077 in a fucking sin...",
-    "fullCaption": "Happy Monday, everyone! 🌟 Let’s kick off the week with some serious momentum. \n\nI’ve spent millions of dollars on ads, testing, refining, and optimizing—so you don’t have to! \n\nImagine getting $$43,970 in sales from $10,077 in a fucking single day, hitting a 4.36 ROAS. This isn’t just theory; it’s a system built on real results.\n\nHere’s the thing: true growth isn’t about luck. It’s about creating demand-driven products, solid systems, and long-term strategies that scale.\n\nWe don’t do quick, flash-in-the-pan campaigns; we build valuable, lasting assets.\n\nI’m bringing you the best of my 9 years in this game, so you can skip the trial-and-error and jump right into success. \n\nTo this powerful community that keeps pushing forward with me—thank you. Let’s keep building greatness, together. 🏆\n\n#shopify #facebookads #dropshipping #ecommerce #q4 #scaling #bfcm #blackfriday #cybermonday #apparelbrand",
+    "summary": "Happy Monday, everyone! 🌟 Let’s kick off the week with some serious momentum. \n\nI’ve spent millions of dollars on ads, testing, refining, and optimizing, so you don’t have to! \n\nImagine getting $$43,970 in sales from $10,077 in a fucking sin...",
+    "fullCaption": "Happy Monday, everyone! 🌟 Let’s kick off the week with some serious momentum. \n\nI’ve spent millions of dollars on ads, testing, refining, and optimizing, so you don’t have to! \n\nImagine getting $$43,970 in sales from $10,077 in a fucking single day, hitting a 4.36 ROAS. This isn’t just theory; it’s a system built on real results.\n\nHere’s the thing: true growth isn’t about luck. It’s about creating demand-driven products, solid systems, and long-term strategies that scale.\n\nWe don’t do quick, flash-in-the-pan campaigns; we build valuable, lasting assets.\n\nI’m bringing you the best of my 9 years in this game, so you can skip the trial-and-error and jump right into success. \n\nTo this powerful community that keeps pushing forward with me, thank you. Let’s keep building greatness, together. 🏆\n\n#shopify #facebookads #dropshipping #ecommerce #q4 #scaling #bfcm #blackfriday #cybermonday #apparelbrand",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -5321,7 +5321,7 @@ export const allCaseStudies = [
       }
     ],
     "growthPoints": [
-      "I’ve spent millions of dollars on ads, testing, refining, and optimizing—so you don’t have to!",
+      "I’ve spent millions of dollars on ads, testing, refining, and optimizing, so you don’t have to!",
       "Imagine getting $$43,970 in sales from $10,077 in a fucking single day, hitting a 4.36 ROAS. This isn’t just theory; it’",
       "Here’s the thing: true growth isn’t about luck. It’s about creating demand-driven products, solid systems, and long-term"
     ],
@@ -5333,8 +5333,8 @@ export const allCaseStudies = [
     "slug": "24846-1day-exact-strategy-turned-8k-ad-spend-into-massive",
     "shortcode": "DCGFd2wShEV",
     "type": "video",
-    "title": "$24,846 in 1Day – The Exact Strategy That Turned $8K Ad Spend into Massive Profits...",
-    "headline": "$24,846 in 1Day – The Exact Strategy That Turned $8K Ad Spend into Massive Profits...",
+    "title": "$24,846 in 1Day, The Exact Strategy That Turned $8K Ad Spend into Massive Profits...",
+    "headline": "$24,846 in 1Day, The Exact Strategy That Turned $8K Ad Spend into Massive Profits...",
     "brand": "DTC Performance Brand",
     "niche": "DTC Performance Brand",
     "category": "Direct-Response DTC",
@@ -5348,8 +5348,8 @@ export const allCaseStudies = [
     "system": "Meta Video Ads & Scaling Systems",
     "badge": "VIDEO BREAKDOWN",
     "badgeColor": "#ff9100",
-    "summary": "🚀 $24,846 in 1Day – The Exact Strategy That Turned $8K Ad Spend into Massive Profits in the Nutra Market!\n\nDM Me “Nutra” & I will share with you right away!!\n\nFrom hyper targeted audiences to high-converting creatives, ad copy secrets, and ...",
-    "fullCaption": "🚀 $24,846 in 1Day – The Exact Strategy That Turned $8K Ad Spend into Massive Profits in the Nutra Market!\n\nDM Me “Nutra” & I will share with you right away!!\n\nFrom hyper targeted audiences to high-converting creatives, ad copy secrets, and powerful scaling strategies – you’ll have exactly what you need to fuel explosive growth in your Nutra brand.\n\nDm Me “ Nutra” & I will share them your way :)\n\nHappy Scaling\n\n#shopify #facebookads #ecommerce #q4 #scaling #bfcm #blackfriday #cybermonday #nutrabrand #dtc",
+    "summary": "🚀 $24,846 in 1Day, The Exact Strategy That Turned $8K Ad Spend into Massive Profits in the Nutra Market!\n\nDM Me “Nutra” & I will share with you right away!!\n\nFrom hyper targeted audiences to high-converting creatives, ad copy secrets, and ...",
+    "fullCaption": "🚀 $24,846 in 1Day, The Exact Strategy That Turned $8K Ad Spend into Massive Profits in the Nutra Market!\n\nDM Me “Nutra” & I will share with you right away!!\n\nFrom hyper targeted audiences to high-converting creatives, ad copy secrets, and powerful scaling strategies, you’ll have exactly what you need to fuel explosive growth in your Nutra brand.\n\nDm Me “ Nutra” & I will share them your way :)\n\nHappy Scaling\n\n#shopify #facebookads #ecommerce #q4 #scaling #bfcm #blackfriday #cybermonday #nutrabrand #dtc",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -5369,7 +5369,7 @@ export const allCaseStudies = [
       }
     ],
     "growthPoints": [
-      "From hyper targeted audiences to high-converting creatives, ad copy secrets, and powerful scaling strategies – you’ll ha",
+      "From hyper targeted audiences to high-converting creatives, ad copy secrets, and powerful scaling strategies, you’ll ha",
       "Consolidated ad sets into simplified broad-targeting Advantage+ campaigns for maximum scale.",
       "Restructured checkout architecture, offer bundles, and post-purchase upsells to maximize AOV."
     ],
@@ -5924,8 +5924,8 @@ export const allCaseStudies = [
     "system": "Meta Video Ads & Scaling Systems",
     "badge": "VIDEO BREAKDOWN",
     "badgeColor": "#ff9100",
-    "summary": "Have you ever wished for a foolproof plan for how every 6& 7 Figure Brands scale them wildly during the BFCM Shopping Season like countless of my clients are already doing? \n\n🔥 (Want to use mine?) It's not just a game-changer – it's a game-...",
-    "fullCaption": "Have you ever wished for a foolproof plan for how every 6& 7 Figure Brands scale them wildly during the BFCM Shopping Season like countless of my clients are already doing? \n\n🔥 (Want to use mine?) It's not just a game-changer – it's a game-dominator!\n\nWhether You've Just Started or Doing $10K a Day, it blends seamlessly! \n\nIf you still need one, grab my entire BFCM system below. 👇\n\n👉 comment \"BFCM\" below... \n\n& I got you for free.\n\n(Yes, this is 100% free, proven over the years, and no catch or strings attached because you guys are my family and your success is our priority)\n\nDrop \"BFCM\" below. 👇",
+    "summary": "Have you ever wished for a foolproof plan for how every 6& 7 Figure Brands scale them wildly during the BFCM Shopping Season like countless of my clients are already doing? \n\n🔥 (Want to use mine?) It's not just a game-changer, it's a game-...",
+    "fullCaption": "Have you ever wished for a foolproof plan for how every 6& 7 Figure Brands scale them wildly during the BFCM Shopping Season like countless of my clients are already doing? \n\n🔥 (Want to use mine?) It's not just a game-changer, it's a game-dominator!\n\nWhether You've Just Started or Doing $10K a Day, it blends seamlessly! \n\nIf you still need one, grab my entire BFCM system below. 👇\n\n👉 comment \"BFCM\" below... \n\n& I got you for free.\n\n(Yes, this is 100% free, proven over the years, and no catch or strings attached because you guys are my family and your success is our priority)\n\nDrop \"BFCM\" below. 👇",
     "metrics": [
       {
         "label": "Verified Revenue",
@@ -5945,7 +5945,7 @@ export const allCaseStudies = [
       }
     ],
     "growthPoints": [
-      "(Want to use mine?) It's not just a game-changer – it's a game-dominator!",
+      "(Want to use mine?) It's not just a game-changer, it's a game-dominator!",
       "Whether You've Just Started or Doing $10K a Day, it blends seamlessly!",
       "If you still need one, grab my entire BFCM system below. 👇"
     ],

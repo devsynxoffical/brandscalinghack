@@ -9,6 +9,46 @@ const num = (n, d = 0) => (Number.isFinite(n) ? n.toLocaleString('en-US', { maxi
 const div = (a, b) => (b ? a / b : NaN);
 
 export const TOOL_DEFS = {
+  'roas-acos': {
+    name: 'ROAS to ACoS calculator',
+    inputs: [
+      { id: 'spend', label: 'Ad spend', unit: '$', default: 2000 },
+      { id: 'sales', label: 'Sales attributed to ads', unit: '$', default: 8000 },
+      { id: 'margin', label: 'Contribution margin before ads', unit: '%', default: 35 }
+    ],
+    compute: ({ spend, sales, margin }) => {
+      const roas = div(sales, spend);
+      const acos = div(spend, sales);
+      const m = margin / 100;
+      return [
+        { label: 'ROAS', value: x(roas), primary: true, note: 'Sales divided by ad spend.' },
+        { label: 'ACoS', value: pct(acos), note: 'Ad spend divided by sales. ACoS = 1 / ROAS.' },
+        { label: 'Break-even ACoS', value: m > 0 ? pct(m) : 'n/a', note: 'Equal to your contribution margin before ads.' },
+        { label: 'Break-even ROAS', value: m > 0 ? x(1 / m) : 'n/a', note: Number.isFinite(acos) && m > 0 ? (acos <= m ? 'Your ads are at or above break-even.' : 'Your ads cost more than your margin on these sales.') : '' }
+      ];
+    }
+  },
+  'break-even-cpa': {
+    name: 'Break-even CPA calculator',
+    inputs: [
+      { id: 'price', label: 'Average order value', unit: '$', default: 60 },
+      { id: 'cogs', label: 'Product cost (COGS) per order', unit: '$', default: 18 },
+      { id: 'ship', label: 'Shipping and fulfilment per order', unit: '$', default: 7 },
+      { id: 'fee', label: 'Payment processing fee', unit: '%', default: 3 },
+      { id: 'returns', label: 'Returns and refunds', unit: '%', default: 5 },
+      { id: 'target', label: 'Target profit per order', unit: '%', default: 10 }
+    ],
+    compute: ({ price, cogs, ship, fee, returns, target }) => {
+      const cm = price - cogs - ship - price * (fee / 100) - price * (returns / 100);
+      const tcpa = cm - price * (target / 100);
+      return [
+        { label: 'Break-even CPA', value: usd(cm), primary: true, note: cm > 0 ? 'The most you can pay in ads for one order without losing money.' : 'No margin left to pay for ads.' },
+        { label: 'Target CPA for your profit goal', value: usd(tcpa), note: `Leaves ${target}% of the order value as profit.` },
+        { label: 'Break-even ROAS', value: cm > 0 ? x(price / cm) : 'No margin' },
+        { label: 'Contribution margin before ads', value: pct(div(cm, price)) }
+      ];
+    }
+  },
   'discount-break-even': {
     name: 'Discount break-even calculator',
     inputs: [

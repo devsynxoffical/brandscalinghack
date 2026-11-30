@@ -22,6 +22,11 @@ export const BLOG_SOURCES = {
     { title: 'Last significant edit', url: 'https://www.facebook.com/business/help/942374239243867', publisher: MH },
     { title: 'View campaign, ad set or ad delivery status in Meta Ads Manager', url: 'https://www.facebook.com/business/help/650774041651557', publisher: MH }
   ],
+  'how-long-do-facebook-ads-take-to-work': [
+    { title: 'About the learning phase', url: 'https://www.facebook.com/business/help/112167992830700', publisher: MH },
+    { title: 'Last significant edit', url: 'https://www.facebook.com/business/help/942374239243867', publisher: MH },
+    { title: 'View campaign, ad set or ad delivery status in Meta Ads Manager', url: 'https://www.facebook.com/business/help/650774041651557', publisher: MH }
+  ],
   'meta-ad-account-restricted': [
     { title: 'Request a review if you are restricted from advertising on Meta platforms', url: 'https://www.facebook.com/business/help/530209463124901', publisher: MH },
     { title: 'Troubleshoot a disabled ad account', url: 'https://www.facebook.com/business/help/968402779873601', publisher: MH },

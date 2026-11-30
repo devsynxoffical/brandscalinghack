@@ -409,6 +409,22 @@ export const CONTENT_INDEX = [
     "eyebrow": "ROAS Benchmark"
   },
   {
+    "path": "/compare/shopify-vs-woocommerce",
+    "kind": "comparison",
+    "titleTag": "Shopify vs WooCommerce for DTC Brands | Brand Scaling",
+    "metaDescription": "Shopify vs WooCommerce for DTC brands that run paid ads: hosting, speed, checkout, apps, tracking and upkeep compared, and when a move makes sense.",
+    "h1": "Shopify vs WooCommerce for DTC Brands Running Paid Ads",
+    "eyebrow": "Shopify vs WooCommerce"
+  },
+  {
+    "path": "/compare/agency-vs-freelancer-media-buyer",
+    "kind": "comparison",
+    "titleTag": "Agency vs Freelancer Media Buyer for DTC | Brand Scaling",
+    "metaDescription": "Agency vs freelancer media buyer for DTC brands: what each covers, how risk and creative differ, and which one fits your stage and ad spend.",
+    "h1": "Agency vs Freelancer Media Buyer: Which Fits Your DTC Brand?",
+    "eyebrow": "Agency vs Freelancer"
+  },
+  {
     "path": "/tools/break-even-roas-calculator",
     "kind": "tool",
     "titleTag": "Break-Even ROAS Calculator for Ecommerce Brands",
@@ -486,6 +502,22 @@ export const CONTENT_INDEX = [
     "titleTag": "TikTok Shop Break Even ROAS Calculator | Brand Scaling",
     "metaDescription": "Free TikTok Shop break even ROAS calculator. Enter price, costs, referral fee and affiliate commission to see profit per order and your break-even ROAS.",
     "h1": "TikTok Shop Break Even ROAS Calculator",
+    "eyebrow": "Free Ecommerce Tool"
+  },
+  {
+    "path": "/tools/roas-to-acos-calculator",
+    "kind": "tool",
+    "titleTag": "ROAS to ACoS Calculator: Convert in One Step | Brand Scaling",
+    "metaDescription": "Free ROAS to ACoS calculator. Enter ad spend and sales to get ROAS and ACoS, then add your margin to see break-even ACoS and break-even ROAS.",
+    "h1": "ROAS to ACoS Calculator",
+    "eyebrow": "Free Ecommerce Tool"
+  },
+  {
+    "path": "/tools/break-even-cpa-calculator",
+    "kind": "tool",
+    "titleTag": "Break Even CPA Calculator for Ecommerce | Brand Scaling",
+    "metaDescription": "Free break even CPA calculator for ecommerce. Find the most you can pay per order in ads, a target CPA for your profit goal and your break-even ROAS.",
+    "h1": "Break Even CPA Calculator",
     "eyebrow": "Free Ecommerce Tool"
   },
   {

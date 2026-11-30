@@ -56,7 +56,7 @@ export default function GrowthPage({ onOpenBooking, onNavigate }) {
   const pillars = [
     {
       id: '01',
-      tag: '01 — META ADS',
+      tag: '01, META ADS',
       title: 'Turn Paid Traffic Into a Scalable Customer Acquisition Engine.',
       icon: Target,
       accent: '#ea580c',
@@ -75,12 +75,12 @@ export default function GrowthPage({ onOpenBooking, onNavigate }) {
         'Budget scaling and performance optimization'
       ],
       goalPrefix: "The goal isn't simply to spend more.",
-      goal: "It's to find what works — and scale it.",
+      goal: "It's to find what works, and scale it.",
       btnText: 'EXPLORE META ADS'
     },
     {
       id: '02',
-      tag: '02 — SHOPIFY STORE DEVELOPMENT',
+      tag: '02, SHOPIFY STORE DEVELOPMENT',
       title: 'Because Getting More Traffic Doesn’t Matter If Your Store Can’t Convert It.',
       icon: ShoppingBag,
       accent: '#2563eb',
@@ -104,7 +104,7 @@ export default function GrowthPage({ onOpenBooking, onNavigate }) {
     },
     {
       id: '03',
-      tag: '03 — CONVERSION RATE OPTIMIZATION',
+      tag: '03, CONVERSION RATE OPTIMIZATION',
       title: 'Stop Paying for Traffic That Doesn’t Convert.',
       icon: TrendingUp,
       accent: '#059669',
@@ -130,7 +130,7 @@ export default function GrowthPage({ onOpenBooking, onNavigate }) {
     },
     {
       id: '04',
-      tag: '04 — DIRECT-RESPONSE CREATIVE',
+      tag: '04, DIRECT-RESPONSE CREATIVE',
       title: 'Your Ads Can’t Scale If Your Creative Can’t Keep Up.',
       icon: Video,
       accent: '#e11d48',
@@ -155,7 +155,7 @@ export default function GrowthPage({ onOpenBooking, onNavigate }) {
     },
     {
       id: '05',
-      tag: '05 — GOOGLE ADS',
+      tag: '05, GOOGLE ADS',
       title: 'Capture Buyers Who Are Already Looking for What You Sell.',
       icon: Search,
       accent: '#7c3aed',
@@ -178,7 +178,7 @@ export default function GrowthPage({ onOpenBooking, onNavigate }) {
     },
     {
       id: '06',
-      tag: '06 — KLAVIYO EMAIL & SMS',
+      tag: '06, KLAVIYO EMAIL & SMS',
       title: 'Your First Purchase Shouldn’t Be the End of the Customer Relationship.',
       icon: Mail,
       accent: '#0891b2',
@@ -204,7 +204,7 @@ export default function GrowthPage({ onOpenBooking, onNavigate }) {
     },
     {
       id: '07',
-      tag: '07 — 8 & 9-FIGURE STRATEGIC ADVISORY',
+      tag: '07, 8 & 9-FIGURE STRATEGIC ADVISORY',
       title: 'Sometimes You Don’t Need Another Service. You Need Someone Experienced Looking at the Entire Business.',
       icon: Crown,
       accent: '#d97706',
@@ -294,7 +294,7 @@ export default function GrowthPage({ onOpenBooking, onNavigate }) {
   // 5 Step Approach
   const approachSteps = [
     {
-      step: 'STEP 01 — DIAGNOSE',
+      step: 'STEP 01, DIAGNOSE',
       title: 'DIAGNOSE',
       color: '#e11d48',
       bgGradient: 'linear-gradient(135deg, #fff1f2 0%, #ffe4e6 100%)',
@@ -310,7 +310,7 @@ export default function GrowthPage({ onOpenBooking, onNavigate }) {
       desc: 'We identify what\'s working, what\'s underperforming, and where the biggest opportunities may be.'
     },
     {
-      step: 'STEP 02 — BUILD',
+      step: 'STEP 02, BUILD',
       title: 'BUILD',
       color: '#2563eb',
       bgGradient: 'linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%)',
@@ -325,7 +325,7 @@ export default function GrowthPage({ onOpenBooking, onNavigate }) {
       desc: 'That could mean improving your acquisition strategy, rebuilding creative, optimizing your Shopify experience, improving conversion, or strengthening your retention systems.'
     },
     {
-      step: 'STEP 03 — TEST',
+      step: 'STEP 03, TEST',
       title: 'TEST',
       color: '#7c3aed',
       bgGradient: 'linear-gradient(135deg, #f5f3ff 0%, #ede9fe 100%)',
@@ -350,7 +350,7 @@ export default function GrowthPage({ onOpenBooking, onNavigate }) {
       desc: 'The goal is to identify repeatable winners.'
     },
     {
-      step: 'STEP 04 — SCALE',
+      step: 'STEP 04, SCALE',
       title: 'SCALE',
       color: '#059669',
       bgGradient: 'linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%)',
@@ -365,7 +365,7 @@ export default function GrowthPage({ onOpenBooking, onNavigate }) {
       desc: 'Scale what works. Cut what doesn\'t. Keep testing.'
     },
     {
-      step: 'STEP 05 — OPTIMIZE THE ENGINE',
+      step: 'STEP 05, OPTIMIZE THE ENGINE',
       title: 'OPTIMIZE THE ENGINE',
       color: '#d97706',
       bgGradient: 'linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%)',
@@ -447,7 +447,7 @@ export default function GrowthPage({ onOpenBooking, onNavigate }) {
               What an Ecommerce Growth Agency Does (and What It Does Not)
             </h2>
             <p style={{ fontSize: '15px', color: '#475569', lineHeight: 1.65, margin: '0 0 24px' }}>
-              A growth agency is measured on business outcomes — revenue, cost per acquisition (CAC), and net contribution margin. Traditional agencies manage dashboards in isolation; we align creative volume, media buying, and Shopify checkout speed into a single feedback loop.
+              A growth agency is measured on business outcomes, revenue, cost per acquisition (CAC), and net contribution margin. Traditional agencies manage dashboards in isolation; we align creative volume, media buying, and Shopify checkout speed into a single feedback loop.
             </p>
             <div style={{ overflowX: 'auto' }}>
               <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '14px', border: '1px solid #e2e8f0', borderRadius: '8px' }}>
@@ -524,7 +524,7 @@ export default function GrowthPage({ onOpenBooking, onNavigate }) {
               Maybe you're leaving money on the table after the first purchase because your retention isn't where it should be.
             </p>
             <p style={{ margin: 0 }}>
-              Or maybe you've simply got too many different people handling different pieces of your marketing — with nobody looking at the entire growth picture.
+              Or maybe you've simply got too many different people handling different pieces of your marketing, with nobody looking at the entire growth picture.
             </p>
             
             <div style={{ borderTop: '1px solid #cbd5e1', paddingTop: '22px', marginTop: '8px' }}>
@@ -1065,7 +1065,7 @@ export default function GrowthPage({ onOpenBooking, onNavigate }) {
               If you're already selling online and believe your brand has the potential to grow significantly further, the first step is understanding what is actually holding it back.
             </p>
             <p style={{ margin: '0 0 14px 0', fontWeight: 800, color: '#0f172a' }}>
-              We'll look at the bigger picture — not just one ad account.
+              We'll look at the bigger picture, not just one ad account.
             </p>
 
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', margin: '0 0 22px 0' }}>
