@@ -1487,7 +1487,8 @@ Summary: TikTok Shop agency for DTC brands in the USA. Creator outreach, 30 to 5
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / TikTok Shop Agency
 
-        
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-30
+
         Brand Scaling works as a TikTok Shop agency for DTC brands that already sell on Shopify and want a second checkout inside the TikTok app. That means building the shop, writing listings that convert from a short video, recruiting affiliate creators who post about your product, running LIVE sessions, and putting ad budget behind the videos that already sell.
 This page covers the shop itself. If you want TikTok in-feed ads that send traffic to your own website, that is a different job, covered on our [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency) page at /tiktok-ads-agency. Many brands end up running both, but the setup, the metrics and the weekly work are not the same, so it helps to decide which problem you are solving first.
 
@@ -1670,7 +1671,8 @@ Summary: Google Shopping ads agency for DTC brands: Merchant Center feeds, Perfo
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / Google Shopping Ads
 
-        
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-30
+
         Brand Scaling runs Google as a Google Shopping ads agency for DTC brands whose growth is led by Meta and TikTok. Paid social creates demand. People see an ad, then search for the product or the brand on Google and buy. Shopping and Performance Max are where much of that demand gets captured, and where a lot of budget quietly goes to waste when the feed is weak or branded searches are mixed in with real prospecting.
 Our job on Google is narrow and practical: a clean product feed, a campaign structure that tells you what is new revenue and what is not, and a return target that comes from your margin rather than from a default setting.
 
@@ -1889,7 +1891,8 @@ Summary: Ecommerce CRO agency for Shopify brands: research-led tests on product 
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / Ecommerce CRO Agency
 
-        
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-30
+
         Brand Scaling is an ecommerce CRO agency for Shopify brands whose traffic mostly comes from paid social. When you pay for every click, conversion rate and order value decide how much you can afford to spend on ads. A store that converts at 3% instead of 2% can pay half as much again per click and keep the same margin.
 Our CRO work is built around the ads. We look at which angle a visitor saw on Meta or TikTok, then make sure the page they land on continues that story, loads fast on a phone and makes the offer obvious. For store builds and rebuilds, see our Shopify growth work at /shopify-agency. This page is about the ongoing testing and optimisation programme.
 
@@ -2094,7 +2097,8 @@ Summary: Klaviyo agency for DTC brands: email and SMS flows, campaigns, segmenta
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / Klaviyo Email and SMS
 
-        
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-30
+
         Brand Scaling works as a Klaviyo agency for DTC brands that grow through paid ads. When every customer costs money to acquire, what happens after the first order decides how hard you can push on Meta and TikTok. Email and SMS are where that second, third and fourth order comes from, at almost no media cost.
 We set up Klaviyo flows and campaigns as part of the same growth system as the ads and the store. The offers in your welcome series match what your ads promise, the post-purchase flow builds on the product people actually bought, and the reporting ties back to [customer lifetime value](https://www.brandscalinghacks.com/glossary/ltv) rather than open rates.
 
@@ -2281,7 +2285,8 @@ Summary: DTC affiliate program management, done for you: creator recruiting, com
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / Affiliate Program Management
 
-        
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-05
+
         Brand Scaling offers [DTC affiliate program](https://www.brandscalinghacks.com/blog/dtc-affiliate-program) management for Shopify brands that want creators and affiliates selling for them but do not have the people to run it. A programme with no one managing it usually stalls after launch: a few early partners post once, codes leak to coupon sites, and payouts become a monthly headache.
 We run it as an ongoing channel. If you want to understand the strategy behind scaling an affiliate programme yourself, our guide at /blog/dtc-affiliate-program covers that. This page is about the service: what we take off your plate each week and how it connects to your paid ads.
 
@@ -2445,7 +2450,8 @@ Summary: Ecommerce influencer marketing agency for DTC brands: creator seeding, 
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / Influencer Marketing
 
-        
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-05
+
         Brand Scaling works as an ecommerce influencer marketing agency for DTC brands that want creator content to pay for itself. We run product seeding, paid creator deals and whitelisted partnership ads as one program, and we measure it the same way we measure Meta and TikTok media buying: by new-customer CAC and [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin).
 Most influencer programs fail for a simple reason. A creator posts once, the post gets views, nobody can tell whether it sold anything, and the content is never used again. Our approach treats each creator as a source of ad creative and social proof, with the organic post as the first test rather than the whole deal.
 
@@ -2614,7 +2620,8 @@ Summary: Ecommerce creative strategy for DTC ad accounts: angle research, a 45+ 
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / Creative Strategy
 
-        
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-05
+
         Ecommerce creative strategy is the part of paid social most brands skip. They hire editors and creators, ask for more ads, and end up with fifty variations of the same idea. Brand Scaling runs creative strategy as its own discipline: research first, then a structured hook and angle matrix, then briefs and a weekly testing cadence that tells us what to make next.
 On Meta and TikTok today, creative does most of the targeting. Broad audiences and [Advantage+ campaigns](https://www.brandscalinghacks.com/glossary/advantage-plus) decide who sees an ad based on the ad itself, so the range of angles in your account largely sets the range of customers you can reach.
 
@@ -2795,7 +2802,8 @@ Summary: A Meta ads audit for DTC brands: account structure, CAPI and event matc
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / Meta Ads Audit
 
-        
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-30
+
         A Meta ads audit should tell you, in plain numbers, why your account is not scaling and what to fix first. Ours is the [Brand Growth Audit](https://www.brandscalinghacks.com/book): a one-on-one review of your Meta ad account, creative, Shopify store and unit economics with Gaurav Kapoor, founder of Brand Scaling, who has 12+ years in ecommerce and has managed $50M+ in Meta ad spend.
 It is not an automated report or a checklist score. We go through the account the way we would if we were taking it over, because that is what most audits lead to, and we want the plan to stand on its own whether you hire us or not.
 
@@ -3002,7 +3010,8 @@ Summary: Ecommerce retention marketing for DTC brands: cohorts, post-purchase, s
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / Retention Marketing
 
-        
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-05
+
         Ecommerce retention marketing decides how much a customer is worth after the first order, and that number quietly sets how hard you can push paid acquisition. Brand Scaling runs retention as part of the growth system, connected to the same unit economics we use to set ad targets, so a gain in repeat purchase rate becomes room to spend more on Meta and TikTok.
 Most DTC brands treat retention as a set of [Klaviyo flows](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) that were built once and left alone. We treat it as a measurable program: cohorts first, then the moments in the customer journey where people drop off, then the offers and messages that bring them back.
 
@@ -3171,7 +3180,8 @@ Summary: Done-for-you BFCM ads management: Q4 planning, a creative bank, early a
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / BFCM Ads Management
 
-        
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-05
+
         [BFCM ads](https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook) management is about doing the right work in the right order, months before the weekend itself. Brand Scaling runs Q4 and Black Friday Cyber Monday campaigns for DTC brands as a done-for-you service: we plan the offer and calendar, build the creative bank, run early access and peak week, control costs when CPMs rise, and carry the momentum into December.
 If you want the playbook to run yourself, our BFCM Meta ads playbook covers dates, structure and budget by week, and the Q4 ecommerce ads strategy guide covers the wider season. This page is for founders who would rather hand the season to a team that has run it many times.
 
@@ -3346,7 +3356,8 @@ Summary: Ecommerce ROAS improvement agency for DTC brands: we find why ROAS is f
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / ROAS Improvement
 
-        
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-19
+
         When ROAS drops, most brands cut budget or change bids. That rarely fixes it, because the cause is usually somewhere else: purchases Meta is not seeing, ads that have run too long, an offer that does not lift order value, or a product page that loses mobile visitors. We start with a [Brand Growth Audit](https://www.brandscalinghacks.com/book) to find which of these is costing you the most, then fix it with you.
 Every target we set starts from your [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator), the return at which an order stops losing money after product cost, shipping, fees and returns. Without that number, "[good ROAS](https://www.brandscalinghacks.com/blog/good-roas-for-ecommerce)" is guesswork.
 
@@ -3508,7 +3519,8 @@ Summary: Shopify Plus agency for DTC brands that need growth, not just a build: 
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / Shopify Plus
 
-        
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-30
+
         Brand Scaling is a Shopify Plus agency for DTC brands that already sell at volume and want profitable growth. We are a growth agency, not a theme development studio: we run Meta, TikTok and Google ads, produce the ad creative, and improve the store, including the parts of checkout that Shopify Plus lets you customize. For heavy custom app work or a platform migration, we work alongside your developer.
 Our partners typically do $20K to $2M+ a month in revenue and spend at least $10,000 to $20,000 a month on ads. The fee is quoted after a free [Brand Growth Audit](https://www.brandscalinghacks.com/book), and the first 14 days go to tracking, the offer and the landing pages before budgets grow.
 
@@ -3692,7 +3704,8 @@ Summary: Shopify marketing agency for stores doing $20K to $2M+ a month. Ads, cr
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / Shopify Marketing
 
-        
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-29
+
         Most Shopify stores do not have a traffic problem or a store problem; they have both, and they are usually handled by different people who never talk. The ads team blames the product page, the developer blames the ads, and nobody owns the number that matters: profit after ad spend.
 We run Shopify marketing as one system. The same team plans the offer, writes the ads, runs Meta, TikTok and Google, builds the email flows and changes the product pages, and every decision is checked against your [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) and your Shopify revenue.
 
@@ -3868,7 +3881,8 @@ Summary: Ecommerce advertising for DTC brands: Meta, TikTok and Google Shopping 
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / Ecommerce Advertising
 
-        
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-20
+
         Ecommerce advertising is not one channel. Meta and TikTok put your product in front of people who were not looking for it; [Google Shopping](https://www.brandscalinghacks.com/google-shopping-ads-agency) and search catch people who already are. Most growing brands need both, in the right order, with budgets that respect their margins.
 We run ecommerce advertising as one plan across Meta, TikTok and Google, so the channels do not double count each other and every dollar is judged against your [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) and your Shopify revenue.
 
@@ -4026,7 +4040,8 @@ Summary: Ecommerce email marketing for DTC brands: the Klaviyo flows that matter
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / Email Marketing
 
-        
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-20
+
         Every customer you win through ads costs money. Email is how you earn that money back: the second and third orders cost almost nothing to send, and they are what make a higher [customer acquisition cost](https://www.brandscalinghacks.com/glossary/cac) affordable.
 We build ecommerce email marketing in [Klaviyo](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) for Shopify brands: the automated flows first, because they run every day without anyone touching them, then campaigns, list growth and segmentation, all planned alongside the paid ads that bring new subscribers in.
 
@@ -4182,7 +4197,8 @@ Summary: Shopify migration agency for DTC brands: move from WooCommerce and othe
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / Shopify Migration
 
-        
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-30
+
         Most migration problems are not technical. They are lost rankings because redirects were missed, ad accounts that stop optimising because the pixel broke on launch day, and email flows that went quiet because events were not reconnected.
 We run Shopify migrations for DTC brands as a revenue project. The same team that runs your Meta, TikTok and Google ads plans the move, so tracking, landing pages and email are ready before the new store goes live.
 
@@ -6284,7 +6300,9 @@ Book a Brand Growth Audit and we will compare your ROAS, MER and CAC with your o
 URL: https://www.brandscalinghacks.com/blog/what-is-roas
 Summary: What is ROAS? The ROAS formula, worked examples, how to find your break-even ROAS and how ROAS differs from ROI and MER for ecommerce brands.
 
-Direct Answer: ROAS (return on ad spend) is the revenue your ads generate for every dollar spent on them. The ROAS formula is revenue attributed to ads divided by ad spend: $20,000 in sales from $5,000 of ads is a 4x ROAS. Whether 4x is profitable depends on your margin, which sets your break-even ROAS.
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-10
+
+      Direct Answer: ROAS (return on ad spend) is the revenue your ads generate for every dollar spent on them. The ROAS formula is revenue attributed to ads divided by ad spend: $20,000 in sales from $5,000 of ads is a 4x ROAS. Whether 4x is profitable depends on your margin, which sets your break-even ROAS.
 
       
       ROAS (Return On Ad Spend): Revenue attributed to advertising divided by the cost of that advertising, written as a ratio (4x or 4:1) or a percentage (400%). It measures revenue efficiency, not profit.
@@ -6450,7 +6468,9 @@ ROAS compares revenue to ad spend only. ROI compares profit to all costs, includ
 URL: https://www.brandscalinghacks.com/blog/performance-marketing-agency
 Summary: What a DTC performance marketing agency does: Meta, TikTok and Google ads, creative, CRO and margin-based reporting, plus how to choose one.
 
-Direct Answer: A DTC performance marketing agency runs paid acquisition for brands that sell direct to consumers and is paid to grow revenue, not impressions. More broadly, a performance marketing agency is a growth firm that drives direct, trackable commercial outcomes, such as verified revenue, ROAS, customer acquisition, and qualified leads, rather than abstract vanity metrics like impressions or follower counts. In modern DTC ecommerce, high tier performance agencies combine algorithmic media buying across Meta and TikTok with in house direct response creative production and Shopify conversion rate optimization.
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-12
+
+      Direct Answer: A DTC performance marketing agency runs paid acquisition for brands that sell direct to consumers and is paid to grow revenue, not impressions. More broadly, a performance marketing agency is a growth firm that drives direct, trackable commercial outcomes, such as verified revenue, ROAS, customer acquisition, and qualified leads, rather than abstract vanity metrics like impressions or follower counts. In modern DTC ecommerce, high tier performance agencies combine algorithmic media buying across Meta and TikTok with in house direct response creative production and Shopify conversion rate optimization.
 
       
       Performance Marketing Agency: A specialized digital agency where client compensation, strategy, and daily campaign execution are directly anchored to measurable financial results (ROAS, CPA, MER, Net Margin).
@@ -6669,7 +6689,9 @@ It plans around orders and margin instead of leads: creative testing every week,
 URL: https://www.brandscalinghacks.com/blog/meta-ads-library
 Summary: How to use the free Facebook Ad Library (Meta Ads Library): find long-running competitor ads, turn them into tests, and how one brand hit $376K in 25 days.
 
-Direct Answer: The Meta Ads Library is Meta's free, public database of every active ad on Facebook and Instagram. We use it to find competitor ads that have run for 2 weeks or more, because brands only keep paying for ads that make money. We study why those ads work, test our own versions at $20 per ad set, and move the winners into a CBO campaign. That process took a DTC skincare brand to $376,000 in revenue in 25 days.
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-10-31
+
+      Direct Answer: The Meta Ads Library is Meta's free, public database of every active ad on Facebook and Instagram. We use it to find competitor ads that have run for 2 weeks or more, because brands only keep paying for ads that make money. We study why those ads work, test our own versions at $20 per ad set, and move the winners into a CBO campaign. That process took a DTC skincare brand to $376,000 in revenue in 25 days.
 
       Watch the video: How We Scaled a DTC Brand to $376K in 25 Days With Meta Ads (Live Breakdown)
 
@@ -6929,7 +6951,9 @@ CBO (campaign budget optimization, now called Advantage campaign budget) sets on
 URL: https://www.brandscalinghacks.com/blog/how-much-does-a-dtc-agency-cost
 Summary: Ecommerce marketing agency cost explained: retainer, % of ad spend, performance and hybrid fees, hidden costs, and how to judge value with margin and MER.
 
-Direct Answer: Ecommerce marketing agency cost depends on the pricing model and the scope of work. Most agencies charge a monthly retainer, a percentage of ad spend, a performance fee or a hybrid. The useful comparison is total cost, including creative and tools, against the extra contribution margin the agency produces for your brand.
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-05
+
+      Direct Answer: Ecommerce marketing agency cost depends on the pricing model and the scope of work. Most agencies charge a monthly retainer, a percentage of ad spend, a performance fee or a hybrid. The useful comparison is total cost, including creative and tools, against the extra contribution margin the agency produces for your brand.
 
       
       Total agency cost: Everything you pay to have an agency run growth: the management fee, creative production, software and any performance bonus. Ad spend goes to the platforms and is normally billed separately.
@@ -7082,7 +7106,9 @@ Agencies make most sense once you have product-market fit and enough budget to t
 URL: https://www.brandscalinghacks.com/blog/how-to-scale-facebook-ads
 Summary: How to scale Facebook ads: 20 to 30% budget steps, horizontal scaling, Advantage campaign budget, cost caps and the creative volume that keeps CPA stable.
 
-Direct Answer: How to scale Facebook ads profitably: raise budgets on proven campaigns in 20 to 30% steps every few days, expand winners into new audiences, placements and markets, and use cost caps or bid caps to protect CPA. The real lever is creative volume: a steady supply of new winning ads lets budget grow without efficiency collapsing.
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-05
+
+      Direct Answer: How to scale Facebook ads profitably: raise budgets on proven campaigns in 20 to 30% steps every few days, expand winners into new audiences, placements and markets, and use cost caps or bid caps to protect CPA. The real lever is creative volume: a steady supply of new winning ads lets budget grow without efficiency collapsing.
 
       
       Vertical vs horizontal scaling: Vertical scaling raises the budget on a campaign that already works. Horizontal scaling spreads a winning formula into new campaigns, ads, audiences, placements or countries.
@@ -7265,7 +7291,9 @@ Duplicating can help when you want to test a different bid strategy or budget, b
 URL: https://www.brandscalinghacks.com/blog/tiktok-shop-strategy
 Summary: A practical TikTok Shop strategy for DTC brands: listings, pricing, affiliate creators and samples, LIVE selling, Spark Ads, GMV Max and shop operations.
 
-Direct Answer: A TikTok Shop strategy that works combines search-friendly product listings, pricing built for impulse buying, an affiliate creator program fuelled by free samples, regular LIVE sessions and paid amplification through Spark Ads and GMV Max. Behind it you need reliable fulfilment, because shop performance affects how much reach TikTok gives your products.
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-05
+
+      Direct Answer: A TikTok Shop strategy that works combines search-friendly product listings, pricing built for impulse buying, an affiliate creator program fuelled by free samples, regular LIVE sessions and paid amplification through Spark Ads and GMV Max. Behind it you need reliable fulfilment, because shop performance affects how much reach TikTok gives your products.
 
       
       TikTok Shop: TikTok's in-app store, where people buy products straight from videos, LIVE streams and the Shop tab without leaving the app. Sales can come from your own account, affiliate creators or ads.
@@ -7418,7 +7446,9 @@ Some customers who would have bought on Shopify will buy in-app instead, but Tik
 URL: https://www.brandscalinghacks.com/blog/good-roas-for-ecommerce
 Summary: What is a good ROAS? It depends on margin. See break-even ROAS by margin, new vs returning targets, platform vs blended ROAS and our published case data.
 
-Direct Answer: What is a good ROAS? One that clears your break-even point with room for profit. Break-even ROAS equals 1 divided by your contribution margin before ad spend, so a brand with a 50% margin breaks even at 2x while a 30% margin brand needs 3.33x. A good target sits comfortably above that line.
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-05
+
+      Direct Answer: What is a good ROAS? One that clears your break-even point with room for profit. Break-even ROAS equals 1 divided by your contribution margin before ad spend, so a brand with a 50% margin breaks even at 2x while a 30% margin brand needs 3.33x. A good target sits comfortably above that line.
 
       
       Break-even ROAS: The ROAS at which ad spend uses up all of the margin on a sale, leaving zero profit. It equals 1 divided by contribution margin before ad spend, written as a decimal.
@@ -7566,7 +7596,9 @@ Meta, Google and other platforms each claim sales using their own attribution wi
 URL: https://www.brandscalinghacks.com/blog/shopify-conversion-rate-optimization
 Summary: Shopify CRO tips in one checklist: speed, above the fold, product pages, reviews, bundles, cart drawer, checkout, post-purchase, mobile and testing.
 
-Direct Answer: The Shopify CRO tips that move revenue most are fast mobile load times, a clear offer above the fold, product pages that answer objections, visible reviews, bundles that lift order value, a cart drawer with upsells, a short checkout, post-purchase offers and a habit of testing one change at a time.
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-05
+
+      Direct Answer: The Shopify CRO tips that move revenue most are fast mobile load times, a clear offer above the fold, product pages that answer objections, visible reviews, bundles that lift order value, a cart drawer with upsells, a short checkout, post-purchase offers and a habit of testing one change at a time.
 
       
       Conversion rate optimization (CRO): The practice of increasing the share of visitors who buy, and how much they spend, by improving your store's speed, pages, offers and checkout based on data rather than opinion.
@@ -7720,7 +7752,9 @@ With low traffic, a formal A/B test can take too long to reach a reliable answer
 URL: https://www.brandscalinghacks.com/blog/how-to-scale-a-dtc-brand
 Summary: How to scale a DTC brand in stages: prove product-market fit, fix unit economics, add channels, build retention, then plan team and cash flow.
 
-Direct Answer: How to scale a DTC brand comes down to fixing one constraint at a time: prove product-market fit, make unit economics repeatable so each new customer is profitable, then expand channels, build retention to raise lifetime value, and plan team and cash flow so growth does not outrun inventory or working capital. Skipping a stage usually stalls everything after it.
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-06
+
+      Direct Answer: How to scale a DTC brand comes down to fixing one constraint at a time: prove product-market fit, make unit economics repeatable so each new customer is profitable, then expand channels, build retention to raise lifetime value, and plan team and cash flow so growth does not outrun inventory or working capital. Skipping a stage usually stalls everything after it.
 
       
       Scaling a DTC brand: Growing revenue from direct-to-consumer sales faster than costs grow, so that each additional dollar of marketing and operations produces profitable new customers rather than just more volume.
@@ -7868,7 +7902,9 @@ No, but you need the skills an agency provides: media buying, creative productio
 URL: https://www.brandscalinghacks.com/blog/ecommerce-profit-margin
 Summary: Ecommerce profit margin explained per order: gross, contribution and net margin, every cost line, a worked example and how margin sets break-even ROAS.
 
-Direct Answer: Ecommerce profit margin is the share of each order you keep after costs. Gross margin subtracts only product cost, contribution margin also subtracts shipping, fulfilment and payment fees, and net margin per order then subtracts ad cost, returns and discounts. Contribution margin is the one that sets your break-even CPA and ROAS.
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-09
+
+      Direct Answer: Ecommerce profit margin is the share of each order you keep after costs. Gross margin subtracts only product cost, contribution margin also subtracts shipping, fulfilment and payment fees, and net margin per order then subtracts ad cost, returns and discounts. Contribution margin is the one that sets your break-even CPA and ROAS.
 
       
       Ecommerce profit margin: The percentage of revenue a store keeps as profit. For a DTC brand it is most useful per order, measured at three levels: gross margin (after product cost), contribution margin (after all variable costs of fulfilling the order) and net margin (after ad cost, returns and discounts too).
@@ -8028,7 +8064,9 @@ It depends on which cost line is largest. For most paid-acquisition DTC brands, 
 URL: https://www.brandscalinghacks.com/blog/meta-ads-learning-phase
 Summary: The Meta ads learning phase explained: the 50 conversions per week rule, what Learning Limited means, what resets learning and how to budget your way out.
 
-Direct Answer: The Meta ads learning phase is the period after you launch or significantly edit an ad set when Meta is still working out who to show it to. Meta says an ad set generally needs about 50 optimization events within 7 days of its last significant edit to exit learning. If it is not on track to get there, Meta labels it Learning Limited.
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-10
+
+      Direct Answer: The Meta ads learning phase is the period after you launch or significantly edit an ad set when Meta is still working out who to show it to. Meta says an ad set generally needs about 50 optimization events within 7 days of its last significant edit to exit learning. If it is not on track to get there, Meta labels it Learning Limited.
 
       
       Meta ads learning phase: The period when Meta's delivery system is exploring the best people, placements and times to show a new or significantly edited ad set. Performance is less stable and cost per result is usually higher until the ad set collects enough optimization events, which Meta puts at roughly 50 in 7 days.
@@ -8224,7 +8262,9 @@ It can be useful for one clear step up, because the original ad set keeps its le
 URL: https://www.brandscalinghacks.com/blog/tiktok-shop-vs-shopify
 Summary: TikTok Shop vs Shopify compared on checkout, traffic, fees, customer data, creators and fulfilment, and when a DTC brand should run both together.
 
-Direct Answer: TikTok Shop and Shopify are not really either-or. Shopify is your own store: you own the checkout and the customer relationship, but you have to bring the traffic. TikTok Shop is a marketplace inside TikTok: it brings shoppers and creators, but takes a fee per order and controls the customer data. Most DTC brands are best served using Shopify as the hub and TikTok Shop as a sales channel.
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-10
+
+      Direct Answer: TikTok Shop and Shopify are not really either-or. Shopify is your own store: you own the checkout and the customer relationship, but you have to bring the traffic. TikTok Shop is a marketplace inside TikTok: it brings shoppers and creators, but takes a fee per order and controls the customer data. Most DTC brands are best served using Shopify as the hub and TikTok Shop as a sales channel.
 
       
       TikTok Shop vs Shopify: A comparison between selling inside TikTok, where shoppers buy without leaving the app and TikTok runs the checkout, and selling on your own Shopify store, where you run the checkout, set the experience and keep the customer relationship but must drive the traffic yourself.
@@ -8392,7 +8432,9 @@ It depends on what you count. Shopify charges a plan fee and processing but you 
 URL: https://www.brandscalinghacks.com/blog/questions-to-ask-meta-ads-agency
 Summary: 19 questions to ask a Meta ads agency before you hire, grouped by proof, creative, access, reporting, pricing and onboarding, with red flags to watch for.
 
-Direct Answer: Before you hire a Meta ads agency, ask questions in six areas: proof that they have run accounts like yours, how they make and test creative, who owns the ad account and data, what they measure and report, how they charge and what the contract locks you into, and what happens in the first 30 days. Good agencies answer with specifics and show you their work. Vague answers, guaranteed results and any plan to run ads in an account they own are red flags.
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-11
+
+      Direct Answer: Before you hire a Meta ads agency, ask questions in six areas: proof that they have run accounts like yours, how they make and test creative, who owns the ad account and data, what they measure and report, how they charge and what the contract locks you into, and what happens in the first 30 days. Good agencies answer with specifics and show you their work. Vague answers, guaranteed results and any plan to run ads in an account they own are red flags.
 
       
       
@@ -8580,7 +8622,9 @@ Most charge a percentage of ad spend, a flat monthly retainer, a performance fee
 URL: https://www.brandscalinghacks.com/blog/meta-ad-account-restricted
 Summary: Meta ad account restricted or disabled? Learn the four types of restriction, where to check status, how to request a review and how DTC brands prevent it.
 
-Direct Answer: A restricted or disabled Meta ad account means Meta has stopped that account, your profile or your whole business portfolio from running ads, usually because its systems flagged a policy issue, a payment problem or suspicious activity. Check the status in Account Quality, read the reason Meta gives, fix what you can, and request a review there. Do not open new accounts to keep advertising, because Meta treats that as circumvention.
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-18
+
+      Direct Answer: A restricted or disabled Meta ad account means Meta has stopped that account, your profile or your whole business portfolio from running ads, usually because its systems flagged a policy issue, a payment problem or suspicious activity. Check the status in Account Quality, read the reason Meta gives, fix what you can, and request a review there. Do not open new accounts to keep advertising, because Meta treats that as circumvention.
 
       
       Meta ad account restriction: A limit Meta places on an ad account, a person's ability to advertise, or a business portfolio when it believes Meta's Advertising Standards, Community Standards or payment terms have been broken. Restricted assets cannot run ads until the issue is resolved or a review succeeds.
@@ -8745,7 +8789,9 @@ No. Opening new ad accounts, profiles or business portfolios to keep advertising
 URL: https://www.brandscalinghacks.com/blog/tiktok-gmv-max
 Summary: TikTok GMV Max explained: Product vs LIVE GMV Max, setting a target ROI from your margins, Max delivery, attribution and what to do when it will not spend.
 
-Direct Answer: GMV Max is TikTok Shop's automated ad campaign type. You choose the products (Product GMV Max) or the LIVE stream (LIVE GMV Max), set a budget and a target ROI, and TikTok decides which videos, placements and audiences to use to drive the most gross merchandise value. According to TikTok's help center, it has been the default and only campaign type for new TikTok Shop ads since July 2025. Set the ROI target at or above your break-even, feed it plenty of creator videos, and lower the target slightly if it will not spend.
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-12
+
+      Direct Answer: GMV Max is TikTok Shop's automated ad campaign type. You choose the products (Product GMV Max) or the LIVE stream (LIVE GMV Max), set a budget and a target ROI, and TikTok decides which videos, placements and audiences to use to drive the most gross merchandise value. According to TikTok's help center, it has been the default and only campaign type for new TikTok Shop ads since July 2025. Set the ROI target at or above your break-even, feed it plenty of creator videos, and lower the target slightly if it will not spend.
 
       
       GMV Max: An automated TikTok Shop ad campaign that optimizes for gross merchandise value (GMV), the total value of orders before fees. It uses your shop's product videos, authorized affiliate creator posts and product cards, and aims to hit the return on ad spend you set as a target ROI.
@@ -8901,7 +8947,9 @@ Yes. TikTok's help center says orders for the selected products during a Product
 URL: https://www.brandscalinghacks.com/blog/what-is-dtc-marketing
 Summary: What DTC marketing is, how it differs from retail, the channels and numbers that matter, and when a DTC brand should hire a DTC marketing agency.
 
-Direct Answer: DTC marketing (direct-to-consumer marketing) is how a brand sells its own products straight to customers, usually through its own online store, instead of through retailers or wholesalers. It combines paid ads on Meta, TikTok and Google, ad creative, a store that converts, and email and SMS that bring customers back. Because the brand owns the customer relationship and the data, DTC marketing is judged on profit per customer: new-customer CAC, contribution margin and lifetime value.
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-29
+
+      Direct Answer: DTC marketing (direct-to-consumer marketing) is how a brand sells its own products straight to customers, usually through its own online store, instead of through retailers or wholesalers. It combines paid ads on Meta, TikTok and Google, ad creative, a store that converts, and email and SMS that bring customers back. Because the brand owns the customer relationship and the data, DTC marketing is judged on profit per customer: new-customer CAC, contribution margin and lifetime value.
 
       
       DTC marketing: Marketing by a direct-to-consumer brand to sell its own products to customers through channels it controls, mainly its own ecommerce store, measured on the cost and profit of each customer it wins.
@@ -9055,7 +9103,9 @@ Work back from margin rather than a percentage of revenue. Your break-even ROAS 
 URL: https://www.brandscalinghacks.com/blog/dtc-growth-agency-vs-meta-ads-agency
 Summary: The difference between a DTC growth agency and a Meta ads agency: what each owns, how they are judged and priced, and which one fits your brand now.
 
-Direct Answer: A Meta ads agency runs your Facebook and Instagram ads: account structure, bidding, budgets and often the ad creative. A DTC growth agency owns the result across every lever that decides profit: Meta, TikTok and Google ads, creative, the store's conversion rate and email retention. Hire a Meta ads agency if your store, offer and retention already work and paid social is the bottleneck. Hire a DTC growth agency if growth has stalled for reasons spread across ads, creative and the store.
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-29
+
+      Direct Answer: A Meta ads agency runs your Facebook and Instagram ads: account structure, bidding, budgets and often the ad creative. A DTC growth agency owns the result across every lever that decides profit: Meta, TikTok and Google ads, creative, the store's conversion rate and email retention. Hire a Meta ads agency if your store, offer and retention already work and paid social is the bottleneck. Hire a DTC growth agency if growth has stalled for reasons spread across ads, creative and the store.
 
       
       DTC growth agency: An agency that is accountable for a direct-to-consumer brand's revenue and profit across paid acquisition, creative, the store and retention, rather than for one ad channel.
@@ -9167,7 +9217,9 @@ Shopify revenue, blended MER, new-customer CAC, contribution margin after ad spe
 URL: https://www.brandscalinghacks.com/blog/meta-andromeda-creative-strategy
 Summary: A creative strategy for Meta Andromeda: what counts as a different ad, how to plan concepts with a hook and angle matrix, how many to test and when to cut.
 
-Direct Answer: Under Meta Andromeda, creative variety decides how many people your ads can reach, so a creative strategy has to produce genuinely different ads, not small edits of one ad. Plan concepts from a hook and angle matrix: different buyer problems, promises, formats and creators. Run them in a few broad campaigns, test new concepts every week, iterate the winners, and retire ads that spend past your break-even cost per purchase without converting.
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-30
+
+      Direct Answer: Under Meta Andromeda, creative variety decides how many people your ads can reach, so a creative strategy has to produce genuinely different ads, not small edits of one ad. Plan concepts from a hook and angle matrix: different buyer problems, promises, formats and creators. Run them in a few broad campaigns, test new concepts every week, iterate the winners, and retire ads that spend past your break-even cost per purchase without converting.
 
       
       Creative bank: The set of live and ready-to-launch ads in an account, planned so that it covers many different buyer motivations and formats rather than many versions of the same ad.
@@ -9294,7 +9346,9 @@ An in-house creative strategist, a freelancer or a performance creative agency. 
 URL: https://www.brandscalinghacks.com/blog/how-long-do-facebook-ads-take-to-work
 Summary: How long Facebook ads take to work for ecommerce: the learning phase, the first 30 days, when to judge results and what slows them down.
 
-Direct Answer: For an ecommerce store, Facebook ads usually need about one to two weeks for each new ad set to get through Meta's learning phase, and about 30 days of steady creative testing before you can judge the account fairly. Meta says an ad set needs about 50 optimisation events in a week to exit learning. Accounts with little budget, few purchases or poor tracking take longer.
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-30
+
+      Direct Answer: For an ecommerce store, Facebook ads usually need about one to two weeks for each new ad set to get through Meta's learning phase, and about 30 days of steady creative testing before you can judge the account fairly. Meta says an ad set needs about 50 optimisation events in a week to exit learning. Accounts with little budget, few purchases or poor tracking take longer.
 
       
       Learning phase: The period after an ad set launches, or after a significant edit, when Meta's delivery system is still exploring who to show ads to. Results are less stable until the ad set gathers enough optimisation events.
@@ -9411,7 +9465,9 @@ An experienced Meta ads agency for ecommerce can avoid common setup mistakes, fi
 URL: https://www.brandscalinghacks.com/blog/shopify-sales-dropped
 Summary: Shopify sales dropped? Work through tracking, traffic, conversion rate, order value and ads in order to find the cause before you change anything.
 
-Direct Answer: When Shopify sales drop, break revenue into its three parts before changing anything: sessions, conversion rate and average order value. Revenue equals sessions times conversion rate times order value, so whichever part fell points to the cause. Check tracking and site errors first, then traffic by channel, then the store's conversion funnel, then ads and creative fatigue.
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-30
+
+      Direct Answer: When Shopify sales drop, break revenue into its three parts before changing anything: sessions, conversion rate and average order value. Revenue equals sessions times conversion rate times order value, so whichever part fell points to the cause. Check tracking and site errors first, then traffic by channel, then the store's conversion funnel, then ads and creative fatigue.
 
       
       Revenue equation: Revenue = sessions x conversion rate x average order value. Splitting a sales drop into these three parts shows whether the problem is traffic, the store or order size.
