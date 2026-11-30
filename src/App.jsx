@@ -172,7 +172,7 @@ function App() {
     };
 
     const baseUrl = 'https://www.brandscalinghacks.com';
-    let title = 'DTC Marketing and Ecommerce Growth Agency | Brand Scaling';
+    let title = 'DTC Marketing Agency for Ecommerce Brands | Brand Scaling';
     let description = 'DTC marketing agency for brands doing $20K to $2M+ a month. $50M+ in Meta spend managed, 150+ verified case studies, ads, creative and CRO in one team.';
     let pagePath = '/';
 
@@ -225,7 +225,7 @@ function App() {
           pagePath = '/viral-creatives';
           break;
         case 'growth':
-          title = 'Ecommerce Growth Agency: Meta, TikTok & CRO | Brand Scaling';
+          title = 'Ecommerce Growth Agency for Scaling Brands | Brand Scaling';
           description = 'Ecommerce growth agency with $50M+ in ad spend managed across 150+ verified case studies. One engine for ads, creative, CRO and scale.';
           pagePath = '/growth';
           break;
@@ -260,8 +260,8 @@ function App() {
           pagePath = '/contact';
           break;
         case 'roas-calculator':
-          title = 'Ecommerce Profit & Break-Even Calculator | Brand Scaling';
-          description = 'Ecommerce profit calculator: enter price, product cost, fees and CAC to see break-even ROAS, profit per order and monthly profit. Free, no signup.';
+          title = 'ROAS Calculator for Ecommerce Brands | Brand Scaling';
+          description = 'Free ROAS calculator for ecommerce: enter price, costs and cost per purchase to get ROAS, break-even ROAS and profit per order. Formula and worked example.';
           pagePath = '/roas-calculator';
           break;
         case 'blog':
@@ -290,7 +290,7 @@ function App() {
           pagePath = '/404';
           break;
         default:
-          title = 'DTC Marketing and Ecommerce Growth Agency | Brand Scaling';
+          title = 'DTC Marketing Agency for Ecommerce Brands | Brand Scaling';
           description = 'DTC marketing agency for brands doing $20K to $2M+ a month. $50M+ in Meta spend managed, 150+ verified case studies, ads, creative and CRO in one team.';
           pagePath = '/';
           break;

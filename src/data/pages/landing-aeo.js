@@ -40,9 +40,39 @@ export const LANDING_AEO = {
         },
         links: [
           { href: '/case-studies', text: 'All case studies' },
-          { href: '/growth', text: 'How the growth engine works' },
+          { href: '/services', text: 'All services' },
+          { href: '/tools', text: 'Free ecommerce calculators' },
+          { href: '/growth', text: 'Ecommerce growth agency' },
           { href: '/book', text: 'Book a Brand Growth Audit' }
         ]
+      },
+      {
+        id: 'dtc-agency',
+        h2: 'What a DTC agency does for an ecommerce brand',
+        content: `A DTC agency works for brands that sell their own products direct to consumers, usually through a Shopify store. The job is to win new customers at a cost the margins can carry, and then bring them back. At Brand Scaling that means one team runs the paid ads, makes the creative, fixes the store pages the ads send traffic to, and builds the email and SMS that turn first orders into repeat orders.`
+      },
+      {
+        id: 'dtc-ecommerce-agency',
+        h2: 'DTC ecommerce agency: ads, store and retention in one team',
+        content: `As a DTC ecommerce agency we treat the ad account and the store as one system. A winning ad sent to a slow mobile page loses money, and a great page with no new creative stops growing. So the same people who brief the ads also change the product page, the offer and the post-purchase flow, and every change is checked against Shopify revenue rather than one platform's dashboard.`
+      },
+      {
+        id: 'dtc-growth-agency',
+        h2: 'DTC growth agency: the order we fix things',
+        content: `A DTC growth agency is judged on what it grows, so the order of work matters more than the number of tactics.`,
+        list: [
+          '1. Unit economics: margin per order and break-even ROAS, set before any budget increase.',
+          '2. Tracking: Meta pixel and Conversions API checked against real Shopify orders.',
+          '3. Store and offer: the pages, bundles and checkout the paid traffic lands on.',
+          '4. Creative: 30 to 50+ new ads a month, tested every week.',
+          '5. Scale: budget raised in steps, then TikTok and Google added once creative output is steady.',
+          '6. Retention: Klaviyo flows that raise repeat purchases and lifetime value.'
+        ]
+      },
+      {
+        id: 'dtc-performance-agency',
+        h2: 'DTC performance agency: how results are measured',
+        content: `A DTC performance agency should be measured on numbers the brand can check itself. We report Shopify revenue, blended MER (total revenue divided by total marketing spend), new-customer CAC and contribution margin after ad spend. Platform ROAS is used to manage campaigns, not to judge the month, because each ad platform claims credit for some of the same sales.`
       },
       {
         id: 'dtc-agency-types',
@@ -160,6 +190,62 @@ export const LANDING_AEO = {
           { href: '/shopify-plus-agency', text: 'Shopify Plus agency' },
           { href: '/cro-agency', text: 'Ecommerce CRO agency' },
           { href: '/shopify-marketing-agency', text: 'Shopify marketing agency' }
+        ]
+      },
+      {
+        id: 'shopify-agency-services',
+        h2: 'Shopify agency services for scaling brands',
+        content: `What our Shopify experts work on, and when each one is the right starting point.`,
+        table: {
+          headers: ['Service', 'What it covers', 'Start here when'],
+          rows: [
+            ['Shopify CRO', 'Research-led tests on product pages, offers, bundles, cart and checkout', 'Traffic is steady but conversion rate or AOV is flat'],
+            ['Store builds and redesigns', 'Theme builds and redesigns of the pages paid traffic lands on, mobile first', 'The store is slow, dated or does not match your ads'],
+            ['Shopify migration', 'Moves from WooCommerce and other platforms, with a redirect map and tracking rebuilt before launch', 'Your platform is holding back speed, apps or checkout'],
+            ['Shopify Plus', 'Growth, conversion and migration work for high-volume stores', 'You are on Plus or outgrowing standard Shopify'],
+            ['Landing pages for ads', 'Pages built for one product, offer or angle from the ad account', 'Ads send cold traffic to generic product pages'],
+            ['Post-purchase and retention', 'Upsells after checkout and Klaviyo flows', 'First orders are profitable but repeat rate is low']
+          ]
+        },
+        links: [
+          { href: '/cro-agency', text: 'Shopify CRO agency' },
+          { href: '/shopify-migration-agency', text: 'Shopify migration agency' },
+          { href: '/shopify-plus-agency', text: 'Shopify Plus agency' }
+        ]
+      },
+      {
+        id: 'shopify-agency-process',
+        h2: 'How our Shopify agency process works',
+        content: `Every engagement follows the same order, so the work that moves revenue most is done first.`,
+        list: [
+          '1. Brand Growth Audit: store speed, product pages, checkout, tracking and the ads that feed the store.',
+          '2. Fix list: the changes ranked by expected revenue impact, with the first fixes live in the first 14 days.',
+          '3. Build: pages and offers changed or rebuilt, mobile first, with tracking checked against Shopify orders.',
+          '4. Test: one change at a time on the pages with the most paid traffic, judged on revenue per session.',
+          '5. Scale: winning pages and offers rolled into the ad account, with a monthly review of conversion rate, AOV and margin.'
+        ]
+      },
+      {
+        id: 'shopify-agency-pricing',
+        h2: 'Shopify agency pricing approach',
+        content: `There are three different costs, and they should not be mixed up. Shopify charges for the platform plan. Builds and migrations are quoted as projects once the scope is clear. Ongoing growth and CRO work is a monthly fee quoted after the free Brand Growth Audit. We do not publish fixed prices because a migration from another platform and a product page rebuild are very different amounts of work.`
+      },
+      {
+        id: 'shopify-agency-results',
+        h2: 'Published results from DTC brands we work with',
+        content: `Results with dashboard proof from published case studies. Each one links to the full case study.`,
+        table: {
+          headers: ['Brand', 'Result'],
+          rows: [
+            ['Clinical skincare store', '5.25% store conversion rate in a $61,000 month'],
+            ['Skincare brand', '$146,184 in 27 days at 3.64x ROAS, 957 orders'],
+            ['Fitness brand', '$307,950 in 30 days, 2,053 units']
+          ]
+        },
+        links: [
+          { href: '/cases/skincare-case-study-146184-in-27-days', text: '$146,184 in 27 days' },
+          { href: '/cases/307950-revenue-fitness-brand-2053-units-30-days', text: '$307,950 in 30 days' },
+          { href: '/tools/conversion-rate-calculator', text: 'Conversion rate calculator' }
         ]
       }
     ]

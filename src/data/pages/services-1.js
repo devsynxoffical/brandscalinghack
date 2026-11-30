@@ -3,8 +3,9 @@ export default [
     path: '/tiktok-shop-agency',
     kind: 'service',
     primaryKeyword: 'tiktok shop agency',
+    secondaryKeywords: ['tiktok shop scaling services', 'tiktok shop management'],
     titleTag: 'TikTok Shop Agency and Scaling Services | Brand Scaling',
-    updated: '2026-11-09',
+    updated: '2026-11-30',
     metaDescription: 'TikTok Shop agency for DTC brands in the USA. Creator outreach, 30 to 50+ new creatives a month, GMV Max and Spark Ads managed for profit.',
     h1: 'TikTok Shop Agency for DTC Brands That Want In-App Sales',
     eyebrow: 'TikTok Shop Agency',
@@ -75,6 +76,22 @@ That changes the economics. On TikTok Shop you are paying a platform referral fe
 It is a weaker fit for high-ticket products that need long consideration, items that cannot ship quickly in the market you sell to, or brands whose margin is already tight on Shopify. In those cases we will say so in the audit and point the budget to the channel that pays back.
 
 Our typical partners already do about $20K to $2M+ a month in revenue with product-market fit. A new brand can open a TikTok Shop, but it rarely makes sense to make the shop the first channel before the offer is proven.`
+      },
+      {
+        id: 'tiktok-shop-fees',
+        h2: 'TikTok Shop fees: what you pay before profit',
+        content: `Before any agency fee, every TikTok Shop order carries platform and partner costs, and they decide whether a product can be profitable on the Shop at all. The rates change and differ by category and market, so check TikTok's own seller pages on the day you plan, and model them per order rather than as a monthly average.`,
+        list: [
+          'Referral fee: a percentage of each sale, set by product category. TikTok Shop Seller University lists the current rates.',
+          'Affiliate commission: the rate you set for creators who sell your product, paid only on their sales.',
+          'Shop Ads and GMV Max spend: the ad budget that pushes products and creator videos.',
+          'Samples and shipping: free product sent to creators, plus fulfilment and shipping per order.',
+          'Your break-even: price minus product cost, all of the above, returns and payment costs. Our TikTok Shop break-even ROAS calculator works it out.'
+        ],
+        sources: [
+          { href: 'https://seller-us.tiktok.com/university/essay?knowledge_id=5988482086864682&lang=en', text: 'TikTok Shop referral fees by category' },
+          { href: 'https://ads.tiktok.com/help/article/about-open-collaborations-in-seller-center', text: 'About open collaborations in Seller Center' }
+        ]
       },
       {
         id: 'pricing',
@@ -230,8 +247,9 @@ We have not published Google Shopping case studies, so we will not promise you a
     path: '/cro-agency',
     kind: 'service',
     primaryKeyword: 'ecommerce cro agency',
+    secondaryKeywords: ['shopify cro agency', 'dtc cro'],
     titleTag: 'Ecommerce CRO Agency for Shopify Brands | Brand Scaling',
-    updated: '2026-11-10',
+    updated: '2026-11-30',
     metaDescription: 'Ecommerce CRO agency for Shopify brands: research-led tests on product pages, offers and checkout. One clinical skincare store reached 5.25% conversion.',
     h1: 'Ecommerce CRO Agency for Shopify Stores Running Paid Ads',
     eyebrow: 'Ecommerce CRO Agency',
@@ -295,6 +313,27 @@ For testing, we run one clear hypothesis at a time on high-traffic pages, with a
           'Ongoing: new landing pages matched to new ad angles as the creative team ships them.'
         ],
         content: `For brands that need dedicated funnels or advertorial landing pages for cold traffic, we build those too, using the frameworks from our sister site FunnelsThatPrint.`
+      },
+      {
+        id: 'cro-test-examples',
+        h2: 'Shopify CRO test examples: what we test first',
+        content: `As a Shopify CRO agency we start where paid traffic lands and where the money leaks. These are typical first tests; the order comes from the research on your store, not from a template.`,
+        table: {
+          headers: ['Area', 'Example test', 'Why it is tested early'],
+          rows: [
+            ['Product page first screen', 'Lead with the benefit and proof from the winning ad angle', 'Most paid visitors decide in the first screen on mobile'],
+            ['Offer', 'Bundle or quantity break against a single-unit discount', 'Raises order value without lowering price'],
+            ['Reviews and proof', 'Reviews and before-and-after content moved above the fold', 'Cold traffic from ads needs trust before it scrolls'],
+            ['Speed', 'Remove or defer heavy apps and scripts on top landing pages', 'Slow mobile pages lose paid clicks before they load'],
+            ['Cart and checkout', 'Shipping cost and delivery date shown before checkout', 'Late surprises are a common reason for checkout drop-off'],
+            ['Post-purchase', 'One-click upsell after payment', 'Adds revenue without touching conversion rate']
+          ]
+        }
+      },
+      {
+        id: 'cro-results',
+        h2: 'DTC CRO results',
+        content: `A clinical skincare store we work with reached a 5.25% store conversion rate in a $61,000 month. Use the conversion rate calculator to see what a half-point lift is worth at your own traffic and order value before you decide whether CRO is worth paying for.`
       },
       {
         id: 'pricing',

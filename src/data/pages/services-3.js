@@ -6,9 +6,9 @@ export default [
   {
     path: '/shopify-plus-agency',
     kind: 'service',
-    updated: '2026-11-25',
+    updated: '2026-11-30',
     primaryKeyword: 'shopify plus agency',
-    secondaryKeywords: ['shopify plus marketing agency', 'shopify plus cro agency', 'shopify plus growth agency'],
+    secondaryKeywords: ['shopify plus migration', 'shopify plus development', 'shopify plus marketing agency', 'shopify plus cro agency', 'shopify plus growth agency'],
     titleTag: 'Shopify Plus Agency for DTC Brands | Brand Scaling',
     metaDescription: 'Shopify Plus agency for DTC brands that need growth, not just a build: Meta and TikTok ads, creative and Plus checkout CRO. Book a free Brand Growth Audit.',
     h1: 'Shopify Plus Agency for High-Volume DTC Brands',
@@ -60,6 +60,24 @@ Our partners typically do $20K to $2M+ a month in revenue and spend at least $10
         id: 'plus-pricing',
         h2: 'How Shopify Plus agency pricing works',
         content: `Shopify charges for the Plus plan itself; that is separate from any agency. Our fee is a monthly amount quoted after the free Brand Growth Audit, sometimes combined with a share of ad spend, and your ad spend is paid directly to the platforms. Partners typically spend at least $10,000 to $20,000 a month on ads.`
+      },
+      {
+        id: 'plus-migration',
+        h2: 'Shopify Plus migration: moving without losing sales',
+        content: `A move to Shopify Plus, from standard Shopify or from another platform such as WooCommerce, is a development project with a marketing risk: rankings, ad tracking and email flows can break on launch day. We plan the migration around the revenue it has to protect.`,
+        list: [
+          '1. Audit: products, customers, order history, apps, integrations and every URL that gets search or ad traffic.',
+          '2. Redirect map: each old URL sent to its new Shopify URL with a 301 redirect, so search rankings carry over.',
+          '3. Build and data import on a staging store, with checkout, discounts and taxes tested.',
+          '4. Tracking rebuilt before launch: Meta pixel and Conversions API, Google tags and Klaviyo events.',
+          '5. Launch at a quiet trading time, then check orders, redirects and tracking against the old store for the first weeks.'
+        ]
+      },
+      {
+        id: 'plus-fees',
+        h2: 'Shopify Plus fees vs agency fees',
+        content: `There are two separate costs. Shopify charges the Plus platform fee, which depends on the contract term and includes a variable fee for high-volume merchants; check the current amount on Shopify's own Plus pricing page, because it changes. The agency fee covers the work: for us, a monthly fee quoted after the free Brand Growth Audit, with migration or build work quoted as a project. Your ad spend is paid directly to Meta, TikTok and Google.`,
+        sources: [{ href: 'https://www.shopify.com/plus/pricing', text: 'Shopify Plus pricing' }]
       },
       {
         id: 'plus-choose',
@@ -186,11 +204,11 @@ We run Shopify marketing as one system. The same team plans the offer, writes th
     path: '/ecommerce-advertising',
     kind: 'service',
     updated: '2026-11-20',
-    primaryKeyword: 'ecommerce advertising',
-    secondaryKeywords: ['ecommerce ads agency', 'ecommerce ppc agency', 'ecommerce advertising agency', 'online store advertising'],
+    primaryKeyword: 'ecommerce advertising agency',
+    secondaryKeywords: ['ecommerce ppc agency', 'facebook ads agency for ecommerce', 'ecommerce performance marketing agency', 'ecommerce ads agency', 'ecommerce advertising'],
     titleTag: 'Ecommerce Advertising Agency for DTC Brands | Brand Scaling',
     metaDescription: 'Ecommerce advertising for DTC brands: Meta, TikTok and Google Shopping ads run by one ecommerce ads agency, with budgets set from your break-even ROAS.',
-    h1: 'Ecommerce Advertising Agency for DTC Brands',
+    h1: 'Ecommerce Advertising Agency That Scales Profitably',
     eyebrow: 'Ecommerce Advertising',
     quickAnswer: {
       question: 'What is ecommerce advertising?',
@@ -277,11 +295,11 @@ The free Meta ads budget calculator turns a revenue goal into daily spend, targe
     path: '/ecommerce-email-marketing',
     kind: 'service',
     updated: '2026-11-20',
-    primaryKeyword: 'ecommerce email marketing',
-    secondaryKeywords: ['email marketing for ecommerce', 'ecommerce email flows', 'shopify email marketing', 'ecommerce email marketing agency'],
-    titleTag: 'Ecommerce Email Marketing for DTC Brands | Brand Scaling',
+    primaryKeyword: 'email marketing agency for ecommerce',
+    secondaryKeywords: ['ecommerce email and sms', 'ecommerce email marketing', 'email marketing for ecommerce', 'ecommerce email flows'],
+    titleTag: 'Email Marketing Agency for Ecommerce Brands | Brand Scaling',
     metaDescription: 'Ecommerce email marketing for DTC brands: the Klaviyo flows that matter, campaigns, list growth, segmentation and deliverability, tied to your ad spend.',
-    h1: 'Ecommerce Email Marketing for DTC Brands',
+    h1: 'Email Marketing Agency for Ecommerce',
     eyebrow: 'Email Marketing',
     quickAnswer: {
       question: 'What is ecommerce email marketing?',
@@ -360,5 +378,90 @@ That is why we plan email and paid ads together: the ad creative, the offer and 
     related: ['/klaviyo-email-sms-agency', '/retention-marketing-agency', '/tools/ltv-calculator', '/shopify-marketing-agency', '/ecommerce-advertising', '/blog/ecommerce-email-flows'],
     cta: { heading: 'Get your email flows reviewed', text: 'Book a free Brand Growth Audit. We check your flows, list growth and deliverability alongside your ads, and show what to fix first.' },
     serviceType: 'Ecommerce email and SMS marketing for DTC brands'
+  },
+  {
+    path: '/shopify-migration-agency',
+    kind: 'service',
+    published: '2026-11-30',
+    updated: '2026-11-30',
+    primaryKeyword: 'shopify migration agency',
+    secondaryKeywords: ['dtc shopify migration agency', 'migrate to shopify', 'woocommerce to shopify'],
+    titleTag: 'Shopify Migration Agency for DTC Brands | Brand Scaling',
+    metaDescription: 'Shopify migration agency for DTC brands: move from WooCommerce and other platforms with URLs, redirects, data and ad tracking kept intact.',
+    h1: 'Shopify Migration Agency',
+    eyebrow: 'Shopify Migration',
+    quickAnswer: {
+      question: 'What does a Shopify migration agency do?',
+      answer: `A Shopify migration agency moves an online store from another platform, such as WooCommerce, to Shopify or Shopify Plus without losing sales. It moves products, customers and order history, maps every old URL to its new address with 301 redirects so search rankings carry over, and rebuilds ad and email tracking before launch so paid campaigns keep working.`
+    },
+    intro: `Most migration problems are not technical. They are lost rankings because redirects were missed, ad accounts that stop optimising because the pixel broke on launch day, and email flows that went quiet because events were not reconnected.
+
+We run Shopify migrations for DTC brands as a revenue project. The same team that runs your Meta, TikTok and Google ads plans the move, so tracking, landing pages and email are ready before the new store goes live.`,
+    sections: [
+      {
+        id: 'who-it-is-for',
+        h2: 'Who a Shopify migration is for',
+        content: `A move to Shopify makes sense when your current platform is holding back the things that drive revenue: page speed on mobile, the apps and checkout features you need, or the time your team spends keeping the store running. It fits DTC brands with an established catalogue and steady sales that want to keep growing through paid ads while they move.`,
+        list: [
+          'WooCommerce stores where plugins, hosting and updates slow the site or the team.',
+          'Stores on other platforms that need Shopify apps, Shop Pay or a faster checkout.',
+          'Standard Shopify stores moving up to Shopify Plus for volume or checkout needs.'
+        ]
+      },
+      {
+        id: 'process',
+        h2: 'Our Shopify migration process',
+        content: `Every migration follows the same steps, with checks at the end of each one.`,
+        list: [
+          '1. Audit: catalogue, customers, order history, apps, integrations and every URL that gets search or ad traffic.',
+          '2. Plan: what moves as it is, what gets rebuilt, which apps replace which plugins, and the launch date.',
+          '3. Build: theme and key pages built on a staging store, mobile first, matched to your best-selling ad angles.',
+          '4. Data import: products, variants, customers and order history moved and spot-checked.',
+          '5. Redirects: a full map from old URLs to new ones, loaded as 301 redirects and tested before launch.',
+          '6. Tracking: Meta pixel and Conversions API, Google tags and Klaviyo events set up and tested on staging.',
+          '7. Launch and watch: launch at a quiet trading time, then compare orders, traffic, redirects and tracking against the old store.'
+        ]
+      },
+      {
+        id: 'seo-protection',
+        h2: 'Protecting SEO during a Shopify migration',
+        content: `Search rankings belong to URLs. When a URL changes and nothing tells Google where the page went, the ranking is usually lost. Shopify uses fixed URL patterns such as /products/ and /collections/, so most stores moving from WooCommerce end up with different URLs for almost every page.`,
+        list: [
+          'Export every URL that has had search impressions, backlinks or ad traffic, not only the sitemap.',
+          'Map each one to the closest new page and load the redirects before launch.',
+          'Keep titles, descriptions and main page copy for pages that already rank.',
+          'Submit the new sitemap in Search Console on launch day and check crawl errors in the first weeks.'
+        ]
+      },
+      {
+        id: 'timeline',
+        h2: 'Shopify migration timeline',
+        content: `The timeline depends on catalogue size, custom features and how much of the design is rebuilt, so we set it after the audit rather than quoting a standard number. The plan always leaves time for a full test on staging and avoids launching in your busiest trading weeks, such as the run-up to Black Friday.`
+      },
+      {
+        id: 'migration-vs-in-house',
+        h2: 'Migration agency vs doing it in-house',
+        content: `A small store with a simple catalogue can move with Shopify's own import tools. The risk grows with traffic and ad spend, because a broken redirect or pixel costs more every day it goes unnoticed.`,
+        table: {
+          headers: ['', 'In-house or import app', 'Shopify migration agency'],
+          rows: [
+            ['Best for', 'Small catalogues, little search traffic', 'Stores with rankings, ad spend and email revenue to protect'],
+            ['Redirects', 'Often only the main pages', 'Every URL with traffic or links mapped and tested'],
+            ['Ad and email tracking', 'Rebuilt after launch, if noticed', 'Rebuilt and tested on staging before launch'],
+            ['After launch', 'Fix issues as customers report them', 'Orders, traffic and tracking checked against the old store']
+          ]
+        }
+      }
+    ],
+    faqs: [
+      { question: 'How do I migrate from WooCommerce to Shopify?', answer: 'Export products, customers and orders, import them into Shopify, rebuild the theme and key pages, map every old URL to its new Shopify URL with 301 redirects, and set up your ad and email tracking again before you switch the domain. Test everything on the new store before launch.' },
+      { question: 'Will I lose my Google rankings when I move to Shopify?', answer: 'Not if every URL that gets traffic or links is redirected to the matching new page and the main copy of ranking pages is kept. Rankings are usually lost when redirects are missed or pages are merged without a plan.' },
+      { question: 'Can my ads keep running during a Shopify migration?', answer: 'Yes. We set up the Meta pixel, Conversions API and Google tags on the new store before launch, and check purchase events against real orders after the switch, so campaigns keep optimising.' },
+      { question: 'How much does a Shopify migration cost?', answer: 'It is quoted as a project after the audit, because a small catalogue on a ready theme and a large store with custom features are very different amounts of work. Shopify charges separately for its plan.' },
+      { question: 'Do you also migrate to Shopify Plus?', answer: 'Yes. We move stores from standard Shopify or other platforms to Shopify Plus, with the same redirect and tracking plan.' }
+    ],
+    related: ['/shopify-agency', '/shopify-plus-agency', '/cro-agency', '/tools/conversion-rate-calculator', '/shopify-marketing-agency'],
+    cta: { heading: 'Plan your Shopify migration', text: 'Book a free Brand Growth Audit. We review your store, traffic and tracking and tell you what a move to Shopify needs to protect.' },
+    serviceType: 'Shopify migration for DTC brands'
   }
 ];

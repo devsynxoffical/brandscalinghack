@@ -416,6 +416,22 @@ Every week the numbers decide what happens next. Ads that hold attention but do 
     },
     sections: [
       {
+        id: 'roas-formula',
+        h2: 'The ROAS formula',
+        content: `ROAS (return on ad spend) = revenue from ads / ad spend
+
+Break-even ROAS = 1 / contribution margin as a share of the selling price
+
+Contribution margin per order = price - product cost - shipping - payment fees - returns allowance
+
+Example: a $60 product with $24 of total costs leaves $36, which is 60% of the price. Break-even ROAS is 1 / 0.60 = 1.67x. Below 1.67x each order loses money after ads; above it, each order makes a profit. The calculator above does this for you and also shows the ROAS needed for the cost per purchase you enter.`,
+        links: [
+          { href: '/tools/break-even-roas-calculator', text: 'Break-even ROAS calculator' },
+          { href: '/blog/what-is-roas', text: 'What is ROAS?' },
+          { href: '/ecommerce-advertising', text: 'Ecommerce advertising agency' }
+        ]
+      },
+      {
         id: 'worked-example',
         h2: 'Worked example: reading the default numbers',
         content: `The calculator opens with an example product: a $69 retail price, a $14 product cost, a $22 cost per purchase and 30 orders a day. Here is how to read what it returns. These are example numbers, not a benchmark.

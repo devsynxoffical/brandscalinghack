@@ -90,11 +90,15 @@ export const shopifyFaqs = [
   },
   {
     question: 'How much is Shopify Plus per month?',
-    answer: "Shopify Plus standard plans start at approximately $2,000 per month for standard licensing or a variable fee based on transaction volume for high-revenue merchants. Check Shopify's official pricing page for real-time updates."
+    answer: 'Shopify sets the Plus price, not the agency, and it changes over time: it is a monthly platform fee that depends on the contract term, with a variable fee for high-volume merchants. Check the current figure on Shopify\'s own Plus pricing page (shopify.com/plus/pricing) before you budget. Agency fees are separate.'
   },
   {
     question: 'How do I choose the best Shopify agency in the USA?',
     answer: 'Evaluate live conversion rate case studies rather than static portfolios. Verify that the agency understands paid acquisition (Meta/TikTok), confirms you maintain 100% code ownership, and runs ongoing A/B hypothesis testing after launch.'
+  },
+  {
+    question: 'Do you migrate stores to Shopify?',
+    answer: 'Yes. We move DTC stores to Shopify or Shopify Plus from WooCommerce and other platforms, keeping URLs, redirects, products, customers and order history intact so search rankings and ad tracking carry over. The ads keep running during the move.'
   },
   {
     question: 'How long does a Shopify store rebuild take?',

@@ -7,9 +7,10 @@ export default [
     kind: 'tool',
     tool: 'break-even-roas',
     primaryKeyword: 'break even roas calculator',
-    titleTag: 'Break Even ROAS Calculator for Ecommerce | Brand Scaling',
+    secondaryKeywords: ['tiktok shop break even roas calculator', 'break even roas formula'],
+    titleTag: 'Break-Even ROAS Calculator for Ecommerce Brands',
     metaDescription: `Free break even ROAS calculator for ecommerce. Enter price, COGS, shipping and fees to get your break-even ROAS, CPA and contribution margin per order.`,
-    h1: 'Break Even ROAS Calculator',
+    h1: 'Break-Even ROAS Calculator',
     eyebrow: 'Free Ecommerce Tool',
     quickAnswer: {
       question: 'What is break-even ROAS?',
@@ -113,7 +114,7 @@ The break-even CPA is often more useful day to day than the ROAS figure, because
         answer: `Improve contribution margin. You can raise prices, increase order value with bundles or upsells, negotiate lower product costs, reduce fulfilment fees or cut free shipping thresholds that erode margin. Each change lowers the ROAS your ads need to reach, which gives campaigns more room to scale before they hit the floor.`,
       },
     ],
-    related: ['/tools', '/glossary/contribution-margin', '/roas-calculator', '/roas-improvement-agency', '/meta-ads-audit', '/blog/good-roas-for-ecommerce'],
+    related: ['/tools', '/ecommerce-advertising', '/tools/tiktok-shop-break-even-roas-calculator', '/glossary/contribution-margin', '/roas-calculator', '/roas-improvement-agency', '/meta-ads-audit', '/blog/good-roas-for-ecommerce'],
     cta: {
       heading: 'Not sure your ROAS is profitable?',
       text: `Book a Brand Growth Audit. Gaurav reviews your ad account, creative, store and unit economics with you and shows where margin is leaking.`,
@@ -128,7 +129,7 @@ The break-even CPA is often more useful day to day than the ROAS figure, because
     titleTag: 'MER Calculator: Marketing Efficiency Ratio | Brand Scaling',
     updated: '2026-11-15',
     metaDescription: `Free MER calculator for ecommerce brands: total revenue divided by total marketing spend, plus aMER and your advertising-to-sales ratio (MER's inverse).`,
-    h1: 'MER Calculator for Ecommerce Brands',
+    h1: 'MER Calculator',
     eyebrow: 'Free Ecommerce Tool',
     quickAnswer: {
       question: 'What is MER in ecommerce?',
@@ -246,10 +247,11 @@ The two answer the same question from opposite sides: MER says how much revenue 
     path: '/tools/cac-calculator',
     kind: 'tool',
     tool: 'cac',
-    primaryKeyword: 'ecommerce cac calculator',
-    titleTag: 'Ecommerce CAC Calculator: Cost per Customer | Brand Scaling',
+    primaryKeyword: 'cac calculator',
+    secondaryKeywords: ['customer acquisition cost calculator', 'ecommerce cac calculator'],
+    titleTag: 'CAC Calculator: Customer Acquisition Cost | Brand Scaling',
     metaDescription: `Free ecommerce CAC calculator. Add ad spend, agency and creative costs and new customers to get CAC, then see if your first order covers it.`,
-    h1: 'Ecommerce CAC Calculator',
+    h1: 'CAC Calculator',
     eyebrow: 'Free Ecommerce Tool',
     quickAnswer: {
       question: 'How do you calculate CAC for an ecommerce store?',
@@ -350,7 +352,7 @@ Track CAC monthly and alongside spend. CAC almost always rises as budgets grow, 
         answer: `Monthly is the most useful cadence, because weekly figures are distorted by sales, payday cycles and delayed conversions. Review it whenever you make a large budget change or launch a new channel. Keep the definition of acquisition costs the same each month so you are comparing like with like over time.`,
       },
     ],
-    related: ['/tools', '/glossary/cac', '/roas-calculator', '/meta-ads-agency', '/blog/how-to-lower-cac', '/tools/ltv-calculator'],
+    related: ['/tools', '/ecommerce-advertising', '/glossary/cac', '/roas-calculator', '/meta-ads-agency', '/blog/how-to-lower-cac', '/tools/ltv-calculator'],
     cta: {
       heading: 'Is your CAC rising faster than your sales?',
       text: `Book a Brand Growth Audit. We review your ad account, creative and store together and find the levers that bring acquisition cost back down.`,
@@ -361,10 +363,11 @@ Track CAC monthly and alongside spend. CAC almost always rises as budgets grow, 
     path: '/tools/ltv-calculator',
     kind: 'tool',
     tool: 'ltv',
-    primaryKeyword: 'customer ltv calculator',
-    titleTag: 'Customer LTV Calculator for DTC Brands | Brand Scaling',
+    primaryKeyword: 'ltv calculator',
+    secondaryKeywords: ['customer lifetime value calculator', 'clv calculator', 'ecommerce ltv'],
+    titleTag: 'LTV Calculator: Customer Lifetime Value for Ecommerce',
     metaDescription: `Free customer LTV calculator for DTC brands. Enter AOV, margin, order frequency and lifespan to get revenue LTV, gross-profit LTV, LTV:CAC and payback.`,
-    h1: 'Customer LTV Calculator',
+    h1: 'LTV Calculator',
     eyebrow: 'Free Ecommerce Tool',
     quickAnswer: {
       question: 'How do you calculate customer lifetime value?',
@@ -467,7 +470,7 @@ LTV:CAC tells you how much value each acquisition dollar creates over time. Payb
         answer: `Raise purchase frequency with replenishment reminders, post-purchase flows and subscriptions. Raise order value with bundles and upsells. Protect margin by limiting deep discounts to returning customers. Improve the product experience so fewer customers churn after the first order. Each change lifts gross-profit LTV and shortens the payback period on acquisition.`,
       },
     ],
-    related: ['/tools', '/glossary/ltv', '/roas-calculator', '/retention-marketing-agency', '/tools/cac-calculator', '/blog/ecommerce-email-flows'],
+    related: ['/tools', '/ecommerce-email-marketing', '/cro-agency', '/glossary/ltv', '/roas-calculator', '/retention-marketing-agency', '/tools/cac-calculator', '/blog/ecommerce-email-flows'],
     cta: {
       heading: 'Want customers who come back?',
       text: `Book a Brand Growth Audit. We look at acquisition and retention together so your ad spend is set against what customers are really worth.`,
@@ -478,10 +481,11 @@ LTV:CAC tells you how much value each acquisition dollar creates over time. Payb
     path: '/tools/aov-calculator',
     kind: 'tool',
     tool: 'aov',
-    primaryKeyword: 'average order value calculator',
-    titleTag: 'Average Order Value Calculator for Shopify | Brand Scaling',
+    primaryKeyword: 'aov calculator',
+    secondaryKeywords: ['average order value calculator'],
+    titleTag: 'AOV Calculator: Average Order Value | Brand Scaling',
     metaDescription: `Free average order value calculator for Shopify stores. Get your AOV from revenue and orders, then model how a bundle offer would lift AOV and revenue.`,
-    h1: 'Average Order Value Calculator',
+    h1: 'AOV Calculator',
     eyebrow: 'Free Ecommerce Tool',
     quickAnswer: {
       question: 'How do you calculate average order value?',
@@ -710,6 +714,7 @@ Target CPA is the number to manage daily. If cost per purchase holds at or below
     kind: 'tool',
     tool: 'conversion-rate',
     primaryKeyword: 'conversion rate calculator',
+    secondaryKeywords: ['ecommerce conversion rate calculator', 'checkout conversion rate calculator'],
     titleTag: 'Conversion Rate Calculator for Ecommerce | Brand Scaling',
     updated: '2026-11-11',
     metaDescription: `Free ecommerce conversion rate calculator. Enter sessions, orders and AOV to get conversion rate, revenue per session and the value of a 0.5 point lift.`,
@@ -758,6 +763,17 @@ That is 300 extra orders without spending another dollar on ads. Over a year, th
             ['Extra monthly revenue at +0.5 points', '$21,000'],
           ],
         },
+      },
+      {
+        id: 'checkout-conversion-rate',
+        h2: 'Checkout conversion rate: how to calculate it',
+        content: `Checkout conversion rate measures only the last step: of the shoppers who started checkout, how many finished an order. Use the same calculator with checkout sessions in place of all sessions.
+
+Checkout conversion rate = orders / sessions that reached checkout
+
+Example: 1,200 sessions reached checkout and 780 orders were placed, which gives 780 / 1,200 = 65%. The other 35% left at the payment, shipping or account step. Shopify's conversion rate breakdown shows how many sessions reached checkout, so you can track this figure month by month.
+
+A low checkout rate points at shipping costs shown too late, forced account creation, missing payment methods or a slow mobile checkout. A low overall conversion rate with a healthy checkout rate points earlier, at the product page, the offer or the traffic itself.`
       },
       {
         id: 'reading-the-result',

@@ -7,10 +7,11 @@ export default [
   {
     path: '/for/pet-brands',
     kind: 'industry',
-    primaryKeyword: 'pet brand marketing agency',
-    titleTag: 'Pet Brand Marketing Agency for DTC | Brand Scaling',
+    primaryKeyword: 'pet marketing agency',
+    secondaryKeywords: ['pet brand marketing agency'],
+    titleTag: 'Pet Marketing Agency for DTC Pet Brands | Brand Scaling',
     metaDescription: `Pet brand marketing agency for DTC brands: emotional UGC, vet-trust creative, subscription offers for food and treats, and Meta, TikTok and email growth.`,
-    h1: 'Pet Brand Marketing Agency for DTC Pet Food, Treats and Supplies',
+    h1: 'Pet Marketing Agency for DTC Pet Brands',
     eyebrow: 'Pet Brands',
     quickAnswer: {
       question: 'What does a pet brand marketing agency do?',

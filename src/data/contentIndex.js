@@ -51,9 +51,9 @@ export const CONTENT_INDEX = [
   {
     "path": "/creative-strategy-agency",
     "kind": "service",
-    "titleTag": "Ecommerce Creative Strategy Agency | Brand Scaling",
+    "titleTag": "Performance Creative Agency for Ecommerce | Brand Scaling",
     "metaDescription": "Ecommerce creative strategy for DTC ad accounts: angle research, a 45+ hook and angle matrix, briefs, weekly testing and iteration on winning ads.",
-    "h1": "Ecommerce Creative Strategy for Paid Social",
+    "h1": "Performance Creative Agency for Ecommerce Ad Accounts",
     "eyebrow": "Creative Strategy"
   },
   {
@@ -109,16 +109,24 @@ export const CONTENT_INDEX = [
     "kind": "service",
     "titleTag": "Ecommerce Advertising Agency for DTC Brands | Brand Scaling",
     "metaDescription": "Ecommerce advertising for DTC brands: Meta, TikTok and Google Shopping ads run by one ecommerce ads agency, with budgets set from your break-even ROAS.",
-    "h1": "Ecommerce Advertising Agency for DTC Brands",
+    "h1": "Ecommerce Advertising Agency That Scales Profitably",
     "eyebrow": "Ecommerce Advertising"
   },
   {
     "path": "/ecommerce-email-marketing",
     "kind": "service",
-    "titleTag": "Ecommerce Email Marketing for DTC Brands | Brand Scaling",
+    "titleTag": "Email Marketing Agency for Ecommerce Brands | Brand Scaling",
     "metaDescription": "Ecommerce email marketing for DTC brands: the Klaviyo flows that matter, campaigns, list growth, segmentation and deliverability, tied to your ad spend.",
-    "h1": "Ecommerce Email Marketing for DTC Brands",
+    "h1": "Email Marketing Agency for Ecommerce",
     "eyebrow": "Email Marketing"
+  },
+  {
+    "path": "/shopify-migration-agency",
+    "kind": "service",
+    "titleTag": "Shopify Migration Agency for DTC Brands | Brand Scaling",
+    "metaDescription": "Shopify migration agency for DTC brands: move from WooCommerce and other platforms with URLs, redirects, data and ad tracking kept intact.",
+    "h1": "Shopify Migration Agency",
+    "eyebrow": "Shopify Migration"
   },
   {
     "path": "/for/skincare-beauty",
@@ -187,9 +195,9 @@ export const CONTENT_INDEX = [
   {
     "path": "/for/pet-brands",
     "kind": "industry",
-    "titleTag": "Pet Brand Marketing Agency for DTC | Brand Scaling",
+    "titleTag": "Pet Marketing Agency for DTC Pet Brands | Brand Scaling",
     "metaDescription": "Pet brand marketing agency for DTC brands: emotional UGC, vet-trust creative, subscription offers for food and treats, and Meta, TikTok and email growth.",
-    "h1": "Pet Brand Marketing Agency for DTC Pet Food, Treats and Supplies",
+    "h1": "Pet Marketing Agency for DTC Pet Brands",
     "eyebrow": "Pet Brands"
   },
   {
@@ -403,9 +411,9 @@ export const CONTENT_INDEX = [
   {
     "path": "/tools/break-even-roas-calculator",
     "kind": "tool",
-    "titleTag": "Break Even ROAS Calculator for Ecommerce | Brand Scaling",
+    "titleTag": "Break-Even ROAS Calculator for Ecommerce Brands",
     "metaDescription": "Free break even ROAS calculator for ecommerce. Enter price, COGS, shipping and fees to get your break-even ROAS, CPA and contribution margin per order.",
-    "h1": "Break Even ROAS Calculator",
+    "h1": "Break-Even ROAS Calculator",
     "eyebrow": "Free Ecommerce Tool"
   },
   {
@@ -413,31 +421,31 @@ export const CONTENT_INDEX = [
     "kind": "tool",
     "titleTag": "MER Calculator: Marketing Efficiency Ratio | Brand Scaling",
     "metaDescription": "Free MER calculator for ecommerce brands: total revenue divided by total marketing spend, plus aMER and your advertising-to-sales ratio (MER's inverse).",
-    "h1": "MER Calculator for Ecommerce Brands",
+    "h1": "MER Calculator",
     "eyebrow": "Free Ecommerce Tool"
   },
   {
     "path": "/tools/cac-calculator",
     "kind": "tool",
-    "titleTag": "Ecommerce CAC Calculator: Cost per Customer | Brand Scaling",
+    "titleTag": "CAC Calculator: Customer Acquisition Cost | Brand Scaling",
     "metaDescription": "Free ecommerce CAC calculator. Add ad spend, agency and creative costs and new customers to get CAC, then see if your first order covers it.",
-    "h1": "Ecommerce CAC Calculator",
+    "h1": "CAC Calculator",
     "eyebrow": "Free Ecommerce Tool"
   },
   {
     "path": "/tools/ltv-calculator",
     "kind": "tool",
-    "titleTag": "Customer LTV Calculator for DTC Brands | Brand Scaling",
+    "titleTag": "LTV Calculator: Customer Lifetime Value for Ecommerce",
     "metaDescription": "Free customer LTV calculator for DTC brands. Enter AOV, margin, order frequency and lifespan to get revenue LTV, gross-profit LTV, LTV:CAC and payback.",
-    "h1": "Customer LTV Calculator",
+    "h1": "LTV Calculator",
     "eyebrow": "Free Ecommerce Tool"
   },
   {
     "path": "/tools/aov-calculator",
     "kind": "tool",
-    "titleTag": "Average Order Value Calculator for Shopify | Brand Scaling",
+    "titleTag": "AOV Calculator: Average Order Value | Brand Scaling",
     "metaDescription": "Free average order value calculator for Shopify stores. Get your AOV from revenue and orders, then model how a bundle offer would lift AOV and revenue.",
-    "h1": "Average Order Value Calculator",
+    "h1": "AOV Calculator",
     "eyebrow": "Free Ecommerce Tool"
   },
   {

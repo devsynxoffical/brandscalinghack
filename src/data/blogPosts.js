@@ -685,7 +685,9 @@ If platform ROAS drops slightly on Meta because customers view the ad and later 
       {
         id: 'what-is-performance-marketing',
         h2: 'What does a performance marketing agency actually do?',
-        content: `Unlike traditional branding agencies that focus on awareness campaigns, billboards, and social media aesthetic grids, a performance marketing agency is engineered around one singular objective: predictable, profitable customer acquisition.
+        content: `Looking for a DTC marketing agency rather than a guide? See how Brand Scaling runs ads, creative, the store and email for DTC brands as one team. The rest of this guide explains what any performance marketing agency should do for you.
+
+Unlike traditional branding agencies that focus on awareness campaigns, billboards, and social media aesthetic grids, a performance marketing agency is engineered around one singular objective: predictable, profitable customer acquisition.
 
 Every dollar invested into paid ad channels (Meta, TikTok, Google Search, and YouTube) is mapped directly to conversions, customer acquisition cost (CPA), and net contribution margin. 
 

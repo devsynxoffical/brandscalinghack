@@ -38,6 +38,7 @@ export const SERVICE_CATALOG = [
     items: [
       { name: 'Shopify marketing', text: 'Ads, creative, email and conversion work for Shopify stores, measured on profit.', href: '/shopify-marketing-agency', match: 'shopify marketing' },
       { name: 'Shopify store build and redesign', text: 'Stores built for paid traffic, with sub-1s mobile pages.', href: '/shopify-agency', match: 'shopify (agency|agencies|design|website|store build|redesign|expert)' },
+      { name: 'Shopify migration', text: 'Moves from WooCommerce and other platforms with redirects, data and tracking kept intact.', href: '/shopify-migration-agency', match: 'shopify migration|migrate to shopify|woocommerce to shopify' },
       { name: 'Ecommerce CRO', text: 'Research, A/B tests and checkout fixes that lift conversion rate.', href: '/cro-agency', match: '\\bcro\\b|conversion rate optimi' },
       { name: 'Landing and product page optimisation', text: 'Product pages that match the ad promise and convert mobile visitors.', href: '/cro-agency', match: 'landing page|product page' },
       { name: 'Bundles, AOV and post-purchase upsells', text: 'Offers that raise revenue per order so ads can afford more spend.', href: '/cro-agency', match: 'upsell|average order value|\\baov\\b|bundle' }

@@ -133,10 +133,11 @@ We do not publish influencer program results, so we will not promise any. What w
   {
     path: '/creative-strategy-agency',
     kind: 'service',
-    primaryKeyword: 'ecommerce creative strategy',
-    titleTag: 'Ecommerce Creative Strategy Agency | Brand Scaling',
+    primaryKeyword: 'performance creative agency',
+    secondaryKeywords: ['ad creative agency for ecommerce', 'ecommerce creative strategy'],
+    titleTag: 'Performance Creative Agency for Ecommerce | Brand Scaling',
     metaDescription: 'Ecommerce creative strategy for DTC ad accounts: angle research, a 45+ hook and angle matrix, briefs, weekly testing and iteration on winning ads.',
-    h1: 'Ecommerce Creative Strategy for Paid Social',
+    h1: 'Performance Creative Agency for Ecommerce Ad Accounts',
     eyebrow: 'Creative Strategy',
     quickAnswer: {
       question: 'What is ecommerce creative strategy?',

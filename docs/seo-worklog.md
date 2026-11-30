@@ -477,3 +477,24 @@ Queue (next sessions, highest impact first):
 - Daily blog: runs in the 08:37 run (2 posts published earlier today).
 - Landing page change, change-log row 37: /meta-ads-agency now has an answer-first "What does a Meta ads agency for ecommerce do?" section and a "Meta Andromeda: what changed" section.
 - Checks (Verified): build, seo:audit (0 problems), structured data (0 errors), oxlint (exit 0) and Playwright on desktop and iPhone all passed.
+
+## 30 Nov 2026, owner request: implement the Complete SEO Growth Plan (30 Nov)
+
+- Implementation tracker: docs/seo-growth-plan-2026-11-30-implementation.md. It covers each step, its status and the decisions where the plan met existing pages.
+- Done (change-log rows 38 to 41):
+  - Homepage retargeted to the DTC cluster, and the blog post now links to the homepage.
+  - ROAS and conversion rate calculators upgraded.
+  - 5 calculators retitled.
+  - /shopify-agency, /shopify-plus-agency, /cro-agency, /tiktok-shop-agency and /creative-strategy-agency expanded.
+  - New /shopify-migration-agency page.
+  - 4 pages retargeted on their existing URLs.
+- Queued:
+  - The 6 wave 3 posts, first in the daily blog queue.
+  - Industry pages from 3 Dec.
+  - Embed option for the calculators.
+- Checks (Verified):
+  - The build passed.
+  - seo:audit: 0 problems. Structured data: 0 errors.
+  - oxlint: exit 0.
+  - Playwright, 19 pages on desktop and iPhone 13: all passed.
+  - Sitemap: 173 URLs.

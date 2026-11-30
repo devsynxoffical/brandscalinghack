@@ -25,7 +25,7 @@ Daily blogging adds focused answers. It does not replace the backlink plan (docs
 
 ### Rules for every post
 
-1. **One search intent per post, inside the keyword lane:** DTC and ecommerce growth, Shopify marketing, ecommerce CRO, TikTok Shop and Meta Andromeda. Do not target "roas calculator", which belongs to sevenfigurestudio.us.
+1. **One search intent per post, inside the keyword lane** (updated by the owner's 30 Nov plan): DTC, Shopify, ecommerce paid ads, CRO, TikTok Shop, Meta Andromeda and ecommerce calculators. UGC and video production topics belong to sevenfigurestudio.us; SEO agency topics belong to rankempire.us. Prefer keywords with difficulty under 25.
 2. **Answer first.** A 40 to 70 word direct answer at the top, which renders as the quick answer and feeds the schema, and a one-line definition box.
 3. **Structure an AI can lift:**
    - H2s phrased as the questions people ask.
@@ -57,6 +57,19 @@ Daily blogging adds focused answers. It does not replace the backlink plan (docs
    - Bing SubmitUrlBatch, once the Bing key is available again.
    - The owner presses "Request indexing" in Search Console for the new URL. This is the only manual step, because the Google Indexing API is not used (owner rule).
 8. Log it in `docs/seo-change-log.md`. Check dates: day 7 (crawled and indexed) and day 14 (impressions and position).
+
+### Priority queue from the 30 Nov plan (published before the calendar below)
+
+| Order | Post | URL | Main keyword (searches, difficulty) | Rule |
+|---|---|---|---|---|
+| 1 | TikTok Shop Fees Explained for Sellers | /blog/tiktok-shop-fees | tiktok shop fees (390, 27) | Fees checked against TikTok's own seller pages on the day of writing, date shown; links to the TikTok Shop break-even ROAS calculator and /tiktok-shop-agency |
+| 2 | Shopify vs Shopify Plus: When to Upgrade | /blog/shopify-vs-shopify-plus | shopify vs shopify plus (390, 27) | Any price checked against Shopify's pricing page on the day; if it cannot be read, no price is quoted |
+| 3 | Best Performance Marketing Agencies Compared | /blog/best-performance-marketing-agencies | best performance marketing agencies (390, 22) | Real competitors described fairly from their own public sites; Brand Scaling placed where it fits |
+| 4 | Best Shopify Agencies for Scaling DTC Brands | /blog/best-shopify-agencies | best shopify agencies (140, 14) | Same rule as above |
+| 5 | Top Creative Agencies for Ecommerce Brands | /blog/top-creative-agencies | top creative agencies (720, 23) | Same rule as above |
+| 6 | DTC ad benchmarks from real campaigns | Extend /benchmarks/ecommerce-roas | good roas, meta ads benchmarks | Only numbers from the site's own published case studies, with the method shown |
+
+If a competitor's or platform's page cannot be read from this environment, the post waits; nothing is filled in from memory.
 
 ### 30-day calendar
 

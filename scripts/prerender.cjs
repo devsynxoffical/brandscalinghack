@@ -15,11 +15,11 @@ const routes = [
   {
     path: '/',
     outPath: 'index.html',
-    title: 'DTC Marketing and Ecommerce Growth Agency | Brand Scaling',
+    title: 'DTC Marketing Agency for Ecommerce Brands | Brand Scaling',
     description: 'DTC marketing agency for brands doing $20K to $2M+ a month. $50M+ in Meta spend managed, 150+ verified case studies, ads, creative and CRO in one team.',
-    h1: 'The DTC Marketing and Ecommerce Growth Agency for Brands Ready to Scale',
+    h1: 'The DTC Marketing Agency for Ecommerce Brands Ready to Scale',
     content: `
-      <p>We build the creative, run the ads, fix the tracking, and give you a growth system you can trust.</p>
+      <p>Brand Scaling is a DTC marketing agency for ecommerce brands. We build the creative, run the ads, fix the tracking, and give you a growth system you can trust.</p>
       <p>12+ years in ecommerce. $50M+ in Meta ad spend managed. 30+ niches. 150+ verified case studies.</p>
       <h2>What a Performance Marketing Agency Does for an Ecommerce Brand</h2>
       <p>A performance marketing agency plans and runs paid campaigns that are measured on business outcomes such as revenue, cost per acquisition and ROAS. Brand Scaling does this for DTC ecommerce brands across Meta, TikTok and Google, together with the creative and the Shopify store.</p>
@@ -69,9 +69,9 @@ const routes = [
   {
     path: '/growth',
     outPath: 'growth/index.html',
-    title: 'Ecommerce Growth Agency: Meta, TikTok & CRO | Brand Scaling',
+    title: 'Ecommerce Growth Agency for Scaling Brands | Brand Scaling',
     description: 'Ecommerce growth agency with $50M+ in ad spend managed across 150+ verified case studies. One engine for ads, creative, CRO and scale.',
-    h1: 'The Ecommerce Growth Engine: Meta, TikTok, Google and CRO',
+    h1: 'Ecommerce Growth Agency: Meta, TikTok, Google and CRO',
     content: `
       <p>Brand Scaling is an ecommerce growth agency that runs paid acquisition, creative, the store and retention together, so the fixes in one area do not get lost in another. Over $50M+ in ad spend managed across 150+ verified case studies.</p>
       <h2>What an Ecommerce Growth Agency Does</h2>
@@ -168,8 +168,8 @@ const routes = [
   {
     path: '/roas-calculator',
     outPath: 'roas-calculator/index.html',
-    title: 'Ecommerce Profit & Break-Even Calculator | Brand Scaling',
-    description: 'Ecommerce profit calculator: enter price, product cost, fees and CAC to see break-even ROAS, profit per order and monthly profit. Free, no signup.',
+    title: 'ROAS Calculator for Ecommerce Brands | Brand Scaling',
+    description: 'Free ROAS calculator for ecommerce: enter price, costs and cost per purchase to get ROAS, break-even ROAS and profit per order. Formula and worked example.',
     h1: 'Real ROAS Calculator for Ecommerce',
     content: `
       <p>Model your product pricing, product cost (COGS), and target customer acquisition cost (CAC) to calculate break-even ROAS and monthly net profit before scaling paid ad spend.</p>

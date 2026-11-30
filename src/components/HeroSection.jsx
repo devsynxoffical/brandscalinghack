@@ -156,8 +156,8 @@ export default function HeroSection({ onOpenBooking, onNavigate }) {
         <div className="bsh-hero-content-wrap">
           {/* Targeted SEO & AEO H1 */}
           <h1 className="bsh-hero-header-eyebrow" style={{ maxWidth: '960px', margin: '0 auto 12px' }}>
-            <span className="bsh-serif-italic">The DTC Marketing and Ecommerce Growth Agency for</span>{' '}
-            <span className="bsh-bold-flame">Brands Ready to Scale</span>
+            <span className="bsh-serif-italic">The DTC Marketing Agency for</span>{' '}
+            <span className="bsh-bold-flame">Ecommerce Brands Ready to Scale</span>
           </h1>
         </div>
 
@@ -192,7 +192,7 @@ export default function HeroSection({ onOpenBooking, onNavigate }) {
         {/* Hero Subtitle, Services Pills & Action CTAs */}
         <div className="bsh-hero-mid-controls">
           <p className="bsh-hero-sub-description" style={{ fontSize: '1.2rem', color: '#f1f5f9', fontWeight: 600, maxWidth: '780px', margin: '0 auto 16px' }}>
-            We build the creative, run the ads, fix the tracking, and give you a growth system you can trust.
+            Brand Scaling is a DTC marketing agency for ecommerce brands. We build the creative, run the ads, fix the tracking, and give you a growth system you can trust.
           </p>
 
           {/* Services / Channels Row */}
