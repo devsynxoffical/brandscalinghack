@@ -98,7 +98,7 @@
   </url>
   <url>
     <loc>https://www.brandscalinghacks.com/compare/agency-vs-in-house-media-buyer</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -123,6 +123,18 @@
   <url>
     <loc>https://www.brandscalinghacks.com/benchmarks/ecommerce-roas</loc>
     <lastmod>2026-11-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.brandscalinghacks.com/compare/shopify-vs-woocommerce</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.brandscalinghacks.com/compare/agency-vs-freelancer-media-buyer</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -182,7 +194,19 @@
   </url>
   <url>
     <loc>https://www.brandscalinghacks.com/tools/tiktok-shop-break-even-roas-calculator</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.brandscalinghacks.com/tools/roas-to-acos-calculator</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.brandscalinghacks.com/tools/break-even-cpa-calculator</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -410,6 +434,18 @@
   </url>
   <url>
     <loc>https://www.brandscalinghacks.com/blog/meta-andromeda-creative-strategy</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.brandscalinghacks.com/blog/how-long-do-facebook-ads-take-to-work</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.brandscalinghacks.com/blog/shopify-sales-dropped</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>

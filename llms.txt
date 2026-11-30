@@ -25,6 +25,8 @@ Brand Scaling works with DTC and ecommerce brands doing about $20K to $2M+ per m
 - [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency): store builds, redesigns, product page optimization and Shopify CRO
 - [Shopify Plus agency](https://www.brandscalinghacks.com/shopify-plus-agency): ads, creative and conversion work for high-volume Shopify Plus brands
 - [Shopify migration agency](https://www.brandscalinghacks.com/shopify-migration-agency): moves from WooCommerce and other platforms with URLs, redirects, data and ad tracking kept intact
+- [Shopify vs WooCommerce for DTC brands](https://www.brandscalinghacks.com/compare/shopify-vs-woocommerce): hosting, checkout, apps, tracking and upkeep compared
+- [Agency vs freelancer media buyer](https://www.brandscalinghacks.com/compare/agency-vs-freelancer-media-buyer): what each covers and which fits your stage
 - [Direct-response video creatives and UGC](https://www.brandscalinghacks.com/viral-creatives): 30 to 50+ angle iterations per month
 - [Google Shopping Ads](https://www.brandscalinghacks.com/google-shopping-ads-agency): Google Shopping ads agency for DTC brands: Merchant Center feeds, Performance Max, brand vs non-brand split and target ROAS set from your real margins.
 - [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency): Klaviyo agency for DTC brands: email and SMS flows, campaigns, segmentation and deliverability built to lift LTV so your paid ads can afford a higher CAC.
@@ -89,18 +91,20 @@ Brand Scaling works with DTC and ecommerce brands doing about $20K to $2M+ per m
 - [Dropshipping & DTC stores](https://www.brandscalinghacks.com/case-studies/dropshipping-dtc)
 
 ## Tools
-- [Ecommerce profit and break-even calculator](https://www.brandscalinghacks.com/roas-calculator): profit per order and monthly profit
+- [ROAS calculator for ecommerce](https://www.brandscalinghacks.com/roas-calculator): ROAS needed for a target cost per purchase, break-even ROAS and profit per order
 - [All free ecommerce calculators](https://www.brandscalinghacks.com/tools)
+- [Break-Even ROAS Calculator](https://www.brandscalinghacks.com/tools/break-even-roas-calculator)
+- [Break Even CPA Calculator](https://www.brandscalinghacks.com/tools/break-even-cpa-calculator)
+- [ROAS to ACoS Calculator](https://www.brandscalinghacks.com/tools/roas-to-acos-calculator)
+- [TikTok Shop Break Even ROAS Calculator](https://www.brandscalinghacks.com/tools/tiktok-shop-break-even-roas-calculator)
+- [MER Calculator](https://www.brandscalinghacks.com/tools/mer-calculator)
+- [CAC Calculator](https://www.brandscalinghacks.com/tools/cac-calculator)
+- [LTV Calculator](https://www.brandscalinghacks.com/tools/ltv-calculator)
+- [AOV Calculator](https://www.brandscalinghacks.com/tools/aov-calculator)
+- [Conversion Rate Calculator for Ecommerce](https://www.brandscalinghacks.com/tools/conversion-rate-calculator)
+- [Facebook Ads Budget Calculator](https://www.brandscalinghacks.com/tools/meta-ads-budget-calculator)
 - [Discount Break-Even Calculator](https://www.brandscalinghacks.com/tools/discount-break-even-calculator)
 - [Ecommerce Profit Margin Calculator](https://www.brandscalinghacks.com/tools/profit-margin-calculator)
-- [TikTok Shop Break Even ROAS Calculator](https://www.brandscalinghacks.com/tools/tiktok-shop-break-even-roas-calculator)
-- [Break Even ROAS Calculator](https://www.brandscalinghacks.com/tools/break-even-roas-calculator)
-- [MER Calculator for Ecommerce Brands](https://www.brandscalinghacks.com/tools/mer-calculator)
-- [Ecommerce CAC Calculator](https://www.brandscalinghacks.com/tools/cac-calculator)
-- [Customer LTV Calculator](https://www.brandscalinghacks.com/tools/ltv-calculator)
-- [Average Order Value Calculator](https://www.brandscalinghacks.com/tools/aov-calculator)
-- [Facebook Ads Budget Calculator](https://www.brandscalinghacks.com/tools/meta-ads-budget-calculator)
-- [Ecommerce Conversion Rate Calculator](https://www.brandscalinghacks.com/tools/conversion-rate-calculator)
 
 ## Glossary
 - [Ecommerce marketing glossary](https://www.brandscalinghacks.com/glossary)
@@ -130,6 +134,8 @@ Brand Scaling works with DTC and ecommerce brands doing about $20K to $2M+ per m
 - [Black Friday Discount Strategy: How Deep Can a DTC Brand Afford to Go?](https://www.brandscalinghacks.com/blog/black-friday-discount-strategy)
 - [Ecommerce Profit Margin: Gross, Contribution and Net Margin per Order](https://www.brandscalinghacks.com/blog/ecommerce-profit-margin)
 - [Retargeting for DTC Brands: How to Use It Without Stalling Growth](https://www.brandscalinghacks.com/blog/retargeting-for-dtc-brands)
+- [How Long Do Facebook Ads Take to Work for an Ecommerce Store?](https://www.brandscalinghacks.com/blog/how-long-do-facebook-ads-take-to-work)
+- [Shopify Sales Dropped? A Step-by-Step Checklist to Find the Cause](https://www.brandscalinghacks.com/blog/shopify-sales-dropped)
 - [Meta Andromeda Creative Strategy: How to Build a Creative Bank That Scales](https://www.brandscalinghacks.com/blog/meta-andromeda-creative-strategy)
 - [What Is DTC Marketing? How Direct-to-Consumer Brands Grow](https://www.brandscalinghacks.com/blog/what-is-dtc-marketing): definition, channels, the numbers that matter and when to hire a DTC marketing agency
 - [DTC Growth Agency vs Meta Ads Agency: Which One Do You Need?](https://www.brandscalinghacks.com/blog/dtc-growth-agency-vs-meta-ads-agency)
