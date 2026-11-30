@@ -519,6 +519,7 @@ function renderRoute(route) {
     description: escapeHtml(p.metaDescription),
     h1: escapeHtml(p.title),
     content: `
+      <p class="byline">By <a href="/about">Gaurav Kapoor</a>, Founder, Brand Scaling · Updated <time datetime="${p.updatedDate || p.publishDate}">${p.updatedDate || p.publishDate}</time></p>
       <p><strong>Direct Answer:</strong> ${escapeHtml(p.directAnswer || '')}</p>
       ${p.video ? `<p><a href="https://www.youtube.com/watch?v=${p.video.youtubeId}">Watch the video: ${escapeHtml(p.video.title)}</a></p>
       ${p.video.takeaways ? `<h2>Key takeaways</h2><ul>${p.video.takeaways.map((t) => `<li>${escapeHtml(t)}</li>`).join('')}</ul>` : ''}
@@ -751,7 +752,7 @@ function renderRoute(route) {
       h1: escapeHtml(pg.h1),
       content: `
         <p><a href="/">Home</a>${hub ? ` / <a href="${hub.path}">${escapeHtml(hub.name)}</a>` : ''} / ${escapeHtml(pg.term ? pg.term.name : pg.eyebrow || pg.h1)}</p>
-        ${['comparison', 'benchmark', 'tool', 'glossary'].includes(pg.kind) && pg.updated ? `<p class="byline">By <a href="/about">Gaurav Kapoor</a>, Founder, Brand Scaling · Updated <time datetime="${pg.updated}">${pg.updated}</time></p>` : ''}
+        ${['comparison', 'benchmark', 'tool', 'glossary', 'service'].includes(pg.kind) && pg.updated ? `<p class="byline">By <a href="/about">Gaurav Kapoor</a>, Founder, Brand Scaling · Updated <time datetime="${pg.updated}">${pg.updated}</time></p>` : ''}
         ${paraHtml(pg.intro, ls)}
         ${pg.quickAnswer ? `<h2>${escapeHtml(pg.quickAnswer.question)}</h2><p class="quick-answer">${escapeHtml(pg.quickAnswer.answer)}</p>` : ''}
         ${pg.term ? `<dl><dt>${escapeHtml(pg.term.name)}${pg.term.alternateName && pg.term.alternateName !== pg.term.name ? ` (${escapeHtml(pg.term.alternateName)})` : ''}</dt><dd>${escapeHtml(pg.term.shortDefinition)}</dd></dl>${pg.term.formula ? `<p><strong>Formula:</strong> ${escapeHtml(pg.term.formula)}</p>` : ''}` : ''}
