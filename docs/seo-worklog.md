@@ -498,3 +498,21 @@ Queue (next sessions, highest impact first):
   - oxlint: exit 0.
   - Playwright, 19 pages on desktop and iPhone 13: all passed.
   - Sitemap: 173 URLs.
+
+## 30 Nov 2026, 08:37 UTC run (fired during the plan work, completed after it)
+
+- Search Console via OpenSEO (Verified):
+  - 23 to 29 Nov: 923 impressions and 1 click.
+  - 28 days (2 to 29 Nov): about 2,050 impressions, the same total as the owner's plan.
+- URL Inspection (Verified):
+  - Indexed: /blog/what-is-dtc-marketing and /blog/dtc-growth-agency-vs-meta-ads-agency, both crawled 29 Nov. The renamed skincare case /cases/skincare-case-study-146184-in-27-days is now indexed too (it was not on 29 Nov).
+  - Not yet known to Google: /shopify-migration-agency (published today).
+  - The homepage was recrawled at 07:31 UTC on 30 Nov, before the retarget went live.
+- GA4, 23 to 29 Nov (Verified): 54 sessions and 0 key events.
+  - Direct 41
+  - AI Assistant 5
+  - Organic Social 5
+  - Organic Search 2
+  - Referral 1
+- Daily blog: /blog/meta-andromeda-creative-strategy published (change-log row 42). Priority-queue posts 1 to 5 are on hold, because the TikTok, Shopify and competitor pages they must cite cannot be reached from this environment.
+- Bing: not checked (key not available).

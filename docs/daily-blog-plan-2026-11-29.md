@@ -77,7 +77,7 @@ If a competitor's or platform's page cannot be read from this environment, the p
 |---|---|---|---|---|
 | 1 | 29 Nov | What Is DTC Marketing? (published) | dtc marketing | / |
 | 1 | 29 Nov | DTC Growth Agency vs Meta Ads Agency (published) | dtc growth agency | /growth |
-| 2 | 30 Nov | Meta Andromeda Creative Strategy: How Many Ads You Need Now | andromeda creative strategy | /meta-ads-agency |
+| 2 | 30 Nov | Meta Andromeda Creative Strategy (published as /blog/meta-andromeda-creative-strategy) | andromeda creative strategy | /meta-ads-agency |
 | 3 | 1 Dec | Ecommerce CRO: What to Test First on a DTC Store | ecommerce cro | /cro-agency |
 | 4 | 2 Dec | Shopify Marketing Strategy: The Channels in the Order to Add Them | shopify marketing strategy | /shopify-marketing-agency |
 | 5 | 3 Dec | TikTok Shop Samples: How to Send Free Samples That Turn Into Sales | tiktok shop samples | /tiktok-shop-agency |

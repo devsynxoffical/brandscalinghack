@@ -30,6 +30,9 @@ export const BLOG_SOURCES = {
   ],
   'meta-andromeda': [
     { title: 'Meta Andromeda: Supercharging Advantage+ automation with the next-gen personalized ads retrieval engine (2 Dec 2024)', url: 'https://engineering.fb.com/2024/12/02/production-engineering/meta-andromeda-advantage-automation-next-gen-personalized-ads-retrieval-engine/', publisher: 'Engineering at Meta' }
+  ],
+  'meta-andromeda-creative-strategy': [
+    { title: 'Meta Andromeda: Supercharging Advantage+ automation with the next-gen personalized ads retrieval engine (2 Dec 2024)', url: 'https://engineering.fb.com/2024/12/02/production-engineering/meta-andromeda-advantage-automation-next-gen-personalized-ads-retrieval-engine/', publisher: 'Engineering at Meta' }
   ]
 };
 export const sourcesFor = (slug) => BLOG_SOURCES[slug] || [];
