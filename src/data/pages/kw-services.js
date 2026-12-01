@@ -179,7 +179,7 @@ You can hire a Shopify developer as a freelancer, through a marketplace or throu
     primaryKeyword: 'shopify web design',
     secondaryKeywords: ['shopify website design', 'shopify store design', 'shopify design agency', 'shopify redesign'],
     titleTag: 'Shopify Web Design for DTC Brands | Brand Scaling',
-    metaDescription: 'Shopify web design for DTC brands running paid ads: mobile-first product and landing pages built to convert cold traffic, then tested on revenue per visitor.',
+    metaDescription: 'Shopify web design for DTC brands running paid ads: mobile-first product and landing pages built to convert cold traffic and tested on revenue per visitor.',
     h1: 'Shopify Web Design for DTC Brands',
     eyebrow: 'Shopify Web Design',
     quickAnswer: {

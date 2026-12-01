@@ -540,14 +540,14 @@ export const CONTENT_INDEX = [
     "path": "/tools/fba-calculator",
     "kind": "tool",
     "titleTag": "FBA Calculator: Amazon FBA Profit and Fees | Brand Scaling",
-    "metaDescription": "Free Amazon FBA calculator. Enter price, product cost, referral fee and FBA fee to get profit per unit, margin and break-even ACoS. Fees checked 1 Dec 2026.",
+    "metaDescription": "Free Amazon FBA calculator. Enter price, product cost, referral fee and FBA fee to get profit per unit, margin and break-even ACoS. Fees checked Dec 2026.",
     "h1": "FBA Calculator",
     "eyebrow": "Free Ecommerce Tool"
   },
   {
     "path": "/tools/etsy-fee-calculator",
     "kind": "tool",
-    "titleTag": "Etsy Fee Calculator: Fees and Profit per Sale | Brand Scaling",
+    "titleTag": "Etsy Fee Calculator: Fees and Profit per Sale",
     "metaDescription": "Free Etsy fee calculator. Listing, transaction, processing and Offsite Ads fees per sale, plus your profit and margin. Fees checked on 1 Dec 2026.",
     "h1": "Etsy Fee Calculator",
     "eyebrow": "Free Ecommerce Tool"
@@ -555,7 +555,7 @@ export const CONTENT_INDEX = [
   {
     "path": "/tools/ctr-calculator",
     "kind": "tool",
-    "titleTag": "CTR Calculator: Click-Through Rate, CPC and CPM | Brand Scaling",
+    "titleTag": "CTR Calculator: Click-Through Rate, CPC and CPM",
     "metaDescription": "Free CTR calculator. Enter impressions and clicks to get click-through rate, then add spend for CPC and CPM. Formula, example and how to raise CTR.",
     "h1": "CTR Calculator",
     "eyebrow": "Free Ecommerce Tool"
@@ -563,7 +563,7 @@ export const CONTENT_INDEX = [
   {
     "path": "/tools/cpc-calculator",
     "kind": "tool",
-    "titleTag": "CPC Calculator: Cost per Click and Cost per Sale | Brand Scaling",
+    "titleTag": "CPC Calculator: Cost per Click and Cost per Sale",
     "metaDescription": "Free CPC calculator. Enter ad spend and clicks for cost per click, then add conversion rate and AOV to see cost per purchase, ROAS and revenue per click.",
     "h1": "CPC Calculator",
     "eyebrow": "Free Ecommerce Tool"
@@ -596,9 +596,241 @@ export const CONTENT_INDEX = [
     "path": "/shopify-web-design",
     "kind": "service",
     "titleTag": "Shopify Web Design for DTC Brands | Brand Scaling",
-    "metaDescription": "Shopify web design for DTC brands running paid ads: mobile-first product and landing pages built to convert cold traffic, then tested on revenue per visitor.",
+    "metaDescription": "Shopify web design for DTC brands running paid ads: mobile-first product and landing pages built to convert cold traffic and tested on revenue per visitor.",
     "h1": "Shopify Web Design for DTC Brands",
     "eyebrow": "Shopify Web Design"
+  },
+  {
+    "path": "/compare/ppspy-review",
+    "kind": "comparison",
+    "titleTag": "PPSPY Review: Features, Pricing and Alternatives",
+    "metaDescription": "PPSPY review: what the Shopify spy tool does, its published plans and credit limits, who it suits, and how it compares with Pipiads, Minea and Dropship.io.",
+    "h1": "PPSPY Review: Features, Pricing and Alternatives",
+    "eyebrow": "Tool review"
+  },
+  {
+    "path": "/compare/zendrop-review",
+    "kind": "comparison",
+    "titleTag": "Zendrop Review: Features, Pricing and Alternatives",
+    "metaDescription": "Zendrop review: what the dropshipping supplier and fulfillment platform includes on Free, Pro and Plus, who it suits, its limits and AutoDS compared.",
+    "h1": "Zendrop Review: Features, Pricing and Alternatives",
+    "eyebrow": "Tool review"
+  },
+  {
+    "path": "/compare/minea-review",
+    "kind": "comparison",
+    "titleTag": "Minea Review: Features, Pricing and Alternatives",
+    "metaDescription": "Minea review: what the adspy and product research tool includes on Starter, Premium and Business, published prices, its limits and the best alternatives.",
+    "h1": "Minea Review: Features, Pricing and Alternatives",
+    "eyebrow": "Tool review"
+  },
+  {
+    "path": "/compare/pipiads-review",
+    "kind": "comparison",
+    "titleTag": "Pipiads Review: Features, Pricing and Alternatives",
+    "metaDescription": "Pipiads review: what the TikTok and Facebook ad spy tool does, how its credit plans and published prices work, who it suits and the main alternatives.",
+    "h1": "Pipiads Review: Features, Pricing and Alternatives",
+    "eyebrow": "Tool review"
+  },
+  {
+    "path": "/compare/winning-hunter-review",
+    "kind": "comparison",
+    "titleTag": "Winning Hunter Review: Features, Pricing and Alternatives",
+    "metaDescription": "Winning Hunter review: what the ad spy and product research tool is for, what to check before paying, who it suits and verified alternatives with prices.",
+    "h1": "Winning Hunter Review: Features, Pricing and Alternatives",
+    "eyebrow": "Tool review"
+  },
+  {
+    "path": "/compare/dropship-io-review",
+    "kind": "comparison",
+    "titleTag": "Dropship IO Review: Features, Pricing and Alternatives",
+    "metaDescription": "Dropship IO review: what Dropship.io tracks across Shopify, TikTok Shop and Facebook ads, its published plans and credits, its limits and alternatives.",
+    "h1": "Dropship IO Review: Dropship.io Features, Pricing and Alternatives",
+    "eyebrow": "Tool review"
+  },
+  {
+    "path": "/compare/omnisend-pricing",
+    "kind": "comparison",
+    "titleTag": "Omnisend Pricing: Plans, Costs and Limits | Brand Scaling",
+    "metaDescription": "Omnisend pricing as published on 1 December 2026: Free, Standard and Pro costs by list size, SMS rates, send limits and how it compares with Klaviyo.",
+    "h1": "Omnisend Pricing: Plans, Costs and What You Actually Pay",
+    "eyebrow": "Omnisend Pricing"
+  },
+  {
+    "path": "/compare/omnisend-vs-klaviyo",
+    "kind": "comparison",
+    "titleTag": "Omnisend vs Klaviyo: Pricing and Features | Brand Scaling",
+    "metaDescription": "Omnisend vs Klaviyo compared on published pricing, features, send limits and SMS, checked on 1 December 2026, with a clear guide to which fits your store.",
+    "h1": "Omnisend vs Klaviyo: Which Email Platform Fits Your Store?",
+    "eyebrow": "Omnisend vs Klaviyo"
+  },
+  {
+    "path": "/compare/klaviyo-alternatives",
+    "kind": "comparison",
+    "titleTag": "Klaviyo Alternatives for Ecommerce Brands | Brand Scaling",
+    "metaDescription": "Klaviyo alternatives compared on published pricing: Omnisend, Mailchimp and Shopify Email, checked 1 December 2026, and when staying on Klaviyo is cheaper.",
+    "h1": "Klaviyo Alternatives: Cheaper and Simpler Options Compared",
+    "eyebrow": "Klaviyo Alternatives"
+  },
+  {
+    "path": "/compare/klaviyo-vs-mailchimp",
+    "kind": "comparison",
+    "titleTag": "Klaviyo vs Mailchimp: Pricing and Features | Brand Scaling",
+    "metaDescription": "Klaviyo vs Mailchimp compared on published pricing, flows, send limits and Shopify features, checked 1 December 2026, so you can pick the right fit.",
+    "h1": "Klaviyo vs Mailchimp: Which Is Better for an Online Store?",
+    "eyebrow": "Klaviyo vs Mailchimp"
+  },
+  {
+    "path": "/glossary/cpg",
+    "kind": "glossary",
+    "titleTag": "CPG Meaning: Consumer Packaged Goods | Brand Scaling",
+    "metaDescription": "CPG meaning explained: what consumer packaged goods are, examples by category, CPG vs DTC, and how CPG brands sell on their own store and marketplaces.",
+    "h1": "CPG Meaning: What Consumer Packaged Goods Are and How They Sell Online",
+    "eyebrow": "Glossary: CPG"
+  },
+  {
+    "path": "/glossary/3pl",
+    "kind": "glossary",
+    "titleTag": "What Is a 3PL? Third-Party Logistics | Brand Scaling",
+    "metaDescription": "What is a 3PL? Learn what third-party logistics companies do, how a 3PL differs from a fulfillment center, how pricing works and when to outsource.",
+    "h1": "What Is a 3PL? Third-Party Logistics for Ecommerce Brands",
+    "eyebrow": "Glossary: 3PL"
+  },
+  {
+    "path": "/glossary/bundle-pricing",
+    "kind": "glossary",
+    "titleTag": "Bundle Pricing: Examples and Margin Math | Brand Scaling",
+    "metaDescription": "Bundle pricing explained: types of bundles, a worked margin example, how to price a bundle without giving away profit, and when bundles raise AOV.",
+    "h1": "Bundle Pricing: How to Price Product Bundles Profitably",
+    "eyebrow": "Glossary: Bundle Pricing"
+  },
+  {
+    "path": "/compare/northbeam-review",
+    "kind": "comparison",
+    "titleTag": "Northbeam Review: Attribution, Pricing, Fit | Brand Scaling",
+    "metaDescription": "Northbeam review: what the attribution tool measures, its plans and starting prices as published, who it suits, and how it compares with blended MER.",
+    "h1": "Northbeam Review: What the Attribution Tool Does and Who It Fits",
+    "eyebrow": "Northbeam review"
+  },
+  {
+    "path": "/compare/autods-pricing",
+    "kind": "comparison",
+    "titleTag": "AutoDS Pricing: Plans, Add-ons and Trial | Brand Scaling",
+    "metaDescription": "AutoDS pricing as published today: monthly and annual plan prices, product limits, add-ons and trial, plus who each plan suits and what it leaves out.",
+    "h1": "AutoDS Pricing: Plans, Add-ons and What You Actually Pay",
+    "eyebrow": "AutoDS pricing"
+  },
+  {
+    "path": "/compare/shophunter-review",
+    "kind": "comparison",
+    "titleTag": "ShopHunter Review: Features, Limits | Brand Scaling",
+    "metaDescription": "ShopHunter review: how it estimates Shopify store sales, what features its site lists, who it suits, its limits and how it compares with Koala Inspector.",
+    "h1": "ShopHunter Review: Shopify Sales Tracking for Product Research",
+    "eyebrow": "ShopHunter review"
+  },
+  {
+    "path": "/compare/koala-inspector-review",
+    "kind": "comparison",
+    "titleTag": "Koala Inspector Review: Pricing and Tokens | Brand Scaling",
+    "metaDescription": "Koala Inspector review: what the Shopify spy extension shows, its free and Premium plans, how tokens work, its limits and the main alternatives.",
+    "h1": "Koala Inspector Review: The Shopify Spy Extension Explained",
+    "eyebrow": "Koala Inspector review"
+  },
+  {
+    "path": "/compare/ecomhunt-review",
+    "kind": "comparison",
+    "titleTag": "Ecomhunt Review: Pricing, Plans and Fit | Brand Scaling",
+    "metaDescription": "Ecomhunt review: how the curated product research tool works, its Basic, Pro and Suite prices as published today, its limits and the main alternatives.",
+    "h1": "Ecomhunt Review: Curated Winning Products, Plans and Limits",
+    "eyebrow": "Ecomhunt review"
+  },
+  {
+    "path": "/shopify-free-trial",
+    "kind": "comparison",
+    "titleTag": "Shopify Free Trial: Length, Pricing, Setup | Brand Scaling",
+    "metaDescription": "Shopify free trial terms as published today: trial length, the $1 offer, plan prices, what happens when it ends and what to set up before it runs out.",
+    "h1": "Shopify Free Trial: How Long It Lasts and What to Do With It",
+    "eyebrow": "Shopify free trial"
+  },
+  {
+    "path": "/compare/shopify-alternatives",
+    "kind": "comparison",
+    "titleTag": "Shopify Alternatives for DTC Brands | Brand Scaling",
+    "metaDescription": "Shopify alternatives compared for DTC brands: WooCommerce, BigCommerce, Squarespace, Wix, Etsy and Amazon, who each suits and where Shopify still wins.",
+    "h1": "Shopify Alternatives: Which Platform Fits Your Brand?",
+    "eyebrow": "Shopify alternatives"
+  },
+  {
+    "path": "/compare/shopify-vs-etsy",
+    "kind": "comparison",
+    "titleTag": "Shopify vs Etsy: Fees, Control and Growth | Brand Scaling",
+    "metaDescription": "Shopify vs Etsy compared with fees from each company's own site: what you pay, who owns the customer, and when to sell on one, the other or both.",
+    "h1": "Shopify vs Etsy: Which Is Better for Your Shop?",
+    "eyebrow": "Shopify vs Etsy"
+  },
+  {
+    "path": "/compare/shopify-vs-squarespace",
+    "kind": "comparison",
+    "titleTag": "Shopify vs Squarespace for Ecommerce | Brand Scaling",
+    "metaDescription": "Shopify vs Squarespace with prices from each company's own site: plans, transaction fees, apps, checkout and which suits a brand that sells through ads.",
+    "h1": "Shopify vs Squarespace: Which Is Better for Selling Online?",
+    "eyebrow": "Shopify vs Squarespace"
+  },
+  {
+    "path": "/compare/etsy-alternatives",
+    "kind": "comparison",
+    "titleTag": "Etsy Alternatives for Sellers | Brand Scaling",
+    "metaDescription": "Etsy alternatives for sellers compared: Shopify, Amazon Handmade, eBay, Squarespace and more, with fees from each company's own site and who each suits.",
+    "h1": "Etsy Alternatives: Where Else to Sell Handmade and Niche Products",
+    "eyebrow": "Etsy alternatives"
+  },
+  {
+    "path": "/compare/pagefly-review",
+    "kind": "comparison",
+    "titleTag": "PageFly Review: Pricing, Features and Limits | Brand Scaling",
+    "metaDescription": "PageFly review for Shopify brands: what the page builder does, pricing as published, limits, alternatives and how it fits a paid ads landing page workflow.",
+    "h1": "PageFly Review: Is This Shopify Page Builder Right for You?",
+    "eyebrow": "PageFly review"
+  },
+  {
+    "path": "/glossary/shop-pay",
+    "kind": "glossary",
+    "titleTag": "Shop Pay: What It Is, Installments and Fees | Brand Scaling",
+    "metaDescription": "What is Shop Pay? How it works for shoppers and merchants, Shop Pay Installments, fees as published by Shopify, and why it matters for DTC conversion rate.",
+    "h1": "Shop Pay: What It Is and How It Works for DTC Stores",
+    "eyebrow": "Glossary: Shop Pay"
+  },
+  {
+    "path": "/glossary/shopify-payments",
+    "kind": "glossary",
+    "titleTag": "Shopify Payments: Fees, Setup and vs Stripe | Brand Scaling",
+    "metaDescription": "Shopify Payments explained: card rates by plan as published, third-party transaction fees, setup steps, and how it compares with using Stripe directly.",
+    "h1": "Shopify Payments: Fees, Setup and How It Compares With Stripe",
+    "eyebrow": "Glossary: Shopify Payments"
+  },
+  {
+    "path": "/glossary/shopify-collective",
+    "kind": "glossary",
+    "titleTag": "Shopify Collective Explained: How It Works | Brand Scaling",
+    "metaDescription": "What Shopify Collective is, how the supplier and retailer sides work, eligibility as published by Shopify, and how it compares with dropshipping apps.",
+    "h1": "Shopify Collective: How It Works for Suppliers and Retailers",
+    "eyebrow": "Glossary: Shopify Collective"
+  },
+  {
+    "path": "/glossary/shopify-capital",
+    "kind": "glossary",
+    "titleTag": "Shopify Capital: How It Works and Repayment | Brand Scaling",
+    "metaDescription": "How Shopify Capital works: eligibility, application, fee structures and repayment from daily sales, as published by Shopify. General information only.",
+    "h1": "Shopify Capital: How It Works, Eligibility and Repayment",
+    "eyebrow": "Glossary: Shopify Capital"
+  },
+  {
+    "path": "/glossary/shopify-flow",
+    "kind": "glossary",
+    "titleTag": "Shopify Flow: Triggers, Actions and Examples | Brand Scaling",
+    "metaDescription": "What Shopify Flow is, how triggers, conditions and actions work, plan availability as published, and example workflows that save DTC teams time.",
+    "h1": "Shopify Flow: Triggers, Conditions, Actions and DTC Examples",
+    "eyebrow": "Glossary: Shopify Flow"
   },
   {
     "path": "/locations/new-york",
@@ -663,6 +895,14 @@ export const CONTENT_INDEX = [
     "metaDescription": "Ecommerce marketing agency Sydney brands can run remotely with a New York team: async reports, an early call slot, AUD pricing, GST and EOFY sale planning.",
     "h1": "Ecommerce Marketing Agency Sydney: Growth for Australian DTC Brands",
     "eyebrow": "Sydney and Australia"
+  },
+  {
+    "path": "/dropshipping",
+    "kind": "hub",
+    "titleTag": "Dropshipping Guides and Tool Reviews | Brand Scaling",
+    "metaDescription": "Dropshipping guides and tool reviews in one place: suppliers, AliExpress, eBay, TikTok, branded dropshipping, legal basics and product research tools.",
+    "h1": "Dropshipping Guides and Tool Reviews",
+    "eyebrow": "Dropshipping hub"
   },
   {
     "path": "/for",

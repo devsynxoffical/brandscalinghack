@@ -785,7 +785,7 @@ Offers lean on bundles and quantity breaks rather than deep discounts, and we wa
         answer: "Yes, and it is often the best way to keep growing. That means niching the store, improving packaging and shipping times, building email and SMS flows and adding related products. Several stores in our case library started as single-product dropshipping stores and grew into DTC brands with repeat customers."
       }
     ],
-    related: [
+    related: ['/dropshipping', 
       '/case-studies/dropshipping-dtc',
       '/cases/dtc-case-study-2-3m-sales-at-11-6x-roas',
       '/meta-ads-agency',

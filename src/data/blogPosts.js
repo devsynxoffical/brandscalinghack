@@ -13,6 +13,10 @@ import blogBatch9 from './blog/batch-9.js';
 import blogBatch10 from './blog/batch-10.js';
 import blogBatch11 from './blog/batch-11.js';
 import blogBatch12 from './blog/batch-12.js';
+import blogBatch16 from './blog/batch-16.js';
+import blogBatch15 from './blog/batch-15.js';
+import blogBatch14 from './blog/batch-14.js';
+import blogBatch13 from './blog/batch-13.js';
 import whatIsRoasUpdate from './blog/what-is-roas-update.js';
 import performanceMarketingUpdate from './blog/performance-marketing-update.js';
 import affiliateProgramUpdate from './blog/affiliate-program-update.js';
@@ -1964,4 +1968,4 @@ Always agree usage rights in writing before the shoot: how long you can run the 
 // Posts added 5 Nov 2026 (SEO page plan), kept in their own modules
 // Rewrites of indexed posts are kept in their own modules and applied over the original entries
 const UPDATES = { 'what-is-roas': whatIsRoasUpdate, 'performance-marketing-agency': performanceMarketingUpdate, 'dtc-affiliate-program': affiliateProgramUpdate };
-export const blogPosts = [...corePosts.map((p) => { const u = UPDATES[p.slug]; return u ? { ...p, ...(typeof u === 'function' ? u(p) : u) } : p; }), ...blogBatch1, ...blogBatch2, ...blogBatch3, ...blogBatch4, ...blogBatch5, ...blogBatch6, ...blogBatch7, ...blogBatch8, ...blogBatch9, ...blogBatch10, ...blogBatch11, ...blogBatch12];
+export const blogPosts = [...corePosts.map((p) => { const u = UPDATES[p.slug]; return u ? { ...p, ...(typeof u === 'function' ? u(p) : u) } : p; }), ...blogBatch1, ...blogBatch2, ...blogBatch3, ...blogBatch4, ...blogBatch5, ...blogBatch6, ...blogBatch7, ...blogBatch8, ...blogBatch9, ...blogBatch10, ...blogBatch11, ...blogBatch12, ...blogBatch13, ...blogBatch14, ...blogBatch15, ...blogBatch16];

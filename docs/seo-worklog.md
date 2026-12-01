@@ -531,3 +531,29 @@ Queue (next sessions, highest impact first):
 - Bots on the live site:
   - Googlebot, OAI-SearchBot, ChatGPT-User, ClaudeBot, PerplexityBot and Google-Extended user agents get a 200 with full content.
   - Bingbot and GPTBot user agents sent from this server got 403 and 429. This is likely the host's bot verification blocking impostor agents, not tested with real crawler IPs. Bing Webmaster Tools reported 0 crawl errors on 27 Nov.
+
+## 1 Dec 2026, owner request: High-Volume Keyword Plan
+
+- Built 59 new pages plus the /dropshipping hub, and retargeted 2 pages (change-log rows 46 and 47).
+- The other 6 retargets wait for the 7-day rule:
+  - 3 Dec: /for/food-beverage and /roas-improvement-agency
+  - 6 Dec: /blog/what-is-dtc-marketing
+  - 7 Dec: the homepage, /cro-agency, /google-shopping-ads-agency and the /shopify-agency title
+- Owner decisions on 1 Dec:
+  - Brand Scaling takes Amazon clients, so the Amazon page was built.
+  - The Shop Pay and PPSpy pages are included.
+- Network access: the official source hosts were added to the environment allowlist on owner approval.
+- These sites could not be read, so their facts are left out and each page says so:
+  - FTC
+  - TikTok
+  - AliExpress
+  - Winning Hunter
+  - Wix, BigCommerce and WooCommerce pricing
+  - several supplier sites
+- Checks, all verified:
+  - The build passed.
+  - seo:audit: 0 problems. Structured data: 0 errors.
+  - oxlint: exit 0.
+  - Crawl: 0 broken links and 0 pages with dashes.
+  - Playwright on 62 pages, desktop and iPhone: 124 checks, 0 failures.
+  - Sitemap: 240 URLs.

@@ -15,6 +15,11 @@ import locationsIntl from './pages/locations-intl.js';
 import { keyFactsSection } from './pages/landing-aeo.js';
 import kwCalculators from './pages/kw-calculators.js';
 import kwServices from './pages/kw-services.js';
+import KwTools1 from './pages/kw-tools-1.js';
+import KwEcomCompare from './pages/kw-ecom-compare.js';
+import KwTools2 from './pages/kw-tools-2.js';
+import KwShopifyCompare from './pages/kw-shopify-compare.js';
+import KwShopifyGlossary from './pages/kw-shopify-glossary.js';
 
 // Date each group of pages was published / last substantively updated (sitemap lastmod, schema dates)
 export const CONTENT_PUBLISHED = '2026-11-05';
@@ -30,7 +35,7 @@ export const KIND_HUB = {
   location: { path: '/locations', name: 'Locations' }
 };
 
-const LEAF_PAGES = [...services1, ...services2, ...services3, ...industry1, ...industry2, ...glossary, ...compareBenchmarks, ...tools, ...tools2, ...kwCalculators, ...kwServices]
+const LEAF_PAGES = [...services1, ...services2, ...services3, ...industry1, ...industry2, ...glossary, ...compareBenchmarks, ...tools, ...tools2, ...kwCalculators, ...kwServices, ...KwTools1, ...KwEcomCompare, ...KwTools2, ...KwShopifyCompare, ...KwShopifyGlossary]
   .map((p) => ({ ...p, published: p.published || CONTENT_PUBLISHED, updated: p.updated || CONTENT_PUBLISHED }))
   .map((p) => (p.path === '/tools/discount-break-even-calculator' || p.path === '/tools/profit-margin-calculator' ? { ...p, published: '2026-11-09', updated: p.updated > '2026-11-09' ? p.updated : '2026-11-09' } : p))
   .map((p) => (p.path === '/tools/tiktok-shop-break-even-roas-calculator' ? { ...p, published: '2026-11-12', updated: p.updated > '2026-11-12' ? p.updated : '2026-11-12' } : p))
@@ -46,6 +51,47 @@ const card = (p) => ({ href: p.path, title: p.term ? `${p.term.name}${p.term.alt
 /* -------------------------------------------------------------------------- */
 
 const HUBS = [
+  {
+    path: '/dropshipping',
+    kind: 'hub',
+    childKind: 'dropship-hub',
+    childLabel: 'Dropshipping guides and tool reviews',
+    primaryKeyword: 'dropshipping guides',
+    titleTag: 'Dropshipping Guides and Tool Reviews | Brand Scaling',
+    metaDescription: 'Dropshipping guides and tool reviews in one place: suppliers, AliExpress, eBay, TikTok, branded dropshipping, legal basics and product research tools.',
+    h1: 'Dropshipping Guides and Tool Reviews',
+    eyebrow: 'Dropshipping hub',
+    quickAnswer: {
+      question: 'Where should a new dropshipper start?',
+      answer: 'Start with the product and the margin, not the store. Find a product that solves a clear problem and can be shown on video, check the supplier and shipping times, work out your break-even ROAS, then test it with a small ad budget. The guides below cover each step, and the reviews cover the tools people use for each one.'
+    },
+    intro: `This hub collects every dropshipping guide and tool review on Brand Scaling. The guides explain how dropshipping works on AliExpress, eBay and TikTok, how to choose suppliers, what is legal, and how to move from a generic store to a brand. The reviews describe the product research, supplier and attribution tools dropshippers use, based on each tool's own website and checked on 1 December 2026.
+
+When a store has a proven product and wants to scale it with paid ads, our dropshipping store page explains how we run Meta and TikTok ads for stores at that stage.`,
+    sections: [
+      {
+        id: 'start-here',
+        h2: 'How do you start a dropshipping store, step by step?',
+        content: `Most failed stores skip the order below. Each step links to the guide that covers it.`,
+        list: [
+          '1. Decide the model: generic dropshipping, branded dropshipping or a print on demand store.',
+          '2. Find product ideas and test which ones can sell profitably.',
+          '3. Choose suppliers, checking shipping times, quality and returns.',
+          '4. Check the legal basics for selling and advertising in the US.',
+          '5. Work out your break-even ROAS and break-even CPA before you spend on ads.',
+          '6. Launch ads on Meta or TikTok with several creatives per product, and cut losers fast.'
+        ]
+      }
+    ],
+    faqs: [
+      { question: 'Is dropshipping still worth it?', answer: 'It can be, for stores that pick products with real demand and enough margin to pay for ads, and that ship reliably. It is not a shortcut: most products fail testing, and slow shipping or poor quality leads to refunds and ad account problems. Read the guides on suppliers and winning products before you spend money.' },
+      { question: 'Which dropshipping guide should I read first?', answer: 'If you have no store yet, start with how to start dropshipping for free, then product ideas and how to find winning products. If you already sell, read the supplier guides and branded dropshipping, which cover the changes that let a store grow past its first winning product.' },
+      { question: 'Are the tool reviews based on testing?', answer: 'No. Each review says plainly that Brand Scaling has not tested the tool first-hand and that it is based on the tool\'s own website and public documentation as of 1 December 2026. They describe features, published pricing, limits and alternatives so you can shortlist tools before trying them.' },
+      { question: 'Does Brand Scaling work with dropshipping stores?', answer: 'Yes, with stores that already have sales and want to scale them with paid ads. A large share of our published case studies come from dropshipping and general DTC stores. Stores that have not found a product yet usually get more from these free guides and calculators than from an agency.' }
+    ],
+    related: ['/for/dropshipping', '/case-studies/dropshipping-dtc', '/blog/how-to-find-winning-products', '/blog/facebook-ads-for-dropshipping', '/tools', '/tools/break-even-roas-calculator'],
+    cta: { heading: 'Found a product that sells?', text: 'Book a free Brand Growth Audit. We review your store, ads and margins and show how to scale the product without losing money.' }
+  },
   {
     path: '/for',
     kind: 'hub',
@@ -232,10 +278,32 @@ const HUBS = [
   }
 ];
 
-const HUB_UPDATED = { '/benchmarks': '2026-11-09', '/tools': '2026-11-12' };
+const HUB_UPDATED = { '/benchmarks': '2026-11-09', '/tools': '2026-12-01', '/dropshipping': '2026-12-01' };
+
+// Cards for the /dropshipping hub: dropshipping guides (blog) and tool review pages
+const DROPSHIP_GUIDES = [
+  ['/blog/how-to-start-dropshipping-for-free', 'How to Start Dropshipping for Free', 'What is free, what is not, and the first steps.'],
+  ['/blog/product-ideas', 'Product Ideas to Sell Online', 'Ideas and a process to test them.'],
+  ['/blog/how-to-find-winning-products', 'How to Find Winning Products', 'The research and testing process behind real stores.'],
+  ['/blog/best-dropshipping-suppliers', 'Best Dropshipping Suppliers', 'Supplier types and how to choose one.'],
+  ['/blog/dropshipping-suppliers-usa', 'Dropshipping Suppliers USA', 'US-based options and how to compare them.'],
+  ['/blog/aliexpress-dropshipping', 'AliExpress Dropshipping', 'How it works and how to do it well.'],
+  ['/blog/ebay-dropshipping', 'eBay Dropshipping', 'What eBay allows and how to do it right.'],
+  ['/blog/tiktok-dropshipping', 'TikTok Dropshipping', 'Selling with TikTok ads and TikTok Shop.'],
+  ['/blog/branded-dropshipping', 'Branded Dropshipping', 'Moving from generic products to a brand.'],
+  ['/blog/is-dropshipping-legal', 'Is Dropshipping Legal?', 'General information on the rules that apply.'],
+  ['/blog/shopify-dropshipping-apps', 'Shopify Dropshipping Apps', 'Apps compared by features and published pricing.'],
+  ['/blog/facebook-ads-for-dropshipping', 'Facebook Ads for Dropshipping', 'Running dropshipping ads that scale.']
+].map(([href, title, text]) => ({ href, title, text }));
+const DROPSHIP_TOOLS = ['/compare/ppspy-review', '/compare/zendrop-review', '/compare/minea-review', '/compare/pipiads-review', '/compare/winning-hunter-review', '/compare/dropship-io-review', '/compare/autods-pricing', '/compare/shophunter-review', '/compare/koala-inspector-review', '/compare/ecomhunt-review', '/compare/northbeam-review'];
 
 const hubWithChildren = (h) => {
-  const children = byKind(h.childKind);
+  const children = h.childKind === 'dropship-hub' ? [] : byKind(h.childKind);
+  if (h.childKind === 'dropship-hub') {
+    const tools = DROPSHIP_TOOLS.map((t) => LEAF_PAGES.find((p) => p.path === t)).filter(Boolean).map(card);
+    const items = [...DROPSHIP_GUIDES, ...tools];
+    return { ...h, published: '2026-12-01', updated: HUB_UPDATED[h.path], children: items, sections: [{ id: 'guides', h2: 'Dropshipping guides', cards: DROPSHIP_GUIDES }, { id: 'tools', h2: 'Dropshipping tool reviews', cards: tools }, ...h.sections] };
+  }
   // extraLinksFirst: the hub leads with its extra link (on /tools, the main ROAS calculator,
   // so the hub stops competing with /roas-calculator for "roas calculator ecommerce")
   const items = h.extraLinksFirst ? [...(h.extraLinks || []), ...children.map(card)] : [...children.map(card), ...(h.extraLinks || [])];

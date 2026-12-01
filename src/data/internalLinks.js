@@ -10,6 +10,7 @@
 // sites owned by one operator look like a link network. One nofollow link remains on /viral-creatives.
 export const LINK_RULES = [
   // 1 Dec 2026 keyword plan pages
+  { re: /\bdropshipping (guides|tool reviews|hub)\b/i, href: '/dropshipping', title: 'Dropshipping Guides and Tool Reviews' },
   { re: /\bAmazon (marketing|PPC|advertising) agenc(y|ies)\b|\bAmazon PPC management\b/i, href: '/amazon-marketing-agency', title: 'Amazon Marketing Agency' },
   { re: /\bFBA (profit |fee )?calculator\b|\bAmazon FBA fees?\b/i, href: '/tools/fba-calculator', title: 'FBA Calculator' },
   { re: /\bEtsy fee calculator\b|\bEtsy (transaction|listing) fees?\b/i, href: '/tools/etsy-fee-calculator', title: 'Etsy Fee Calculator' },

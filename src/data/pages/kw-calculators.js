@@ -174,7 +174,7 @@ The same campaign has a ROAS of 3.63x ($36,250 / $10,000). That is why ROAS and 
     primaryKeyword: 'fba calculator',
     secondaryKeywords: ['amazon fba calculator', 'amazon fba fees', 'amazon referral fee', 'fba profit calculator'],
     titleTag: 'FBA Calculator: Amazon FBA Profit and Fees | Brand Scaling',
-    metaDescription: 'Free Amazon FBA calculator. Enter price, product cost, referral fee and FBA fee to get profit per unit, margin and break-even ACoS. Fees checked 1 Dec 2026.',
+    metaDescription: 'Free Amazon FBA calculator. Enter price, product cost, referral fee and FBA fee to get profit per unit, margin and break-even ACoS. Fees checked Dec 2026.',
     h1: 'FBA Calculator',
     eyebrow: 'Free Ecommerce Tool',
     quickAnswer: {

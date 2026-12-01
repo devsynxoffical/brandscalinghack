@@ -1,3 +1,7 @@
+import { SOURCES as S16 } from './blog/batch-16.js';
+import { SOURCES as S15 } from './blog/batch-15.js';
+import { SOURCES as S14 } from './blog/batch-14.js';
+import { SOURCES as S13 } from './blog/batch-13.js';
 // Primary sources behind the platform facts in specific guides. Rendered as a visible "Sources" list,
 // in the crawler HTML and as schema.org `citation` on the BlogPosting. Only official platform documentation.
 const TT = 'TikTok for Business Help Center';
@@ -40,4 +44,8 @@ export const BLOG_SOURCES = {
     { title: 'Meta Andromeda: Supercharging Advantage+ automation with the next-gen personalized ads retrieval engine (2 Dec 2024)', url: 'https://engineering.fb.com/2024/12/02/production-engineering/meta-andromeda-advantage-automation-next-gen-personalized-ads-retrieval-engine/', publisher: 'Engineering at Meta' }
   ]
 };
+Object.assign(BLOG_SOURCES, S13);
+Object.assign(BLOG_SOURCES, S14);
+Object.assign(BLOG_SOURCES, S15);
+Object.assign(BLOG_SOURCES, S16);
 export const sourcesFor = (slug) => BLOG_SOURCES[slug] || [];
