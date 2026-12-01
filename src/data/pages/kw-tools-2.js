@@ -755,7 +755,7 @@ Here is how Ecomhunt compares with two other research tools, using what each pub
       },
       {
         question: 'Does Ecomhunt lock in my price?',
-        answer: `Ecomhunt's pricing FAQ says the subscription price you paid when you joined will never change, although it notes it cannot predict future prices for new members. It also says there are no contracts and you can cancel at any time without fees or penalties. Updates and new features are included in each plan.`
+        answer: `Ecomhunt's pricing FAQ says the subscription price you paid when you joined will never change, although it also says it cannot know what the future holds for pricing. It also says there are no contracts and you can cancel at any time without fees or penalties. Updates and new features are included in each plan.`
       },
       {
         question: 'What is the difference between Ecomhunt and Koala Inspector?',
