@@ -262,11 +262,11 @@ Replace the illustrative FBA and storage fees with the exact figures for your pr
     eyebrow: 'Free Ecommerce Tool',
     quickAnswer: {
       question: 'How much are Etsy fees?',
-      answer: 'Etsy charges a $0.20 listing fee per listing and a 6.5% transaction fee on the total order, including shipping and gift wrap. Payment processing fees are added and vary by country. Sales from Offsite Ads add 15%, or 12% for shops with $10,000 or more in sales in the past year, capped at $100 per order.'
+      answer: 'Etsy charges a $0.20 listing fee per listing and a 6.5% transaction fee on the total order, including shipping and gift wrap. US payment processing adds 3% plus $0.25. Sales from Offsite Ads add 15%, or 12% for shops with $10,000 or more in sales in the past year, capped at $100 per order.'
     },
     intro: `This Etsy fee calculator shows what Etsy takes from a sale and what you keep. Enter the item price, the shipping you charge, your item and shipping costs, and the fees that apply to you. It returns total Etsy fees, profit per sale and margin.
 
-The listing fee and transaction fee are filled in from Etsy's own help pages, checked on 1 December 2026. Payment processing fees vary by country, so enter the rate Etsy shows for yours; until you do, the result leaves processing out.`,
+The listing fee and transaction fee are filled in from Etsy's own help pages, checked on 1 December 2026. The US payment processing fee, 3% plus $0.25 per Etsy's help center, is filled in as the default; if you sell from another country, enter the rate Etsy shows for yours.`,
     sections: [
       {
         id: 'etsy-fees',
@@ -277,14 +277,15 @@ The listing fee and transaction fee are filled in from Etsy's own help pages, ch
           rows: [
             ['Listing fee', '$0.20 USD per listing, charged whether or not the item sells; also charged when an auto-renewed listing sells and for each extra item in a multi-quantity sale'],
             ['Transaction fee', '6.5% of the total order amount, including shipping and gift wrap'],
-            ['Payment processing fee', 'A set rate plus a percent of the total sale, varying by country'],
+            ['Payment processing fee', 'A set rate plus a percent of the total sale, varying by country; 3% + $0.25 in the US'],
             ['Offsite Ads fee', '15% of the order total, or 12% if the shop made at least $10,000 in the past 365 days; never more than $100 per order'],
             ['Other optional fees', 'Etsy Ads, shipping labels and other services, charged only if you use them']
           ]
         },
         sources: [
           { href: 'https://help.etsy.com/hc/en-us/articles/360035902374', text: 'Etsy Help: Etsy Fee Basics' },
-          { href: 'https://help.etsy.com/hc/en-us/articles/115014483627', text: 'Etsy Help: What are the Fees and Taxes for Selling on Etsy?' }
+          { href: 'https://help.etsy.com/hc/en-us/articles/115014483627', text: 'Etsy Help: What are the Fees and Taxes for Selling on Etsy?' },
+          { href: 'https://help.etsy.com/hc/en-us/articles/115015628847', text: 'Etsy Help: Payment processing fees' }
         ]
       },
       {
@@ -294,7 +295,7 @@ The listing fee and transaction fee are filled in from Etsy's own help pages, ch
 
 Transaction fee = order total x 6.5%
 
-Processing fee = order total x your country's percentage + fixed amount
+Processing fee = order total x 3% + $0.25 (US; other countries differ)
 
 Offsite Ads fee = order total x 15% or 12%, up to $100
 
@@ -303,9 +304,9 @@ Profit = order total - all fees - item cost - your shipping cost`
       {
         id: 'worked-example',
         h2: 'Worked example: a $40 item with $5 shipping',
-        content: `The order total is $45. The transaction fee is 6.5% of $45, which is $2.93, and the listing fee is $0.20, so Etsy's fixed fees total $3.13 before processing. With $12 of item cost and $5 of shipping cost, profit is $24.88 before processing fees, a 55.3% margin on the order total.
+        content: `The order total is $45. The transaction fee is 6.5% of $45, which is $2.93, and the listing fee is $0.20, so Etsy's fixed fees total $3.13 before processing. US payment processing adds 3% of $45 plus $0.25, which is $1.60, so total Etsy fees are $4.73. With $12 of item cost and $5 of shipping cost, profit is $23.28, a 51.7% margin on the order total.
 
-If the sale came through Offsite Ads at 15%, a further $6.75 would come off, cutting profit to $18.13. Add your country's processing rate in the calculator for the full picture.`
+If the sale came through Offsite Ads at 15%, a further $6.75 would come off, cutting profit to $16.53.`
       },
       {
         id: 'lower-fees',
@@ -326,10 +327,10 @@ If the sale came through Offsite Ads at 15%, a further $6.75 would come off, cut
       }
     ],
     faqs: [
-      { question: 'What percentage does Etsy take from a sale?', answer: 'Etsy takes a 6.5% transaction fee on the order total, including shipping and gift wrap, plus a $0.20 listing fee for the listing. Payment processing adds a set rate plus a percentage that varies by country. If the sale came from Offsite Ads, a further 15% or 12% applies, up to $100 per order.' },
+      { question: 'What percentage does Etsy take from a sale?', answer: 'Etsy takes a 6.5% transaction fee on the order total, including shipping and gift wrap, plus a $0.20 listing fee for the listing. Payment processing adds 3% plus $0.25 in the US, and different rates elsewhere. If the sale came from Offsite Ads, a further 15% or 12% applies, up to $100 per order.' },
       { question: 'Does Etsy charge fees on shipping?', answer: 'Yes. Etsy\'s help center says the 6.5% transaction fee applies to the total cost of the item, along with shipping and gift wrap if you charge for them. Payment processing fees are also taken from the total sale price including shipping. Build both into the shipping price you charge.' },
       { question: 'What are Etsy Offsite Ads fees?', answer: 'When a sale comes from an Etsy ad shown on another site, Etsy charges 15% of the order total, or 12% if your shop made at least $10,000 on Etsy in the past 365 days. Etsy says the fee will never exceed $100 for an order, as checked on 1 December 2026.' },
-      { question: 'Why does the calculator start with a zero processing fee?', answer: 'Etsy\'s payment processing fee is a set rate plus a percentage that varies by country, and we only fill in figures we have checked on Etsy\'s own pages. Enter the rate Etsy shows for your country and the calculator adds it to the fees and profit.' },
+      { question: 'What is Etsy\'s payment processing fee in the US?', answer: 'Etsy\'s help center, checked on 1 December 2026, lists 3% plus $0.25 per order for shops in the United States, charged on the total sale including shipping and tax. Other countries have different rates, so if you sell from outside the US, replace the default in the calculator with your own rate.' },
       { question: 'Is Etsy cheaper than Shopify?', answer: 'It depends on your sales volume and how you get customers. Etsy has low fixed costs but takes a percentage of every sale. Shopify has a monthly plan and no marketplace transaction fee, but you pay to bring traffic. Compare the full cost per order at your expected volume before you decide.' }
     ],
     related: ['/tools', '/compare/shopify-vs-etsy', '/compare/etsy-alternatives', '/tools/markup-calculator', '/tools/profit-margin-calculator', '/shopify-agency'],

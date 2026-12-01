@@ -153,7 +153,7 @@ Shop Pay suits any Shopify brand that can use Shopify Payments, especially mobil
     primaryKeyword: 'shopify payments',
     secondaryKeywords: ['shopify payments fees', 'shopify payments vs stripe', 'how to set up shopify payments', 'shopify third-party transaction fees'],
     titleTag: 'Shopify Payments: Fees, Setup and vs Stripe | Brand Scaling',
-    metaDescription: 'Shopify Payments explained: card rates by plan as published, third-party transaction fees, how to set it up, and how it compares with using Stripe directly.',
+    metaDescription: 'Shopify Payments explained: card rates by plan as published, third-party transaction fees, setup steps, and how it compares with using Stripe directly.',
     h1: 'Shopify Payments: Fees, Setup and How It Compares With Stripe',
     eyebrow: 'Glossary: Shopify Payments',
     quickAnswer: {
@@ -256,7 +256,7 @@ Brands at higher volume often look at plan upgrades because card rates fall on G
     primaryKeyword: 'shopify collective',
     secondaryKeywords: ['what is shopify collective', 'shopify collective supplier', 'shopify collective retailer', 'shopify collective eligibility'],
     titleTag: 'Shopify Collective Explained: How It Works | Brand Scaling',
-    metaDescription: 'What Shopify Collective is, how the supplier and retailer sides work, eligibility as published by Shopify, and when it beats dropshipping apps for DTC brands.',
+    metaDescription: 'What Shopify Collective is, how the supplier and retailer sides work, eligibility as published by Shopify, and how it compares with dropshipping apps.',
     h1: 'Shopify Collective: How It Works for Suppliers and Retailers',
     eyebrow: 'Glossary: Shopify Collective',
     quickAnswer: {
@@ -351,7 +351,7 @@ In practice, Collective suits brands that want to sell other Shopify brands' pro
     primaryKeyword: 'shopify capital',
     secondaryKeywords: ['shopify capital eligibility', 'shopify capital repayment', 'how does shopify capital work', 'shopify capital loan'],
     titleTag: 'Shopify Capital: How It Works and Repayment | Brand Scaling',
-    metaDescription: 'How Shopify Capital works: eligibility, application, fee structures and repayment from daily sales as published by Shopify. General information, not advice.',
+    metaDescription: 'How Shopify Capital works: eligibility, application, fee structures and repayment from daily sales, as published by Shopify. General information only.',
     h1: 'Shopify Capital: How It Works, Eligibility and Repayment',
     eyebrow: 'Glossary: Shopify Capital',
     quickAnswer: {
