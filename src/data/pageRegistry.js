@@ -13,6 +13,8 @@ import tools2 from './pages/tools-2.js';
 import locationsUs from './pages/locations-us.js';
 import locationsIntl from './pages/locations-intl.js';
 import { keyFactsSection } from './pages/landing-aeo.js';
+import kwCalculators from './pages/kw-calculators.js';
+import kwServices from './pages/kw-services.js';
 
 // Date each group of pages was published / last substantively updated (sitemap lastmod, schema dates)
 export const CONTENT_PUBLISHED = '2026-11-05';
@@ -28,7 +30,7 @@ export const KIND_HUB = {
   location: { path: '/locations', name: 'Locations' }
 };
 
-const LEAF_PAGES = [...services1, ...services2, ...services3, ...industry1, ...industry2, ...glossary, ...compareBenchmarks, ...tools, ...tools2]
+const LEAF_PAGES = [...services1, ...services2, ...services3, ...industry1, ...industry2, ...glossary, ...compareBenchmarks, ...tools, ...tools2, ...kwCalculators, ...kwServices]
   .map((p) => ({ ...p, published: p.published || CONTENT_PUBLISHED, updated: p.updated || CONTENT_PUBLISHED }))
   .map((p) => (p.path === '/tools/discount-break-even-calculator' || p.path === '/tools/profit-margin-calculator' ? { ...p, published: '2026-11-09', updated: p.updated > '2026-11-09' ? p.updated : '2026-11-09' } : p))
   .map((p) => (p.path === '/tools/tiktok-shop-break-even-roas-calculator' ? { ...p, published: '2026-11-12', updated: p.updated > '2026-11-12' ? p.updated : '2026-11-12' } : p))
@@ -99,7 +101,14 @@ const HUBS = [
             ['Store conversion rate', 'Conversion rate calculator', 'Conversion rate from sessions and orders'],
             ['Whether a discount still makes money', 'Discount break-even calculator', 'Extra orders needed to make the same profit at a given discount'],
             ['ACoS from ROAS, or ROAS from ACoS', 'ROAS to ACoS calculator', 'ROAS, ACoS, break-even ACoS and break-even ROAS'],
-            ['The most you can pay in ads per order', 'Break-even CPA calculator', 'Break-even CPA, target CPA for your profit goal and break-even ROAS']
+            ['The most you can pay in ads per order', 'Break-even CPA calculator', 'Break-even CPA, target CPA for your profit goal and break-even ROAS'],
+            ['Markup, margin or a price from a target markup', 'Markup calculator', 'Markup, gross margin, profit per unit and the price for your target markup'],
+            ['Return on any investment', 'ROI calculator', 'ROI, net profit and return multiple'],
+            ['Profit on an Amazon FBA product', 'FBA calculator', 'Referral fee, total Amazon fees, profit per unit and break-even ACoS'],
+            ['Etsy fees and profit per sale', 'Etsy fee calculator', 'Listing, transaction, processing and Offsite Ads fees and your profit'],
+            ['Stripe fees on a payment', 'Stripe fee calculator', 'Fee, net payout and what to charge to receive a set amount'],
+            ['Click-through rate', 'CTR calculator', 'CTR, CPC and CPM from impressions, clicks and spend'],
+            ['Cost per click and what a click is worth', 'CPC calculator', 'CPC, cost per purchase, ROAS and revenue per click']
           ]
         }
       }

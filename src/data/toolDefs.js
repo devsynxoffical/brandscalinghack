@@ -9,6 +9,141 @@ const num = (n, d = 0) => (Number.isFinite(n) ? n.toLocaleString('en-US', { maxi
 const div = (a, b) => (b ? a / b : NaN);
 
 export const TOOL_DEFS = {
+  markup: {
+    name: 'Markup calculator',
+    inputs: [
+      { id: 'cost', label: 'Cost per unit', unit: '$', default: 20 },
+      { id: 'price', label: 'Selling price per unit', unit: '$', default: 50 },
+      { id: 'target', label: 'Target markup', unit: '%', default: 150 }
+    ],
+    compute: ({ cost, price, target }) => [
+      { label: 'Markup', value: pct(div(price - cost, cost)), primary: true, note: 'Profit divided by cost.' },
+      { label: 'Gross margin', value: pct(div(price - cost, price)), note: 'Profit divided by selling price.' },
+      { label: 'Gross profit per unit', value: usd(price - cost) },
+      { label: 'Price for your target markup', value: usd(cost * (1 + target / 100)), note: `Cost x (1 + ${target}%).` }
+    ]
+  },
+  roi: {
+    name: 'ROI calculator',
+    inputs: [
+      { id: 'invested', label: 'Amount invested', unit: '$', default: 10000 },
+      { id: 'returned', label: 'Amount returned', unit: '$', default: 14500 }
+    ],
+    compute: ({ invested, returned }) => [
+      { label: 'ROI', value: pct(div(returned - invested, invested)), primary: true, note: '(Amount returned - amount invested) / amount invested.' },
+      { label: 'Net profit', value: usd(returned - invested) },
+      { label: 'Return multiple', value: x(div(returned, invested)), note: 'Amount returned / amount invested.' }
+    ]
+  },
+  fba: {
+    name: 'Amazon FBA profit calculator',
+    inputs: [
+      { id: 'price', label: 'Selling price', unit: '$', default: 30 },
+      { id: 'cost', label: 'Product cost (landed)', unit: '$', default: 7 },
+      { id: 'refpct', label: 'Referral fee', unit: '%', default: 15 },
+      { id: 'refmin', label: 'Referral fee minimum', unit: '$', default: 0.3 },
+      { id: 'fba', label: 'FBA fulfillment fee per unit', unit: '$', default: 5 },
+      { id: 'other', label: 'Storage, inbound and other fees per unit', unit: '$', default: 0.5 },
+      { id: 'ads', label: 'Ad cost per unit sold', unit: '$', default: 4 }
+    ],
+    compute: ({ price, cost, refpct, refmin, fba, other, ads }) => {
+      const ref = Math.max(price * (refpct / 100), refmin);
+      const fees = ref + fba + other;
+      const before = price - cost - fees;
+      const profit = before - ads;
+      return [
+        { label: 'Profit per unit after ads', value: usd(profit), primary: true, note: profit < 0 ? 'Each unit loses money at these numbers.' : 'Before fixed costs and the selling plan fee.' },
+        { label: 'Net margin', value: pct(div(profit, price)) },
+        { label: 'Referral fee', value: usd(ref), note: 'The greater of the percentage and the minimum.' },
+        { label: 'Total Amazon fees per unit', value: usd(fees) },
+        { label: 'Break-even ACoS', value: pct(div(before, price)), note: 'Ad spend as a share of sales that leaves zero profit.' }
+      ];
+    }
+  },
+  'etsy-fee': {
+    name: 'Etsy fee calculator',
+    inputs: [
+      { id: 'price', label: 'Item price', unit: '$', default: 40 },
+      { id: 'shipping', label: 'Shipping charged to the buyer', unit: '$', default: 5 },
+      { id: 'cost', label: 'Item cost (materials and labor)', unit: '$', default: 12 },
+      { id: 'shipcost', label: 'Your shipping cost', unit: '$', default: 5 },
+      { id: 'listing', label: 'Listing fee', unit: '$', default: 0.2 },
+      { id: 'trans', label: 'Transaction fee', unit: '%', default: 6.5 },
+      { id: 'procpct', label: 'Payment processing fee (your country)', unit: '%', default: 0 },
+      { id: 'procfix', label: 'Payment processing fixed fee', unit: '$', default: 0 },
+      { id: 'offsite', label: 'Offsite Ads fee, if the sale came from one', unit: '%', default: 0 }
+    ],
+    compute: ({ price, shipping, cost, shipcost, listing, trans, procpct, procfix, offsite }) => {
+      const total = price + shipping;
+      const tFee = total * (trans / 100);
+      const pFee = total * (procpct / 100) + procfix;
+      const oFee = Math.min(total * (offsite / 100), 100);
+      const fees = listing + tFee + pFee + oFee;
+      const profit = total - fees - cost - shipcost;
+      return [
+        { label: 'Profit per sale', value: usd(profit), primary: true, note: profit < 0 ? 'This sale loses money after fees.' : 'After Etsy fees, item cost and shipping.' },
+        { label: 'Total Etsy fees', value: usd(fees), note: `${pct(div(fees, total))} of the order total.` },
+        { label: 'Transaction fee', value: usd(tFee) },
+        { label: 'Payment processing fee', value: usd(pFee), note: procpct === 0 && procfix === 0 ? 'Enter your country rate from Etsy to include it.' : '' },
+        { label: 'Offsite Ads fee', value: usd(oFee), note: 'Capped at $100 per order.' },
+        { label: 'Profit margin', value: pct(div(profit, total)) }
+      ];
+    }
+  },
+  ctr: {
+    name: 'CTR calculator',
+    inputs: [
+      { id: 'impressions', label: 'Impressions', unit: '', default: 50000 },
+      { id: 'clicks', label: 'Clicks', unit: '', default: 750 },
+      { id: 'spend', label: 'Ad spend (optional)', unit: '$', default: 600 }
+    ],
+    compute: ({ impressions, clicks, spend }) => [
+      { label: 'CTR', value: pct(div(clicks, impressions), 2), primary: true, note: 'Clicks / impressions.' },
+      { label: 'CPC', value: spend > 0 ? usd(div(spend, clicks)) : 'n/a', note: 'Spend / clicks.' },
+      { label: 'CPM', value: spend > 0 ? usd(div(spend, impressions) * 1000) : 'n/a', note: 'Cost per 1,000 impressions.' }
+    ]
+  },
+  cpc: {
+    name: 'CPC calculator',
+    inputs: [
+      { id: 'spend', label: 'Ad spend', unit: '$', default: 1500 },
+      { id: 'clicks', label: 'Clicks', unit: '', default: 1200 },
+      { id: 'cr', label: 'Conversion rate', unit: '%', default: 2 },
+      { id: 'aov', label: 'Average order value', unit: '$', default: 70 }
+    ],
+    compute: ({ spend, clicks, cr, aov }) => {
+      const cpc = div(spend, clicks);
+      const orders = clicks * (cr / 100);
+      return [
+        { label: 'CPC', value: usd(cpc), primary: true, note: 'Ad spend / clicks.' },
+        { label: 'Orders at this conversion rate', value: num(orders, 1) },
+        { label: 'Cost per purchase', value: usd(div(spend, orders)), note: 'CPC / conversion rate.' },
+        { label: 'ROAS', value: x(div(orders * aov, spend)) },
+        { label: 'Revenue per click', value: usd(aov * (cr / 100)), note: 'AOV x conversion rate. Your break-even CPC is this figure times your margin.' }
+      ];
+    }
+  },
+  'stripe-fee': {
+    name: 'Stripe fee calculator',
+    inputs: [
+      { id: 'amount', label: 'Charge amount', unit: '$', default: 100 },
+      { id: 'pct', label: 'Percentage fee', unit: '%', default: 2.9 },
+      { id: 'fixed', label: 'Fixed fee', unit: '$', default: 0.3 },
+      { id: 'intl', label: 'International card surcharge', unit: '%', default: 0 },
+      { id: 'fx', label: 'Currency conversion surcharge', unit: '%', default: 0 }
+    ],
+    compute: ({ amount, pct: p, fixed, intl, fx }) => {
+      const rate = (p + intl + fx) / 100;
+      const fee = amount * rate + fixed;
+      const gross = (amount + fixed) / (1 - rate);
+      return [
+        { label: 'Stripe fee', value: usd(fee), primary: true, note: `${(rate * 100).toFixed(2)}% + ${usd(fixed)}.` },
+        { label: 'You receive', value: usd(amount - fee) },
+        { label: 'Charge this to receive the full amount', value: usd(gross), note: '(Amount + fixed fee) / (1 - percentage).' },
+        { label: 'Effective fee rate', value: pct(div(fee, amount), 2) }
+      ];
+    }
+  },
   'roas-acos': {
     name: 'ROAS to ACoS calculator',
     inputs: [

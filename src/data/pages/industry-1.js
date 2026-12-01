@@ -677,14 +677,16 @@ We also use customer data from gifting peaks carefully. Someone who bought a nec
   {
     path: '/for/dropshipping',
     kind: 'industry',
-    primaryKeyword: 'dropshipping ads agency',
-    titleTag: 'Dropshipping Ads Agency for Shopify Stores | Brand Scaling',
+    updated: '2026-12-01',
+    primaryKeyword: 'dropshipping store',
+    secondaryKeywords: ['dropshipping ads agency', 'shopify dropshipping', 'scale a dropshipping store'],
+    titleTag: 'Dropshipping Store Ads: Scale a Store That Sells',
     metaDescription: 'Dropshipping ads agency for Shopify stores: product testing, niched stores and broad Meta campaigns, with results like $2.3M at 11.6x ROAS.',
-    h1: 'Dropshipping Ads Agency for Stores Ready to Scale',
+    h1: 'Dropshipping Store Ads: Scale a Dropshipping Store That Sells',
     eyebrow: 'Dropshipping Stores',
     quickAnswer: {
-      question: 'What does a dropshipping ads agency actually do?',
-      answer: 'A dropshipping ads agency tests products and angles quickly, scales winners with broad Meta campaigns and protects margin as spend grows. Brand Scaling runs this for Shopify stores, with results such as $2.3M at 11.6x ROAS in a year and $185,936 in 21 days at a 56% profit margin.'
+      question: 'How do you scale a dropshipping store?',
+      answer: 'Scale a dropshipping store by proving one product first, then putting budget behind it in steps: test products with a few creatives and a kill rule, move winners into broad Meta campaigns, add new angles every week and protect margin as spend grows. Our dropshipping ads agency work has produced results such as $2.3M at 11.6x ROAS in a year.'
     },
     intro: `Brand Scaling is a dropshipping ads agency for Shopify stores that have found traction and want to turn it into a real business. A large share of our published case library comes from dropshipping and general DTC stores, so this is the model we know best: one winning product, a niched store, consolidated broad campaigns and a constant flow of new creative.
 
@@ -705,7 +707,7 @@ We test products in short, structured rounds: a few creatives per product, a sma
       },
       {
         id: 'dropshipping-niche-store',
-        h2: 'Niche the store before you scale it',
+        h2: 'How do you build a dropshipping store that can scale?',
         content: `General stores can find a winner, but they struggle to scale it. Buyers trust a store that looks like it specialises in their problem, and Meta's delivery tends to reward a consistent product story. Once a product proves itself, we usually move it to a niched store or rebuild the existing one around it: one category, a clear brand name, product photography that matches, and pages that answer real questions.
 
 Niching also opens up AOV. A store built around one problem can sell the natural add-ons, which turns a single-product store into something with repeat customers and bundle offers.`
@@ -747,7 +749,7 @@ Offers lean on bundles and quantity breaks rather than deep discounts, and we wa
       },
       {
         id: 'how-we-work-dropshipping',
-        h2: 'How we work with dropshipping stores',
+        h2: 'How our dropshipping ads agency works with stores',
         content: `We start with a Brand Growth Audit with Gaurav: product, margin, supplier and shipping times, ad account and creative. Then we run the four phases: Foundation (days 1 to 14) for tracking, offer and store; Test (days 15 to 45) for products and angles; Optimize (days 45 to 90) for conversion rate, AOV and ROAS; and Scale (90+) with budget steps, cost caps and 40+ assets a month. Pricing is quoted after the audit; common models are a retainer, a percentage of spend, a performance fee or a mix. Most stores we take on already spend at least $10K to $20K a month on ads.`
       }
     ],

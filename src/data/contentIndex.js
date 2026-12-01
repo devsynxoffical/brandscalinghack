@@ -171,9 +171,9 @@ export const CONTENT_INDEX = [
   {
     "path": "/for/dropshipping",
     "kind": "industry",
-    "titleTag": "Dropshipping Ads Agency for Shopify Stores | Brand Scaling",
+    "titleTag": "Dropshipping Store Ads: Scale a Store That Sells",
     "metaDescription": "Dropshipping ads agency for Shopify stores: product testing, niched stores and broad Meta campaigns, with results like $2.3M at 11.6x ROAS.",
-    "h1": "Dropshipping Ads Agency for Stores Ready to Scale",
+    "h1": "Dropshipping Store Ads: Scale a Dropshipping Store That Sells",
     "eyebrow": "Dropshipping Stores"
   },
   {
@@ -519,6 +519,86 @@ export const CONTENT_INDEX = [
     "metaDescription": "Free break even CPA calculator for ecommerce. Find the most you can pay per order in ads, a target CPA for your profit goal and your break-even ROAS.",
     "h1": "Break Even CPA Calculator",
     "eyebrow": "Free Ecommerce Tool"
+  },
+  {
+    "path": "/tools/markup-calculator",
+    "kind": "tool",
+    "titleTag": "Markup Calculator: Markup, Margin and Price | Brand Scaling",
+    "metaDescription": "Free markup calculator. Enter cost and price to get markup, margin and profit, or set a target markup to find your selling price. Formula included.",
+    "h1": "Markup Calculator",
+    "eyebrow": "Free Ecommerce Tool"
+  },
+  {
+    "path": "/tools/roi-calculator",
+    "kind": "tool",
+    "titleTag": "ROI Calculator: Return on Investment | Brand Scaling",
+    "metaDescription": "Free ROI calculator. Enter what you invested and what came back to get ROI, net profit and return multiple, with the formula and a marketing example.",
+    "h1": "ROI Calculator",
+    "eyebrow": "Free Ecommerce Tool"
+  },
+  {
+    "path": "/tools/fba-calculator",
+    "kind": "tool",
+    "titleTag": "FBA Calculator: Amazon FBA Profit and Fees | Brand Scaling",
+    "metaDescription": "Free Amazon FBA calculator. Enter price, product cost, referral fee and FBA fee to get profit per unit, margin and break-even ACoS. Fees checked 1 Dec 2026.",
+    "h1": "FBA Calculator",
+    "eyebrow": "Free Ecommerce Tool"
+  },
+  {
+    "path": "/tools/etsy-fee-calculator",
+    "kind": "tool",
+    "titleTag": "Etsy Fee Calculator: Fees and Profit per Sale | Brand Scaling",
+    "metaDescription": "Free Etsy fee calculator. Listing, transaction, processing and Offsite Ads fees per sale, plus your profit and margin. Fees checked on 1 Dec 2026.",
+    "h1": "Etsy Fee Calculator",
+    "eyebrow": "Free Ecommerce Tool"
+  },
+  {
+    "path": "/tools/ctr-calculator",
+    "kind": "tool",
+    "titleTag": "CTR Calculator: Click-Through Rate, CPC and CPM | Brand Scaling",
+    "metaDescription": "Free CTR calculator. Enter impressions and clicks to get click-through rate, then add spend for CPC and CPM. Formula, example and how to raise CTR.",
+    "h1": "CTR Calculator",
+    "eyebrow": "Free Ecommerce Tool"
+  },
+  {
+    "path": "/tools/cpc-calculator",
+    "kind": "tool",
+    "titleTag": "CPC Calculator: Cost per Click and Cost per Sale | Brand Scaling",
+    "metaDescription": "Free CPC calculator. Enter ad spend and clicks for cost per click, then add conversion rate and AOV to see cost per purchase, ROAS and revenue per click.",
+    "h1": "CPC Calculator",
+    "eyebrow": "Free Ecommerce Tool"
+  },
+  {
+    "path": "/tools/stripe-fee-calculator",
+    "kind": "tool",
+    "titleTag": "Stripe Fee Calculator: Fees and Net Payout | Brand Scaling",
+    "metaDescription": "Free Stripe fee calculator. See the fee on a charge, what you receive and what to charge to net a set amount. Stripe US rates checked on 1 December 2026.",
+    "h1": "Stripe Fee Calculator",
+    "eyebrow": "Free Ecommerce Tool"
+  },
+  {
+    "path": "/amazon-marketing-agency",
+    "kind": "service",
+    "titleTag": "Amazon Marketing Agency for DTC Brands | Brand Scaling",
+    "metaDescription": "Amazon marketing agency for DTC brands: Amazon PPC, listings and creative planned with your Shopify store and Meta ads, measured on profit, not ACoS alone.",
+    "h1": "Amazon Marketing Agency for DTC Brands",
+    "eyebrow": "Amazon Marketing"
+  },
+  {
+    "path": "/hire-shopify-developer",
+    "kind": "service",
+    "titleTag": "Hire Shopify Developer for DTC Stores | Brand Scaling",
+    "metaDescription": "Hire a Shopify developer who builds for paid traffic: theme work, landing pages, speed, apps and migrations, planned with the ads that send your visitors.",
+    "h1": "Hire a Shopify Developer for Your DTC Store",
+    "eyebrow": "Shopify Development"
+  },
+  {
+    "path": "/shopify-web-design",
+    "kind": "service",
+    "titleTag": "Shopify Web Design for DTC Brands | Brand Scaling",
+    "metaDescription": "Shopify web design for DTC brands running paid ads: mobile-first product and landing pages built to convert cold traffic, then tested on revenue per visitor.",
+    "h1": "Shopify Web Design for DTC Brands",
+    "eyebrow": "Shopify Web Design"
   },
   {
     "path": "/locations/new-york",

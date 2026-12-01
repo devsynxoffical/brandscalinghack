@@ -388,13 +388,13 @@ If you want a second opinion before your next push, a Meta ads audit or a full m
   // 3. TikTok Shop strategy
   {
     slug: 'tiktok-shop-strategy',
-    title: 'TikTok Shop Strategy for DTC Brands: Listings to LIVE',
-    titleTag: 'TikTok Shop Strategy for DTC Brands | Brand Scaling',
-    metaDescription: 'A practical TikTok Shop strategy for DTC brands: listings, pricing, affiliate creators and samples, LIVE selling, Spark Ads, GMV Max and shop operations.',
-    primaryKeyword: 'tiktok shop strategy',
-    secondaryKeywords: ['tiktok shop affiliate creators', 'gmv max', 'tiktok shop live selling', 'how to sell on tiktok shop'],
+    title: 'How to Sell on TikTok Shop: Setup to First Sales',
+    titleTag: 'How to Sell on TikTok Shop: Setup to First Sales',
+    metaDescription: 'How to sell on TikTok Shop: set up listings and pricing, recruit affiliate creators with samples, sell on LIVE and scale with Spark Ads and GMV Max.',
+    primaryKeyword: 'how to sell on tiktok shop',
+    secondaryKeywords: ['tiktok shop strategy', 'tiktok shop affiliate creators', 'gmv max', 'tiktok shop live selling'],
     publishDate: '2026-11-05',
-    updatedDate: '2026-11-05',
+    updatedDate: '2026-12-01',
     readTime: '8 min read',
     category: 'Growth Channels',
     relatedLinks: [
@@ -404,13 +404,13 @@ If you want a second opinion before your next push, a Meta ads audit or a full m
       { href: '/compare/meta-ads-vs-tiktok-ads', title: 'Meta Ads vs TikTok Ads', text: 'Where each platform fits in your channel mix.' }
     ],
     author: AUTHOR,
-    directAnswer: 'A TikTok Shop strategy that works combines search-friendly product listings, pricing built for impulse buying, an affiliate creator program fuelled by free samples, regular LIVE sessions and paid amplification through Spark Ads and GMV Max. Behind it you need reliable fulfilment, because shop performance affects how much reach TikTok gives your products.',
+    directAnswer: 'To sell on TikTok Shop, open a seller account, list products with search-friendly titles and video-ready images, price for impulse buying, then get the first sales through affiliate creators who receive free samples. Add LIVE selling once you have stock and a host, and scale winning videos with Spark Ads and GMV Max. That combination is a full TikTok Shop strategy.',
     definitionBox: {
       term: 'TikTok Shop',
       definition: 'TikTok\'s in-app store, where people buy products straight from videos, LIVE streams and the Shop tab without leaving the app. Sales can come from your own account, affiliate creators or ads.'
     },
     tableOfContents: [
-      { id: 'what-strategy-covers', text: 'What a TikTok Shop strategy has to cover' },
+      { id: 'what-strategy-covers', text: 'TikTok Shop strategy: what it has to cover' },
       { id: 'listings', text: 'Product listings built for search and the feed' },
       { id: 'pricing', text: 'Pricing and offers' },
       { id: 'affiliate-creators', text: 'Affiliate creators and samples' },
@@ -423,7 +423,7 @@ If you want a second opinion before your next push, a Meta ads audit or a full m
     sections: [
       {
         id: 'what-strategy-covers',
-        h2: 'What a TikTok Shop strategy has to cover',
+        h2: 'TikTok Shop strategy: what it has to cover',
         content: `TikTok Shop is not a storefront you open and wait on. It is a loop: videos and LIVE streams create sales, sales and good reviews improve how TikTok ranks your products, and better ranking brings more creators and more reach. A TikTok Shop strategy has to keep every part of that loop turning at once.
 
 That means six workstreams running in parallel: listings, pricing, affiliate creators, LIVE, paid amplification and operations. Brands that treat it as only a creator channel, or only an ad channel, usually stall, because the weak part of the loop slows everything else down.
