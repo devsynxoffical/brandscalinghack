@@ -69,8 +69,8 @@ export const TOOL_DEFS = {
       { id: 'shipcost', label: 'Your shipping cost', unit: '$', default: 5 },
       { id: 'listing', label: 'Listing fee', unit: '$', default: 0.2 },
       { id: 'trans', label: 'Transaction fee', unit: '%', default: 6.5 },
-      { id: 'procpct', label: 'Payment processing fee (your country)', unit: '%', default: 0 },
-      { id: 'procfix', label: 'Payment processing fixed fee', unit: '$', default: 0 },
+      { id: 'procpct', label: 'Payment processing fee (US default)', unit: '%', default: 3 },
+      { id: 'procfix', label: 'Payment processing fixed fee', unit: '$', default: 0.25 },
       { id: 'offsite', label: 'Offsite Ads fee, if the sale came from one', unit: '%', default: 0 }
     ],
     compute: ({ price, shipping, cost, shipcost, listing, trans, procpct, procfix, offsite }) => {
