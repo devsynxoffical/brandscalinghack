@@ -229,7 +229,7 @@ Header always set Referrer-Policy "strict-origin-when-cross-origin"
 Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
 Header always set Strict-Transport-Security "max-age=63072000; includeSubDomains; preload"
 # RFC 8288: point agents at the site summary for AI tools and the MCP server card
-Header always set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </.well-known/mcp/server-card.json>; rel=\"mcp-server-card\"; type=\"application/json\""
+Header always set Link "</llms.txt>; rel=describedby, </llms-full.txt>; rel=describedby, </.well-known/mcp/server-card.json>; rel=mcp-server-card"
 <FilesMatch "\.(html|md)$">
 Header append Vary Accept
 </FilesMatch>
