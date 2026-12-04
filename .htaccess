@@ -11,6 +11,8 @@ AddType video/mp4 .mp4
 AddType image/webp .webp
 AddType image/svg+xml .svg
 AddType application/manifest+json .webmanifest
+AddType text/markdown .md
+AddCharset utf-8 .md .txt .json
 AddDefaultCharset utf-8
 
 <IfModule mod_rewrite.c>
@@ -22,6 +24,16 @@ RewriteCond %{HTTP_HOST} ^www\.brandscalinghacks\.com$ [NC]
 RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^brandscalinghacks\.com$ [NC]
 RewriteRule ^(.*)$ https://www.brandscalinghacks.com/$1 [R=301,L,NE]
+
+# MCP server (Streamable HTTP, read-only tools): see /.well-known/mcp/server-card.json
+RewriteRule ^mcp/?$ /mcp.php [L,QSA]
+
+# Markdown for AI agents: a request with "Accept: text/markdown" gets the page's Markdown twin
+RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+RewriteRule ^$ /index.md [L]
+RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+RewriteCond %{DOCUMENT_ROOT}/$1/index.md -f
+RewriteRule ^(.+?)/?$ /$1/index.md [L]
 
 # old URLs (175 redirects from vercel.json)
 RewriteRule ^book-a-call/?$ /book [R=301,L,NE]
@@ -216,6 +228,14 @@ Header always set X-Frame-Options "SAMEORIGIN"
 Header always set Referrer-Policy "strict-origin-when-cross-origin"
 Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
 Header always set Strict-Transport-Security "max-age=63072000; includeSubDomains; preload"
+# RFC 8288: point agents at the site summary for AI tools and the MCP server card
+Header always set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </.well-known/mcp/server-card.json>; rel=\"mcp-server-card\"; type=\"application/json\""
+<FilesMatch "\.(html|md)$">
+Header append Vary Accept
+</FilesMatch>
+<FilesMatch "^(server-card\.json|site-data\.json|llms\.txt|llms-full\.txt)$">
+Header set Access-Control-Allow-Origin "*"
+</FilesMatch>
 <FilesMatch "\.(html)$">
 Header set Cache-Control "public, max-age=0, must-revalidate"
 </FilesMatch>

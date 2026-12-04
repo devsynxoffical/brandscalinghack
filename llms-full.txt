@@ -2,7 +2,7 @@
 
 Brand Scaling (Brand Scaling Hacks LLC) is a DTC ecommerce performance marketing agency founded by Gaurav Kapoor: Meta and TikTok ads, direct-response creative, Shopify CRO. $50M+ in Meta ad spend managed, 150+ verified case studies, 30+ niches. New York, NY. Serves US, UK, Canada and Australia.
 Short index of every page: https://www.brandscalinghacks.com/llms.txt (industries, locations, glossary and all guides are listed there).
-Last generated: 2026-12-01
+Last generated: 2026-12-04
 
 ---
 
@@ -1231,7 +1231,7 @@ Work out your break-even ROAS and profit per order before you scale ad spend.
 - Monthly profit model
 
         
-## All 34 ecommerce marketing services
+## All 37 ecommerce marketing services
 
         
 ### Meta (Facebook and Instagram)
@@ -1251,6 +1251,9 @@ Work out your break-even ROAS and profit per order before you scale ad spend.
 - [GMV Max campaigns](https://www.brandscalinghacks.com/tiktok-shop-agency): Product and LIVE GMV Max set up with ROI targets from your margin.
 - [TikTok LIVE selling](https://www.brandscalinghacks.com/tiktok-shop-agency): LIVE shopping run alongside affiliates, GMV Max and Spark Ads.
 
+### Amazon
+- [Amazon marketing and Amazon PPC](https://www.brandscalinghacks.com/amazon-marketing-agency): Sponsored Products, Brands and Display campaigns plus listings, planned with your Shopify store and measured on profit per product.
+
 ### Google
 - [Google Shopping ads](https://www.brandscalinghacks.com/google-shopping-ads-agency): Merchant Center feeds and Shopping campaigns set from real margins.
 - [Performance Max campaigns](https://www.brandscalinghacks.com/google-shopping-ads-agency): PMax with brand and non-brand split so it does not cannibalise search.
@@ -1260,6 +1263,8 @@ Work out your break-even ROAS and profit per order before you scale ad spend.
 - [Shopify marketing](https://www.brandscalinghacks.com/shopify-marketing-agency): Ads, creative, email and conversion work for Shopify stores, measured on profit.
 - [Shopify store build and redesign](https://www.brandscalinghacks.com/shopify-agency): Stores built for paid traffic, with sub-1s mobile pages.
 - [Shopify migration](https://www.brandscalinghacks.com/shopify-migration-agency): Moves from WooCommerce and other platforms with redirects, data and tracking kept intact.
+- [Shopify development](https://www.brandscalinghacks.com/hire-shopify-developer): Custom sections, landing pages for ads, speed work and integrations, built with the ads team.
+- [Shopify web design](https://www.brandscalinghacks.com/shopify-web-design): Mobile-first product and landing pages designed for paid traffic and tested on revenue per visitor.
 - [Ecommerce CRO](https://www.brandscalinghacks.com/cro-agency): Research, A/B tests and checkout fixes that lift conversion rate.
 - [Landing and product page optimisation](https://www.brandscalinghacks.com/cro-agency): Product pages that match the ad promise and convert mobile visitors.
 - [Bundles, AOV and post-purchase upsells](https://www.brandscalinghacks.com/cro-agency): Offers that raise revenue per order so ads can afford more spend.

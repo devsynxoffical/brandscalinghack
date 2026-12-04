@@ -1,0 +1,40 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "version": "1.0",
+  "protocolVersion": "2025-11-25",
+  "name": "brandscalinghacks",
+  "title": "Brand Scaling",
+  "description": "Read-only tools for Brand Scaling, a New York DTC marketing and ecommerce growth agency: business facts, services, published case study results, site search, a booking link and ecommerce calculators (break-even ROAS, markup).",
+  "serverInfo": {
+    "name": "brandscalinghacks",
+    "title": "Brand Scaling",
+    "version": "1.0.0"
+  },
+  "websiteUrl": "https://www.brandscalinghacks.com",
+  "documentationUrl": "https://www.brandscalinghacks.com/llms.txt",
+  "iconUrl": "https://www.brandscalinghacks.com/brandscaling-logo-512.png",
+  "endpoint": "https://www.brandscalinghacks.com/mcp",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://www.brandscalinghacks.com/mcp"
+  },
+  "remotes": [
+    { "type": "streamable-http", "url": "https://www.brandscalinghacks.com/mcp" }
+  ],
+  "authentication": { "required": false, "schemes": [] },
+  "capabilities": {
+    "tools": { "listChanged": false },
+    "resources": {},
+    "prompts": {}
+  },
+  "tools": [
+    { "name": "get_business_info", "description": "Facts about Brand Scaling: services, who it is for, pricing model, address, email, phone and booking link." },
+    { "name": "list_services", "description": "Ecommerce marketing services with descriptions and page URLs, optionally filtered by keyword." },
+    { "name": "find_case_studies", "description": "Published case study results (revenue, ROAS, niche, URL), optionally filtered by niche." },
+    { "name": "search_site", "description": "Keyword search across the site's services, guides, calculators and comparisons." },
+    { "name": "calculate_break_even_roas", "description": "Break-even ROAS and break-even CPA from price and per-order costs." },
+    { "name": "calculate_markup", "description": "Markup, gross margin and gross profit from cost and price." },
+    { "name": "get_booking_link", "description": "Link to book a free Brand Growth Audit (returns the URL only)." }
+  ],
+  "contact": { "email": "info@brandscalinghacks.com", "url": "https://www.brandscalinghacks.com/contact" }
+}
