@@ -26,6 +26,12 @@ export const SERVICE_CATALOG = [
     ]
   },
   {
+    group: 'Amazon',
+    items: [
+      { name: 'Amazon marketing and Amazon PPC', text: 'Sponsored Products, Brands and Display campaigns plus listings, planned with your Shopify store and measured on profit per product.', href: '/amazon-marketing-agency', match: 'amazon (marketing|ppc|advertising)' }
+    ]
+  },
+  {
     group: 'Google',
     items: [
       { name: 'Google Shopping ads', text: 'Merchant Center feeds and Shopping campaigns set from real margins.', href: '/google-shopping-ads-agency', match: 'google shopping' },
@@ -39,6 +45,8 @@ export const SERVICE_CATALOG = [
       { name: 'Shopify marketing', text: 'Ads, creative, email and conversion work for Shopify stores, measured on profit.', href: '/shopify-marketing-agency', match: 'shopify marketing' },
       { name: 'Shopify store build and redesign', text: 'Stores built for paid traffic, with sub-1s mobile pages.', href: '/shopify-agency', match: 'shopify (agency|agencies|design|website|store build|redesign|expert)' },
       { name: 'Shopify migration', text: 'Moves from WooCommerce and other platforms with redirects, data and tracking kept intact.', href: '/shopify-migration-agency', match: 'shopify migration|migrate to shopify|woocommerce to shopify' },
+      { name: 'Shopify development', text: 'Custom sections, landing pages for ads, speed work and integrations, built with the ads team.', href: '/hire-shopify-developer', match: 'shopify developer|hire shopify' },
+      { name: 'Shopify web design', text: 'Mobile-first product and landing pages designed for paid traffic and tested on revenue per visitor.', href: '/shopify-web-design', match: 'shopify (web|website|store) design' },
       { name: 'Ecommerce CRO', text: 'Research, A/B tests and checkout fixes that lift conversion rate.', href: '/cro-agency', match: '\\bcro\\b|conversion rate optimi' },
       { name: 'Landing and product page optimisation', text: 'Product pages that match the ad promise and convert mobile visitors.', href: '/cro-agency', match: 'landing page|product page' },
       { name: 'Bundles, AOV and post-purchase upsells', text: 'Offers that raise revenue per order so ads can afford more spend.', href: '/cro-agency', match: 'upsell|average order value|\\baov\\b|bundle' }

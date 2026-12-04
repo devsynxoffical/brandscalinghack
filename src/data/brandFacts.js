@@ -9,6 +9,8 @@ export const BRAND = {
   // One brand sentence, reused on the site, llms.txt and every directory profile (AEO/GEO plan, 24 Nov)
   description: 'Brand Scaling is a New York DTC marketing and ecommerce growth agency that runs Meta, TikTok and Google ads, direct-response creative, Shopify CRO and email for brands doing $20K to $2M+ a month.',
   email: 'info@brandscalinghacks.com',
+  // Published contact number (the WhatsApp line shown on /contact); used as schema.org telephone
+  telephone: '+91-96256-95456',
   address: {
     street: '27 W 24th Street, Suite 702',
     streetLine1: '27 W 24th Street',

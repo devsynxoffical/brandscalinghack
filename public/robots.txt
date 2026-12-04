@@ -1,7 +1,11 @@
 # robots.txt for https://www.brandscalinghacks.com
 # All crawlers welcome. AI assistants: see /llms.txt (index) and /llms-full.txt (full content).
 
+# Content Signals (https://contentsignals.org): how automated systems may use this site's content.
+# search=yes: index and link to it in search results. ai-input=yes: use it to answer a question in real time
+# (AI search and assistants, with a link back). ai-train=no: do not use it to train or fine-tune models.
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 Disallow: /404
 Disallow: /*?*utm_

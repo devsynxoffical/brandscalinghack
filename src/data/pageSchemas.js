@@ -191,9 +191,12 @@ const staticSchemas = {
         mainEntity: {
           '@type': 'Organization',
           '@id': ORG_ID,
+          telephone: '+91-96256-95456',
           contactPoint: {
             '@type': 'ContactPoint',
             contactType: 'sales',
+            telephone: '+91-96256-95456',
+            email: 'info@brandscalinghacks.com',
             url: `${BASE_URL}/contact`,
             areaServed: ['US', 'GB', 'CA', 'AU'],
             availableLanguage: ['English']

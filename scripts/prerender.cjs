@@ -498,6 +498,17 @@ function renderRoute(route) {
 
   html = html.replace('<div id="root"></div>', () => `<div id="root">${prerenderedBody}</div><noscript><div class="noscript-seo-content" style="padding: 24px; color: #fff; background: #07090e;"><p style="font-size: 2em; font-weight: 800; margin: 0 0 16px;">${route.h1}</p><div>${route.content}</div>${SITE_NAV_HTML}</div></noscript>`);
 
+  // Markdown twin of every indexable page, served when an agent sends Accept: text/markdown
+  // (see scripts/build-hostinger.cjs) and linked from the page head as an alternate.
+  if (!route.noindex) {
+    const mdPath = fullOutPath.replace(/index\.html$/, 'index.md');
+    const mdUrl = route.path === '/' ? '/index.md' : `${route.path}/index.md`;
+    const unesc = (t) => String(t || '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+    const md = `# ${unesc(route.h1)}\n\nURL: ${canonicalUrl}\nSummary: ${unesc(route.description)}\n\n${htmlToMarkdown(route.content)}\n\n---\nBrand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book\nMore for AI agents: https://www.brandscalinghacks.com/llms.txt\n`;
+    fs.writeFileSync(mdPath, md, 'utf8');
+    html = html.replace('</head>', () => `<link rel="alternate" type="text/markdown" href="${mdUrl}" />\n  </head>`);
+  }
+
   fs.writeFileSync(fullOutPath, html, 'utf8');
   generatedCount++;
 }
@@ -812,6 +823,31 @@ function renderRoute(route) {
   // The Vite manifest was only needed for modulepreload tags; do not deploy it
   fs.rmSync(path.join(distDir, '.vite'), { recursive: true, force: true });
   writeLlmsFull(allRoutes);
+  // Agent data: one JSON file read by the in-browser WebMCP tools (src/agent/webmcp.js) and the
+  // /mcp server (public/mcp.php). Built from the same data as the pages, so the answers match the site.
+  {
+    const { BRAND } = await import('../src/data/brandFacts.js');
+    const { CASE_HIGHLIGHTS } = await import('../src/data/caseHighlights.js');
+    const B = 'https://www.brandscalinghacks.com';
+    const agentData = {
+      generated: new Date().toISOString().slice(0, 10),
+      business: {
+        name: BRAND.name, legalName: BRAND.legalName, url: B, description: BRAND.description,
+        email: BRAND.email, telephone: BRAND.telephone, whatsapp: BRAND.whatsapp.display,
+        address: `${BRAND.address.street}, ${BRAND.address.locality}, ${BRAND.address.region} ${BRAND.address.postalCode}, ${BRAND.address.country}`,
+        founder: `${BRAND.founder.name}, ${BRAND.founder.role} (${BRAND.founder.experience})`,
+        whoItIsFor: 'DTC and Shopify brands doing about $20K to $2M+ a month with proven demand, spending or ready to spend $10,000 to $20,000+ a month on ads.',
+        pricing: 'A monthly fee quoted after a free Brand Growth Audit, plus the brand\'s own ad spend. No fixed public price list.',
+        bookingUrl: `${B}/book`, contactUrl: `${B}/contact`, llmsTxt: `${B}/llms.txt`, areaServed: ['United States', 'United Kingdom', 'Canada', 'Australia']
+      },
+      services: SERVICE_CATALOG.flatMap((g) => g.items.map((i) => ({ group: g.group, name: i.name, description: i.text, url: `${B}${i.href}` }))),
+      caseStudies: CASE_HIGHLIGHTS.map((c) => ({ title: c.title, url: `${B}${c.path}`, revenue: c.revenue || null, roas: c.roas || null, niche: c.nicheLabel || c.niche || null })),
+      calculators: CONTENT_PAGES.filter((c) => c.kind === 'tool').map((c) => ({ name: c.h1, url: `${B}${c.path}`, summary: c.quickAnswer ? c.quickAnswer.answer : '' })).concat([{ name: 'ROAS Calculator', url: `${B}/roas-calculator`, summary: 'ROAS needed for a target cost per purchase, break-even ROAS and profit per order.' }]),
+      pages: allRoutes.filter((r) => !r.noindex && !r.path.startsWith('/cases/')).map((r) => ({ title: String(r.title || '').replace(/&amp;/g, '&'), url: `${B}${r.path === '/' ? '/' : r.path}`, summary: String(r.description || '').replace(/&amp;/g, '&') }))
+    };
+    fs.mkdirSync(path.join(distDir, 'agent'), { recursive: true });
+    fs.writeFileSync(path.join(distDir, 'agent', 'site-data.json'), JSON.stringify(agentData), 'utf8');
+  }
   console.log(`Prerender complete: Generated ${generatedCount} static HTML files (${routes.length} core + ${nicheRoutes.length} niche hubs + ${contentRoutes.length} content pages + ${blogRoutes.length} blog + ${caseRoutes.length} case studies, ${caseRoutes.filter((r) => r.noindex).length} noindex, ${caseRoutes.filter((r) => !r.noindex && !r.inSitemapLists).length} canonicalised duplicates).`);
 })().catch((err) => {
   console.error('Prerender failed:', err);
