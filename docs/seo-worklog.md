@@ -557,3 +557,15 @@ Queue (next sessions, highest impact first):
   - Crawl: 0 broken links and 0 pages with dashes.
   - Playwright on 62 pages, desktop and iPhone: 124 checks, 0 failures.
   - Sitemap: 240 URLs.
+
+## 4 Dec 2026, agent readiness (owner request)
+
+All six fixes are live and verified on www.brandscalinghacks.com (change-log row 48):
+- **WebMCP:** 7 read-only tools register with navigator.modelContext on page load. Checked in Chromium on the live site: registration works and the tools return correct results.
+- **MCP server:** live at /mcp. initialize returns the negotiated version, notifications return 202, GET returns 405, tools/call works. PHP runs on Hostinger.
+- **Server card:** /.well-known/mcp/server-card.json returns 200 as application/json.
+- **robots.txt:** includes "Content-Signal: search=yes, ai-input=yes, ai-train=no".
+- **Markdown:** "Accept: text/markdown" returns a text/markdown version of the homepage and of other pages; browsers still get HTML. 242 Markdown twins in total.
+- **Link header:** points to /llms.txt, /llms-full.txt and the server card. The first version used escaped quotes, which LiteSpeed sent literally, so it was fixed to unquoted tokens.
+- **Telephone:** +91-96256-95456, the WhatsApp number already published on /contact, added to the Organization and ContactPoint schema.
+- **Tested first:** the full set was tested on a local Apache with PHP 8.3 before deploying.
