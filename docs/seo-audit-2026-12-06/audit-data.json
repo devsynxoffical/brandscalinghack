@@ -1,0 +1,550 @@
+{
+ "meta": {
+  "domain": "brandscalinghacks.com",
+  "url": "https://www.brandscalinghacks.com/",
+  "audit_date": "2026-12-06",
+  "pages_crawled": 311,
+  "html_pages": 311,
+  "sitemap_urls": 240,
+  "data_sources": [
+   "claude-seo crawl_site.py (311 pages)",
+   "Google Search Console via OpenSEO (performance + URL Inspection, 30 URLs)",
+   "Playwright lab render (local Chromium)",
+   "content_quality.py",
+   "transport_check.py",
+   "WebSearch"
+  ],
+  "unavailable": [
+   "Backlink data (OpenSEO credits exhausted; Common Crawl graph unreachable)",
+   "PageSpeed Insights (public rate limit) and CrUX field data",
+   "Domain whois age (port 43 blocked)",
+   "Bare-domain brandscalinghacks.com check (blocked by sandbox proxy)"
+  ]
+ },
+ "summary": {
+  "health_score": 75.5,
+  "business_type": "Agency / professional service (DTC ecommerce marketing)",
+  "top_findings": [
+   "The site is technically healthy (on-site score 75.5/100); the lack of results is an authority and age problem: Google first showed the site on 19 Oct 2026, it has no detectable third-party mentions, and Google is not crawling it often.",
+   "12 of 30 sampled sitemap URLs (40%), including 5 money and service pages, are not indexed; 11 are completely unknown to Google; core pages were last crawled in early November.",
+   "70 template pages in one week, half on topics unrelated to the service, spread a small authority budget thin.",
+   "Money pages sit at positions 48 to 64 (pages 5 to 7), where nobody clicks: 13 clicks in total since 19 Oct.",
+   "Homepage mobile LCP about 5.7 s in a throttled lab test."
+  ],
+  "quick_wins": [
+   "Create LinkedIn company page, Google Business Profile, Clutch, DesignRush and Crunchbase profiles and add them to Organization sameAs",
+   "Resubmit sitemaps in Search Console and request indexing for the 12 unindexed money URLs by hand",
+   "Freeze new URL creation for 4 weeks",
+   "Cut the sitewide nav from 136 links to about 25",
+   "301 /index.html to /"
+  ]
+ },
+ "categories": [
+  {
+   "name": "Technical SEO",
+   "score": 76,
+   "weight": 22,
+   "what_works": [
+    "All 311 crawled URLs return 200, no broken internal links, no redirect chains",
+    "Self-referencing canonicals; old /cases/<shortcode> URLs 301 to new slugs",
+    "HSTS preload-ready, nosniff, SAMEORIGIN, referrer policy set",
+    "Googlebot, Bingbot, GPTBot, PerplexityBot and ClaudeBot all get 200",
+    "78 thin legacy /cases pages are correctly noindex,follow"
+   ],
+   "findings": [
+    {
+     "title": "Google crawl demand is very low: key pages unknown to Google weeks after publishing",
+     "severity": "Critical",
+     "description": "URL Inspection on 30 sitemap URLs (6 Dec): 11 are 'URL is unknown to Google' (/google-shopping-ads-agency, /creative-strategy-agency, /meta-ads-audit, /for/skincare-beauty, /tools/break-even-roas-calculator, /blog/tiktok-shop-strategy, /blog/meta-andromeda-creative-strategy, /blog/shopify-sales-dropped, /blog/how-to-start-a-clothing-brand, /blog/is-dropshipping-legal, /compare/omnisend-vs-klaviyo) and 1 is 'Discovered, not indexed' (/klaviyo-email-sms-agency). Core money pages were last crawled 2 to 6 Nov (/tiktok-ads-agency 2 Nov, /cro-agency 5 Nov, /tiktok-shop-agency 6 Nov). Google is choosing not to spend crawl on the site: a popularity/authority signal, not a technical block.",
+     "recommendation": "Stop adding URLs; earn external links and mentions to raise crawl demand; strengthen internal links from the homepage and indexed pages to the unknown money pages; resubmit sitemap in Search Console.",
+     "effort": "Medium",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Re-inspect the 12 URLs in 14 days; target: all indexed"
+    },
+    {
+     "title": "Sitewide 136-link navigation is printed twice in every page's HTML",
+     "severity": "Medium",
+     "description": "scripts/prerender.cjs injects SITE_NAV_HTML (every service, comparison, location and blog post) inside the prerendered body and again inside <noscript>, along with a full noscript copy of the page content. Raw HTML has 296 to 434 links per page and about 2,000 words of identical boilerplate; every page gets ~309 internal inlinks, so the link graph is flat and gives Google no priority signal. Non-JS crawlers (Bing, AI bots) see this version.",
+     "recommendation": "Replace the full list with a short header/footer nav (about 20 to 30 links: services, hubs, key tools); link blog posts from /blog and the topic hubs only; drop the duplicate noscript copy.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Raw HTML link count per page under 120; top-linked pages become the money pages"
+    },
+    {
+     "title": "/index.html serves a 200 duplicate of the homepage",
+     "severity": "Low",
+     "description": "https://www.brandscalinghacks.com/index.html returns 200 (canonical points to /, so impact is small).",
+     "recommendation": "301 /index.html to / in .htaccess.",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "curl -I /index.html returns 301"
+    },
+    {
+     "title": "Content-Security-Policy lacks script-src, object-src and base-uri",
+     "severity": "Low",
+     "description": "transport_check: CSP present but no script-src/default-src, no object-src, no base-uri.",
+     "recommendation": "Add object-src 'none'; base-uri 'self' (script-src needs testing against GTM/Meta pixel).",
+     "effort": "Low",
+     "surface": "Hosting/DNS",
+     "verify_check": "transport_check.py shows no CSP issues"
+    }
+   ]
+  },
+  {
+   "name": "Content Quality",
+   "score": 60,
+   "weight": 23,
+   "what_works": [
+    "Sampled pages score 79 to 90 on the QRG content scorer with zero filler and zero AI-pattern matches",
+    "Answer-first blocks, FAQs, tables and cited sources on new pages",
+    "Real published case-study proof with figures"
+   ],
+   "findings": [
+    {
+     "title": "Topical dilution: about half the site targets topics far from the agency's service",
+     "severity": "High",
+     "description": "Of 240 sitemap URLs, the 1 Dec batch added guides and tools on candles, jewelry, clothing brands, online boutiques, Etsy fees, Stripe fees, Amazon FBA, eBay dropshipping and 11 third-party tool reviews. GSC shows the impressions these attract are informational (e.g. 'consumer packaged goods' at 68.9, 'cpg' at 77) with no buyer intent. On a 7-week-old domain with low crawl demand this splits limited authority across unrelated topics instead of building authority for 'DTC / Meta ads / Shopify agency'.",
+     "recommendation": "Freeze new off-topic URLs. Consolidate or noindex low-fit pages that get no impressions after 60 days. Put new effort into pages that support the money pages: Meta ads, creative, Shopify CRO, DTC scaling, case studies.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Share of impressions on money and money-adjacent pages rises over 8 weeks"
+    },
+    {
+     "title": "Scaled publishing velocity on a new domain",
+     "severity": "High",
+     "description": "Sitemap grew from 170 to 240 URLs in one week (70 new pages, 60 of them on 1 Dec), all on one template. Google's scaled content abuse policy targets many pages made mainly to rank; even when each page is accurate, a sudden template batch on a low-authority site tends to be crawled slowly and indexed selectively (11 of 30 sampled URLs are still unknown to Google).",
+     "recommendation": "Publish at a steady pace (2 to 3 strong pages a week), each with first-hand material only Brand Scaling has: ad account screenshots, creative examples, test results.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Indexed-page ratio in GSC Pages report improves; no 'Crawled, not indexed' growth"
+    },
+    {
+     "title": "Tool reviews disclose no first-hand testing",
+     "severity": "Medium",
+     "description": "Review pages state Brand Scaling has not tested the tool first-hand. Google's reviews system rewards first-hand evidence; these pages are unlikely to outrank the tools' own sites and established reviewers.",
+     "recommendation": "Either add genuine hands-on testing (screenshots, results) or noindex the reviews and keep them as internal resources.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "Review pages show impressions at position under 30 within 60 days, else noindex"
+    },
+    {
+     "title": "Frequent retitling of the same money pages",
+     "severity": "Medium",
+     "description": "Homepage and core service pages were retargeted several times between 23 Nov and 1 Dec (titles, H1s, primary keywords). Each change restarts Google's evaluation of the page.",
+     "recommendation": "Lock titles and H1s on money pages for at least 6 to 8 weeks; change body content only when data shows a gap.",
+     "effort": "Low",
+     "surface": "Codebase/CMS",
+     "verify_check": "Position trend on / and /meta-ads-agency stabilises"
+    }
+   ]
+  },
+  {
+   "name": "On-Page SEO",
+   "score": 88,
+   "weight": 20,
+   "what_works": [
+    "0 duplicate titles, descriptions or H1s across 311 pages",
+    "All titles 60 characters or fewer; descriptions within limits",
+    "One H1 per page"
+   ],
+   "findings": [
+    {
+     "title": "Money pages rank on pages 5 to 7 for their main keywords",
+     "severity": "High",
+     "description": "GSC 27 Nov to 3 Dec: /shopify-agency 97 impressions at 54.7, /meta-ads-agency 67 at 52.5, / at 48.8, /tiktok-shop-agency at 63.5. On-page is sound, so the gap is authority and trust, not tags.",
+     "recommendation": "Build links and mentions pointing to these 4 pages specifically (see Action Plan).",
+     "effort": "High",
+     "surface": "Off-Site Accounts",
+     "verify_check": "GSC position for each page under 30 in 8 weeks"
+    }
+   ]
+  },
+  {
+   "name": "Schema / Structured Data",
+   "score": 86,
+   "weight": 10,
+   "what_works": [
+    "Organization, ProfessionalService, Person, WebSite, FAQPage, BreadcrumbList on core pages",
+    "Breadcrumb rich results PASS in URL Inspection",
+    "0 schema errors in the site validator"
+   ],
+   "findings": [
+    {
+     "title": "Organization schema has no off-site sameAs proof of the entity",
+     "severity": "Medium",
+     "description": "Web search for 'brandscalinghacks' and 'Brand Scaling Hacks' returns no third-party pages. Without profiles (LinkedIn company, Clutch, DesignRush, Google Business Profile, Crunchbase) Google and AI engines cannot confirm the entity.",
+     "recommendation": "Create the profiles, then add their URLs to sameAs.",
+     "effort": "Medium",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Brand query 'brand scaling agency' shows a knowledge panel or profile results"
+    }
+   ]
+  },
+  {
+   "name": "Performance (CWV)",
+   "score": 58,
+   "weight": 10,
+   "what_works": [
+    "CLS near 0 (0.016 home, 0 on others)",
+    "/meta-ads-agency lab LCP 2.3 s"
+   ],
+   "findings": [
+    {
+     "title": "Homepage mobile LCP about 5.7 s in lab test",
+     "severity": "High",
+     "description": "Playwright, Pixel 7, 4x CPU slowdown, 1.6 Mbps / 150 ms (one run, lab only; PSI and CrUX unavailable: rate limit and no field data): home LCP 5,652 ms, 684 KB transferred; candle guide 3,976 ms. Google's 'good' threshold is 2.5 s.",
+     "recommendation": "Preload the hero image/font, cut homepage JS (lazy-load below-fold sections, defer analytics/pixel), inline critical CSS.",
+     "effort": "Medium",
+     "surface": "Codebase/CMS",
+     "verify_check": "PageSpeed Insights mobile LCP under 2.5 s"
+    }
+   ]
+  },
+  {
+   "name": "AI Search Readiness",
+   "score": 84,
+   "weight": 10,
+   "what_works": [
+    "llms.txt and llms-full.txt, Markdown twins, Content-Signal, MCP server and WebMCP live",
+    "AI crawlers allowed and served 200",
+    "GSC shows AI-mode style long prompts at positions 1.5 to 9"
+   ],
+   "findings": [
+    {
+     "title": "No third-party mentions for AI engines to cite",
+     "severity": "High",
+     "description": "AI answers cite brands that appear on other sites (listicles, directories, reviews). Searches for 'DTC marketing agency' and 'Meta ads agency for ecommerce' return DesignRush, Influencer Marketing Hub, INSIDEA, Insense and agencies such as Top Growth Marketing, SevenAtoms and Common Thread Collective. Brand Scaling appears in none.",
+     "recommendation": "Get listed in the directories and 'best agencies' roundups that rank for these queries.",
+     "effort": "High",
+     "surface": "Off-Site Accounts",
+     "verify_check": "Brand appears in at least 3 roundups ranking for the money queries"
+    }
+   ]
+  },
+  {
+   "name": "Images",
+   "score": 92,
+   "weight": 5,
+   "what_works": [
+    "Content images have alt text (the crawler's 310 'missing alt' are the hidden 1x1 tracking pixel in noscript)"
+   ],
+   "findings": []
+  }
+ ],
+ "keyword_opportunities": {
+  "data_source": "gsc",
+  "note": "Search Console 27 Nov to 3 Dec 2026 (some long-tail rows 6 Nov to 4 Dec). Positions are averages.",
+  "items": [
+   {
+    "keyword": "shopify agency",
+    "url": "/shopify-agency",
+    "current_position": 54.7,
+    "impressions": 97,
+    "data_source": "gsc"
+   },
+   {
+    "keyword": "meta ads agency",
+    "url": "/meta-ads-agency",
+    "current_position": 52.5,
+    "impressions": 67,
+    "data_source": "gsc"
+   },
+   {
+    "keyword": "dtc marketing agency",
+    "url": "/",
+    "current_position": 48.8,
+    "impressions": 59,
+    "data_source": "gsc"
+   },
+   {
+    "keyword": "performance marketing agency",
+    "url": "/blog/performance-marketing-agency",
+    "current_position": 26.9,
+    "impressions": 359,
+    "data_source": "gsc"
+   },
+   {
+    "keyword": "what is dtc marketing",
+    "url": "/blog/what-is-dtc-marketing",
+    "current_position": 32.9,
+    "impressions": 152,
+    "data_source": "gsc"
+   },
+   {
+    "keyword": "meta ads library",
+    "url": "/blog/meta-ads-library",
+    "current_position": 31.2,
+    "impressions": 103,
+    "data_source": "gsc"
+   },
+   {
+    "keyword": "cpg meaning",
+    "url": "/glossary/cpg",
+    "current_position": 57.9,
+    "impressions": 107,
+    "data_source": "gsc"
+   },
+   {
+    "keyword": "andromeda algorithm",
+    "url": "/blog/meta-andromeda",
+    "current_position": 91.3,
+    "impressions": 26,
+    "data_source": "gsc"
+   },
+   {
+    "keyword": "best tiktok shop agency for dtc brands",
+    "url": "/tiktok-shop-agency",
+    "current_position": 60.1,
+    "impressions": 9,
+    "data_source": "gsc"
+   },
+   {
+    "keyword": "best shopify agencies for scaling dtc brands",
+    "url": "/shopify-agency",
+    "current_position": 43,
+    "impressions": 5,
+    "data_source": "gsc"
+   },
+   {
+    "keyword": "checkout conversion rate calculator",
+    "url": "/tools/conversion-rate-calculator",
+    "current_position": 67,
+    "impressions": 9,
+    "data_source": "gsc"
+   },
+   {
+    "keyword": "bfcm ad strategy",
+    "url": "/blog/bfcm-meta-ads-playbook",
+    "current_position": 48,
+    "impressions": 10,
+    "data_source": "gsc"
+   },
+   {
+    "keyword": "advertising to sales ratio calculator",
+    "url": "/tools",
+    "current_position": 19,
+    "impressions": 4,
+    "data_source": "gsc"
+   },
+   {
+    "keyword": "roi calculator",
+    "url": "/tools/roi-calculator",
+    "current_position": 22.2,
+    "impressions": 18,
+    "data_source": "gsc"
+   },
+   {
+    "keyword": "markup calculator",
+    "url": "/tools/markup-calculator",
+    "current_position": 27.5,
+    "impressions": 21,
+    "data_source": "gsc"
+   },
+   {
+    "keyword": "best meta andromeda targeting for premium furniture ecommerce",
+    "url": "/blog/meta-andromeda",
+    "current_position": 6.1,
+    "impressions": 9,
+    "data_source": "gsc"
+   }
+  ]
+ },
+ "paa_and_questions": {
+  "data_source": "Question-mining fallback (GSC prompt-style queries)",
+  "items": [
+   {
+    "question": "What makes a growth agency effective?",
+    "answered_on_site": true
+   },
+   {
+    "question": "What is marketing mix modeling?",
+    "answered_on_site": false
+   },
+   {
+    "question": "How well do B2B Facebook leads convert?",
+    "answered_on_site": false
+   },
+   {
+    "question": "Can you retarget CTV viewers on other channels?",
+    "answered_on_site": false
+   },
+   {
+    "question": "Best tools for DTC brand growth and scaling",
+    "answered_on_site": true
+   }
+  ]
+ },
+ "competitor_comparison": {
+  "selection_method": "WebSearch for 'DTC marketing agency for ecommerce brands' and 'Meta ads agency for ecommerce brands' (6 Dec 2026)",
+  "competitors": [
+   "topgrowthmarketing.com",
+   "sevenatoms.com",
+   "commonthreadco.com",
+   "designrush.com (directory)",
+   "insidea.com (listicle)"
+  ],
+  "dimensions": [
+   "Third-party mentions/listicles",
+   "Published pricing",
+   "Years in market",
+   "Case studies",
+   "Directory listings"
+  ]
+ },
+ "content_gaps": [
+  "No presence in 'best DTC/Meta ads agencies' listicles",
+  "No directory profiles (DesignRush, Clutch)",
+  "No published pricing range (competitors publish $2,000 to $10,000/month ranges)",
+  "No founder-led thought leadership off-site"
+ ],
+ "ai_readiness": {
+  "summary": "Strong on-site agent readiness; weak off-site entity signals.",
+  "score": 84,
+  "citability_score": 80,
+  "agentic_fraction": "6/6 readiness features live",
+  "llms_txt": "present",
+  "crawlers": {
+   "Googlebot": 200,
+   "Bingbot": 200,
+   "GPTBot": 200,
+   "PerplexityBot": 200,
+   "ClaudeBot": 200
+  }
+ },
+ "assistant_visibility": {
+  "tested_date": "2026-12-06",
+  "recheck_date": "2027-01-05",
+  "method": "Search & Entity Grounding Check (WebSearch Proxy)",
+  "disclaimer": "WebSearch results proxy what AI assistants may cite; not a live assistant test.",
+  "queries": [
+   {
+    "query": "brandscalinghacks / Brand Scaling Hacks Gaurav Kapoor",
+    "brand_present": false
+   },
+   {
+    "query": "DTC marketing agency for ecommerce brands",
+    "brand_present": false
+   },
+   {
+    "query": "Meta ads agency for ecommerce brands",
+    "brand_present": false
+   }
+  ]
+ },
+ "offsite_entity": {
+  "canonical_name": "Brand Scaling",
+  "alternate_names": [
+   "Brand Scaling Hacks LLC",
+   "brandscalinghacks.com"
+  ],
+  "profiles": [],
+  "fact_contradictions": []
+ },
+ "fix_kit": {
+  "fixes_dir": "fixes/",
+  "unconfirmed_facts": [
+   "URLs of LinkedIn, Clutch, DesignRush, Crunchbase and Google Business Profile pages (create first)"
+  ],
+  "files": [
+   {
+    "path": "fixes/README.md",
+    "ready_to_paste": false
+   },
+   {
+    "path": "fixes/03-htaccess-and-nav.md",
+    "ready_to_paste": true
+   },
+   {
+    "path": "fixes/05-copy-and-offsite.md",
+    "ready_to_paste": false
+   }
+  ]
+ },
+ "supplementary": {
+  "backlinks": {
+   "status": "not measured",
+   "note": "No backlink data source available; zero third-party mentions found by web search"
+  },
+  "sxo": {
+   "note": "Money queries are dominated by listicles and directories; a single agency page competes against roundup formats"
+  },
+  "visual_mobile": {
+   "lcp_ms_home_lab": 5652,
+   "cls_home_lab": 0.016
+  }
+ },
+ "limitations": [
+  "Backlinks not measured",
+  "No CrUX field data or PSI",
+  "URL Inspection sampled 30 of 240 URLs",
+  "Crawl capped by time at 311 pages (7 sitemap URLs not reached)"
+ ],
+ "recheck": {
+  "target_date": "2027-01-05",
+  "checks": [
+   "Re-inspect the 12 unindexed URLs",
+   "GSC positions for /, /meta-ads-agency, /shopify-agency, /tiktok-shop-agency",
+   "Count of referring domains",
+   "Brand presence in 3 money-query searches",
+   "PSI mobile LCP on /"
+  ]
+ },
+ "action_plan": {
+  "phases": [
+   {
+    "name": "Phase 1: Critical Fixes",
+    "timeframe": "Week 1",
+    "items": [
+     "Create LinkedIn company, Google Business Profile, Clutch, DesignRush, Crunchbase profiles",
+     "Resubmit sitemaps; request indexing for the 12 unknown/discovered URLs",
+     "Freeze new URLs; lock money-page titles",
+     "Shrink sitewide nav; 301 /index.html"
+    ]
+   },
+   {
+    "name": "Phase 2: High-Impact Improvements",
+    "timeframe": "Weeks 2-3",
+    "items": [
+     "Pitch inclusion in 10 'best DTC / Meta ads agency' listicles",
+     "Fix homepage mobile LCP",
+     "Link the unindexed money pages from the homepage and top blog posts"
+    ]
+   },
+   {
+    "name": "Phase 3: Content & Authority",
+    "timeframe": "Month 2",
+    "items": [
+     "Founder guest posts and podcast appearances with links to money pages",
+     "Publish 2 to 3 first-hand case-led posts a week",
+     "Review off-topic pages with no impressions; consolidate or noindex"
+    ]
+   },
+   {
+    "name": "Phase 4: Monitoring & Iteration",
+    "timeframe": "Ongoing",
+    "items": [
+     "Weekly GSC Pages report and positions",
+     "Monthly backlink count",
+     "30-day recheck on 5 Jan 2027"
+    ]
+   }
+  ]
+ },
+ "artifacts": {
+  "findings_dir": "findings/",
+  "screenshots_dir": "screenshots/",
+  "fixes_dir": "fixes/"
+ },
+ "gsc": {
+  "first_impression_date": "2026-10-19",
+  "last_7_days_impressions": 1654,
+  "prev_7_days_impressions": 814,
+  "clicks_since_19_oct": 13
+ },
+ "inspection": {
+  "sampled": 30,
+  "indexed": 18,
+  "unknown_to_google": 11,
+  "discovered_not_indexed": 1
+ }
+}
