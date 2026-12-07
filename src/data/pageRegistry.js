@@ -20,6 +20,10 @@ import KwEcomCompare from './pages/kw-ecom-compare.js';
 import KwTools2 from './pages/kw-tools-2.js';
 import KwShopifyCompare from './pages/kw-shopify-compare.js';
 import KwShopifyGlossary from './pages/kw-shopify-glossary.js';
+import searchServices from './pages/search-services.js';
+import locationsGlobal1 from './pages/locations-global-1.js';
+import locationsGlobal2 from './pages/locations-global-2.js';
+import locationsGlobal3 from './pages/locations-global-3.js';
 
 // Date each group of pages was published / last substantively updated (sitemap lastmod, schema dates)
 export const CONTENT_PUBLISHED = '2026-11-05';
@@ -35,11 +39,11 @@ export const KIND_HUB = {
   location: { path: '/locations', name: 'Locations' }
 };
 
-const LEAF_PAGES = [...services1, ...services2, ...services3, ...industry1, ...industry2, ...glossary, ...compareBenchmarks, ...tools, ...tools2, ...kwCalculators, ...kwServices, ...KwTools1, ...KwEcomCompare, ...KwTools2, ...KwShopifyCompare, ...KwShopifyGlossary]
+const LEAF_PAGES = [...services1, ...services2, ...services3, ...industry1, ...industry2, ...glossary, ...compareBenchmarks, ...tools, ...tools2, ...kwCalculators, ...kwServices, ...KwTools1, ...KwEcomCompare, ...KwTools2, ...KwShopifyCompare, ...KwShopifyGlossary, ...searchServices]
   .map((p) => ({ ...p, published: p.published || CONTENT_PUBLISHED, updated: p.updated || CONTENT_PUBLISHED }))
   .map((p) => (p.path === '/tools/discount-break-even-calculator' || p.path === '/tools/profit-margin-calculator' ? { ...p, published: '2026-11-09', updated: p.updated > '2026-11-09' ? p.updated : '2026-11-09' } : p))
   .map((p) => (p.path === '/tools/tiktok-shop-break-even-roas-calculator' ? { ...p, published: '2026-11-12', updated: p.updated > '2026-11-12' ? p.updated : '2026-11-12' } : p))
-  .concat([...locationsUs, ...locationsIntl].map((p) => ({ ...p, published: p.published || '2026-11-06', updated: p.updated || '2026-11-06' })))
+  .concat([...locationsUs, ...locationsIntl, ...locationsGlobal1, ...locationsGlobal2, ...locationsGlobal3].map((p) => ({ ...p, published: p.published || '2026-11-06', updated: p.updated || '2026-11-06' })))
   // AEO key-facts table first on the main lane service pages (29 Nov 2026)
   .map((p) => { const kf = keyFactsSection(p.path); return kf ? { ...p, updated: p.updated > '2026-11-29' ? p.updated : '2026-11-29', sections: [kf, ...(p.sections || [])] } : p; });
 
@@ -259,26 +263,26 @@ When a store has a proven product and wants to scale it with paid ads, our drops
     childKind: 'location',
     primaryKeyword: 'ecommerce marketing agency locations',
     titleTag: 'Ecommerce Marketing Agency Locations | Brand Scaling',
-    metaDescription: 'Ecommerce marketing agency locations: our New York office plus remote work for DTC brands in San Francisco, LA, Miami, London, Toronto and Sydney.',
+    metaDescription: 'Ecommerce marketing agency locations: our New York office plus remote work for DTC brands in the US, UK, Canada, Australia, Germany and the UAE.',
     h1: 'Ecommerce Marketing Agency Locations',
     eyebrow: 'Where we work',
     quickAnswer: {
       question: 'Where is Brand Scaling based, and which markets do you serve?',
-      answer: 'Brand Scaling has one office, in New York at 27 W 24th Street, Suite 702. We run ads, creative and Shopify growth remotely for DTC brands across the United States, the United Kingdom, Canada and Australia. Each page below explains how we work with brands in that market, including time zones, currency, tax and privacy rules.'
+      answer: 'Brand Scaling has one office, in New York at 27 W 24th Street, Suite 702. We run ads, creative and Shopify growth remotely for DTC brands across the United States, the United Kingdom, Canada, Australia, Germany and the United Arab Emirates. Each page below explains how we work with brands in that market, including time zones, currency, tax and privacy rules.'
     },
-    intro: `These are the ecommerce marketing agency locations we serve. Our only office is in New York, and every other market is run remotely from there, with reporting and calls scheduled around your time zone.\n\nEach city page covers what actually changes for a DTC brand in that market: pricing with sales tax or VAT, consent rules that affect tracking, shipping expectations and the local sales calendar.`,
+    intro: `These are the ecommerce marketing agency locations we serve. Our only office is in New York, and every other market is run remotely from there, with reporting and calls scheduled around your time zone.\n\nCountry pages cover the national rules, and city pages link back to them. Each page covers what actually changes for a DTC brand in that market: pricing with sales tax or VAT, consent rules that affect tracking, shipping expectations and the local sales calendar.`,
     sections: [],
     faqs: [
-      { question: 'Do you only work with brands in these cities?', answer: 'No. These pages cover the markets we are asked about most. We work with DTC brands anywhere in the United States, the United Kingdom, Canada and Australia, all managed from our New York office. What matters more than the city is your margin, your offer and whether you are ready to spend at least $10K to $20K a month on ads.' },
+      { question: 'Do you only work with brands in these cities?', answer: 'No. These pages cover the markets we are asked about most. We work with DTC brands anywhere in the United States, the United Kingdom, Canada, Australia, Germany and the United Arab Emirates, all managed from our New York office. What matters more than the city is your margin, your offer and whether you are ready to spend at least $10K to $20K a month on ads.' },
       { question: 'Can I meet the team in person?', answer: 'Yes, in New York. Brand Growth Audits can be held at our office at 27 W 24th Street, Suite 702 by appointment. For every other market the audit and the ongoing work run over video calls, shared dashboards and written weekly reports, which is how most of our client relationships work anyway.' },
-      { question: 'How do you handle time zones?', answer: 'We schedule a fixed weekly call in a slot that suits both sides and send written reports so nothing waits on a meeting. New York, Toronto and Miami share Eastern time, London overlaps with New York mornings, the US West Coast is three hours behind, and Sydney gets a report waiting each morning plus an early or late call.' }
+      { question: 'How do you handle time zones?', answer: 'We schedule a fixed weekly call in a slot that suits both sides and send written reports so nothing waits on a meeting. New York, Toronto and Miami share Eastern time, London overlaps with New York mornings, the US West Coast is three hours behind, and Sydney gets a report waiting each morning plus an early or late call. Berlin is six hours ahead of New York and Dubai eight or nine, so calls there sit in the New York morning.' }
     ],
     related: ['/contact', '/about', '/services', '/for'],
     cta: { heading: 'Book an audit from anywhere', text: 'Book a Brand Growth Audit at our New York office or on a video call, and get a 90-day plan for your market.' }
   }
 ];
 
-const HUB_UPDATED = { '/benchmarks': '2026-11-09', '/tools': '2026-12-01', '/dropshipping': '2026-12-01' };
+const HUB_UPDATED = { '/benchmarks': '2026-11-09', '/tools': '2026-12-01', '/dropshipping': '2026-12-01', '/locations': '2026-12-07', '/services': '2026-12-07' };
 
 // Cards for the /dropshipping hub: dropshipping guides (blog) and tool review pages
 const DROPSHIP_GUIDES = [

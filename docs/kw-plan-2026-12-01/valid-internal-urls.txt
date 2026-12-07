@@ -123,3 +123,16 @@
 /book
 /blog
 /about
+/seo-experts
+/aeo-experts
+/geo-experts
+/locations/united-kingdom
+/locations/manchester
+/locations/australia
+/locations/melbourne
+/locations/canada
+/locations/vancouver
+/locations/germany
+/locations/berlin
+/locations/united-arab-emirates
+/locations/dubai

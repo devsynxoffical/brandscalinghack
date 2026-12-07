@@ -9,6 +9,10 @@
 // Sister sites (SevenFigureStudio, FunnelsThatPrint) are not auto-linked: repeated links between
 // sites owned by one operator look like a link network. One nofollow link remains on /viral-creatives.
 export const LINK_RULES = [
+  // 7 Dec 2026 search services
+  { re: /\bSEO experts?\b|\becommerce SEO (agency|services)\b/i, href: '/seo-experts', title: 'SEO Experts for Ecommerce Brands' },
+  { re: /\bAEO experts?\b|\banswer engine optimization\b/i, href: '/aeo-experts', title: 'AEO Experts: Answer Engine Optimization' },
+  { re: /\bGEO experts?\b|\bgenerative engine optimization\b/i, href: '/geo-experts', title: 'GEO Experts: Generative Engine Optimization' },
   // 1 Dec 2026 keyword plan pages
   { re: /\bdropshipping (guides|tool reviews|hub)\b/i, href: '/dropshipping', title: 'Dropshipping Guides and Tool Reviews' },
   { re: /\bAmazon (marketing|PPC|advertising) agenc(y|ies)\b|\bAmazon PPC management\b/i, href: '/amazon-marketing-agency', title: 'Amazon Marketing Agency' },

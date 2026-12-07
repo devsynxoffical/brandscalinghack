@@ -61,6 +61,14 @@ export const SERVICE_CATALOG = [
     ]
   },
   {
+    group: 'Search: SEO, AEO and GEO',
+    items: [
+      { name: 'SEO experts', text: 'Technical fixes, collection and product page content and structured data for ecommerce stores, measured in Search Console.', href: '/seo-experts', match: 'seo (expert|experts|agency|services|consultant)' },
+      { name: 'AEO experts (answer engine optimization)', text: 'Answer-first pages, FAQs and facts tables so AI Overviews and answer boxes can quote your store.', href: '/aeo-experts', match: 'aeo|answer engine' },
+      { name: 'GEO experts (generative engine optimization)', text: 'Crawler access, clear brand facts and third-party mentions so ChatGPT, Perplexity and Copilot can find and cite you.', href: '/geo-experts', match: '\\bgeo\\b|generative engine|ai search optimi|llm seo' }
+    ]
+  },
+  {
     group: 'Partnerships and retention',
     items: [
       { name: 'Influencer marketing and whitelisting', text: 'Creator seeding, paid partnerships and whitelisted ads with usage rights.', href: '/influencer-marketing-agency', match: 'influencer|whitelist' },
