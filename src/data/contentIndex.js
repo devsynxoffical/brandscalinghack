@@ -833,6 +833,30 @@ export const CONTENT_INDEX = [
     "eyebrow": "Glossary: Shopify Flow"
   },
   {
+    "path": "/seo-experts",
+    "kind": "service",
+    "titleTag": "SEO Experts for Ecommerce and DTC Brands | Brand Scaling",
+    "metaDescription": "SEO experts for ecommerce and DTC brands: technical fixes, collection and product page content, structured data and honest measurement in Search Console.",
+    "h1": "SEO Experts for Ecommerce and DTC Brands",
+    "eyebrow": "SEO Experts"
+  },
+  {
+    "path": "/aeo-experts",
+    "kind": "service",
+    "titleTag": "AEO Experts: Answer Engine Optimization | Brand Scaling",
+    "metaDescription": "AEO experts for ecommerce brands. Answer-first pages, FAQ and facts content, and structured data so search engines can quote you. No citation promises.",
+    "h1": "AEO Experts for Ecommerce and DTC Brands",
+    "eyebrow": "Answer Engine Optimization"
+  },
+  {
+    "path": "/geo-experts",
+    "kind": "service",
+    "titleTag": "GEO Experts: Generative Engine Optimization | Brand Scaling",
+    "metaDescription": "GEO experts for DTC brands. We work on crawler access, clear brand facts and third-party mentions so AI assistants can find and cite you. No promises.",
+    "h1": "GEO Experts for Ecommerce and DTC Brands",
+    "eyebrow": "Generative Engine Optimization"
+  },
+  {
     "path": "/locations/new-york",
     "kind": "location",
     "titleTag": "Shopify Agency in New York, NY (NYC) | Brand Scaling",
@@ -897,6 +921,86 @@ export const CONTENT_INDEX = [
     "eyebrow": "Sydney and Australia"
   },
   {
+    "path": "/locations/united-kingdom",
+    "kind": "location",
+    "titleTag": "Ecommerce Marketing Agency UK | Brand Scaling",
+    "metaDescription": "Ecommerce marketing agency UK brands can hire remotely from New York: Meta, TikTok and Shopify growth planned around 20% VAT, PECR consent and GBP pricing.",
+    "h1": "Ecommerce Marketing Agency UK: Paid Growth for British DTC Brands",
+    "eyebrow": "United Kingdom"
+  },
+  {
+    "path": "/locations/manchester",
+    "kind": "location",
+    "titleTag": "Ecommerce Marketing Agency Manchester | Brand Scaling",
+    "metaDescription": "Ecommerce marketing agency Manchester brands can work with remotely from New York: afternoon calls, England bank holiday planning and North West dispatch.",
+    "h1": "Ecommerce Marketing Agency Manchester: Remote Paid Growth From New York",
+    "eyebrow": "Manchester and the North West"
+  },
+  {
+    "path": "/locations/australia",
+    "kind": "location",
+    "titleTag": "Ecommerce Marketing Agency Australia | Brand Scaling",
+    "metaDescription": "Ecommerce marketing agency Australia brands can hire remotely from New York. Meta, TikTok and Shopify growth planned around 10% GST, the Spam Act and EOFY.",
+    "h1": "Ecommerce Marketing Agency Australia: Remote Growth for Australian DTC Brands",
+    "eyebrow": "Australia"
+  },
+  {
+    "path": "/locations/melbourne",
+    "kind": "location",
+    "titleTag": "Ecommerce Marketing Agency Melbourne | Brand Scaling",
+    "metaDescription": "Ecommerce marketing agency Melbourne brands can work with remotely from New York: morning calls, Victorian public holidays and honest delivery promises.",
+    "h1": "Ecommerce Marketing Agency Melbourne: Remote Paid Growth From New York",
+    "eyebrow": "Melbourne and Victoria"
+  },
+  {
+    "path": "/locations/canada",
+    "kind": "location",
+    "titleTag": "Ecommerce Marketing Agency Canada | Brand Scaling",
+    "metaDescription": "Ecommerce marketing agency Canada DTC brands can work with remotely from New York: Meta, TikTok and Shopify growth built for CAD, GST/HST and CASL.",
+    "h1": "Ecommerce Marketing Agency Canada: Paid Growth for Canadian DTC Brands",
+    "eyebrow": "Canada"
+  },
+  {
+    "path": "/locations/vancouver",
+    "kind": "location",
+    "titleTag": "Ecommerce Marketing Agency Vancouver | Brand Scaling",
+    "metaDescription": "Ecommerce marketing agency Vancouver DTC brands can work with remotely from New York: live calls on Pacific time, B.C. PST and GST, and B.C. holidays.",
+    "h1": "Ecommerce Marketing Agency Vancouver: Paid Growth on Pacific Time",
+    "eyebrow": "Vancouver and British Columbia"
+  },
+  {
+    "path": "/locations/germany",
+    "kind": "location",
+    "titleTag": "Ecommerce Marketing Agency Germany | Brand Scaling",
+    "metaDescription": "Ecommerce marketing agency Germany DTC brands can work with in English, remotely from New York: Meta and Shopify growth built for 19% VAT and consent.",
+    "h1": "Ecommerce Marketing Agency Germany: Paid Growth, Run in English from New York",
+    "eyebrow": "Germany"
+  },
+  {
+    "path": "/locations/berlin",
+    "kind": "location",
+    "titleTag": "Ecommerce Marketing Agency Berlin | Brand Scaling",
+    "metaDescription": "Ecommerce marketing agency Berlin DTC teams can work with in English, remotely from New York: afternoon calls, Berlin holidays and one clear split of work.",
+    "h1": "Ecommerce Marketing Agency Berlin: English-Language Paid Growth from New York",
+    "eyebrow": "Berlin"
+  },
+  {
+    "path": "/locations/united-arab-emirates",
+    "kind": "location",
+    "titleTag": "Ecommerce Marketing Agency UAE | Brand Scaling",
+    "metaDescription": "Ecommerce marketing agency UAE brands can hire remotely from New York: Meta, TikTok and Shopify growth, in English, built for 5% VAT, AED and Ramadan.",
+    "h1": "Ecommerce Marketing Agency UAE: Paid Growth for DTC Brands in the Emirates",
+    "eyebrow": "United Arab Emirates"
+  },
+  {
+    "path": "/locations/dubai",
+    "kind": "location",
+    "titleTag": "Ecommerce Marketing Agency Dubai | Brand Scaling",
+    "metaDescription": "Ecommerce marketing agency Dubai brands can hire remotely from New York: paid ads and Shopify growth planned around Dubai Shopping Festival and delivery.",
+    "h1": "Ecommerce Marketing Agency Dubai: Remote Paid Growth from New York",
+    "eyebrow": "Dubai, United Arab Emirates"
+  },
+  {
     "path": "/dropshipping",
     "kind": "hub",
     "titleTag": "Dropshipping Guides and Tool Reviews | Brand Scaling",
@@ -940,7 +1044,7 @@ export const CONTENT_INDEX = [
     "path": "/locations",
     "kind": "hub",
     "titleTag": "Ecommerce Marketing Agency Locations | Brand Scaling",
-    "metaDescription": "Ecommerce marketing agency locations: our New York office plus remote work for DTC brands in San Francisco, LA, Miami, London, Toronto and Sydney.",
+    "metaDescription": "Ecommerce marketing agency locations: our New York office plus remote work for DTC brands in the US, UK, Canada, Australia, Germany and the UAE.",
     "h1": "Ecommerce Marketing Agency Locations",
     "eyebrow": "Where we work"
   }

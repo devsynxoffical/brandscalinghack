@@ -163,7 +163,7 @@ We work with brands that already spend at least $10K to $20K a month on ads, or 
     },
     intro: `If you want an ecommerce marketing agency Manchester founders can meet for coffee, we are not it. Brand Scaling's only office is at 27 W 24th Street, Suite 702, New York. We have no office, no staff and no meetings in Manchester or anywhere in the UK. We work with Manchester brands remotely, over video, in English.
 
-This page is about the practical side of that for a brand in Greater Manchester: which hours overlap, which 2027 dates close your warehouse, and how dispatch from the North West shapes what an ad can promise. National rules such as VAT and consent are on our United Kingdom page at /locations/united-kingdom. Tax and privacy points are general information, not legal or tax advice.`,
+This page is about the practical side of that for a brand in Greater Manchester: which hours overlap, which 2027 dates close your warehouse, and how dispatch from the North West shapes what an ad can promise. National rules such as VAT and consent are on our United Kingdom page. Tax and privacy points are general information, not legal or tax advice.`,
     sections: [
       {
         id: 'manchester-hours',
@@ -219,7 +219,7 @@ Christmas needs the most care in 2027. Christmas Day is a Saturday, so the subst
         h2: 'No Manchester tax to plan for',
         content: `American founders sometimes ask whether an English city or region adds its own sales tax, the way a US state or city does. It does not. VAT is a UK-wide tax, so a Manchester brand charges the same VAT in Manchester, Cardiff and Edinburgh. There is one price for the whole country.
 
-That keeps the ad account simple: one GBP price list and one break-even ROAS for the UK. The VAT rate, the rule on VAT-inclusive prices and the margin math are on the United Kingdom page at /locations/united-kingdom, so we will not repeat them here.`,
+That keeps the ad account simple: one GBP price list and one break-even ROAS for the UK. The VAT rate, the rule on VAT-inclusive prices and the margin math are on the United Kingdom page, so we will not repeat them here.`,
         sources: [
           { href: 'https://www.gov.uk/vat-rates', text: 'GOV.UK: VAT rates' }
         ]
@@ -458,7 +458,7 @@ We work with brands that spend at least $10K to $20K a month on ads, or the AUD 
     },
     intro: `If you want an ecommerce marketing agency Melbourne based, with people you can meet in the CBD, we are the wrong choice. Brand Scaling's only office is at 27 W 24th Street, Suite 702, New York. We have no office, staff or meetings in Melbourne or anywhere in Australia, and we have no published result from an Australian brand yet. We work with Melbourne brands remotely, in English.
 
-This page covers what is specific to Melbourne and Victoria: the exact hour gap through 2027, the Victorian public holidays other states do not share, and delivery times from a Melbourne warehouse. National rules such as GST, the Spam Act and the June sales peak are on our Australia page at /locations/australia. Tax points are general information, not legal or tax advice.`,
+This page covers what is specific to Melbourne and Victoria: the exact hour gap through 2027, the Victorian public holidays other states do not share, and delivery times from a Melbourne warehouse. National rules such as GST, the Spam Act and the June sales peak are on our Australia page. Tax points are general information, not legal or tax advice.`,
     sections: [
       {
         id: 'melbourne-hour-gap',
@@ -513,7 +513,7 @@ For each of these days we agree the offer and the last dispatch time in advance.
         h2: 'No Victorian sales tax on top of GST',
         content: `Founders who have sold in the US or Canada sometimes expect a state rate on top of the national one. Australia does not work that way for online retail. GST is a single national tax at 10 percent, and a Melbourne brand charges the same GST on an order to Perth as on an order to Fitzroy.
 
-So a Melbourne brand needs one AUD price list and one break-even ROAS for the whole country. The GST math, the rule on showing a total price and the thresholds for overseas sellers are on the Australia page at /locations/australia.`,
+So a Melbourne brand needs one AUD price list and one break-even ROAS for the whole country. The GST math, the rule on showing a total price and the thresholds for overseas sellers are on the Australia page.`,
         sources: [
           { href: 'https://www.ato.gov.au/businesses-and-organisations/international-tax-for-business/gst-for-non-resident-businesses/how-australian-gst-works', text: 'ATO: How Australian GST works' }
         ]

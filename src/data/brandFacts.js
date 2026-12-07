@@ -34,12 +34,11 @@ export const BRAND = {
     ]
   },
   sameAs: [
+    'https://www.facebook.com/brandscalinghacks/',
+    'https://www.linkedin.com/company/brandscalinghacks',
+    'https://www.instagram.com/brandscalinghacks/',
     'https://www.youtube.com/@brandscalinghacks',
-    'https://www.youtube.com/@gauravecom',
-    'https://www.instagram.com/gauravecomm/',
-    'https://www.facebook.com/groups/brandscalinghacks',
-    'https://www.linkedin.com/in/gauravecom/',
-    'https://www.facebook.com/gaurav.kapoor.3994'
+    'https://www.facebook.com/groups/brandscalinghacks'
   ],
   // Stated across the site; see SEO_FIX_REPORT.md "Unverified claims" for the evidence status
   proof: { adSpendManaged: '$50M+', minimumAdSpend: '$10,000 to $20,000 a month' },

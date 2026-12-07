@@ -498,7 +498,7 @@ We are not your privacy counsel, and we do not give legal advice. What we do is 
         h2: 'VAT is national, trade tax is local',
         content: `VAT does not change with your address. A Berlin store charges the same rates as a store anywhere else in Germany, and the pricing rules are on the Germany page.
 
-The tax that does vary by location is trade tax, which each municipality sets through its own multiplier. Berlin's multiplier is 410 percent, and it has been unchanged since 1999, checked on 7 December 2026. The Berlin chamber of commerce reported in November 2026 that an increase to 470 percent was under discussion, with no decision confirmed at the time of writing. Trade tax is charged on profit, not on sales, so it does not alter your break-even ROAS. It does affect what is left after a profitable month, which is a conversation for your tax adviser.`,
+The tax that does vary by location is trade tax, which each municipality sets through its own multiplier. Berlin's multiplier is 410 percent, and it has been unchanged since 1999, checked on 7 December 2026. Trade tax is charged on profit, not on sales, so it does not alter your break-even ROAS. It does affect what is left after a profitable month, which is a conversation for your tax adviser.`,
         sources: [
           { href: 'https://www.berlin.de/sen/finanzen/steuern/informationen-fuer-steuerzahler-/faq-steuern/artikel.9362.php', text: 'Berlin Senate Department for Finance: Trade tax FAQ' },
           { href: 'https://www.ihk.de/berlin/politische-positionen-und-statistiken-channel/recht-und-steuerpolitik/gewerbesteuer-rechner-berlin-7238958', text: 'IHK Berlin: Trade tax in Berlin' },

@@ -96,7 +96,7 @@ const staticSchemas = {
       name: 'Meta Ads Management for Ecommerce Brands',
       serviceType: 'Meta Ads Agency (Facebook and Instagram Ads Management)',
       provider: { '@id': ORG_ID },
-      areaServed: ['US', 'GB', 'CA', 'AU'],
+      areaServed: ['US', 'GB', 'CA', 'AU', 'DE', 'AE'],
       audience: { '@type': 'BusinessAudience', audienceType: 'DTC ecommerce and Shopify brands' },
       description: 'Meta ads agency for DTC ecommerce brands: Facebook and Instagram media buying, direct-response creative testing, Advantage+ scaling and Conversions API tracking, with $50M+ in managed ad spend.',
       hasOfferCatalog: {
@@ -128,7 +128,7 @@ const staticSchemas = {
       name: 'TikTok Ads Management for Ecommerce Brands',
       serviceType: 'TikTok Ads Agency (TikTok Ads, Spark Ads and TikTok Shop)',
       provider: { '@id': ORG_ID },
-      areaServed: ['US', 'GB', 'CA', 'AU'],
+      areaServed: ['US', 'GB', 'CA', 'AU', 'DE', 'AE'],
       audience: { '@type': 'BusinessAudience', audienceType: 'DTC ecommerce and Shopify brands' },
       description: 'TikTok ads agency for DTC ecommerce brands: native creator content, Spark Ads, in-feed campaigns, TikTok Shop and affiliate creators, with Events API tracking.',
       hasOfferCatalog: {
@@ -171,7 +171,7 @@ const staticSchemas = {
           name: 'Brand Growth Audit',
           serviceType: 'Ecommerce growth audit (ad account, creative, store and unit economics review)',
           provider: { '@id': ORG_ID },
-          areaServed: ['US', 'GB', 'CA', 'AU'],
+          areaServed: ['US', 'GB', 'CA', 'AU', 'DE', 'AE'],
           offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', availability: 'https://schema.org/InStock', url: `${BASE_URL}/book` },
           potentialAction: { '@type': 'ReserveAction', target: { '@type': 'EntryPoint', urlTemplate: 'https://calendar.app.google/fLvA5ecUYM6L4LW68', actionPlatform: ['https://schema.org/DesktopWebPlatform', 'https://schema.org/MobileWebPlatform'] }, result: { '@type': 'Reservation', name: 'Brand Growth Audit call' } }
         }
@@ -198,7 +198,7 @@ const staticSchemas = {
             telephone: '+91-96256-95456',
             email: 'info@brandscalinghacks.com',
             url: `${BASE_URL}/contact`,
-            areaServed: ['US', 'GB', 'CA', 'AU'],
+            areaServed: ['US', 'GB', 'CA', 'AU', 'DE', 'AE'],
             availableLanguage: ['English']
           }
         }
@@ -230,7 +230,7 @@ const staticSchemas = {
       name: 'Ecommerce Growth Engine: Meta, TikTok, CRO & Scale Systems',
       serviceType: 'Performance Marketing & Ecommerce Scaling',
       provider: { '@id': ORG_ID },
-      areaServed: ['US', 'GB', 'CA', 'AU'],
+      areaServed: ['US', 'GB', 'CA', 'AU', 'DE', 'AE'],
       description: 'Full-funnel ecommerce growth engine: Meta and TikTok ads, high-converting video creative, Shopify CRO, TikTok Shop scaling, and retention.',
       hasOfferCatalog: {
         '@type': 'OfferCatalog',
@@ -262,7 +262,7 @@ const staticSchemas = {
       name: 'Shopify Development and Conversion Rate Optimization',
       serviceType: 'Shopify Development and Conversion Rate Optimization',
       provider: { '@id': ORG_ID },
-      areaServed: ['US', 'GB', 'CA', 'AU'],
+      areaServed: ['US', 'GB', 'CA', 'AU', 'DE', 'AE'],
       description: 'Custom high-converting Shopify store builds, checkout extensibility, speed optimization, and CRO engineering designed specifically for paid Meta and TikTok ad traffic.'
     },
     breadcrumb([['Home', '/'], ['Shopify Agency', '/shopify-agency']]),

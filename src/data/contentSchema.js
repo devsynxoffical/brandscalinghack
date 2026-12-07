@@ -41,6 +41,7 @@ export function contentPageSchema(pageOrPath) {
 
   if (page.kind === 'location' && page.location) {
     const loc = page.location;
+    const COUNTRY_NAMES = { GB: 'United Kingdom', CA: 'Canada', AU: 'Australia', DE: 'Germany', AE: 'United Arab Emirates' };
     graph.push({
       '@type': 'Service',
       '@id': `${url}#service`,
@@ -48,8 +49,10 @@ export function contentPageSchema(pageOrPath) {
       serviceType: page.serviceType || page.primaryKeyword,
       description: page.metaDescription,
       provider: { '@id': ORG_ID },
-      areaServed: { '@type': 'City', name: loc.city, containedInPlace: { '@type': loc.country === 'US' ? 'State' : 'Country', name: loc.country === 'US' ? loc.region : ({ GB: 'United Kingdom', CA: 'Canada', AU: 'Australia' }[loc.country] || loc.region) } },
-      audience: { '@type': 'BusinessAudience', audienceType: `DTC ecommerce brands in ${loc.city}` },
+      areaServed: loc.city
+        ? { '@type': 'City', name: loc.city, containedInPlace: { '@type': loc.country === 'US' ? 'State' : 'Country', name: loc.country === 'US' ? loc.region : (COUNTRY_NAMES[loc.country] || loc.region) } }
+        : { '@type': 'Country', name: COUNTRY_NAMES[loc.country] || loc.region },
+      audience: { '@type': 'BusinessAudience', audienceType: `DTC ecommerce brands in ${loc.city || COUNTRY_NAMES[loc.country] || loc.region}` },
       url
     });
   }
@@ -62,7 +65,7 @@ export function contentPageSchema(pageOrPath) {
       serviceType: page.serviceType || page.primaryKeyword,
       description: page.metaDescription,
       provider: { '@id': ORG_ID },
-      areaServed: ['US', 'GB', 'CA', 'AU'],
+      areaServed: ['US', 'GB', 'CA', 'AU', 'DE', 'AE'],
       audience: { '@type': 'BusinessAudience', audienceType: page.kind === 'industry' ? `${page.eyebrow || page.h1} ecommerce brands` : 'DTC ecommerce and Shopify brands' },
       url
     });

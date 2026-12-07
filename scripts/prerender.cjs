@@ -838,7 +838,7 @@ function renderRoute(route) {
         founder: `${BRAND.founder.name}, ${BRAND.founder.role} (${BRAND.founder.experience})`,
         whoItIsFor: 'DTC and Shopify brands doing about $20K to $2M+ a month with proven demand, spending or ready to spend $10,000 to $20,000+ a month on ads.',
         pricing: 'A monthly fee quoted after a free Brand Growth Audit, plus the brand\'s own ad spend. No fixed public price list.',
-        bookingUrl: `${B}/book`, contactUrl: `${B}/contact`, llmsTxt: `${B}/llms.txt`, areaServed: ['United States', 'United Kingdom', 'Canada', 'Australia']
+        bookingUrl: `${B}/book`, contactUrl: `${B}/contact`, llmsTxt: `${B}/llms.txt`, areaServed: ['United States', 'United Kingdom', 'Canada', 'Australia', 'Germany', 'United Arab Emirates']
       },
       services: SERVICE_CATALOG.flatMap((g) => g.items.map((i) => ({ group: g.group, name: i.name, description: i.text, url: `${B}${i.href}` }))),
       caseStudies: CASE_HIGHLIGHTS.map((c) => ({ title: c.title, url: `${B}${c.path}`, revenue: c.revenue || null, roas: c.roas || null, niche: c.nicheLabel || c.niche || null })),

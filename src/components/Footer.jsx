@@ -112,10 +112,10 @@ export default function Footer({ onNavigate, onOpenBooking }) {
             {/* Find Us */}
             <div className="st-footer-group">
               <h3 className="st-footer-heading">Find Us</h3>
-              <a className="st-footer-link" href="https://www.instagram.com/gauravecomm/" target="_blank" rel="noopener noreferrer">Instagram</a>
-              <a className="st-footer-link" href="https://www.facebook.com/gaurav.kapoor.3994" target="_blank" rel="noopener noreferrer">Facebook</a>
-              <a className="st-footer-link" href="https://www.linkedin.com/in/gauravecom/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-              <a className="st-footer-link" href="https://www.youtube.com/@gauravecom" target="_blank" rel="noopener noreferrer">YouTube</a>
+              <a className="st-footer-link" href="https://www.instagram.com/brandscalinghacks/" target="_blank" rel="noopener noreferrer">Instagram</a>
+              <a className="st-footer-link" href="https://www.facebook.com/brandscalinghacks/" target="_blank" rel="noopener noreferrer">Facebook</a>
+              <a className="st-footer-link" href="https://www.linkedin.com/company/brandscalinghacks" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a className="st-footer-link" href="https://www.youtube.com/@brandscalinghacks" target="_blank" rel="noopener noreferrer">YouTube</a>
               <a className="st-footer-link st-footer-link-accent" href="https://www.facebook.com/groups/brandscalinghacks" target="_blank" rel="noopener noreferrer">Join Our Ecom Inner Circle</a>
             </div>
 
