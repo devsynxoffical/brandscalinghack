@@ -1,6 +1,20 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Menu, X, ChevronDown, Megaphone, ShoppingBag, Rocket, Clapperboard, Music2 } from 'lucide-react';
 import BrandLogo from './BrandLogo';
+import { MOST_SEARCHED_GROUPS } from '../data/mostSearched';
+import { pageIdFromHref } from '../data/internalLinks';
+
+// Quick-link columns in the Services mega menu (moved from the homepage, 7 Dec 2026)
+const CORE_HREFS = ['/meta-ads-agency', '/tiktok-ads-agency', '/shopify-agency', '/growth', '/viral-creatives'];
+const SEARCH_LINKS = [
+  { href: '/seo-experts', label: 'SEO experts' },
+  { href: '/aeo-experts', label: 'AEO experts' },
+  { href: '/geo-experts', label: 'GEO experts' }
+];
+const MENU_GROUPS = MOST_SEARCHED_GROUPS.map((g) => (g.id === 'services'
+  ? { ...g, links: [...g.links.filter((l) => !CORE_HREFS.includes(l.href)), ...SEARCH_LINKS] }
+  : g));
+const MENU_TITLES = { services: 'More services', industries: 'Industries & locations', tools: 'Free tools & data', guides: 'Guides' };
 
 // Service landing pages. Add a new landing page here and it appears in the
 // desktop dropdown and the mobile drawer automatically.
@@ -128,44 +142,45 @@ export default function Navbar({ activePage, setActivePage }) {
             </button>
 
             {/* Links stay in the DOM so crawlers can follow them; CSS hides the panel */}
-            <div className="header-dropdown-panel" role="menu" aria-label="Services">
-              {SERVICE_LINKS.map(({ id, href, label, desc, icon: Icon }) => (
-                <a
-                  key={id}
-                  href={href}
-                  role="menuitem"
-                  className={`header-dropdown-item ${activePage === id ? 'active' : ''}`}
-                  onClick={(e) => handleNavClick(id, e)}
-                  tabIndex={servicesOpen ? 0 : -1}
-                >
-                  <span className="header-dropdown-icon"><Icon size={17} /></span>
-                  <span className="header-dropdown-text">
-                    <span className="header-dropdown-label">{label}</span>
-                    <span className="header-dropdown-desc">{desc}</span>
-                  </span>
-                </a>
-              ))}
-              <a
-                href="/services"
-                className="header-dropdown-all"
-                onClick={(e) => handleNavClick('services', e)}
-                tabIndex={servicesOpen ? 0 : -1}
-              >
-                All services →
-              </a>
-              <div className="header-dropdown-hubs">
-                {HUB_LINKS.map(({ id, href, label }) => (
-                  <a key={id} href={href} role="menuitem" onClick={(e) => handleNavClick(id, e)} tabIndex={servicesOpen ? 0 : -1}>{label}</a>
+            <div className="header-dropdown-panel header-mega" role="menu" aria-label="Services">
+              <div className="header-mega-grid">
+                <div className="header-mega-main">
+                  <span className="header-mega-title">Core services</span>
+                  {SERVICE_LINKS.map(({ id, href, label, desc, icon: Icon }) => (
+                    <a
+                      key={id}
+                      href={href}
+                      role="menuitem"
+                      className={`header-dropdown-item ${activePage === id ? 'active' : ''}`}
+                      onClick={(e) => handleNavClick(id, e)}
+                      tabIndex={servicesOpen ? 0 : -1}
+                    >
+                      <span className="header-dropdown-icon"><Icon size={17} /></span>
+                      <span className="header-dropdown-text">
+                        <span className="header-dropdown-label">{label}</span>
+                        <span className="header-dropdown-desc">{desc}</span>
+                      </span>
+                    </a>
+                  ))}
+                </div>
+                {MENU_GROUPS.map((g) => (
+                  <div key={g.id} className="header-mega-col">
+                    <span className="header-mega-title">{MENU_TITLES[g.id] || g.title}</span>
+                    {g.links.map((l) => (
+                      <a key={l.href} href={l.href} role="menuitem" className="header-mega-link" onClick={(e) => handleNavClick(pageIdFromHref(l.href), e)} tabIndex={servicesOpen ? 0 : -1}>{l.label}</a>
+                    ))}
+                  </div>
                 ))}
               </div>
-              <a
-                href="/book"
-                className="header-dropdown-cta"
-                onClick={(e) => handleNavClick('book', e)}
-                tabIndex={servicesOpen ? 0 : -1}
-              >
-                Book a Brand Growth Audit →
-              </a>
+              <div className="header-mega-foot">
+                <a href="/services" className="header-dropdown-all" onClick={(e) => handleNavClick('services', e)} tabIndex={servicesOpen ? 0 : -1}>All services →</a>
+                <div className="header-dropdown-hubs">
+                  {HUB_LINKS.map(({ id, href, label }) => (
+                    <a key={id} href={href} role="menuitem" onClick={(e) => handleNavClick(id, e)} tabIndex={servicesOpen ? 0 : -1}>{label}</a>
+                  ))}
+                </div>
+                <a href="/book" className="header-dropdown-cta" onClick={(e) => handleNavClick('book', e)} tabIndex={servicesOpen ? 0 : -1}>Book a Brand Growth Audit →</a>
+              </div>
             </div>
           </div>
 
@@ -244,6 +259,16 @@ export default function Navbar({ activePage, setActivePage }) {
                 <a href="/services" className={activePage === 'services' ? 'active' : ''} onClick={(e) => handleNavClick('services', e)}>All services</a>
               </div>
             </div>
+            {MENU_GROUPS.map((g) => (
+              <div key={g.id} className="mobile-drawer-group">
+                <span className="mobile-drawer-group-label">{MENU_TITLES[g.id] || g.title}</span>
+                <div className="mobile-drawer-grid">
+                  {g.links.map((l) => (
+                    <a key={l.href} href={l.href} onClick={(e) => handleNavClick(pageIdFromHref(l.href), e)}>{l.label}</a>
+                  ))}
+                </div>
+              </div>
+            ))}
             <div className="mobile-drawer-group">
               <span className="mobile-drawer-group-label">Resources</span>
               <div className="mobile-drawer-grid">

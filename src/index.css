@@ -12746,3 +12746,57 @@ a.mobile-drawer-cta { display: flex; width: 100%; }
 /* Reserve a full screen for page content so the footer never paints inside the first screen
    while lazy page sections load (home page layout shift fix, 26 Nov 2026) */
 #root > main, main { min-height: calc(100vh + 80px); }
+
+/* Services mega menu: core services plus the quick-link columns (7 Dec 2026) */
+.header-mega {
+  width: min(1120px, calc(100vw - 40px));
+  padding: 18px;
+  max-height: calc(100vh - 110px);
+  overflow-y: auto;
+}
+.header-mega-grid {
+  display: grid;
+  grid-template-columns: 1.35fr repeat(4, 1fr);
+  gap: 8px 22px;
+}
+.header-mega-main { border-right: 1px solid rgba(255, 255, 255, 0.07); padding-right: 14px; }
+.header-mega-title {
+  display: block;
+  padding: 4px 12px 10px;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #ff7043;
+}
+.header-mega-col .header-mega-title { padding-left: 8px; }
+.header-mega-link {
+  display: block;
+  padding: 7px 8px;
+  border-radius: 8px;
+  color: #cbd5e1;
+  font-size: 0.86rem;
+  font-weight: 500;
+  line-height: 1.35;
+  text-decoration: none;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.header-mega-link:hover, .header-mega-link:focus-visible { background: rgba(255, 87, 34, 0.1); color: #ffffff; outline: none; }
+.header-mega-foot {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+.header-mega-foot .header-dropdown-all { padding: 0 0 0 12px; white-space: nowrap; }
+.header-mega-foot .header-dropdown-hubs { border-top: none; margin: 0; padding: 0; flex: 1; }
+.header-mega-foot .header-dropdown-cta { width: auto; margin: 0; padding: 10px 18px; white-space: nowrap; text-decoration: none; }
+@media (max-width: 1300px) {
+  .header-mega { width: min(1120px, calc(100vw - 210px)); }
+  .header-mega-grid { grid-template-columns: 1.3fr repeat(2, 1fr); }
+}
+.header-light-page .header-mega-link { color: #334155; }
+.header-light-page .header-mega-link:hover { color: #0f172a; }
+.header-light-page .header-mega-main, .header-light-page .header-mega-foot { border-color: rgba(0, 0, 0, 0.08); }
