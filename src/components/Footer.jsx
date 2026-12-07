@@ -5,6 +5,7 @@ import BrandLogo from './BrandLogo';
 import PreferredSourceButton from './PreferredSourceButton';
 import { openLeadForm } from './LeadForm';
 import { CONTENT_INDEX } from '../data/contentIndex';
+import { SocialIcon, SOCIAL_LINKS } from './SocialIcons';
 
 // "Cities we serve" row, built from the live location pages (city page plan, 25 Nov 2026)
 const CITY_LINKS = CONTENT_INDEX.filter((p) => p.kind === 'location').map((p) => ({
@@ -112,11 +113,12 @@ export default function Footer({ onNavigate, onOpenBooking }) {
             {/* Find Us */}
             <div className="st-footer-group">
               <h3 className="st-footer-heading">Find Us</h3>
-              <a className="st-footer-link" href="https://www.instagram.com/brandscalinghacks/" target="_blank" rel="noopener noreferrer">Instagram</a>
-              <a className="st-footer-link" href="https://www.facebook.com/brandscalinghacks/" target="_blank" rel="noopener noreferrer">Facebook</a>
-              <a className="st-footer-link" href="https://www.linkedin.com/company/brandscalinghacks" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-              <a className="st-footer-link" href="https://www.youtube.com/@brandscalinghacks" target="_blank" rel="noopener noreferrer">YouTube</a>
-              <a className="st-footer-link st-footer-link-accent" href="https://www.facebook.com/groups/brandscalinghacks" target="_blank" rel="noopener noreferrer">Join Our Ecom Inner Circle</a>
+              {SOCIAL_LINKS.map((l) => (
+                <a key={l.name} className={`st-footer-link st-footer-social${l.name === 'community' ? ' st-footer-link-accent' : ''}`} href={l.href} target="_blank" rel="noopener noreferrer">
+                  <span className={`st-footer-social-icon st-social-${l.name}`}><SocialIcon name={l.name} size={16} /></span>
+                  {l.name === 'community' ? 'Join Our Ecom Inner Circle' : l.label}
+                </a>
+              ))}
             </div>
 
             {/* Newsletter */}

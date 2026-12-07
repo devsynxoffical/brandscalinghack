@@ -4357,6 +4357,32 @@ button {
   transform: translateX(2px);
 }
 
+.st-footer-social {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.st-footer-social-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #e2e8f0;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  flex-shrink: 0;
+}
+
+.st-footer-social:hover .st-footer-social-icon { color: #fff; border-color: transparent; }
+.st-footer-social:hover .st-social-facebook, .st-footer-social:hover .st-social-community { background: #1877f2; }
+.st-footer-social:hover .st-social-linkedin { background: #0a66c2; }
+.st-footer-social:hover .st-social-instagram { background: linear-gradient(45deg, #f9ce34, #ee2a7b 50%, #6228d7); }
+.st-footer-social:hover .st-social-youtube { background: #ff0000; }
+
 .st-footer-link-small {
   font-size: 0.85rem;
   color: #94a3b8;
