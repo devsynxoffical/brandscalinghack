@@ -190,10 +190,10 @@ Book a Brand Growth Audit and we will review your current ads by angle, find the
 - [Marketing for health and wellness](https://www.brandscalinghacks.com/for/health-wellness)
 
 ### Markets we serve
-- [Ecommerce marketing in Austin](https://www.brandscalinghacks.com/locations/austin)
-- [Ecommerce marketing in Dallas](https://www.brandscalinghacks.com/locations/dallas)
-- [Ecommerce marketing in London and the UK](https://www.brandscalinghacks.com/locations/london)
-- [Ecommerce marketing in Toronto and Canada](https://www.brandscalinghacks.com/locations/toronto)
+- [Ecommerce marketing in Melbourne and Victoria](https://www.brandscalinghacks.com/locations/melbourne)
+- [Ecommerce marketing in Canada](https://www.brandscalinghacks.com/locations/canada)
+- [Ecommerce marketing in Vancouver and British Columbia](https://www.brandscalinghacks.com/locations/vancouver)
+- [Ecommerce marketing in Germany](https://www.brandscalinghacks.com/locations/germany)
 
 ### Free tools
 - [Break Even CPA Calculator](https://www.brandscalinghacks.com/tools/break-even-cpa-calculator)

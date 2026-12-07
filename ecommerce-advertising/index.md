@@ -157,8 +157,8 @@ Book a free Brand Growth Audit. We review your ads, creative and margins, set yo
 - [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency)
 - [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer)
 - [Shopify Web Design](https://www.brandscalinghacks.com/shopify-web-design)
-- [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
-- [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
+- [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
+- [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
 
 ### Industries we scale
 - [Marketing for home goods](https://www.brandscalinghacks.com/for/home-goods)
@@ -167,10 +167,10 @@ Book a free Brand Growth Audit. We review your ads, creative and margins, set yo
 - [Marketing for outdoor brands](https://www.brandscalinghacks.com/for/outdoor)
 
 ### Markets we serve
+- [Ecommerce marketing in New York](https://www.brandscalinghacks.com/locations/new-york)
+- [Ecommerce marketing in Los Angeles](https://www.brandscalinghacks.com/locations/los-angeles)
 - [Ecommerce marketing in Miami](https://www.brandscalinghacks.com/locations/miami)
 - [Ecommerce marketing in Austin](https://www.brandscalinghacks.com/locations/austin)
-- [Ecommerce marketing in Dallas](https://www.brandscalinghacks.com/locations/dallas)
-- [Ecommerce marketing in London and the UK](https://www.brandscalinghacks.com/locations/london)
 
 ### Free tools
 - [Stripe Fee Calculator](https://www.brandscalinghacks.com/tools/stripe-fee-calculator)

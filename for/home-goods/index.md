@@ -164,10 +164,10 @@ Book a Brand Growth Audit and we will review your creative, feed, bundles and ma
 - [Marketing for supplements and nutrition](https://www.brandscalinghacks.com/for/supplements)
 
 ### Markets we serve
-- [Ecommerce marketing in Los Angeles](https://www.brandscalinghacks.com/locations/los-angeles)
-- [Ecommerce marketing in Miami](https://www.brandscalinghacks.com/locations/miami)
-- [Ecommerce marketing in Austin](https://www.brandscalinghacks.com/locations/austin)
-- [Ecommerce marketing in Dallas](https://www.brandscalinghacks.com/locations/dallas)
+- [Ecommerce marketing in Manchester and the North West](https://www.brandscalinghacks.com/locations/manchester)
+- [Ecommerce marketing in Australia](https://www.brandscalinghacks.com/locations/australia)
+- [Ecommerce marketing in Melbourne and Victoria](https://www.brandscalinghacks.com/locations/melbourne)
+- [Ecommerce marketing in Canada](https://www.brandscalinghacks.com/locations/canada)
 
 ### Services
 - [Ecommerce Advertising](https://www.brandscalinghacks.com/ecommerce-advertising)

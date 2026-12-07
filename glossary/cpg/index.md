@@ -133,8 +133,8 @@ Book a free Brand Growth Audit. We review your ads, store and retention flows, a
 - [CTR Calculator](https://www.brandscalinghacks.com/tools/ctr-calculator)
 
 ### Services
-- [Google Shopping Ads](https://www.brandscalinghacks.com/google-shopping-ads-agency)
-- [Ecommerce CRO Agency](https://www.brandscalinghacks.com/cro-agency)
+- [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
+- [Direct-response creatives and UGC](https://www.brandscalinghacks.com/viral-creatives)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

@@ -164,10 +164,10 @@ Book a free Brand Growth Audit. We compare your store and ads with your category
 ## Explore more
 
 ### Services
+- [TikTok Shop Agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
+- [Google Shopping Ads](https://www.brandscalinghacks.com/google-shopping-ads-agency)
+- [Ecommerce CRO Agency](https://www.brandscalinghacks.com/cro-agency)
 - [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
-- [Affiliate Program Management](https://www.brandscalinghacks.com/dtc-affiliate-program-management)
-- [Influencer Marketing](https://www.brandscalinghacks.com/influencer-marketing-agency)
-- [Creative Strategy](https://www.brandscalinghacks.com/creative-strategy-agency)
 
 ### Free tools
 - [Break Even CPA Calculator](https://www.brandscalinghacks.com/tools/break-even-cpa-calculator)

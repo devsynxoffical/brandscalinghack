@@ -139,8 +139,8 @@ Start with a Brand Growth Audit. We review your creative library and testing pro
 - [ROI Calculator](https://www.brandscalinghacks.com/tools/roi-calculator)
 
 ### Services
-- [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
-- [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
+- [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
+- [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

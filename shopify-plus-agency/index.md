@@ -193,10 +193,10 @@ Book a free audit with Gaurav. We review your ad account, creative, Shopify Plus
 - [Marketing for health and wellness](https://www.brandscalinghacks.com/for/health-wellness)
 
 ### Markets we serve
+- [Ecommerce marketing in United Arab Emirates](https://www.brandscalinghacks.com/locations/united-arab-emirates)
+- [Ecommerce marketing in Dubai, United Arab Emirates](https://www.brandscalinghacks.com/locations/dubai)
 - [Ecommerce marketing in New York](https://www.brandscalinghacks.com/locations/new-york)
 - [Ecommerce marketing in Los Angeles](https://www.brandscalinghacks.com/locations/los-angeles)
-- [Ecommerce marketing in Miami](https://www.brandscalinghacks.com/locations/miami)
-- [Ecommerce marketing in Austin](https://www.brandscalinghacks.com/locations/austin)
 
 ### Free tools
 - [CTR Calculator](https://www.brandscalinghacks.com/tools/ctr-calculator)

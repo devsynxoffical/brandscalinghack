@@ -161,8 +161,8 @@ Book a video audit with Gaurav on Eastern time. We review your ad account, creat
 - [Ecommerce marketing in London and the UK](https://www.brandscalinghacks.com/locations/london)
 - [Ecommerce marketing in Toronto and Canada](https://www.brandscalinghacks.com/locations/toronto)
 - [Ecommerce marketing in Sydney and Australia](https://www.brandscalinghacks.com/locations/sydney)
-- [Ecommerce marketing in New York](https://www.brandscalinghacks.com/locations/new-york)
-- [Ecommerce marketing in Los Angeles](https://www.brandscalinghacks.com/locations/los-angeles)
+- [Ecommerce marketing in United Kingdom](https://www.brandscalinghacks.com/locations/united-kingdom)
+- [Ecommerce marketing in Manchester and the North West](https://www.brandscalinghacks.com/locations/manchester)
 
 ### Industries
 - [Marketing for jewelry brands](https://www.brandscalinghacks.com/for/jewelry)

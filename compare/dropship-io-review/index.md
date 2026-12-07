@@ -159,10 +159,10 @@ Book a free Brand Growth Audit. We review your store, creative and ad account an
 ## Explore more
 
 ### Services
+- [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
+- [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
+- [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
 - [Direct-response creatives and UGC](https://www.brandscalinghacks.com/viral-creatives)
-- [TikTok Shop Agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
-- [Google Shopping Ads](https://www.brandscalinghacks.com/google-shopping-ads-agency)
-- [Ecommerce CRO Agency](https://www.brandscalinghacks.com/cro-agency)
 
 ### Free tools
 - [Discount Break Even Calculator](https://www.brandscalinghacks.com/tools/discount-break-even-calculator)

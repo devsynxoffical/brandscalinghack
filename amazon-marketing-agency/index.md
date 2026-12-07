@@ -140,11 +140,11 @@ Book a free Brand Growth Audit. We map profit per product across both channels a
 
 ### Related services
 - [Shopify Web Design](https://www.brandscalinghacks.com/shopify-web-design)
+- [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
+- [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
+- [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
 - [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
 - [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
-- [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
-- [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
-- [Direct-response creatives and UGC](https://www.brandscalinghacks.com/viral-creatives)
 
 ### Industries we scale
 - [Marketing for fitness brands](https://www.brandscalinghacks.com/for/fitness)
@@ -153,10 +153,10 @@ Book a free Brand Growth Audit. We map profit per product across both channels a
 - [Marketing for health and wellness](https://www.brandscalinghacks.com/for/health-wellness)
 
 ### Markets we serve
+- [Ecommerce marketing in Austin](https://www.brandscalinghacks.com/locations/austin)
+- [Ecommerce marketing in Dallas](https://www.brandscalinghacks.com/locations/dallas)
 - [Ecommerce marketing in London and the UK](https://www.brandscalinghacks.com/locations/london)
 - [Ecommerce marketing in Toronto and Canada](https://www.brandscalinghacks.com/locations/toronto)
-- [Ecommerce marketing in Sydney and Australia](https://www.brandscalinghacks.com/locations/sydney)
-- [Ecommerce marketing in New York](https://www.brandscalinghacks.com/locations/new-york)
 
 ### Free tools
 - [MER Calculator](https://www.brandscalinghacks.com/tools/mer-calculator)

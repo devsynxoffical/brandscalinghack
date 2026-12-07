@@ -162,15 +162,15 @@ Book a Brand Growth Audit and we will review your account, creative and seasonal
 - [Marketing for jewelry brands](https://www.brandscalinghacks.com/for/jewelry)
 
 ### Markets we serve
-- [Ecommerce marketing in Dallas](https://www.brandscalinghacks.com/locations/dallas)
-- [Ecommerce marketing in London and the UK](https://www.brandscalinghacks.com/locations/london)
-- [Ecommerce marketing in Toronto and Canada](https://www.brandscalinghacks.com/locations/toronto)
-- [Ecommerce marketing in Sydney and Australia](https://www.brandscalinghacks.com/locations/sydney)
+- [Ecommerce marketing in Canada](https://www.brandscalinghacks.com/locations/canada)
+- [Ecommerce marketing in Vancouver and British Columbia](https://www.brandscalinghacks.com/locations/vancouver)
+- [Ecommerce marketing in Germany](https://www.brandscalinghacks.com/locations/germany)
+- [Ecommerce marketing in Berlin](https://www.brandscalinghacks.com/locations/berlin)
 
 ### Services
-- [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
-- [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
-- [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
+- [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
+- [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
+- [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
 
 ### Guides
 - [TikTok Shop vs Shopify for DTC Brands](https://www.brandscalinghacks.com/blog/tiktok-shop-vs-shopify)

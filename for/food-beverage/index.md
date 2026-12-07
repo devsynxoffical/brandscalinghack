@@ -164,10 +164,10 @@ Book a Brand Growth Audit and we will review your offers, shipping economics, cr
 - [Marketing for apparel and fashion](https://www.brandscalinghacks.com/for/apparel-fashion)
 
 ### Markets we serve
-- [Ecommerce marketing in Miami](https://www.brandscalinghacks.com/locations/miami)
-- [Ecommerce marketing in Austin](https://www.brandscalinghacks.com/locations/austin)
-- [Ecommerce marketing in Dallas](https://www.brandscalinghacks.com/locations/dallas)
-- [Ecommerce marketing in London and the UK](https://www.brandscalinghacks.com/locations/london)
+- [Ecommerce marketing in Australia](https://www.brandscalinghacks.com/locations/australia)
+- [Ecommerce marketing in Melbourne and Victoria](https://www.brandscalinghacks.com/locations/melbourne)
+- [Ecommerce marketing in Canada](https://www.brandscalinghacks.com/locations/canada)
+- [Ecommerce marketing in Vancouver and British Columbia](https://www.brandscalinghacks.com/locations/vancouver)
 
 ### Services
 - [Shopify Migration](https://www.brandscalinghacks.com/shopify-migration-agency)

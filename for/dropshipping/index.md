@@ -181,7 +181,7 @@ Book a Brand Growth Audit with Gaurav. We review your product, margin, ad accoun
 - [Ecommerce marketing in London and the UK](https://www.brandscalinghacks.com/locations/london)
 - [Ecommerce marketing in Toronto and Canada](https://www.brandscalinghacks.com/locations/toronto)
 - [Ecommerce marketing in Sydney and Australia](https://www.brandscalinghacks.com/locations/sydney)
-- [Ecommerce marketing in New York](https://www.brandscalinghacks.com/locations/new-york)
+- [Ecommerce marketing in United Kingdom](https://www.brandscalinghacks.com/locations/united-kingdom)
 
 ### Services
 - [Influencer Marketing](https://www.brandscalinghacks.com/influencer-marketing-agency)

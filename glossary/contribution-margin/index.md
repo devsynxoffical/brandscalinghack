@@ -141,8 +141,8 @@ A Brand Growth Audit includes a review of your unit economics, so your ROAS and 
 - [FBA Calculator](https://www.brandscalinghacks.com/tools/fba-calculator)
 
 ### Services
-- [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
-- [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
+- [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
+- [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

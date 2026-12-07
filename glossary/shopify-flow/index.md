@@ -146,8 +146,8 @@ Book a free Brand Growth Audit. We review your Shopify setup, ad spend and reten
 - [LTV Calculator](https://www.brandscalinghacks.com/tools/ltv-calculator)
 
 ### Services
-- [Shopify Migration](https://www.brandscalinghacks.com/shopify-migration-agency)
-- [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency)
+- [Shopify Marketing](https://www.brandscalinghacks.com/shopify-marketing-agency)
+- [Ecommerce Advertising](https://www.brandscalinghacks.com/ecommerce-advertising)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

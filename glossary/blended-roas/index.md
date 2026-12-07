@@ -142,8 +142,8 @@ Book a Brand Growth Audit. We reconcile your platform reporting with store reven
 - [Etsy Fee Calculator](https://www.brandscalinghacks.com/tools/etsy-fee-calculator)
 
 ### Services
-- [Direct-response creatives and UGC](https://www.brandscalinghacks.com/viral-creatives)
-- [TikTok Shop Agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
+- [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
+- [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

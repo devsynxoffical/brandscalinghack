@@ -164,15 +164,15 @@ Book a Brand Growth Audit and we will review your offer, cohorts, churn and acqu
 - [Marketing for health and wellness](https://www.brandscalinghacks.com/for/health-wellness)
 
 ### Markets we serve
-- [Ecommerce marketing in Toronto and Canada](https://www.brandscalinghacks.com/locations/toronto)
-- [Ecommerce marketing in Sydney and Australia](https://www.brandscalinghacks.com/locations/sydney)
-- [Ecommerce marketing in New York](https://www.brandscalinghacks.com/locations/new-york)
-- [Ecommerce marketing in Los Angeles](https://www.brandscalinghacks.com/locations/los-angeles)
+- [Ecommerce marketing in Germany](https://www.brandscalinghacks.com/locations/germany)
+- [Ecommerce marketing in Berlin](https://www.brandscalinghacks.com/locations/berlin)
+- [Ecommerce marketing in United Arab Emirates](https://www.brandscalinghacks.com/locations/united-arab-emirates)
+- [Ecommerce marketing in Dubai, United Arab Emirates](https://www.brandscalinghacks.com/locations/dubai)
 
 ### Services
-- [Direct-response creatives and UGC](https://www.brandscalinghacks.com/viral-creatives)
-- [TikTok Shop Agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
-- [Google Shopping Ads](https://www.brandscalinghacks.com/google-shopping-ads-agency)
+- [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
+- [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
+- [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
 
 ### Guides
 - [TikTok Shop Affiliate Commission Rate Guide](https://www.brandscalinghacks.com/blog/tiktok-shop-affiliate-commission)

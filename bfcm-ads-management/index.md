@@ -184,10 +184,10 @@ Book a Brand Growth Audit and we will review your margin, creative and account, 
 - [Marketing for skincare and beauty](https://www.brandscalinghacks.com/for/skincare-beauty)
 
 ### Markets we serve
-- [Ecommerce marketing in Toronto and Canada](https://www.brandscalinghacks.com/locations/toronto)
-- [Ecommerce marketing in Sydney and Australia](https://www.brandscalinghacks.com/locations/sydney)
-- [Ecommerce marketing in New York](https://www.brandscalinghacks.com/locations/new-york)
-- [Ecommerce marketing in Los Angeles](https://www.brandscalinghacks.com/locations/los-angeles)
+- [Ecommerce marketing in Germany](https://www.brandscalinghacks.com/locations/germany)
+- [Ecommerce marketing in Berlin](https://www.brandscalinghacks.com/locations/berlin)
+- [Ecommerce marketing in United Arab Emirates](https://www.brandscalinghacks.com/locations/united-arab-emirates)
+- [Ecommerce marketing in Dubai, United Arab Emirates](https://www.brandscalinghacks.com/locations/dubai)
 
 ### Free tools
 - [FBA Calculator](https://www.brandscalinghacks.com/tools/fba-calculator)

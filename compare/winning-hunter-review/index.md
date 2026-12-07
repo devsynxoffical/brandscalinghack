@@ -154,10 +154,10 @@ Book a free Brand Growth Audit. We review your product pipeline, creative and ad
 ## Explore more
 
 ### Services
+- [Direct-response creatives and UGC](https://www.brandscalinghacks.com/viral-creatives)
+- [TikTok Shop Agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
+- [Google Shopping Ads](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 - [Ecommerce CRO Agency](https://www.brandscalinghacks.com/cro-agency)
-- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
-- [Affiliate Program Management](https://www.brandscalinghacks.com/dtc-affiliate-program-management)
-- [Influencer Marketing](https://www.brandscalinghacks.com/influencer-marketing-agency)
 
 ### Free tools
 - [ROAS to ACoS Calculator](https://www.brandscalinghacks.com/tools/roas-to-acos-calculator)

@@ -151,8 +151,8 @@ Book a free Brand Growth Audit. We review your ads, store and unit economics, in
 - [CPC Calculator](https://www.brandscalinghacks.com/tools/cpc-calculator)
 
 ### Services
-- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
-- [Affiliate Program Management](https://www.brandscalinghacks.com/dtc-affiliate-program-management)
+- [TikTok Shop Agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
+- [Google Shopping Ads](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

@@ -1,17 +1,17 @@
 # Ecommerce Marketing Agency Locations
 
 URL: https://www.brandscalinghacks.com/locations
-Summary: Ecommerce marketing agency locations: our New York office plus remote work for DTC brands in San Francisco, LA, Miami, London, Toronto and Sydney.
+Summary: Ecommerce marketing agency locations: our New York office plus remote work for DTC brands in the US, UK, Canada, Australia, Germany and the UAE.
 
 [Home](https://www.brandscalinghacks.com/) / Where we work
 
         
         These are the [ecommerce marketing agency](https://www.brandscalinghacks.com/) locations we serve. Our only office is in New York, and every other market is run remotely from there, with reporting and calls scheduled around your time zone.
-Each city page covers what actually changes for a DTC brand in that market: pricing with sales tax or VAT, consent rules that affect tracking, shipping expectations and the local sales calendar.
+Country pages cover the national rules, and city pages link back to them. Each page covers what actually changes for a DTC brand in that market: pricing with sales tax or VAT, consent rules that affect tracking, shipping expectations and the local sales calendar.
 
         
 ## Where is Brand Scaling based, and which markets do you serve?
-Brand Scaling has one office, in New York at 27 W 24th Street, Suite 702. We run ads, creative and Shopify growth remotely for DTC brands across the United States, the United Kingdom, Canada and Australia. Each page below explains how we work with brands in that market, including time zones, currency, tax and privacy rules.
+Brand Scaling has one office, in New York at 27 W 24th Street, Suite 702. We run ads, creative and Shopify growth remotely for DTC brands across the United States, the United Kingdom, Canada, Australia, Germany and the United Arab Emirates. Each page below explains how we work with brands in that market, including time zones, currency, tax and privacy rules.
 
         
         
@@ -31,6 +31,16 @@ Brand Scaling has one office, in New York at 27 W 24th Street, Suite 702. We run
 - [Ecommerce Marketing Agency London: Paid Growth for UK DTC Brands](https://www.brandscalinghacks.com/locations/london): Yes.
 - [Ecommerce Marketing Agency Toronto: Growth for Canadian DTC Brands](https://www.brandscalinghacks.com/locations/toronto): Look for an agency that runs paid ads, creative and retention for Canadian buyers specifically: CAD pricing, provincial sales tax, PIPEDA and anti-spam consent, cross-border shipping and French for Quebec.
 - [Ecommerce Marketing Agency Sydney: Growth for Australian DTC Brands](https://www.brandscalinghacks.com/locations/sydney): Brand Scaling works with Australian brands remotely from New York.
+- [Ecommerce Marketing Agency UK: Paid Growth for British DTC Brands](https://www.brandscalinghacks.com/locations/united-kingdom): Yes.
+- [Ecommerce Marketing Agency Manchester: Remote Paid Growth From New York](https://www.brandscalinghacks.com/locations/manchester): No.
+- [Ecommerce Marketing Agency Australia: Remote Growth for Australian DTC Brands](https://www.brandscalinghacks.com/locations/australia): Yes, remotely.
+- [Ecommerce Marketing Agency Melbourne: Remote Paid Growth From New York](https://www.brandscalinghacks.com/locations/melbourne): No.
+- [Ecommerce Marketing Agency Canada: Paid Growth for Canadian DTC Brands](https://www.brandscalinghacks.com/locations/canada): Yes.
+- [Ecommerce Marketing Agency Vancouver: Paid Growth on Pacific Time](https://www.brandscalinghacks.com/locations/vancouver): Remotely, with most of the working day shared.
+- [Ecommerce Marketing Agency Germany: Paid Growth, Run in English from New York](https://www.brandscalinghacks.com/locations/germany): Yes, in English.
+- [Ecommerce Marketing Agency Berlin: English-Language Paid Growth from New York](https://www.brandscalinghacks.com/locations/berlin): Remotely and in English.
+- [Ecommerce Marketing Agency UAE: Paid Growth for DTC Brands in the Emirates](https://www.brandscalinghacks.com/locations/united-arab-emirates): Yes, with clear limits.
+- [Ecommerce Marketing Agency Dubai: Remote Paid Growth from New York](https://www.brandscalinghacks.com/locations/dubai): Remotely, and mostly in writing.
 
           
         
@@ -40,13 +50,13 @@ Brand Scaling has one office, in New York at 27 W 24th Street, Suite 702. We run
 ## Frequently asked questions
 
 ### Do you only work with brands in these cities?
-No. These pages cover the markets we are asked about most. We work with DTC brands anywhere in the United States, the United Kingdom, Canada and Australia, all managed from our New York office. What matters more than the city is your margin, your offer and whether you are ready to spend at least $10K to $20K a month on ads.
+No. These pages cover the markets we are asked about most. We work with DTC brands anywhere in the United States, the United Kingdom, Canada, Australia, Germany and the United Arab Emirates, all managed from our New York office. What matters more than the city is your margin, your offer and whether you are ready to spend at least $10K to $20K a month on ads.
 
 ### Can I meet the team in person?
 Yes, in New York. Brand Growth Audits can be held at our office at 27 W 24th Street, Suite 702 by appointment. For every other market the audit and the ongoing work run over video calls, shared dashboards and written weekly reports, which is how most of our client relationships work anyway.
 
 ### How do you handle time zones?
-We schedule a fixed weekly call in a slot that suits both sides and send written reports so nothing waits on a meeting. New York, Toronto and Miami share Eastern time, London overlaps with New York mornings, the US West Coast is three hours behind, and Sydney gets a report waiting each morning plus an early or late call.
+We schedule a fixed weekly call in a slot that suits both sides and send written reports so nothing waits on a meeting. New York, Toronto and Miami share Eastern time, London overlaps with New York mornings, the US West Coast is three hours behind, and Sydney gets a report waiting each morning plus an early or late call. Berlin is six hours ahead of New York and Dubai eight or nine, so calls there sit in the New York morning.
 
         
 ## Related

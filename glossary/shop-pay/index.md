@@ -159,8 +159,8 @@ Book a free Brand Growth Audit. We review your ads, product pages and checkout s
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
-- [Meta Ads Audit](https://www.brandscalinghacks.com/meta-ads-audit)
-- [Retention Marketing](https://www.brandscalinghacks.com/retention-marketing-agency)
+- [Affiliate Program Management](https://www.brandscalinghacks.com/dtc-affiliate-program-management)
+- [Influencer Marketing](https://www.brandscalinghacks.com/influencer-marketing-agency)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

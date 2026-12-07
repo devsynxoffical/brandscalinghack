@@ -219,10 +219,10 @@ Start with a call. Gaurav will review your ad account, creative, store and unit 
 - [Marketing for home goods](https://www.brandscalinghacks.com/for/home-goods)
 
 ### Markets we serve
-- [Ecommerce marketing in Dallas](https://www.brandscalinghacks.com/locations/dallas)
-- [Ecommerce marketing in London and the UK](https://www.brandscalinghacks.com/locations/london)
-- [Ecommerce marketing in Toronto and Canada](https://www.brandscalinghacks.com/locations/toronto)
-- [Ecommerce marketing in Sydney and Australia](https://www.brandscalinghacks.com/locations/sydney)
+- [Ecommerce marketing in Canada](https://www.brandscalinghacks.com/locations/canada)
+- [Ecommerce marketing in Vancouver and British Columbia](https://www.brandscalinghacks.com/locations/vancouver)
+- [Ecommerce marketing in Germany](https://www.brandscalinghacks.com/locations/germany)
+- [Ecommerce marketing in Berlin](https://www.brandscalinghacks.com/locations/berlin)
 
 ### Free tools
 - [Markup Calculator](https://www.brandscalinghacks.com/tools/markup-calculator)

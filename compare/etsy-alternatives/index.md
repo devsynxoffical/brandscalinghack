@@ -158,10 +158,10 @@ Book a free Brand Growth Audit. We look at your products, margins and channels a
 ## Explore more
 
 ### Services
+- [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
+- [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
+- [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
 - [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
-- [Direct-response creatives and UGC](https://www.brandscalinghacks.com/viral-creatives)
-- [TikTok Shop Agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
-- [Google Shopping Ads](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 
 ### Free tools
 - [Ecommerce Conversion Rate Calculator](https://www.brandscalinghacks.com/tools/conversion-rate-calculator)

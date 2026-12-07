@@ -51,7 +51,7 @@ Work out your break-even ROAS and profit per order before you scale ad spend.
 - Monthly profit model
 
         
-## All 37 ecommerce marketing services
+## All 40 ecommerce marketing services
 
         
 ### Meta (Facebook and Instagram)
@@ -94,6 +94,11 @@ Work out your break-even ROAS and profit per order before you scale ad spend.
 - [UGC ads and production](https://www.brandscalinghacks.com/viral-creatives): Creator sourcing, scripts and editing for 30 to 50+ ads a month.
 - [Creative strategy and testing](https://www.brandscalinghacks.com/creative-strategy-agency): A hook and angle matrix with weekly testing on winners.
 
+### Search: SEO, AEO and GEO
+- [SEO experts](https://www.brandscalinghacks.com/seo-experts): Technical fixes, collection and product page content and structured data for ecommerce stores, measured in Search Console.
+- [AEO experts (answer engine optimization)](https://www.brandscalinghacks.com/aeo-experts): Answer-first pages, FAQs and facts tables so AI Overviews and answer boxes can quote your store.
+- [GEO experts (generative engine optimization)](https://www.brandscalinghacks.com/geo-experts): Crawler access, clear brand facts and third-party mentions so ChatGPT, Perplexity and Copilot can find and cite you.
+
 ### Partnerships and retention
 - [Influencer marketing and whitelisting](https://www.brandscalinghacks.com/influencer-marketing-agency): Creator seeding, paid partnerships and whitelisted ads with usage rights.
 - [Affiliate program management](https://www.brandscalinghacks.com/dtc-affiliate-program-management): Commissions, tracking, payouts and fraud checks for DTC affiliates.
@@ -129,6 +134,9 @@ Work out your break-even ROAS and profit per order before you scale ad spend.
 - [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency): Amazon marketing agency for DTC brands: Amazon PPC, listings and creative planned with your Shopify store and Meta ads, measured on profit, not ACoS alone.
 - [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer): Hire a Shopify developer who builds for paid traffic: theme work, landing pages, speed, apps and migrations, planned with the ads that send your visitors.
 - [Shopify Web Design](https://www.brandscalinghacks.com/shopify-web-design): Shopify web design for DTC brands running paid ads: mobile-first product and landing pages built to convert cold traffic and tested on revenue per visitor.
+- [SEO Experts](https://www.brandscalinghacks.com/seo-experts): SEO experts for ecommerce and DTC brands: technical fixes, collection and product page content, structured data and honest measurement in Search Console.
+- [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts): AEO experts for ecommerce brands. Answer-first pages, FAQ and facts content, and structured data so search engines can quote you. No citation promises.
+- [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts): GEO experts for DTC brands. We work on crawler access, clear brand facts and third-party mentions so AI assistants can find and cite you. No promises.
 
         
 ## Services by industry

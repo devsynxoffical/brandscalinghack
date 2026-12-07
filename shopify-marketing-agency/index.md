@@ -176,7 +176,7 @@ Book a free Brand Growth Audit. We review your ads, creative, store and margins,
 - [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency)
 - [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer)
 - [Shopify Web Design](https://www.brandscalinghacks.com/shopify-web-design)
-- [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
+- [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
 
 ### Industries we scale
 - [Marketing for health and wellness](https://www.brandscalinghacks.com/for/health-wellness)
@@ -185,10 +185,10 @@ Book a free Brand Growth Audit. We review your ads, creative, store and margins,
 - [Marketing for home goods](https://www.brandscalinghacks.com/for/home-goods)
 
 ### Markets we serve
+- [Ecommerce marketing in Dubai, United Arab Emirates](https://www.brandscalinghacks.com/locations/dubai)
+- [Ecommerce marketing in New York](https://www.brandscalinghacks.com/locations/new-york)
 - [Ecommerce marketing in Los Angeles](https://www.brandscalinghacks.com/locations/los-angeles)
 - [Ecommerce marketing in Miami](https://www.brandscalinghacks.com/locations/miami)
-- [Ecommerce marketing in Austin](https://www.brandscalinghacks.com/locations/austin)
-- [Ecommerce marketing in Dallas](https://www.brandscalinghacks.com/locations/dallas)
 
 ### Free tools
 - [CPC Calculator](https://www.brandscalinghacks.com/tools/cpc-calculator)

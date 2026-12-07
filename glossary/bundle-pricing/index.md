@@ -141,8 +141,8 @@ Book a free Brand Growth Audit. We review your offers, margins and store, and de
 - [Stripe Fee Calculator](https://www.brandscalinghacks.com/tools/stripe-fee-calculator)
 
 ### Services
-- [Influencer Marketing](https://www.brandscalinghacks.com/influencer-marketing-agency)
-- [Creative Strategy](https://www.brandscalinghacks.com/creative-strategy-agency)
+- [Ecommerce CRO Agency](https://www.brandscalinghacks.com/cro-agency)
+- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

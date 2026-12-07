@@ -149,8 +149,8 @@ Book a free Brand Growth Audit. We map your margins, break-even ROAS and creativ
 - [CAC Calculator](https://www.brandscalinghacks.com/tools/cac-calculator)
 
 ### Services
-- [Ecommerce Advertising](https://www.brandscalinghacks.com/ecommerce-advertising)
-- [Email Marketing](https://www.brandscalinghacks.com/ecommerce-email-marketing)
+- [ROAS Improvement](https://www.brandscalinghacks.com/roas-improvement-agency)
+- [Shopify Plus](https://www.brandscalinghacks.com/shopify-plus-agency)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

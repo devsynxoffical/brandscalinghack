@@ -164,8 +164,8 @@ Book a free Brand Growth Audit. We review your offer, creative and ad account an
 ### Services
 - [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer)
 - [Shopify Web Design](https://www.brandscalinghacks.com/shopify-web-design)
-- [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
-- [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
+- [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
+- [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
 
 ### Free tools
 - [MER Calculator](https://www.brandscalinghacks.com/tools/mer-calculator)

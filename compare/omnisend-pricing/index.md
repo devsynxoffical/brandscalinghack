@@ -176,10 +176,10 @@ Book a free Brand Growth Audit. We review your email platform, flows and offers 
 ## Explore more
 
 ### Services
+- [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
+- [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
+- [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
 - [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
-- [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
-- [Direct-response creatives and UGC](https://www.brandscalinghacks.com/viral-creatives)
-- [TikTok Shop Agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 
 ### Free tools
 - [Facebook Ads Budget Calculator](https://www.brandscalinghacks.com/tools/meta-ads-budget-calculator)

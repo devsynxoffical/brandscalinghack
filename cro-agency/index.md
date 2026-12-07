@@ -215,9 +215,9 @@ Book a Brand Growth Audit. Gaurav will review your product pages, offer, speed a
 
 ### Markets we serve
 - [Ecommerce marketing in Sydney and Australia](https://www.brandscalinghacks.com/locations/sydney)
-- [Ecommerce marketing in New York](https://www.brandscalinghacks.com/locations/new-york)
-- [Ecommerce marketing in Los Angeles](https://www.brandscalinghacks.com/locations/los-angeles)
-- [Ecommerce marketing in Miami](https://www.brandscalinghacks.com/locations/miami)
+- [Ecommerce marketing in United Kingdom](https://www.brandscalinghacks.com/locations/united-kingdom)
+- [Ecommerce marketing in Manchester and the North West](https://www.brandscalinghacks.com/locations/manchester)
+- [Ecommerce marketing in Australia](https://www.brandscalinghacks.com/locations/australia)
 
 ### Free tools
 - [Discount Break Even Calculator](https://www.brandscalinghacks.com/tools/discount-break-even-calculator)

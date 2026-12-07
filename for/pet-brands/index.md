@@ -153,10 +153,10 @@ Book a Brand Growth Audit and we will review your ad account, creative, store an
 - [Marketing for skincare and beauty](https://www.brandscalinghacks.com/for/skincare-beauty)
 
 ### Markets we serve
-- [Ecommerce marketing in New York](https://www.brandscalinghacks.com/locations/new-york)
-- [Ecommerce marketing in Los Angeles](https://www.brandscalinghacks.com/locations/los-angeles)
-- [Ecommerce marketing in Miami](https://www.brandscalinghacks.com/locations/miami)
-- [Ecommerce marketing in Austin](https://www.brandscalinghacks.com/locations/austin)
+- [Ecommerce marketing in United Kingdom](https://www.brandscalinghacks.com/locations/united-kingdom)
+- [Ecommerce marketing in Manchester and the North West](https://www.brandscalinghacks.com/locations/manchester)
+- [Ecommerce marketing in Australia](https://www.brandscalinghacks.com/locations/australia)
+- [Ecommerce marketing in Melbourne and Victoria](https://www.brandscalinghacks.com/locations/melbourne)
 
 ### Services
 - [Shopify Plus](https://www.brandscalinghacks.com/shopify-plus-agency)

@@ -135,11 +135,11 @@ Meet Gaurav on a video call in your afternoon. We review your ad account, creati
 
 ### Other markets we serve
 - [Ecommerce marketing in Sydney and Australia](https://www.brandscalinghacks.com/locations/sydney)
-- [Ecommerce marketing in New York](https://www.brandscalinghacks.com/locations/new-york)
-- [Ecommerce marketing in Los Angeles](https://www.brandscalinghacks.com/locations/los-angeles)
-- [Ecommerce marketing in Miami](https://www.brandscalinghacks.com/locations/miami)
-- [Ecommerce marketing in Austin](https://www.brandscalinghacks.com/locations/austin)
-- [Ecommerce marketing in Dallas](https://www.brandscalinghacks.com/locations/dallas)
+- [Ecommerce marketing in United Kingdom](https://www.brandscalinghacks.com/locations/united-kingdom)
+- [Ecommerce marketing in Manchester and the North West](https://www.brandscalinghacks.com/locations/manchester)
+- [Ecommerce marketing in Australia](https://www.brandscalinghacks.com/locations/australia)
+- [Ecommerce marketing in Melbourne and Victoria](https://www.brandscalinghacks.com/locations/melbourne)
+- [Ecommerce marketing in Canada](https://www.brandscalinghacks.com/locations/canada)
 
 ### Industries
 - [Marketing for food and beverage](https://www.brandscalinghacks.com/for/food-beverage)

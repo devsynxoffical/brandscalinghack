@@ -160,15 +160,15 @@ Book a Brand Growth Audit and we will review your creative, feed, return rates a
 - [Marketing for dropshipping stores](https://www.brandscalinghacks.com/for/dropshipping)
 
 ### Markets we serve
-- [Ecommerce marketing in London and the UK](https://www.brandscalinghacks.com/locations/london)
-- [Ecommerce marketing in Toronto and Canada](https://www.brandscalinghacks.com/locations/toronto)
-- [Ecommerce marketing in Sydney and Australia](https://www.brandscalinghacks.com/locations/sydney)
-- [Ecommerce marketing in New York](https://www.brandscalinghacks.com/locations/new-york)
+- [Ecommerce marketing in Vancouver and British Columbia](https://www.brandscalinghacks.com/locations/vancouver)
+- [Ecommerce marketing in Germany](https://www.brandscalinghacks.com/locations/germany)
+- [Ecommerce marketing in Berlin](https://www.brandscalinghacks.com/locations/berlin)
+- [Ecommerce marketing in United Arab Emirates](https://www.brandscalinghacks.com/locations/united-arab-emirates)
 
 ### Services
-- [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
-- [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
-- [Direct-response creatives and UGC](https://www.brandscalinghacks.com/viral-creatives)
+- [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
+- [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
+- [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
 
 ### Guides
 - [Meta Ad Account Restricted? How to Fix It](https://www.brandscalinghacks.com/blog/meta-ad-account-restricted)

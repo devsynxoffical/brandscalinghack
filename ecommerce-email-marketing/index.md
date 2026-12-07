@@ -154,9 +154,9 @@ Book a free Brand Growth Audit. We check your flows, list growth and deliverabil
 - [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency)
 - [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer)
 - [Shopify Web Design](https://www.brandscalinghacks.com/shopify-web-design)
-- [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
-- [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
-- [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
+- [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
+- [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
+- [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
 
 ### Industries we scale
 - [Marketing for outdoor brands](https://www.brandscalinghacks.com/for/outdoor)
@@ -165,10 +165,10 @@ Book a free Brand Growth Audit. We check your flows, list growth and deliverabil
 - [Marketing for skincare and beauty](https://www.brandscalinghacks.com/for/skincare-beauty)
 
 ### Markets we serve
+- [Ecommerce marketing in Los Angeles](https://www.brandscalinghacks.com/locations/los-angeles)
+- [Ecommerce marketing in Miami](https://www.brandscalinghacks.com/locations/miami)
 - [Ecommerce marketing in Austin](https://www.brandscalinghacks.com/locations/austin)
 - [Ecommerce marketing in Dallas](https://www.brandscalinghacks.com/locations/dallas)
-- [Ecommerce marketing in London and the UK](https://www.brandscalinghacks.com/locations/london)
-- [Ecommerce marketing in Toronto and Canada](https://www.brandscalinghacks.com/locations/toronto)
 
 ### Free tools
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)

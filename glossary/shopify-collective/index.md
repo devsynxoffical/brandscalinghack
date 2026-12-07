@@ -139,8 +139,8 @@ Book a free Brand Growth Audit. We look at your catalog, order value and ad econ
 - [MER Calculator](https://www.brandscalinghacks.com/tools/mer-calculator)
 
 ### Services
-- [Shopify Plus](https://www.brandscalinghacks.com/shopify-plus-agency)
-- [Shopify Marketing](https://www.brandscalinghacks.com/shopify-marketing-agency)
+- [Retention Marketing](https://www.brandscalinghacks.com/retention-marketing-agency)
+- [BFCM Ads Management](https://www.brandscalinghacks.com/bfcm-ads-management)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

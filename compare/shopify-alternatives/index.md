@@ -164,10 +164,10 @@ Book a free Brand Growth Audit. We look at how you plan to win customers and tel
 ## Explore more
 
 ### Services
+- [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
+- [Direct-response creatives and UGC](https://www.brandscalinghacks.com/viral-creatives)
+- [TikTok Shop Agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 - [Google Shopping Ads](https://www.brandscalinghacks.com/google-shopping-ads-agency)
-- [Ecommerce CRO Agency](https://www.brandscalinghacks.com/cro-agency)
-- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
-- [Affiliate Program Management](https://www.brandscalinghacks.com/dtc-affiliate-program-management)
 
 ### Free tools
 - [TikTok Shop Break Even ROAS Calculator](https://www.brandscalinghacks.com/tools/tiktok-shop-break-even-roas-calculator)

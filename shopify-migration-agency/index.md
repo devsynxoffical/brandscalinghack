@@ -136,10 +136,10 @@ Book a free Brand Growth Audit. We review your store, traffic and tracking and t
 ### Related services
 - [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer)
 - [Shopify Web Design](https://www.brandscalinghacks.com/shopify-web-design)
+- [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
+- [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
+- [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
 - [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
-- [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
-- [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
-- [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
 
 ### Industries we scale
 - [Marketing for skincare and beauty](https://www.brandscalinghacks.com/for/skincare-beauty)
@@ -148,10 +148,10 @@ Book a free Brand Growth Audit. We review your store, traffic and tracking and t
 - [Marketing for fitness brands](https://www.brandscalinghacks.com/for/fitness)
 
 ### Markets we serve
+- [Ecommerce marketing in Miami](https://www.brandscalinghacks.com/locations/miami)
+- [Ecommerce marketing in Austin](https://www.brandscalinghacks.com/locations/austin)
 - [Ecommerce marketing in Dallas](https://www.brandscalinghacks.com/locations/dallas)
 - [Ecommerce marketing in London and the UK](https://www.brandscalinghacks.com/locations/london)
-- [Ecommerce marketing in Toronto and Canada](https://www.brandscalinghacks.com/locations/toronto)
-- [Ecommerce marketing in Sydney and Australia](https://www.brandscalinghacks.com/locations/sydney)
 
 ### Free tools
 - [Break-Even ROAS Calculator](https://www.brandscalinghacks.com/tools/break-even-roas-calculator)

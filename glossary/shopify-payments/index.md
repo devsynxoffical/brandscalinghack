@@ -142,8 +142,8 @@ Book a free Brand Growth Audit. We look at payment fees, checkout setup, ad spen
 - [Break-Even ROAS Calculator](https://www.brandscalinghacks.com/tools/break-even-roas-calculator)
 
 ### Services
-- [BFCM Ads Management](https://www.brandscalinghacks.com/bfcm-ads-management)
-- [ROAS Improvement](https://www.brandscalinghacks.com/roas-improvement-agency)
+- [Creative Strategy](https://www.brandscalinghacks.com/creative-strategy-agency)
+- [Meta Ads Audit](https://www.brandscalinghacks.com/meta-ads-audit)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book
