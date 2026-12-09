@@ -77,6 +77,29 @@ export function relatedCases(cs, all, isIndexable = () => true, count = 3) {
   return [...same, ...rest].slice(0, count);
 }
 
+// Service pages that match a case study, so every result links to the service behind it.
+// The first link is picked from the case text; the rest are the core service pages.
+const CASE_SERVICE_RULES = [
+  { re: /tiktok/i, href: '/tiktok-ads-agency', label: 'TikTok ads agency' },
+  { re: /klaviyo|email|sms/i, href: '/klaviyo-agency', label: 'Klaviyo agency' },
+  { re: /conversion rate|landing page|product page|\bCRO\b|\bAOV\b|upsell|bundle/i, href: '/cro-agency', label: 'Ecommerce CRO agency' },
+  { re: /google|shopping|\bPPC\b/i, href: '/ecommerce-ppc-agency', label: 'Ecommerce PPC agency' },
+  { re: /shopify|dropship/i, href: '/shopify-marketing-agency', label: 'Shopify marketing agency' }
+];
+const CASE_SERVICE_DEFAULTS = [
+  { href: '/meta-ads-agency', label: 'Meta ads agency' },
+  { href: '/shopify-marketing-agency', label: 'Shopify marketing agency' },
+  { href: '/ecommerce-ppc-agency', label: 'Ecommerce PPC agency' }
+];
+export function servicesForCase(cs, count = 3) {
+  const text = `${cs.title || ''} ${cs.fullCaption || ''}`;
+  const out = [];
+  for (const l of [...CASE_SERVICE_RULES.filter((r) => r.re.test(text)), ...CASE_SERVICE_DEFAULTS]) {
+    if (!out.some((o) => o.href === l.href)) out.push({ href: l.href, label: l.label });
+  }
+  return out.slice(0, count);
+}
+
 // Matching industry service page under /for for each case-study category
 export const NICHE_INDUSTRY_PAGE = {
   'skincare-beauty': { href: '/for/skincare-beauty', label: 'Skincare marketing agency' },

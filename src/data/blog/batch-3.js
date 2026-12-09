@@ -30,7 +30,7 @@ export default [
       { href: '/blog/bfcm-meta-ads-playbook', title: 'BFCM ads playbook for Meta', text: 'Dates, budget plan, last-minute checklist and Cyber Monday ads for 2026.' },
       { href: '/blog/meta-advantage-plus-guide', title: 'Meta Advantage+ Guide', text: 'How Advantage+ sales campaigns treat new and existing customers.' },
       { href: '/blog/ecommerce-email-flows', title: 'Ecommerce Email Flows', text: 'The Klaviyo flows that do your cheapest retargeting for you.' },
-      { href: '/glossary/attribution-window', title: 'What Is an Attribution Window?', text: 'Why retargeting looks better in Ads Manager than it really is.' },
+      { href: '/glossary/attribution', title: 'What Is an Attribution Window?', text: 'Why retargeting looks better in Ads Manager than it really is.' },
       { href: '/meta-ads-agency', title: 'Meta Ads Agency', text: 'Full-funnel Meta campaigns built for new customer growth.' }
     ],
     author,
@@ -164,7 +164,7 @@ When we audit accounts, an oversized retargeting budget sitting on top of weak e
     relatedLinks: [
       { href: '/blog/how-to-scale-facebook-ads', title: 'How to Scale Facebook Ads', text: 'Budget steps and structure once Meta is profitable.' },
       { href: '/tools/break-even-roas-calculator', title: 'Break-Even ROAS Calculator', text: 'Find the ROAS your margins need before you raise spend.' },
-      { href: '/glossary/contribution-margin', title: 'What Is Contribution Margin?', text: 'The number that tells you whether growth is making money.' },
+      { href: '/glossary/ecommerce-kpis', title: 'What Is Contribution Margin?', text: 'The number that tells you whether growth is making money.' },
       { href: '/growth', title: 'Growth Engine', text: 'Meta, TikTok, Google and CRO run as one scaling system.' }
     ],
     author,

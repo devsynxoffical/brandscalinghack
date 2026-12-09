@@ -15,8 +15,8 @@ const routes = [
   {
     path: '/',
     outPath: 'index.html',
-    title: 'DTC Marketing Agency for Ecommerce Brands | Brand Scaling',
-    description: 'DTC marketing agency for brands doing $20K to $2M+ a month. $50M+ in Meta spend managed, 150+ verified case studies, ads, creative and CRO in one team.',
+    title: 'Performance Marketing Agency for DTC Ecommerce Brands | Brand Scaling',
+    description: 'Performance marketing agency for DTC ecommerce brands doing $20K to $2M+ a month. $50M+ in Meta spend managed, 150+ verified case studies, one team.',
     h1: 'The DTC Marketing Agency for Ecommerce Brands Ready to Scale',
     content: `
       <p>Brand Scaling is a DTC marketing agency for ecommerce brands. We build the creative, run the ads, fix the tracking, and give you a growth system you can trust.</p>
@@ -58,7 +58,7 @@ const routes = [
       </ul>
       <h2>Most Searched by DTC Founders</h2>
       <ul>
-        <li>Services: <a href="/meta-ads-agency">Meta ads agency</a>, <a href="/tiktok-shop-agency">TikTok Shop agency</a>, <a href="/cro-agency">ecommerce CRO agency</a>, <a href="/klaviyo-email-sms-agency">Klaviyo email and SMS</a>, <a href="/google-shopping-ads-agency">Google Shopping ads</a>, <a href="/meta-ads-audit">Meta ads audit</a>, <a href="/dtc-affiliate-program-management">DTC affiliate program management</a>.</li>
+        <li>Services: <a href="/meta-ads-agency">Meta ads agency</a>, <a href="/tiktok-shop-agency">TikTok Shop agency</a>, <a href="/cro-agency">ecommerce CRO agency</a>, <a href="/klaviyo-agency">Klaviyo email and SMS</a>, <a href="/google-shopping-ads-agency">Google Shopping ads</a>, <a href="/meta-ads-audit">Meta ads audit</a>, <a href="/dtc-affiliate-program-management">DTC affiliate program management</a>.</li>
         <li>Industries and locations: <a href="/for/skincare-beauty">skincare marketing agency</a>, <a href="/for/supplements">supplement marketing agency</a>, <a href="/for/apparel-fashion">fashion ecommerce marketing</a>, <a href="/locations/new-york">ecommerce agency in New York</a>, <a href="/locations">all locations we serve</a>.</li>
         <li>Free tools and data: <a href="/tools/break-even-roas-calculator">break-even ROAS calculator</a>, <a href="/tools/meta-ads-budget-calculator">Facebook ads budget calculator</a>, <a href="/benchmarks/ecommerce-roas">ecommerce ROAS benchmarks</a>, <a href="/blog/good-roas-for-ecommerce">what is a good ROAS?</a></li>
         <li>Guides: <a href="/blog/how-to-scale-a-dtc-brand">how to scale a DTC brand</a>, <a href="/blog/how-to-scale-facebook-ads">how to scale Facebook ads</a>, <a href="/blog/retargeting-for-dtc-brands">retargeting for DTC brands</a>, <a href="/blog/how-much-does-a-dtc-agency-cost">how much a DTC agency costs</a>, <a href="/compare/meta-ads-vs-tiktok-ads">Meta ads vs TikTok ads</a>.</li>
@@ -288,7 +288,7 @@ async function buildCaseRoutes() {
   const { isIndexableCase, isNoindexCase, isListedCase, canonicalCasePath } = await import('../src/data/caseIndexing.js');
   const { editorialFor } = await import('../src/data/caseEditorial.js');
   const { allCaseSeo, caseSeo } = await import('../src/data/caseFacts.js');
-  const { relatedCases, nicheForCase } = await import('../src/data/caseNiches.js');
+  const { relatedCases, nicheForCase, servicesForCase } = await import('../src/data/caseNiches.js');
   const { relatedGuidesFor } = await import('../src/data/internalLinks.js');
   const seoMap = allCaseSeo(allCaseStudies);
   return allCaseStudies.map((cs) => {
@@ -320,7 +320,8 @@ async function buildCaseRoutes() {
         ${(() => { const g = relatedGuidesFor(`${cs.title} ${cs.fullCaption || ''} ${seo.niche.long}`, `/cases/${id}`); return g.length ? `<h2>Guides behind this result</h2><ul>${g.map((x) => `<li><a href="${x.href}">${escapeHtml(x.title)}</a></li>`).join('')}</ul>` : ''; })()}
         <h2>Related ${niche ? escapeHtml(niche.name) + ' ' : ''}Case Studies</h2>
         <ul>${related.map((r) => `<li><a href="/cases/${r.slug || r.id}">${escapeHtml(caseSeo(r).h1)}</a></li>`).join('')}</ul>
-        <p>${niche ? `<a href="/case-studies/${niche.slug}">All ${escapeHtml(niche.name)} case studies</a> | ` : ''}<a href="/case-studies">All case studies</a> | <a href="/meta-ads-agency">Meta ads agency</a> | <a href="/growth">Ecommerce growth agency</a> | <a href="/roas-calculator">Free ROAS calculator</a></p>
+        <p>${niche ? `<a href="/case-studies/${niche.slug}">All ${escapeHtml(niche.name)} case studies</a> | ` : ''}<a href="/case-studies">All case studies</a> | <a href="/growth">Ecommerce growth agency</a> | <a href="/roas-calculator">Free ROAS calculator</a></p>
+        <p>Services behind this result: ${servicesForCase(cs).map((x) => `<a href="${x.href}">${escapeHtml(x.label)}</a>`).join(' | ')}</p>
       `
     };
   });
@@ -588,9 +589,9 @@ function renderRoute(route) {
     {
       path: '/services',
       outPath: 'services/index.html',
-      title: 'Ecommerce Marketing Services for DTC Brands | Brand Scaling',
-      description: 'Ecommerce marketing services for DTC brands: Meta ads, TikTok ads, Shopify CRO, direct-response creative and retention, run as one growth system.',
-      h1: 'Ecommerce Marketing Services for DTC Brands',
+      title: 'Ecommerce Marketing Agency: Meta, TikTok, CRO | Brand Scaling',
+      description: 'Ecommerce marketing agency for DTC brands: Meta ads, TikTok ads, Shopify CRO, direct-response creative and retention, run as one growth system.',
+      h1: 'Ecommerce Marketing Agency Services for DTC Brands',
       content: `
         <p>Brand Scaling runs paid acquisition, creative, the Shopify store and retention as one growth system: $50M+ in ad spend managed across 30+ niches.</p>
         ${SERVICES.map((svc) => `<h2><a href="${svc.path}">${escapeHtml(svc.name)}</a></h2><p>${escapeHtml(svc.description)}</p><ul>${svc.includes.map((i) => `<li>${escapeHtml(i)}</li>`).join('')}</ul>`).join('')}
@@ -769,7 +770,7 @@ function renderRoute(route) {
         ${pg.term ? `<dl><dt>${escapeHtml(pg.term.name)}${pg.term.alternateName && pg.term.alternateName !== pg.term.name ? ` (${escapeHtml(pg.term.alternateName)})` : ''}</dt><dd>${escapeHtml(pg.term.shortDefinition)}</dd></dl>${pg.term.formula ? `<p><strong>Formula:</strong> ${escapeHtml(pg.term.formula)}</p>` : ''}` : ''}
         ${tool ? `<h2>${escapeHtml(tool.name)}</h2><p>Inputs: ${tool.inputs.map((i) => escapeHtml(i.label + (i.unit ? ` (${i.unit})` : ''))).join(', ')}. The calculator runs in your browser; nothing is stored.</p>` : ''}
         ${(pg.sections || []).map((sec) => `
-          <h2>${escapeHtml(sec.h2)}</h2>
+          <h2${sec.id ? ` id="${sec.id}"` : ''}>${escapeHtml(sec.h2)}</h2>
           ${paraHtml(sec.content, ls)}
           ${sec.list ? `<ul>${sec.list.map((i) => `<li>${linkHtml(i, ls)}</li>`).join('')}</ul>` : ''}
           ${sec.table ? `<table><thead><tr>${sec.table.headers.map((h) => `<th>${escapeHtml(h)}</th>`).join('')}</tr></thead><tbody>${sec.table.rows.map((r) => `<tr>${r.map((c) => `<td>${escapeHtml(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>` : ''}

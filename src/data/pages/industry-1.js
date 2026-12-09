@@ -921,7 +921,7 @@ The adjacent results show what this approach does in practice. A supplement bran
       '/case-studies/supplements-nutrition',
       '/case-studies/fitness-health',
       '/creative-strategy-agency',
-      '/klaviyo-email-sms-agency',
+      '/klaviyo-agency',
       '/tools/cac-calculator',
       '/for/supplements',
       '/for/fitness',

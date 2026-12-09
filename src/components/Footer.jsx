@@ -99,11 +99,10 @@ export default function Footer({ onNavigate, onOpenBooking }) {
                 ['/meta-ads-audit', 'meta-ads-audit', 'Meta Ads Audit'],
                 ['/roas-improvement-agency', 'roas-improvement-agency', 'ROAS Improvement'],
                 ['/shopify-marketing-agency', 'shopify-marketing-agency', 'Shopify Marketing Agency'],
-                ['/ecommerce-advertising', 'ecommerce-advertising', 'Ecommerce Advertising'],
-                ['/ecommerce-email-marketing', 'ecommerce-email-marketing', 'Ecommerce Email Marketing'],
+                ['/ecommerce-ppc-agency', 'ecommerce-ppc-agency', 'Ecommerce PPC Agency'],
                 ['/tiktok-shop-agency', 'tiktok-shop-agency', 'TikTok Shop Agency'],
                 ['/cro-agency', 'cro-agency', 'Ecommerce CRO Agency'],
-                ['/klaviyo-email-sms-agency', 'klaviyo-email-sms-agency', 'Klaviyo Email & SMS'],
+                ['/klaviyo-agency', 'klaviyo-agency', 'Klaviyo Agency'],
                 ['/compare/agency-vs-in-house-media-buyer', 'compare/agency-vs-in-house-media-buyer', 'Agency vs In-House']
               ].map(([href, id, label]) => (
                 <a key={href} className="st-footer-link" href={href} onClick={(e) => { e.preventDefault(); onNavigate && onNavigate(id); }}>{label}</a>

@@ -574,7 +574,7 @@ Ship within the handling time TikTok requires and upload tracking quickly. Keep 
       { href: '/blog/what-is-roas', title: 'What Is ROAS?', text: 'The formula, ROAS vs ROI and the basics behind this guide.' },
       { href: '/benchmarks/ecommerce-roas', title: 'Ecommerce ROAS Benchmarks', text: 'ROAS figures from our published case studies by niche.' },
       { href: '/tools/break-even-roas-calculator', title: 'Break-Even ROAS Calculator', text: 'Enter your margins to find your own break-even line.' },
-      { href: '/glossary/blended-roas', title: 'Blended ROAS', text: 'Why total revenue over total spend is the number to trust.' }
+      { href: '/glossary/attribution', title: 'Blended ROAS', text: 'Why total revenue over total spend is the number to trust.' }
     ],
     author: AUTHOR,
     directAnswer: 'What is a good ROAS? One that clears your break-even point with room for profit. Break-even ROAS equals 1 divided by your contribution margin before ad spend, so a brand with a 50% margin breaks even at 2x while a 30% margin brand needs 3.33x. A good target sits comfortably above that line.',

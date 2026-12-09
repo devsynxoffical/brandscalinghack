@@ -67,6 +67,15 @@ export function contentPageSchema(pageOrPath) {
       provider: { '@id': ORG_ID },
       areaServed: ['US', 'GB', 'CA', 'AU', 'DE', 'AE'],
       audience: { '@type': 'BusinessAudience', audienceType: page.kind === 'industry' ? `${page.eyebrow || page.h1} ecommerce brands` : 'DTC ecommerce and Shopify brands' },
+      offers: {
+        '@type': 'Offer',
+        name: 'Free Brand Growth Audit',
+        description: 'A free review of your ad accounts, creative, store and unit economics with Gaurav Kapoor. Service pricing is quoted after the audit.',
+        price: '0',
+        priceCurrency: 'USD',
+        availability: 'https://schema.org/InStock',
+        url: `${BASE_URL}/book`
+      },
       url
     });
   }
@@ -83,15 +92,29 @@ export function contentPageSchema(pageOrPath) {
     });
   }
 
+  if (page.kind === 'glossary' && page.terms) {
+    for (const t of page.terms) {
+      graph.push({
+        '@type': 'DefinedTerm',
+        '@id': `${url}#${t.slug}`,
+        name: t.name,
+        ...(t.alternateName && t.alternateName !== t.name ? { alternateName: t.alternateName } : {}),
+        description: t.shortDefinition,
+        url: `${url}#${t.slug}`,
+        inDefinedTermSet: { '@id': `${BASE_URL}/glossary#termset` }
+      });
+    }
+  }
+
   if (page.kind === 'hub' && page.childKind === 'glossary') {
     graph.push({
       '@type': 'DefinedTermSet',
       '@id': `${BASE_URL}/glossary#termset`,
       name: 'Brand Scaling Ecommerce Marketing Glossary',
       url,
-      hasDefinedTerm: CONTENT_PAGES.filter((p) => p.kind === 'glossary' && p.term).map((p) => ({
-        '@type': 'DefinedTerm', '@id': `${BASE_URL}${p.path}#term`, name: p.term.name, description: p.term.shortDefinition, url: `${BASE_URL}${p.path}`
-      }))
+      hasDefinedTerm: CONTENT_PAGES.filter((p) => p.kind === 'glossary' && p.terms).flatMap((p) => p.terms.map((t) => ({
+        '@type': 'DefinedTerm', '@id': `${BASE_URL}${p.path}#${t.slug}`, name: t.name, description: t.shortDefinition, url: `${BASE_URL}${p.path}#${t.slug}`
+      })))
     });
   }
 

@@ -37,7 +37,7 @@ export default function ServicesPage({ onNavigate, onOpenBooking }) {
       <div className="container" style={{ maxWidth: '1080px', margin: '0 auto', padding: '0 24px' }}>
         <div style={{ textAlign: 'center', marginBottom: '46px' }}>
           <h1 style={{ fontSize: 'clamp(32px, 5vw, 54px)', fontWeight: 900, color: '#ffffff', letterSpacing: '-0.03em', lineHeight: 1.15, marginBottom: '18px' }}>
-            Ecommerce Marketing Services for DTC Brands
+            Ecommerce Marketing Agency Services for DTC Brands
           </h1>
           <p style={{ fontSize: '17px', color: '#94a3b8', maxWidth: '760px', margin: '0 auto 26px', lineHeight: 1.65 }}>
             Brand Scaling runs paid acquisition, creative, the Shopify store and retention as one growth system. Each service below can stand alone, but the results in our case studies come from running them together: $50M+ in ad spend managed across 30+ niches.

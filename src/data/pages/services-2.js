@@ -260,7 +260,7 @@ Agencies usually price creative strategy as a monthly retainer, either on its ow
         answer: `Yes. Strategy decides the angle and structure, and many winning formats need no creator at all: product demos, statics, carousels, founder videos and comparison graphics. Creator content adds trust and a native feel on social feeds, so most matrices include it, but the research, briefs and testing cadence apply to every format.`
       }
     ],
-    related: ['/viral-creatives', '/blog/meta-ads-library', '/blog/scale-ugc-production', '/blog/meta-ads-creative-testing', '/glossary/creative-fatigue', '/meta-ads-agency'],
+    related: ['/viral-creatives', '/blog/meta-ads-library', '/blog/scale-ugc-production', '/blog/meta-ads-creative-testing', '/glossary/meta-ads-metrics', '/meta-ads-agency'],
     cta: {
       heading: 'Get a creative strategy built from your data',
       text: 'Book a Brand Growth Audit and we will review your current ads by angle, find the gaps in your matrix and show you what the next month of testing should look like.'
@@ -424,7 +424,7 @@ We do not publish a price for the audit or for ongoing management. The scope dep
         answer: `No. The 90-day plan is written so your team or another agency can run it. Many brands do hire us afterwards because the audit shows exactly what the work involves, but the audit is meant to be useful on its own, including a clear break-even ROAS to judge any future media buyer against.`
       }
     ],
-    related: ['/contact', '/meta-ads-agency', '/roas-improvement-agency', '/tools/break-even-roas-calculator', '/glossary/conversions-api', '/blog/how-to-scale-facebook-ads', '/services', '/tools/break-even-cpa-calculator', '/blog/how-long-do-facebook-ads-take-to-work'],
+    related: ['/contact', '/meta-ads-agency', '/roas-improvement-agency', '/tools/break-even-roas-calculator', '/glossary/attribution', '/blog/how-to-scale-facebook-ads', '/services', '/tools/break-even-cpa-calculator', '/blog/how-long-do-facebook-ads-take-to-work'],
     cta: {
       heading: 'Book your Meta ads audit',
       text: 'Start with a call. Gaurav will review your ad account, creative, store and unit economics, then walk you through a 90-day plan, scoped after the review.'
@@ -556,7 +556,7 @@ Retention programs are usually priced as a monthly retainer, on their own or as 
         answer: `Higher proven LTV raises the CAC you can afford, so you can bid more and reach audiences that were unprofitable on first-order margin alone. Cohort data also shows which ads and offers bring in customers who come back, which shapes the next round of creative and targeting decisions.`
       }
     ],
-    related: ['/klaviyo-email-sms-agency', '/tools/ltv-calculator', '/glossary/ltv', '/blog/ecommerce-email-flows', '/growth', '/glossary/cac'],
+    related: ['/klaviyo-agency', '/tools/ltv-calculator', '/glossary/ecommerce-kpis', '/blog/ecommerce-email-flows', '/growth', '/glossary/ecommerce-kpis'],
     cta: {
       heading: 'Find out what your customers are really worth',
       text: 'Book a Brand Growth Audit and we will look at your cohorts, flows and unit economics, then show how retention changes the CAC your ads can afford.'

@@ -108,11 +108,11 @@ Our partners typically do $20K to $2M+ a month in revenue and spend at least $10
   {
     path: '/shopify-marketing-agency',
     kind: 'service',
-    updated: '2026-11-20',
+    updated: '2026-12-09',
     primaryKeyword: 'shopify marketing agency',
     secondaryKeywords: ['shopify marketing', 'shopify ads agency', 'marketing agency for shopify stores', 'shopify store marketing'],
     titleTag: 'Shopify Marketing Agency for DTC Brands | Brand Scaling',
-    metaDescription: 'Shopify marketing agency for stores doing $20K to $2M+ a month. Ads, creative, CRO and email, with published results like $146,184 in 27 days.',
+    metaDescription: 'Shopify marketing agency for stores doing $20K to $2M+ a month. Meta, TikTok and Google Shopping, store fixes and email, with published spend and ROAS.',
     h1: 'Shopify Marketing Agency for DTC Brands',
     eyebrow: 'Shopify Marketing',
     quickAnswer: {
@@ -125,7 +125,7 @@ We run Shopify marketing as one system. The same team plans the offer, writes th
     sections: [
       {
         id: 'what-we-run',
-        h2: 'What our Shopify marketing covers',
+        h2: 'What we run for Shopify stores: Meta, TikTok and Google Shopping',
         content: `Every engagement starts with a Brand Growth Audit, then covers the channels and store work that fit your stage. These are the parts we run for Shopify brands.`,
         subsections: [
           { h3: 'Meta and Instagram ads', content: `Prospecting and retargeting on Facebook and Instagram, Advantage+ shopping campaigns where they fit, and a budget plan set from your margin.` },
@@ -164,6 +164,53 @@ We run Shopify marketing as one system. The same team plans the offer, writes th
         ]
       },
       {
+        id: 'store-fixes',
+        h2: 'Store fixes before ads: our CRO checklist',
+        content: `Paid traffic cannot convert better than the page it lands on, so we check the store before we raise spend. These are the fixes we look for first on a Shopify store. The full method is on our ecommerce CRO agency page.`,
+        list: [
+          'Product page: the main benefit, price and offer visible without scrolling on a phone, with real photos and reviews close to the add to cart button.',
+          'Offer and bundles: a clear reason to buy more than one unit, so average order value can carry the cost of the click.',
+          'Mobile speed: heavy apps, oversized images and scripts removed, because most ad traffic arrives on mobile.',
+          'Cart and checkout: Shop Pay and express payment options switched on, shipping costs shown early and no surprise fees at the last step.',
+          'Message match: the landing page repeats the promise and the product shown in the ad, so the click feels continuous.',
+          'Tracking: Meta pixel and Conversions API, TikTok events and Google tags checked against Shopify orders before budgets go up.',
+          'Post-purchase: upsell and thank-you page offers in place, with email capture feeding the welcome flow.'
+        ]
+      },
+      {
+        id: 'results-by-store-size',
+        h2: 'Results by store size',
+        content: `These are published results from our case study library, shown with ad spend and ROAS so you can compare them with your own numbers. Each one links to the full case study with the dashboard screenshot. Results depend on product, margin and offer, so read them as examples, not as a forecast.`,
+        table: {
+          headers: ['Brand and period', 'Sales', 'Ad spend', 'ROAS'],
+          rows: [
+            ['Skincare brand, 20 days', '$115,416', '$26,271', '4.39x'],
+            ['Skincare brand, 27 days', '$146,184', '$40,124', '3.64x'],
+            ['DTC brand, 16 days', '$374,103', '$132,832', '2.82x'],
+            ['DTC and dropshipping brand, one year', '$2.3M', '$200K on Meta', '11.6x']
+          ]
+        }
+      },
+      {
+        id: 'pricing',
+        h2: 'Pricing and minimum ad spend',
+        content: `We charge a monthly fee for the team that runs your ads, creative, email and store work, and your ad spend is paid directly to Meta, TikTok and Google from your own accounts. The fee is set after a free Brand Growth Audit, because it depends on how many channels we run and how much creative the account needs.
+
+There is a practical minimum on ad spend. Our partner brands usually spend at least $10,000 to $20,000 a month on ads. Below that, there is rarely enough data to test creative properly, and the fee takes too large a share of the return. You always own the ad accounts, the Shopify store, the Klaviyo account and every creative we make.`
+      },
+      {
+        id: 'onboarding',
+        h2: 'Onboarding steps',
+        content: `Onboarding is short and follows the same order for every Shopify store.`,
+        list: [
+          'Step 1, Brand Growth Audit: Gaurav reviews your ad accounts, creative, store and unit economics, and you get the first list of fixes.',
+          'Step 2, access and numbers: partner access to Shopify, Meta, TikTok, Google and Klaviyo, plus your margins, so break-even ROAS is set per product.',
+          'Step 3, tracking and store fixes: pixel, Conversions API and feed checks, and the first product page and offer changes from the checklist above.',
+          'Step 4, first creative wave: new hooks and angles produced and launched in a structured test.',
+          'Step 5, weekly reporting: Shopify revenue, MER, new-customer CAC and contribution margin, with the next tests agreed each week.'
+        ]
+      },
+      {
         id: 'who-its-for',
         h2: 'Who our Shopify marketing is for',
         content: `It fits Shopify brands with a product people already buy, doing roughly $20K to $2M+ a month, that spend or are ready to spend at least $10K to $20K a month on ads. If your store is pre-launch or has no consistent sales yet, the free calculators and guides on this site will help you more than a retainer, and we will tell you that on the audit call.`
@@ -189,6 +236,10 @@ We run Shopify marketing as one system. The same team plans the offer, writes th
       { value: '3.97x', label: 'Median ROAS', note: 'Across 25 published case studies', href: '/benchmarks/ecommerce-roas' }
     ],
     faqs: [
+      { question: 'What is the minimum ad spend to work with you?', answer: 'Our partner brands usually spend at least $10,000 to $20,000 a month on ads across Meta, TikTok and Google. Below that level there is rarely enough data to test creative and offers properly. If you are not there yet, we will say so on the audit call and point you to the free calculators and guides on this site.' },
+      { question: 'Do you work with new Shopify stores?', answer: 'We are the best fit once a store has a product people already buy and consistent monthly sales, roughly $20K a month or more. For a brand new store, a retainer is usually too early. Use the free tools and guides here to validate the product first, then book an audit when orders are steady.' },
+      { question: 'Do you run Google Shopping for Shopify stores?', answer: 'Yes. We build the Merchant Center feed from your Shopify catalog, then run Shopping and Performance Max campaigns with bids set from product margin. Brand and non-brand spend are kept apart, and Google reported sales are checked against Shopify orders so the channel is judged on real revenue.' },
+      { question: 'How do you report results?', answer: 'Weekly, from Shopify first. The report shows total revenue, blended MER, new-customer CAC and contribution margin after ad spend, with platform numbers from Meta, TikTok and Google used to explain what changed. You get the same view we use to make budget decisions, along with the tests planned for the following week.' },
       { question: 'What are the best Shopify marketing agencies?', answer: 'The best Shopify marketing agencies show verified results from real ad accounts, make their own ad creative, improve product pages and checkout, and report on MER and contribution margin, not just ROAS. Brand Scaling publishes its case studies, such as $146,184 in 27 days at 3.64x ROAS for a skincare brand, so you can check results before you hire.' },
       { question: 'How much does a Shopify marketing agency cost?', answer: 'Expect a monthly retainer plus ad spend. Our fee is set after a Brand Growth Audit, and our partners usually spend $10,000 to $20,000 a month or more on ads.' },
       { question: 'Is it worth hiring a Shopify marketing agency?', answer: 'It is worth it once you have a product people already buy and want to scale beyond what you can run yourself. Below about $20K a month in revenue, a focused freelancer may be enough.' },
@@ -196,27 +247,27 @@ We run Shopify marketing as one system. The same team plans the offer, writes th
       { question: 'Which ad channels do you run for Shopify stores?', answer: 'Meta, TikTok and Google Shopping, plus Klaviyo email and SMS for retention.' },
       { question: 'Do you work with Shopify stores across the USA?', answer: 'Yes. We work with Shopify brands across the US, UK and other markets fully remotely.' }
     ],
-    related: ['/shopify-agency', '/ecommerce-advertising', '/ecommerce-email-marketing', '/meta-ads-agency', '/tools/break-even-roas-calculator', '/roas-improvement-agency'],
+    related: ['/cro-agency', '/shopify-agency', '/ecommerce-ppc-agency', '/klaviyo-agency', '/meta-ads-agency', '/tools/break-even-roas-calculator', '/roas-improvement-agency'],
     cta: { heading: 'Get a Shopify marketing plan for your store', text: 'Book a free Brand Growth Audit. We review your ads, creative, store and margins, then show you the channels and changes that will grow profit first.' },
     serviceType: 'Shopify marketing for DTC ecommerce brands'
   },
   {
-    path: '/ecommerce-advertising',
+    path: '/ecommerce-ppc-agency',
     kind: 'service',
-    updated: '2026-11-20',
-    primaryKeyword: 'ecommerce advertising agency',
-    secondaryKeywords: ['ecommerce ppc agency', 'facebook ads agency for ecommerce', 'ecommerce performance marketing agency', 'ecommerce ads agency', 'ecommerce advertising'],
-    titleTag: 'Ecommerce Advertising Agency for DTC Brands | Brand Scaling',
-    metaDescription: 'Ecommerce advertising for DTC brands: Meta, TikTok and Google Shopping ads run by one ecommerce ads agency, with budgets set from your break-even ROAS.',
-    h1: 'Ecommerce Advertising Agency That Scales Profitably',
-    eyebrow: 'Ecommerce Advertising',
+    updated: '2026-12-09',
+    primaryKeyword: 'ecommerce ppc agency',
+    secondaryKeywords: ['ecommerce advertising agency', 'ecommerce ppc management', 'facebook ads agency for ecommerce', 'ecommerce performance marketing agency', 'ecommerce ads agency', 'ecommerce advertising'],
+    titleTag: 'Ecommerce PPC Agency: Google, Meta, TikTok | Brand Scaling',
+    metaDescription: 'Ecommerce PPC agency for DTC brands: Google Shopping, Performance Max, Meta and TikTok ads run as one plan, with bids set from your break-even ROAS.',
+    h1: 'Ecommerce PPC Agency for DTC Brands',
+    eyebrow: 'Ecommerce PPC',
     quickAnswer: {
-      question: 'What is ecommerce advertising?',
-      answer: `Ecommerce advertising is paid promotion that sends shoppers to an online store: social ads on Meta and TikTok that create demand, and search and Shopping ads on Google that capture people already looking. An ecommerce ads agency plans the channel mix, makes the creative, runs the campaigns and judges them on profit per order, not on clicks or reach.`
+      question: 'What is an ecommerce PPC agency?',
+      answer: `An ecommerce PPC agency runs pay-per-click advertising for online stores, mainly Google Shopping, Performance Max and search ads, and often Microsoft Ads. Many also run Meta and TikTok. We run all of them together so budgets move to whichever channel brings customers at the best cost.`
     },
-    intro: `Ecommerce advertising is not one channel. Meta and TikTok put your product in front of people who were not looking for it; Google Shopping and search catch people who already are. Most growing brands need both, in the right order, with budgets that respect their margins.
+    intro: `Ecommerce PPC is not one channel. Meta and TikTok put your product in front of people who were not looking for it; Google Shopping and search catch people who already are. Most growing brands need both, in the right order, with budgets that respect their margins.
 
-We run ecommerce advertising as one plan across Meta, TikTok and Google, so the channels do not double count each other and every dollar is judged against your break-even ROAS and your Shopify revenue.`,
+As an ecommerce PPC agency we run Google, Meta and TikTok as one plan, so the channels do not double count each other and every dollar is judged against your break-even ROAS and your Shopify revenue.`,
     sections: [
       {
         id: 'channels',
@@ -282,7 +333,7 @@ The free Meta ads budget calculator turns a revenue goal into daily spend, targe
     ],
     faqs: [
       { question: 'How much does an ecommerce ads agency cost?', answer: `Ecommerce ads agencies charge a monthly retainer, a percentage of ad spend, a performance fee or a mix. Brand Scaling quotes after the free Brand Growth Audit, because the scope depends on your channels, spend and creative volume. Partner brands typically spend at least $10,000 to $20,000 a month on ads.` },
-      { question: 'What is an ecommerce PPC agency?', answer: `An ecommerce PPC agency runs pay-per-click advertising for online stores, mainly Google Shopping, Performance Max and search ads, and often Microsoft Ads. Many also run Meta and TikTok. We run all of them together so budgets move to whichever channel brings customers at the best cost.` },
+      { question: 'What is ecommerce advertising?', answer: `Ecommerce advertising is paid promotion that sends shoppers to an online store: social ads on Meta and TikTok that create demand, and search and Shopping ads on Google that capture people already looking. An ecommerce ads agency plans the channel mix, makes the creative, runs the campaigns and judges them on profit per order, not on clicks or reach.` },
       { question: 'Should an ecommerce brand advertise on Meta or Google first?', answer: `If people do not yet search for your product, start with Meta to create demand. If they already search for it, Google Shopping captures that intent at a lower cost per sale. Many brands end up running both, with budgets judged on total MER rather than each platform's own numbers.` },
       { question: 'What is a good ROAS for ecommerce ads?', answer: `Any ROAS comfortably above your break-even ROAS, which is 1 divided by your contribution margin. Across our 25 published case studies the median is 3.97x, but a 60%-margin brand can be profitable at 2x and a 25%-margin brand needs more than 4x.` },
       { question: 'How long until ecommerce advertising works?', answer: `Tracking and offer fixes happen in the first 7 to 14 days. Most brands see measurable change in CPA, AOV and ROAS within 2 to 4 weeks of the first creative wave, and a stable scaling budget is the goal by day 90.` }
@@ -290,94 +341,6 @@ The free Meta ads budget calculator turns a revenue goal into daily spend, targe
     related: ['/meta-ads-agency', '/tiktok-ads-agency', '/google-shopping-ads-agency', '/tools/meta-ads-budget-calculator', '/tools/break-even-roas-calculator', '/shopify-marketing-agency'],
     cta: { heading: 'Get an ecommerce advertising plan', text: 'Book a free Brand Growth Audit. We review your ads, creative and margins, set your break-even ROAS and show which channel to scale first.' },
     serviceType: 'Ecommerce advertising (Meta, TikTok and Google ads) for DTC brands'
-  },
-  {
-    path: '/ecommerce-email-marketing',
-    kind: 'service',
-    updated: '2026-11-20',
-    primaryKeyword: 'email marketing agency for ecommerce',
-    secondaryKeywords: ['ecommerce email and sms', 'ecommerce email marketing', 'email marketing for ecommerce', 'ecommerce email flows'],
-    titleTag: 'Email Marketing Agency for Ecommerce Brands | Brand Scaling',
-    metaDescription: 'Ecommerce email marketing for DTC brands: the Klaviyo flows that matter, campaigns, list growth, segmentation and deliverability, tied to your ad spend.',
-    h1: 'Email Marketing Agency for Ecommerce',
-    eyebrow: 'Email Marketing',
-    quickAnswer: {
-      question: 'What is ecommerce email marketing?',
-      answer: `Ecommerce email marketing is the automated flows and regular campaigns an online store sends to subscribers and customers: welcome emails, abandoned cart reminders, post-purchase follow-ups, win-back offers and product launches. Done well, it turns customers you already paid to acquire into repeat buyers, which raises lifetime value and lets your ads afford a higher cost per customer.`
-    },
-    intro: `Every customer you win through ads costs money. Email is how you earn that money back: the second and third orders cost almost nothing to send, and they are what make a higher customer acquisition cost affordable.
-
-We build ecommerce email marketing in Klaviyo for Shopify brands: the automated flows first, because they run every day without anyone touching them, then campaigns, list growth and segmentation, all planned alongside the paid ads that bring new subscribers in.`,
-    sections: [
-      {
-        id: 'flows',
-        h2: 'The email flows every ecommerce store needs',
-        content: `Flows are automated emails triggered by what a shopper does. They are the first thing we build, in this order, because each one recovers or creates sales without new ad spend.`,
-        subsections: [
-          { h3: 'Welcome series', content: `For new subscribers: who you are, why the product works, social proof and a reason to buy now. It sets the tone for every email that follows.` },
-          { h3: 'Browse abandonment', content: `For shoppers who viewed a product but did not add it to cart: the product they looked at, answers to common objections and reviews.` },
-          { h3: 'Abandoned cart and checkout', content: `For shoppers who started to buy and stopped: a reminder, then proof and help, timed over a few days rather than all at once.` },
-          { h3: 'Post-purchase', content: `After the first order: delivery updates, how to use the product, a review request and the next product that fits, so the first order leads to a second.` },
-          { h3: 'Replenishment and win-back', content: `For consumables, a reminder when the customer is likely to run out. For lapsed customers, a reason to come back before they forget the brand.` },
-          { h3: 'VIP and loyalty', content: `For repeat buyers: early access, bundles and rewards that keep your best customers buying from you instead of a competitor.` }
-        ]
-      },
-      {
-        id: 'campaigns-vs-flows',
-        h2: 'Campaigns vs flows',
-        content: `Flows run automatically on behaviour; campaigns are one-off sends to a segment, such as a launch, a sale or a story. You need both, but in a different balance than most brands use.`,
-        table: {
-          headers: ['', 'Flows', 'Campaigns'],
-          rows: [
-            ['Triggered by', 'What the shopper does (signs up, abandons, buys)', 'You, on a schedule'],
-            ['Built', 'Once, then improved', 'Every week or month'],
-            ['Best for', 'Recovering carts, onboarding, repeat orders', 'Launches, sales, BFCM, content'],
-            ['Risk if overused', 'Low, they are relevant by design', 'Unsubscribes and spam complaints if sent to everyone too often']
-          ]
-        }
-      },
-      {
-        id: 'list-growth',
-        h2: 'Growing the list the right way',
-        content: `A bigger list only helps if the people on it want to hear from you. Pop-ups and sign-up forms are set up to collect real addresses and proper SMS consent, with an offer that fits your margin, rather than filling the list with people who never open.
-
-Paid ads feed the list too: every visitor your Meta and TikTok ads bring in is a chance to collect an email, so the welcome flow is planned with the ad creative.`
-      },
-      {
-        id: 'deliverability',
-        h2: 'Deliverability: making sure emails reach the inbox',
-        content: `Since February 2024, Gmail and Yahoo require bulk senders to authenticate their domain with SPF, DKIM and DMARC, offer one-click unsubscribe and keep spam complaints low. Stores that miss these see more of their email land in spam or get rejected.`,
-        list: [
-          'Send from your own domain, authenticated with SPF, DKIM and DMARC.',
-          'Include one-click unsubscribe in every marketing email.',
-          'Mail engaged subscribers more often and sunset people who never open.',
-          'Warm up a new sending domain gradually instead of mailing the whole list on day one.',
-          'Watch spam complaints and bounces after every campaign.'
-        ]
-      },
-      {
-        id: 'why-email-helps-ads',
-        h2: 'Why email makes your ads more profitable',
-        content: `Ads pay for the first order; email earns the rest. If repeat purchases raise what a customer is worth over a year, you can pay more to acquire each one and still make money, which lets your ad accounts scale further than a competitor who relies on first orders alone.
-
-That is why we plan email and paid ads together: the ad creative, the offer and the welcome flow tell one story, and we judge both on lifetime value and contribution margin, not on opens and clicks.`
-      }
-    ],
-    proof: [
-      { value: '$1.6M', label: 'In one year', note: 'Skincare brand', href: '/cases/skincare-case-study-1-6m-in-one-year' },
-      { value: '$137,620', label: 'In one month at 3.89x ROAS', note: 'Supplement brand', href: '/cases/supplement-case-study-137620-in-one-month' },
-      { value: '3.97x', label: 'Median ROAS', note: 'Across 25 published case studies', href: '/benchmarks/ecommerce-roas' }
-    ],
-    faqs: [
-      { question: 'Which email flows matter most for ecommerce?', answer: `Start with the welcome series, abandoned cart and checkout, and post-purchase flows, because they trigger on the moments with the highest intent. Then add browse abandonment, replenishment or win-back, and a VIP flow for repeat customers.` },
-      { question: 'How often should an ecommerce store send email campaigns?', answer: `It depends on how engaged your list is and how often you have something worth saying. Many stores send weekly; the right answer is the most often you can send while opens stay healthy and unsubscribes and spam complaints stay low. Engaged segments can hear from you more often than the whole list.` },
-      { question: 'Is Klaviyo the best email platform for Shopify?', answer: `Klaviyo is the platform we use for Shopify brands because it syncs Shopify orders, products and browsing data, which the best flows depend on. Our Klaviyo agency page covers how we set it up and run it.` },
-      { question: 'Do you also run SMS marketing?', answer: `Yes. SMS is built alongside email in Klaviyo, with proper consent collection, and used for the moments where speed matters, such as cart reminders and launches.` },
-      { question: 'How much does ecommerce email marketing cost?', answer: `Email is usually part of a wider growth engagement. Brand Scaling quotes after the free Brand Growth Audit, because the scope depends on your list, platform and how much of the flow and campaign work is already in place.` }
-    ],
-    related: ['/klaviyo-email-sms-agency', '/retention-marketing-agency', '/tools/ltv-calculator', '/shopify-marketing-agency', '/ecommerce-advertising', '/blog/ecommerce-email-flows'],
-    cta: { heading: 'Get your email flows reviewed', text: 'Book a free Brand Growth Audit. We check your flows, list growth and deliverability alongside your ads, and show what to fix first.' },
-    serviceType: 'Ecommerce email and SMS marketing for DTC brands'
   },
   {
     path: '/shopify-migration-agency',

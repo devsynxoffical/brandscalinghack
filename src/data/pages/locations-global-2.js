@@ -131,7 +131,7 @@ Every engagement starts with a free Brand Growth Audit with Gaurav over video. T
         answer: 'No. We work in English. If Quebec matters to your sales, French ads, a French store and French emails need a native writer or reviewer on your side. We plan the angles, build separate French and English campaigns, and read the results, so each language is judged on its own numbers and not blended into one average.'
       }
     ],
-    related: ['/locations', '/locations/toronto', '/locations/vancouver', '/locations/new-york', '/meta-ads-agency', '/klaviyo-email-sms-agency', '/tools/break-even-roas-calculator'],
+    related: ['/locations', '/locations/toronto', '/locations/vancouver', '/locations/new-york', '/meta-ads-agency', '/klaviyo-agency', '/tools/break-even-roas-calculator'],
     cta: {
       heading: 'Book a free Brand Growth Audit for your Canadian store',
       text: 'Meet Gaurav on a video call. We review your ad account, creative, store and pre-tax unit economics in CAD, and tell you what to fix first.'
@@ -408,7 +408,7 @@ The split of work is simple. We own strategy, account structure, media buying, c
         answer: 'Under section 25 of the TDDDG, advertising pixels generally need consent before they fire. Visitors who decline are invisible to the browser pixel, so Meta reports fewer purchases than Shopify records. We set up the consent tool with the Conversions API, respect consent choices, and judge the account on blended revenue and MER, not on platform ROAS alone.'
       }
     ],
-    related: ['/locations', '/locations/berlin', '/locations/united-kingdom', '/locations/london', '/meta-ads-agency', '/glossary/conversions-api', '/tools/break-even-roas-calculator'],
+    related: ['/locations', '/locations/berlin', '/locations/united-kingdom', '/locations/london', '/meta-ads-agency', '/glossary/attribution', '/tools/break-even-roas-calculator'],
     cta: {
       heading: 'Book a free Brand Growth Audit, in English',
       text: 'Meet Gaurav on a video call in your afternoon. We review your ad account, creative, store and margins after VAT and returns, and tell you what to fix first.'
@@ -552,7 +552,7 @@ Pricing is quoted after the audit. We work with brands spending at least $10K to
         answer: 'We can run them, but we do not write them. We work in English and plan the angles, structure and tests. The German wording needs a native writer or reviewer on your side, who signs off every ad, page and email before launch. We then manage the campaigns and report the results in English.'
       }
     ],
-    related: ['/locations/germany', '/locations', '/locations/london', '/locations/new-york', '/meta-ads-agency', '/creative-strategy-agency', '/glossary/mer'],
+    related: ['/locations/germany', '/locations', '/locations/london', '/locations/new-york', '/meta-ads-agency', '/creative-strategy-agency', '/glossary/ecommerce-kpis'],
     cta: {
       heading: 'Book a free Brand Growth Audit in your Berlin afternoon',
       text: 'Meet Gaurav on a video call, in English, between 3pm and 6pm your time. We review your ad account, creative, store and margins, and tell you what to fix first.'

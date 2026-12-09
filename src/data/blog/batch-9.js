@@ -30,7 +30,7 @@ export default [
       { href: '/blog/how-to-find-winning-products', title: 'How to Find Winning Products', text: 'The research and testing process that comes before the ads.' },
       { href: '/tools/break-even-roas-calculator', title: 'Break-Even ROAS Calculator', text: 'Work out the lowest ROAS your store can run at before you spend.' },
       { href: '/case-studies/dropshipping-dtc', title: 'Dropshipping Case Studies', text: 'Dashboard proof from the dropshipping stores quoted in this guide.' },
-      { href: '/ecommerce-advertising', title: 'Ecommerce Advertising Agency', text: 'Have Meta, TikTok and Google run for your store as one plan.' },
+      { href: '/ecommerce-ppc-agency', title: 'Ecommerce Advertising Agency', text: 'Have Meta, TikTok and Google run for your store as one plan.' },
       { href: '/blog/meta-ads-library', title: 'Facebook Ad Library Guide', text: 'How to find long-running competitor ads to test.' }
     ],
     author,

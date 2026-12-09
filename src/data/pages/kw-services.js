@@ -78,7 +78,7 @@ As an Amazon marketing agency we plan Amazon with the rest of your growth: Amazo
       { question: 'Should a DTC brand sell on Amazon?', answer: 'Often yes, if people search for your product type on Amazon and your margins can carry the referral and fulfilment fees. Amazon captures demand that already exists. The risk is that it competes with your own store, so pricing and promotions need to be planned across both channels.' },
       { question: 'How do I start working with Brand Scaling on Amazon?', answer: 'Book a free Brand Growth Audit. We review your products, margins, Amazon fees, campaigns and your other channels, and give you a plan in priority order. If Amazon is not the right next step for your brand, we will say so and tell you what would help more.' }
     ],
-    related: ['/tools/fba-calculator', '/tools/roas-to-acos-calculator', '/ecommerce-advertising', '/shopify-agency', '/growth', '/'],
+    related: ['/tools/fba-calculator', '/tools/roas-to-acos-calculator', '/ecommerce-ppc-agency', '/shopify-agency', '/growth', '/'],
     cta: { heading: 'Selling on Amazon and Shopify?', text: 'Book a free Brand Growth Audit. We map profit per product across both channels and show where your ad budget should go first.' },
     serviceType: 'Amazon marketing and Amazon PPC management for DTC brands'
   },

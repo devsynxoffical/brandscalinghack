@@ -29,15 +29,14 @@ Brand Scaling works with DTC and ecommerce brands doing about $20K to $2M+ per m
 - [Agency vs freelancer media buyer](https://www.brandscalinghacks.com/compare/agency-vs-freelancer-media-buyer): what each covers and which fits your stage
 - [Direct-response video creatives and UGC](https://www.brandscalinghacks.com/viral-creatives): 30 to 50+ angle iterations per month
 - [Google Shopping Ads](https://www.brandscalinghacks.com/google-shopping-ads-agency): Google Shopping ads agency for DTC brands: Merchant Center feeds, Performance Max, brand vs non-brand split and target ROAS set from your real margins.
-- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency): Klaviyo agency for DTC brands: email and SMS flows, campaigns, segmentation and deliverability built to lift LTV so your paid ads can afford a higher CAC.
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency): Klaviyo agency and ecommerce email marketing agency for DTC brands: flows, campaigns, list growth and deliverability that lift LTV and blended ROAS.
 - [Affiliate Program Management](https://www.brandscalinghacks.com/dtc-affiliate-program-management): DTC affiliate program management, done for you: creator recruiting, commissions, tracking, payouts, fraud checks and partnership ads on the best content.
 - [Influencer Marketing](https://www.brandscalinghacks.com/influencer-marketing-agency): Ecommerce influencer marketing agency for DTC brands: creator seeding, paid partnerships, whitelisted ads and usage rights, measured on new-customer CAC.
 - [Creative Strategy](https://www.brandscalinghacks.com/creative-strategy-agency): Ecommerce creative strategy for DTC ad accounts: angle research, a 45+ hook and angle matrix, briefs, weekly testing and iteration on winning ads.
 - [Meta Ads Audit](https://www.brandscalinghacks.com/meta-ads-audit): A Meta ads audit for DTC brands: account structure, CAPI and event match quality, creative fatigue, bidding and break-even ROAS, with a 90-day plan.
 - [Retention Marketing](https://www.brandscalinghacks.com/retention-marketing-agency): Ecommerce retention marketing for DTC brands: cohorts, post-purchase, subscriptions, loyalty, win-back, email and SMS, built to raise LTV and allowed CAC.
 - [BFCM Ads Management](https://www.brandscalinghacks.com/bfcm-ads-management): Done-for-you BFCM ads management: Q4 planning, a creative bank, early access, peak campaign structure, cost controls and a December follow-on plan.
-- [Ecommerce advertising agency](https://www.brandscalinghacks.com/ecommerce-advertising): Meta, TikTok and Google ads for DTC brands
-- [Ecommerce email marketing](https://www.brandscalinghacks.com/ecommerce-email-marketing): Klaviyo flows and campaigns for DTC brands
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency): Google Shopping, Performance Max, Meta and TikTok ads for DTC brands, run as one plan
 - [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency): diagnose and fix falling ROAS on Meta and TikTok
 
 ## Services by industry
@@ -118,21 +117,10 @@ Brand Scaling works with DTC and ecommerce brands doing about $20K to $2M+ per m
 
 ## Glossary
 - [Ecommerce marketing glossary](https://www.brandscalinghacks.com/glossary)
-- [What Is MER? Marketing Efficiency Ratio](https://www.brandscalinghacks.com/glossary/mer)
-- [What Is CAC? Customer Acquisition Cost](https://www.brandscalinghacks.com/glossary/cac)
-- [What Is LTV? Customer Lifetime Value Formula](https://www.brandscalinghacks.com/glossary/ltv)
-- [What Is AOV? Average Order Value Formula](https://www.brandscalinghacks.com/glossary/aov)
-- [What Is CPM? Cost Per Mille in Meta Ads](https://www.brandscalinghacks.com/glossary/cpm)
-- [What Is CPC? Cost Per Click Formula](https://www.brandscalinghacks.com/glossary/cpc)
-- [What Is CTR? Click-Through Rate Formula](https://www.brandscalinghacks.com/glossary/ctr)
-- [Ecommerce Conversion Rate: Formula and Fixes](https://www.brandscalinghacks.com/glossary/conversion-rate)
-- [Advantage Plus Shopping Campaigns Explained](https://www.brandscalinghacks.com/glossary/advantage-plus)
-- [Conversions API Explained for Shopify](https://www.brandscalinghacks.com/glossary/conversions-api)
-- [Attribution Window: Meaning and Settings](https://www.brandscalinghacks.com/glossary/attribution-window)
-- [Creative Fatigue: How to Spot and Fix It](https://www.brandscalinghacks.com/glossary/creative-fatigue)
-- [What Is UGC? User-Generated Content Ads](https://www.brandscalinghacks.com/glossary/ugc)
-- [Contribution Margin: Formula for DTC Brands](https://www.brandscalinghacks.com/glossary/contribution-margin)
-- [Blended ROAS: Formula and How to Use It](https://www.brandscalinghacks.com/glossary/blended-roas)
+- [Ecommerce KPIs: MER, CAC, LTV, AOV, contribution margin, conversion rate](https://www.brandscalinghacks.com/glossary/ecommerce-kpis)
+- [Meta Ads Metrics: CPM, CPC, CTR, Advantage+, creative fatigue, UGC](https://www.brandscalinghacks.com/glossary/meta-ads-metrics)
+- [Ecommerce Attribution: blended ROAS, attribution windows, Conversions API](https://www.brandscalinghacks.com/glossary/attribution)
+- [Shopify Terms: Shop Pay, Shopify Payments, Flow, Collective, Capital, bundle pricing, 3PL, CPG](https://www.brandscalinghacks.com/glossary/shopify-terms)
 
 ## Guides
 - [TikTok Shop Affiliate Commission: How to Set Your Rate From Your Margins](https://www.brandscalinghacks.com/blog/tiktok-shop-affiliate-commission)
@@ -210,14 +198,6 @@ Brand Scaling works with DTC and ecommerce brands doing about $20K to $2M+ per m
 - [GEO Experts: Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts): crawler access, brand facts and mentions for ChatGPT, Perplexity and Copilot
 
 ### Glossary
-- [Shop Pay: What It Is and How It Works for DTC Stores](https://www.brandscalinghacks.com/glossary/shop-pay)
-- [Shopify Payments: Fees, Setup and How It Compares With Stripe](https://www.brandscalinghacks.com/glossary/shopify-payments)
-- [Shopify Collective: How It Works for Suppliers and Retailers](https://www.brandscalinghacks.com/glossary/shopify-collective)
-- [Shopify Capital: How It Works, Eligibility and Repayment](https://www.brandscalinghacks.com/glossary/shopify-capital)
-- [Shopify Flow: Triggers, Conditions, Actions and DTC Examples](https://www.brandscalinghacks.com/glossary/shopify-flow)
-- [CPG Meaning: What Consumer Packaged Goods Are and How They Sell Online](https://www.brandscalinghacks.com/glossary/cpg)
-- [What Is a 3PL? Third-Party Logistics for Ecommerce Brands](https://www.brandscalinghacks.com/glossary/3pl)
-- [Bundle Pricing: How to Price Product Bundles Profitably](https://www.brandscalinghacks.com/glossary/bundle-pricing)
 
 ### Comparisons
 - [Shopify Free Trial: How Long It Lasts and What to Do With It](https://www.brandscalinghacks.com/shopify-free-trial)

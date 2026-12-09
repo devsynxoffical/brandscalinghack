@@ -270,7 +270,7 @@ We have not published Google Shopping case studies, so we will not promise you a
       { question: 'How much does a Google Shopping ads agency cost?', answer: 'Brand Scaling charges a monthly fee quoted after a free Brand Growth Audit, and your ad spend is paid directly to Google. We do not publish fixed prices because a store with a clean feed and a handful of products needs far less work than a large catalogue with feed and tracking problems.' },
       { question: 'How long does Google Shopping take to work?', answer: 'It depends on how much search demand exists for your products and how good the feed is. Fixing the feed and tracking comes first, then campaigns need time to gather conversions before targets are tightened. Judge the first month on conversion data quality and cost per order, not on ROAS alone.' }
     ],
-    related: ['/ecommerce-advertising', '/meta-ads-agency', '/compare/meta-ads-vs-google-ads', '/tools/break-even-roas-calculator', '/glossary/blended-roas', '/services', '/tools/break-even-cpa-calculator'],
+    related: ['/ecommerce-ppc-agency', '/meta-ads-agency', '/compare/meta-ads-vs-google-ads', '/tools/break-even-roas-calculator', '/glossary/attribution', '/services', '/tools/break-even-cpa-calculator'],
     cta: {
       heading: 'See where your Google Shopping budget really goes',
       text: 'Book a Brand Growth Audit. We will review your feed, split your branded and non-branded spend and set a target ROAS from your actual margins.'
@@ -401,12 +401,13 @@ CRO agencies usually charge a monthly retainer, a fixed project fee for an audit
   },
 
   {
-    path: '/klaviyo-email-sms-agency',
-    updated: '2026-11-30',
+    path: '/klaviyo-agency',
+    updated: '2026-12-09',
     kind: 'service',
     primaryKeyword: 'klaviyo agency',
-    titleTag: 'Klaviyo Agency for Email and SMS | Brand Scaling',
-    metaDescription: 'Klaviyo agency for DTC brands: email and SMS flows, campaigns, segmentation and deliverability built to lift LTV so your paid ads can afford a higher CAC.',
+    secondaryKeywords: ['ecommerce email marketing agency', 'klaviyo email marketing agency', 'klaviyo marketing agency', 'email marketing agency for ecommerce', 'klaviyo sms agency'],
+    titleTag: 'Klaviyo Agency for Ecommerce Email and SMS | Brand Scaling',
+    metaDescription: 'Klaviyo agency and ecommerce email marketing agency for DTC brands: flows, campaigns, list growth and deliverability that lift LTV and blended ROAS.',
     h1: 'Klaviyo Agency for DTC Brands That Pay for Every New Customer',
     eyebrow: 'Klaviyo Email and SMS',
     quickAnswer: {
@@ -440,10 +441,12 @@ In practice, a stronger email and SMS programme means you can accept a higher fi
       },
       {
         id: 'campaigns-segmentation',
-        h2: 'Campaigns and segmentation',
+        h2: 'Campaign calendar and list growth',
         content: `Flows catch behaviour; campaigns create demand. We plan a monthly calendar of product launches, education, social proof, restocks and promotions, with BFCM and Q4 planned well ahead.
 
-Segmentation decides who gets what. Engaged subscribers who have never bought get different messages from repeat customers. VIPs see launches first. People who bought one product get content about the products that pair with it. Sending to fewer, more engaged people usually earns more revenue per send and protects your sender reputation.`
+Segmentation decides who gets what. Engaged subscribers who have never bought get different messages from repeat customers. VIPs see launches first. People who bought one product get content about the products that pair with it. Sending to fewer, more engaged people usually earns more revenue per send and protects your sender reputation.
+
+List growth feeds everything above. We set up sign-up forms and pop-ups on the store with an offer that matches your ads, collect email first and SMS consent second, and send new subscribers straight into the welcome series. Paid traffic that does not buy on the first visit is the cheapest source of new subscribers you have, so the form is tested like any other part of the page: timing, offer and how it behaves on mobile.`
       },
       {
         id: 'deliverability',
@@ -460,6 +463,29 @@ For SMS, we keep frequency lower than email and use it for messages that are tim
 We report email and SMS in three ways so the numbers are not flattering by accident. First, flow and campaign revenue inside Klaviyo, read against Shopify orders. Second, repeat purchase rate and time between orders by cohort, which show whether customers are actually coming back more. Third, a holdout on key flows where traffic allows, so a small group does not receive the flow and the difference shows the real lift. The last one is the number that should change how much you let your ads spend per new customer.`
       },
       {
+        id: 'results',
+        h2: 'Results: email revenue share before and after',
+        content: `The number we track first is email revenue share: the revenue Klaviyo attributes to flows and campaigns, divided by total Shopify revenue for the same period. We record it in the audit before we change anything, so there is a clear before figure, and then report it every month next to repeat purchase rate.
+
+We read that share with care. A higher share is only good news if total revenue and repeat orders also grew, because email can claim sales that would have happened anyway. That is why the monthly report shows the before and after figure for flows and campaigns separately, the holdout result where traffic allows, and the change in repeat purchase rate. We have not published email case studies yet, so you will not find a headline percentage here. Your own baseline from the audit is the figure we commit to improving.`,
+        table: {
+          headers: ['What we compare', 'Before (audit)', 'After (each month)'],
+          rows: [
+            ['Email revenue share', 'Klaviyo revenue as a share of Shopify revenue', 'Same measure, flows and campaigns shown separately'],
+            ['Flow coverage', 'Which core flows are live and sending', 'Flows rebuilt, with revenue per recipient for each'],
+            ['Repeat purchase rate', 'Share of customers who order again, by cohort', 'Same cohorts, tracked month by month'],
+            ['List health', 'Engaged subscribers, bounce and complaint rates', 'Same measures after clean-up and new sign-up forms']
+          ]
+        }
+      },
+      {
+        id: 'email-and-meta-ads',
+        h2: 'How email works with Meta ads and blended ROAS',
+        content: `Meta reports the return on each campaign. Blended ROAS is total store revenue divided by total ad spend, so it includes every order that email and SMS bring in without another paid click. When flows recover carts and bring customers back, revenue rises while ad spend stays the same, and blended ROAS goes up even if the ROAS inside Ads Manager does not move.
+
+That changes how the ad account can be run. With email recovering more first orders and driving repeat ones, prospecting campaigns can work to a lower first-order ROAS target and still leave the business profitable. We plan both channels together: the welcome offer matches the ad the subscriber came from, launch emails go out the same week as the launch creative, and engaged email segments are synced to Meta as audiences to exclude or to model from.`
+      },
+      {
         id: 'process',
         h2: 'How a Klaviyo engagement runs',
         list: [
@@ -472,7 +498,7 @@ We report email and SMS in three ways so the numbers are not flattering by accid
       },
       {
         id: 'pricing',
-        h2: 'Pricing and fit',
+        h2: 'Klaviyo agency pricing and fit',
         content: `Klaviyo agencies usually charge a monthly retainer, a project fee for the initial flow build, a share of email and SMS revenue, or a mix. Klaviyo's own subscription is billed separately by Klaviyo. We quote after a Brand Growth Audit with Gaurav.
 
 This service fits brands with a product people buy more than once, or a range wide enough to cross-sell, typically doing about $20K to $2M+ a month. We have not published email or SMS case studies, so we will not promise you a percentage of revenue from Klaviyo. In the audit we show you what your current flows are missing and what we would build first.`
@@ -500,6 +526,26 @@ This service fits brands with a product people buy more than once, or a range wi
     ],
     faqs: [
       {
+        question: 'How much does a Klaviyo agency cost?',
+        answer: 'Klaviyo agencies usually charge a monthly retainer, a one-off project fee for the first flow build, a share of email and SMS revenue, or a mix of these. Your Klaviyo subscription is billed separately by Klaviyo. Brand Scaling quotes after a free Brand Growth Audit, because the fee depends on your list size and what is already built.'
+      },
+      {
+        question: 'How long until Klaviyo flows make money?',
+        answer: 'Flows start sending as soon as they are switched on, so a welcome series or abandoned checkout flow can recover orders from its first week. We rebuild the core flows in the first two to six weeks, starting with the ones closest to a purchase. A fair read of the lift takes at least one full month of data.'
+      },
+      {
+        question: 'Can you migrate us from Mailchimp to Klaviyo?',
+        answer: 'Yes. A migration moves your subscribers, consent status, suppression lists and sign-up forms into Klaviyo, connects Shopify so order and browsing data sync, then rebuilds your automations as Klaviyo flows. We warm up sending gradually after the move so inbox placement holds, and we keep the old account until the new one is proven.'
+      },
+      {
+        question: 'Who writes and designs the emails?',
+        answer: 'We do. Copy, design and build for flows and campaigns are part of the service, written by the same team that works on your ads, so the offers and the tone match. You approve the first templates and any new campaign before it sends, and you keep ownership of the Klaviyo account and everything in it.'
+      },
+      {
+        question: 'Are you a Klaviyo partner?',
+        answer: 'Klaviyo runs a partner programme with a public directory of agencies. We do not show a Klaviyo partner badge on this site, and we would rather you judge the work itself. On the audit call we walk through your account, show you what we would rebuild first and explain why, before you commit to anything.'
+      },
+      {
         question: 'Which Klaviyo flows should a Shopify store set up first?',
         answer: 'Start with the flows closest to a purchase: welcome series, abandoned checkout and abandoned cart. Then add post-purchase, browse abandonment, replenishment for consumable products and win-back. These cover the main points where a shopper is about to buy or about to drift away, and they keep running without weekly effort.'
       },
@@ -522,7 +568,7 @@ This service fits brands with a product people buy more than once, or a range wi
       { question: 'How much does a Klaviyo agency cost?', answer: 'Brand Scaling quotes a monthly fee after a free Brand Growth Audit, based on how many flows need building, how often you send campaigns and whether SMS is included. Klaviyo charges separately for the platform. We do not publish fixed prices because a new account and a mature list need very different amounts of work.' },
       { question: 'How long does it take to set up Klaviyo flows?', answer: 'The core flows come first: welcome, abandoned cart and checkout, browse abandonment and post-purchase. How long they take depends on your products, how much design is needed and the state of your list. Campaigns, segmentation and SMS are layered on once the core flows are live and tested.' }
     ],
-    related: ['/ecommerce-email-marketing', '/retention-marketing-agency', '/blog/ecommerce-email-flows', '/tools/ltv-calculator', '/glossary/ltv', '/services', '/tools/break-even-cpa-calculator'],
+    related: ['/klaviyo-agency', '/retention-marketing-agency', '/blog/ecommerce-email-flows', '/tools/ltv-calculator', '/glossary/ecommerce-kpis', '/services', '/tools/break-even-cpa-calculator'],
     cta: {
       heading: 'See what your Klaviyo account is missing',
       text: 'Book a Brand Growth Audit. We will review your flows, segments and deliverability and show you how retention changes the CAC your ads can afford.'
@@ -639,7 +685,7 @@ We quote after a Brand Growth Audit with Gaurav. We have not published affiliate
         answer: 'They overlap. Affiliate programmes pay mainly on commission and scale through many partners. Influencer marketing usually means fixed fees for planned content from fewer, larger creators. Many brands use both, with influencer work covered on our influencer marketing agency page and affiliates handled as an always-on channel.'
       }
     ],
-    related: ['/blog/dtc-affiliate-program', '/influencer-marketing-agency', '/tiktok-shop-agency', '/viral-creatives', '/glossary/ugc', '/services'],
+    related: ['/blog/dtc-affiliate-program', '/influencer-marketing-agency', '/tiktok-shop-agency', '/viral-creatives', '/glossary/meta-ads-metrics', '/services'],
     cta: {
       heading: 'Hand off your affiliate programme',
       text: 'Book a Brand Growth Audit. Gaurav will review your margins, current partners and content and show you how a managed programme would plug into your paid ads.'

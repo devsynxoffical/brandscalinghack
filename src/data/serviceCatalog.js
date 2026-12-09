@@ -36,7 +36,7 @@ export const SERVICE_CATALOG = [
     items: [
       { name: 'Google Shopping ads', text: 'Merchant Center feeds and Shopping campaigns set from real margins.', href: '/google-shopping-ads-agency', match: 'google shopping' },
       { name: 'Performance Max campaigns', text: 'PMax with brand and non-brand split so it does not cannibalise search.', href: '/google-shopping-ads-agency', match: 'performance max|pmax' },
-      { name: 'Ecommerce advertising and PPC', text: 'Meta, TikTok and Google run as one plan, with budgets set from break-even ROAS.', href: '/ecommerce-advertising', match: 'ecommerce (advertising|ads agency|ppc)|google ads? (agency|agencies)' }
+      { name: 'Ecommerce PPC agency', text: 'Meta, TikTok and Google run as one plan, with budgets set from break-even ROAS.', href: '/ecommerce-ppc-agency', match: 'ecommerce (advertising|ads agency|ppc)|google ads? (agency|agencies)' }
     ]
   },
   {
@@ -73,9 +73,8 @@ export const SERVICE_CATALOG = [
     items: [
       { name: 'Influencer marketing and whitelisting', text: 'Creator seeding, paid partnerships and whitelisted ads with usage rights.', href: '/influencer-marketing-agency', match: 'influencer|whitelist' },
       { name: 'Affiliate program management', text: 'Commissions, tracking, payouts and fraud checks for DTC affiliates.', href: '/dtc-affiliate-program-management', match: 'affiliate (program|marketing)' },
-      { name: 'Ecommerce email marketing', text: 'Welcome, abandoned cart, post-purchase and win-back flows, plus deliverability.', href: '/ecommerce-email-marketing', match: 'email marketing' },
-      { name: 'Klaviyo agency', text: 'Klaviyo set-up, flows, campaigns and segmentation for Shopify brands.', href: '/klaviyo-email-sms-agency', match: 'klaviyo' },
-      { name: 'SMS marketing', text: 'Consent-safe SMS campaigns and flows that lift repeat purchase.', href: '/klaviyo-email-sms-agency', match: '\\bsms\\b' },
+      { name: 'Klaviyo agency', text: 'Ecommerce email marketing in Klaviyo: flows, campaigns, list growth and deliverability.', href: '/klaviyo-agency', match: 'klaviyo|email marketing' },
+      { name: 'SMS marketing', text: 'Consent-safe SMS campaigns and flows that lift repeat purchase.', href: '/klaviyo-agency', match: '\\bsms\\b' },
       { name: 'Retention marketing', text: 'Cohorts, subscriptions, loyalty and win-back to raise LTV.', href: '/retention-marketing-agency', match: 'retention|loyalty|win-?back|subscription' }
     ]
   },

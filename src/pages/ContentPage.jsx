@@ -20,6 +20,13 @@ const paras = (text) => String(text || '').split(/\n\s*\n/).map((p) => p.trim())
 // services, industries, tools, glossary terms, comparisons, benchmarks and their hubs.
 export default function ContentPage({ path, onNavigate, onOpenBooking }) {
   const page = contentPageByPath(path);
+  // Old single-term glossary URLs 301 to a guide section (#term): scroll to it once rendered
+  useEffect(() => {
+    const id = typeof window !== 'undefined' ? window.location.hash.slice(1) : '';
+    if (!id) return undefined;
+    const t = setTimeout(() => { const el = document.getElementById(id); if (el) el.scrollIntoView(); }, 400);
+    return () => clearTimeout(t);
+  }, [path]);
   const [openFaq, setOpenFaq] = useState(0);
 
   useEffect(() => {

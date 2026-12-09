@@ -184,7 +184,7 @@ Finally, write down the real numbers while they are fresh: orders, AOV, contribu
     relatedLinks: [
       { href: '/cro-agency', title: 'Ecommerce CRO agency', text: 'Product page, offer and checkout testing built for paid traffic.' },
       { href: '/tools/profit-margin-calculator', title: 'Profit Margin Calculator', text: 'Enter price and costs to see gross, contribution and net margin per order.' },
-      { href: '/glossary/contribution-margin', title: 'What Is Contribution Margin?', text: 'The margin that tells you what each order can afford to spend on ads.' },
+      { href: '/glossary/ecommerce-kpis', title: 'What Is Contribution Margin?', text: 'The margin that tells you what each order can afford to spend on ads.' },
       { href: '/tools/break-even-roas-calculator', title: 'Break-Even ROAS Calculator', text: 'Turn your margin into the ROAS your ads need to make money.' },
       { href: '/cases/dropshipping-case-study-185936-in-21-days', title: '$185,936 in 21 Days at 56% Margin', text: 'A store scaled while keeping profit margin in view.' }
     ],

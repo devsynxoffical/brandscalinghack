@@ -21,6 +21,7 @@ import KwTools2 from './pages/kw-tools-2.js';
 import KwShopifyCompare from './pages/kw-shopify-compare.js';
 import KwShopifyGlossary from './pages/kw-shopify-glossary.js';
 import searchServices from './pages/search-services.js';
+import { buildGlossaryGuides, mapGlossaryHref } from './pages/glossary-guides.js';
 import locationsGlobal1 from './pages/locations-global-1.js';
 import locationsGlobal2 from './pages/locations-global-2.js';
 import locationsGlobal3 from './pages/locations-global-3.js';
@@ -39,13 +40,19 @@ export const KIND_HUB = {
   location: { path: '/locations', name: 'Locations' }
 };
 
-const LEAF_PAGES = [...services1, ...services2, ...services3, ...industry1, ...industry2, ...glossary, ...compareBenchmarks, ...tools, ...tools2, ...kwCalculators, ...kwServices, ...KwTools1, ...KwEcomCompare, ...KwTools2, ...KwShopifyCompare, ...KwShopifyGlossary, ...searchServices]
+const LEAF_PAGES_RAW = [...services1, ...services2, ...services3, ...industry1, ...industry2, ...glossary, ...compareBenchmarks, ...tools, ...tools2, ...kwCalculators, ...kwServices, ...KwTools1, ...KwEcomCompare, ...KwTools2, ...KwShopifyCompare, ...KwShopifyGlossary, ...searchServices]
   .map((p) => ({ ...p, published: p.published || CONTENT_PUBLISHED, updated: p.updated || CONTENT_PUBLISHED }))
   .map((p) => (p.path === '/tools/discount-break-even-calculator' || p.path === '/tools/profit-margin-calculator' ? { ...p, published: '2026-11-09', updated: p.updated > '2026-11-09' ? p.updated : '2026-11-09' } : p))
   .map((p) => (p.path === '/tools/tiktok-shop-break-even-roas-calculator' ? { ...p, published: '2026-11-12', updated: p.updated > '2026-11-12' ? p.updated : '2026-11-12' } : p))
   .concat([...locationsUs, ...locationsIntl, ...locationsGlobal1, ...locationsGlobal2, ...locationsGlobal3].map((p) => ({ ...p, published: p.published || '2026-11-06', updated: p.updated || '2026-11-06' })))
   // AEO key-facts table first on the main lane service pages (29 Nov 2026)
   .map((p) => { const kf = keyFactsSection(p.path); return kf ? { ...p, updated: p.updated > '2026-11-29' ? p.updated : '2026-11-29', sections: [kf, ...(p.sections || [])] } : p; });
+
+// 9 Dec 2026: single-term glossary pages are merged into guides; links to the old term URLs
+// are mapped to the guide and de-duplicated.
+const TERM_PAGES = LEAF_PAGES_RAW.filter((p) => p.kind === 'glossary' && p.term);
+const LEAF_PAGES = [...LEAF_PAGES_RAW.filter((p) => !(p.kind === 'glossary' && p.term)), ...buildGlossaryGuides(TERM_PAGES)]
+  .map((p) => ({ ...p, related: [...new Set((p.related || []).map(mapGlossaryHref))].filter((h) => h !== p.path) }));
 
 const byKind = (kind) => LEAF_PAGES.filter((p) => p.kind === kind);
 const card = (p) => ({ href: p.path, title: p.term ? `${p.term.name}${p.term.alternateName && p.term.alternateName !== p.term.name ? ` (${p.term.alternateName})` : ''}` : p.h1, text: p.term ? p.term.shortDefinition : p.quickAnswer.answer.split(/(?<=\.)\s/)[0] });
@@ -186,7 +193,7 @@ When a store has a proven product and wants to scale it with paid ads, our drops
     eyebrow: 'Glossary',
     quickAnswer: {
       question: 'What ecommerce marketing terms should a DTC founder know?',
-      answer: 'The core set is MER, ROAS, CAC, LTV, AOV, contribution margin and conversion rate for the economics, plus CPM, CPC and CTR for ad delivery, and Advantage+, Conversions API, attribution windows and creative fatigue for how Meta works today. Each term below has a plain definition, the formula where one exists and an example.'
+      answer: 'The core set is MER, ROAS, CAC, LTV, AOV, contribution margin and conversion rate for the economics, plus CPM, CPC and CTR for ad delivery, and Advantage+, Conversions API, attribution windows and creative fatigue for how Meta works today. The four guides below group these terms, each with a plain definition, the formula where one exists and an example.'
     },
     intro: `This ecommerce marketing glossary explains the terms we use every day when we run ads and stores for DTC brands. Each entry gives a one-line definition, the formula where there is one, a worked example and the decision the number should drive.\n\nThe terms link to the free calculators where you can work out your own numbers, and to the guides that go deeper.`,
     sections: [],
@@ -254,7 +261,7 @@ When a store has a proven product and wants to scale it with paid ads, our drops
       { question: 'Why not use industry-wide benchmark reports?', answer: 'Many reports mix brands of every size, margin and attribution setup, and some cannot be checked at all. We prefer a smaller set of numbers we can prove with screenshots. When you compare yourself with any benchmark, compare against your own break-even ROAS and MER trend first.' },
       { question: 'Will you publish CPM, conversion rate and CAC benchmarks?', answer: 'Yes, once we have enough accounts measured the same way to publish them honestly. Until then, use the free conversion rate, CAC and Meta ads budget calculators to work from your own data, which is more useful for decisions than any average.' }
     ],
-    related: ['/case-studies', '/blog/what-is-roas', '/tools/break-even-roas-calculator', '/glossary/blended-roas'],
+    related: ['/case-studies', '/blog/what-is-roas', '/tools/break-even-roas-calculator', '/glossary/attribution'],
     cta: { heading: 'See how your account compares', text: 'Book a Brand Growth Audit and we will compare your ROAS, MER and CAC with your own break-even point and with what we see across client accounts.' }
   },
   {
@@ -282,7 +289,7 @@ When a store has a proven product and wants to scale it with paid ads, our drops
   }
 ];
 
-const HUB_UPDATED = { '/benchmarks': '2026-11-09', '/tools': '2026-12-01', '/dropshipping': '2026-12-01', '/locations': '2026-12-07', '/services': '2026-12-07' };
+const HUB_UPDATED = { '/benchmarks': '2026-11-09', '/tools': '2026-12-01', '/dropshipping': '2026-12-01', '/locations': '2026-12-07', '/services': '2026-12-09', '/glossary': '2026-12-09' };
 
 // Cards for the /dropshipping hub: dropshipping guides (blog) and tool review pages
 const DROPSHIP_GUIDES = [
@@ -317,7 +324,7 @@ const hubWithChildren = (h) => {
     updated: HUB_UPDATED[h.path] || CONTENT_PUBLISHED,
     children: items,
     // children are prepended as the first section so the hub always leads with its links
-    sections: [{ id: 'all', h2: h.childKind === 'tool' ? 'All calculators' : h.childKind === 'glossary' ? 'All terms' : h.childKind === 'benchmark' ? 'Benchmark reports' : h.childKind === 'location' ? 'Markets we serve' : 'Industries', cards: items }, ...h.sections]
+    sections: [{ id: 'all', h2: h.childKind === 'tool' ? 'All calculators' : h.childKind === 'glossary' ? 'Glossary guides' : h.childKind === 'benchmark' ? 'Benchmark reports' : h.childKind === 'location' ? 'Markets we serve' : 'Industries', cards: items }, ...h.sections]
   };
 };
 

@@ -161,7 +161,7 @@ As a Meta ads agency and DTC marketing agency, we report every account on Shopif
         answer: `Track MER, which is total revenue divided by total ad spend, plus new-customer CAC and contribution margin every week. Confirm your Meta pixel and Conversions API events match Shopify orders. Once those are stable, an attribution tool helps you split budget between channels and creatives instead of guessing whether the whole system works.`
       }
     ],
-    related: ['/dropshipping', '/glossary/mer', '/glossary/conversions-api', '/glossary/blended-roas', '/tools/mer-calculator', '/glossary/attribution-window', '/meta-ads-agency', '/for/dropshipping'],
+    related: ['/dropshipping', '/glossary/ecommerce-kpis', '/glossary/attribution', '/glossary/attribution', '/tools/mer-calculator', '/glossary/attribution', '/meta-ads-agency', '/for/dropshipping'],
     cta: {
       heading: 'Not sure your ad numbers add up?',
       text: 'Book a free Brand Growth Audit. We check your pixel, Conversions API and blended MER, and tell you whether an attribution tool is worth paying for yet.'
@@ -314,7 +314,7 @@ When a product starts to sell steadily, many brands move from pure dropshipping 
         answer: `AutoDS splits plans by number of products listed, from $26.90 a month on monthly billing. Zendrop splits plans by features and listed a free plan, Pro at $49 a month and Plus at $79 a month on 1 December 2026. Compare the features you need on each pricing page, not just the headline price.`
       }
     ],
-    related: ['/dropshipping', '/for/dropshipping', '/blog/how-to-find-winning-products', '/compare/zendrop-review', '/tools/mer-calculator', '/glossary/blended-roas', '/blog/facebook-ads-for-dropshipping', '/compare/shophunter-review'],
+    related: ['/dropshipping', '/for/dropshipping', '/blog/how-to-find-winning-products', '/compare/zendrop-review', '/tools/mer-calculator', '/glossary/attribution', '/blog/facebook-ads-for-dropshipping', '/compare/shophunter-review'],
     cta: {
       heading: 'Found a product that sells?',
       text: 'Book a free Brand Growth Audit. We review your margins, ads and store and show you what it takes to turn a dropshipping winner into a brand.'
@@ -452,7 +452,7 @@ Here is how it compares with two other research tools, using only what each publ
         answer: `Usually not as a daily tool. Once a brand has products that sell, its own data on conversion rate, CAC and MER is far more useful than estimates of competitors' revenue. A tracker can still help with occasional competitor checks or new product launches, but growth comes mainly from creative testing and store conversion.`
       }
     ],
-    related: ['/dropshipping', '/for/dropshipping', '/blog/how-to-find-winning-products', '/compare/koala-inspector-review', '/compare/ecomhunt-review', '/tools/mer-calculator', '/glossary/blended-roas', '/compare/autods-pricing'],
+    related: ['/dropshipping', '/for/dropshipping', '/blog/how-to-find-winning-products', '/compare/koala-inspector-review', '/compare/ecomhunt-review', '/tools/mer-calculator', '/glossary/attribution', '/compare/autods-pricing'],
     cta: {
       heading: 'Found a product, now need it to sell?',
       text: 'Book a free Brand Growth Audit. We review your product, ads and store and show you what to fix before you scale spend.'
@@ -617,7 +617,7 @@ The table compares Koala with two other research tools on facts each published o
         answer: `It depends on the job. For revenue estimates and store tracking with hourly updates, ShopHunter is a web-based option. For daily curated product lists with AliExpress data, Ecomhunt is another. Our reviews of both use only facts each company published on 1 December 2026, so you can compare features and price.`
       }
     ],
-    related: ['/dropshipping', '/for/dropshipping', '/blog/how-to-find-winning-products', '/compare/shophunter-review', '/compare/ecomhunt-review', '/glossary/blended-roas', '/tools/mer-calculator', '/shopify-agency'],
+    related: ['/dropshipping', '/for/dropshipping', '/blog/how-to-find-winning-products', '/compare/shophunter-review', '/compare/ecomhunt-review', '/glossary/attribution', '/tools/mer-calculator', '/shopify-agency'],
     cta: {
       heading: 'Seen what competitors do? Now beat them.',
       text: 'Book a free Brand Growth Audit. We compare your store and ads with your category and show you where the quickest gains are.'
@@ -762,7 +762,7 @@ Here is how Ecomhunt compares with two other research tools, using what each pub
         answer: `Ecomhunt gives you a curated daily feed of products with data attached. Koala Inspector is a Chrome extension that analyzes any Shopify store you open, showing its best sellers, theme, apps, traffic and ads. Koala has a free plan and Premium at $22 a month; Ecomhunt's Basic plan starts at $29 a month on monthly billing.`
       }
     ],
-    related: ['/dropshipping', '/for/dropshipping', '/blog/how-to-find-winning-products', '/compare/koala-inspector-review', '/compare/shophunter-review', '/compare/autods-pricing', '/glossary/blended-roas', '/tools/mer-calculator'],
+    related: ['/dropshipping', '/for/dropshipping', '/blog/how-to-find-winning-products', '/compare/koala-inspector-review', '/compare/shophunter-review', '/compare/autods-pricing', '/glossary/attribution', '/tools/mer-calculator'],
     cta: {
       heading: 'Ready to turn a product into a brand?',
       text: 'Book a free Brand Growth Audit. We look at your product, margins, ads and store, and map out what scaling would take.'

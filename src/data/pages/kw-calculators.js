@@ -85,7 +85,7 @@ If the brand wants a 200% markup instead, the price is $20 x 3 = $60, and the ma
       { question: 'Should markup include shipping costs?', answer: 'Calculate markup on landed product cost, then check that the price also covers outbound shipping, payment fees and returns. If you offer free shipping, add your average shipping cost per order to the product cost before you calculate, otherwise the markup will look healthier than it really is.' },
       { question: 'How does markup affect my ad budget?', answer: 'Markup sets your contribution margin, and contribution margin sets the most you can pay in ads per order. A higher markup raises your break-even CPA and lowers your break-even ROAS, which gives your ads more room to find customers. Use the break-even ROAS calculator once your price is set.' }
     ],
-    related: ['/tools', '/tools/break-even-roas-calculator', '/tools/profit-margin-calculator', '/tools/break-even-cpa-calculator', '/glossary/bundle-pricing', '/ecommerce-advertising'],
+    related: ['/tools', '/tools/break-even-roas-calculator', '/tools/profit-margin-calculator', '/tools/break-even-cpa-calculator', '/glossary/shopify-terms', '/ecommerce-ppc-agency'],
     cta: AUDIT_CTA('Need help setting prices your ads can afford?')
   },
 
@@ -161,7 +161,7 @@ The same campaign has a ROAS of 3.63x ($36,250 / $10,000). That is why ROAS and 
       { question: 'Should ROI include agency fees?', answer: 'Yes, if you are judging the whole investment in marketing. Add agency fees, creative production and tools to ad spend on the investment side. Leaving them out makes ROI look better than it is and makes it hard to compare running ads in-house with hiring an agency.' },
       { question: 'How do I calculate annualized ROI?', answer: 'Annualized ROI adjusts a return to a yearly rate so investments of different lengths can be compared. Divide the amount returned by the amount invested, raise the result to the power of 1 divided by the number of years, and subtract 1. For short marketing tests, plain ROI over the test period is usually enough.' }
     ],
-    related: ['/tools', '/roas-calculator', '/tools/roas-to-acos-calculator', '/tools/mer-calculator', '/blog/what-is-roas', '/ecommerce-advertising'],
+    related: ['/tools', '/roas-calculator', '/tools/roas-to-acos-calculator', '/tools/mer-calculator', '/blog/what-is-roas', '/ecommerce-ppc-agency'],
     cta: AUDIT_CTA('Want to know the real ROI of your ads?')
   },
 
@@ -244,7 +244,7 @@ Replace the illustrative FBA and storage fees with the exact figures for your pr
       { question: 'What is a good profit margin on Amazon FBA?', answer: 'A good margin is one that still leaves profit after ad costs, returns, storage and your fixed costs. Products with thin margins before ads struggle once Sponsored Products spend is added. Use the break-even ACoS in this calculator as your ceiling for ad spend, and aim to run comfortably below it.' },
       { question: 'Does Brand Scaling help with Amazon?', answer: 'Yes. Brand Scaling works with DTC brands on Amazon as well as on their own Shopify stores, so the two channels are planned together rather than competing for the same budget. Every engagement starts with a free Brand Growth Audit of your margins, fees and current ads.' }
     ],
-    related: ['/tools', '/amazon-marketing-agency', '/tools/roas-to-acos-calculator', '/tools/markup-calculator', '/tools/profit-margin-calculator', '/ecommerce-advertising'],
+    related: ['/tools', '/amazon-marketing-agency', '/tools/roas-to-acos-calculator', '/tools/markup-calculator', '/tools/profit-margin-calculator', '/ecommerce-ppc-agency'],
     cta: AUDIT_CTA('Selling on Amazon and your own store?')
   },
 
@@ -406,7 +406,7 @@ If a new creative lifted CTR to 2.0% at the same CPM, the same $600 would buy 1,
       { question: 'What is the difference between CTR and conversion rate?', answer: 'CTR is clicks divided by impressions, so it measures how well the ad earns a click. Conversion rate is orders divided by sessions or clicks, so it measures how well the product page and offer turn visitors into buyers. Both feed cost per purchase, so track them together.' },
       { question: 'Why is my CTR dropping?', answer: 'The usual reason is creative fatigue: the same people have seen the ad several times and stop clicking. Rising frequency alongside falling CTR is the sign. Other causes include broader or colder audiences, seasonal competition and changes to placements. Fresh hooks and angles are the main fix.' }
     ],
-    related: ['/tools', '/tools/cpc-calculator', '/tools/conversion-rate-calculator', '/glossary/creative-fatigue', '/creative-strategy-agency', '/meta-ads-agency'],
+    related: ['/tools', '/tools/cpc-calculator', '/tools/conversion-rate-calculator', '/glossary/meta-ads-metrics', '/creative-strategy-agency', '/meta-ads-agency'],
     cta: AUDIT_CTA('Want ads that earn clicks and sales?')
   },
 
@@ -553,7 +553,7 @@ If the same customer pays with an international card, the rate becomes 4.4% plus
       { question: 'Are Stripe fees the same in every country?', answer: 'No. Stripe publishes different rates by country, payment method and business type, and some businesses have custom pricing. The defaults in this calculator are Stripe\'s standard US card rates. If your dashboard shows a different rate, enter it and the results will update.' },
       { question: 'Should I include payment fees in my break-even ROAS?', answer: 'Yes. Payment processing is a cost on every order, like product and shipping cost. Leave it out and your contribution margin looks higher than it is, which makes your break-even ROAS look lower. Include it as a percentage of order value in the break-even ROAS calculator.' }
     ],
-    related: ['/tools', '/glossary/shopify-payments', '/tools/break-even-roas-calculator', '/tools/profit-margin-calculator', '/tools/markup-calculator', '/shopify-agency'],
+    related: ['/tools', '/glossary/shopify-terms', '/tools/break-even-roas-calculator', '/tools/profit-margin-calculator', '/tools/markup-calculator', '/shopify-agency'],
     cta: AUDIT_CTA('Want every cost per order counted before you scale?')
   }
 ];

@@ -5,7 +5,7 @@ import { InstagramIcon } from '../components/Icons';
 import { allCaseStudies } from '../data/allCaseStudies';
 import { editorialFor } from '../data/caseEditorial';
 import { caseSeo, displayFigures } from '../data/caseFacts';
-import { relatedCases, nicheForCase } from '../data/caseNiches';
+import { relatedCases, nicheForCase, servicesForCase } from '../data/caseNiches';
 import { isIndexableCase } from '../data/caseIndexing';
 import { cleanSeoText } from '../data/seoText';
 import { relatedGuidesFor, pageIdFromHref } from '../data/internalLinks';
@@ -467,6 +467,15 @@ export default function CaseStudyDetailPage({ caseStudyId, onNavigate, onOpenBoo
             </a>
           </p>
         )}
+        <p style={{ textAlign: 'center', marginTop: '18px', color: '#94a3b8', fontSize: '0.95rem', lineHeight: 1.8 }}>
+          Services behind this result:{' '}
+          {servicesForCase(caseStudy).map((svc, i) => (
+            <React.Fragment key={svc.href}>
+              {i > 0 && ' · '}
+              <a href={svc.href} onClick={(e) => { e.preventDefault(); onNavigate && onNavigate(pageIdFromHref(svc.href)); }} style={{ color: '#ff7043', fontWeight: 700, textDecoration: 'none' }}>{svc.label}</a>
+            </React.Fragment>
+          ))}
+        </p>
       </section>
     </div>
   );

@@ -8,7 +8,9 @@ export const MOST_SEARCHED_GROUPS = [
       { href: '/meta-ads-agency', label: 'Meta ads agency' },
       { href: '/tiktok-shop-agency', label: 'TikTok Shop agency' },
       { href: '/cro-agency', label: 'Ecommerce CRO agency' },
-      { href: '/klaviyo-email-sms-agency', label: 'Klaviyo email and SMS' },
+      { href: '/klaviyo-agency', label: 'Klaviyo agency' },
+      { href: '/shopify-marketing-agency', label: 'Shopify marketing agency' },
+      { href: '/ecommerce-ppc-agency', label: 'Ecommerce PPC agency' },
       { href: '/google-shopping-ads-agency', label: 'Google Shopping ads' },
       { href: '/meta-ads-audit', label: 'Meta ads audit' },
       { href: '/dtc-affiliate-program-management', label: 'DTC affiliate program management' }

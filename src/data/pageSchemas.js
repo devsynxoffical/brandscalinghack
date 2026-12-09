@@ -76,8 +76,8 @@ const staticSchemas = {
   '/': () => [
     webPage({
       path: '/',
-      name: 'DTC Marketing Agency for Ecommerce Brands | Brand Scaling',
-      description: 'DTC marketing agency for brands doing $20K to $2M+ a month. $50M+ in Meta spend managed, 150+ verified case studies, ads, creative and CRO in one team.',
+      name: 'Performance Marketing Agency for DTC Ecommerce Brands | Brand Scaling',
+      description: 'Performance marketing agency for DTC ecommerce brands doing $20K to $2M+ a month. $50M+ in Meta spend managed, 150+ verified case studies, one team.',
       speakable: ['h1', '.prerendered-route-view p:first-of-type']
     }),
     faqPage('/#faq', homeFaqs)
@@ -145,8 +145,8 @@ const staticSchemas = {
     webPage({
       path: '/services',
       type: 'CollectionPage',
-      name: 'Ecommerce Marketing Services for DTC Brands | Brand Scaling',
-      description: 'Ecommerce marketing services for DTC brands: Meta ads, TikTok ads, Shopify CRO, direct-response creative and retention, run as one growth system.',
+      name: 'Ecommerce Marketing Agency: Meta, TikTok, CRO | Brand Scaling',
+      description: 'Ecommerce marketing agency for DTC brands: Meta ads, TikTok ads, Shopify CRO, direct-response creative and retention, run as one growth system.',
       speakable: ['h1', '.quick-answer'],
       extra: {
         mainEntity: {

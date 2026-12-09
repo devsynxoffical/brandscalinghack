@@ -31,7 +31,7 @@ export default [
       { href: '/creative-strategy-agency', title: 'Performance Creative Agency', text: 'Have the hook and angle matrix built and tested for you every week.' },
       { href: '/meta-ads-agency', title: 'Meta Ads Agency for Ecommerce', text: 'Account structure, bidding and scaling around the creative bank.' },
       { href: '/blog/meta-ads-creative-testing', title: 'Ad Creative Testing for Meta Ads', text: 'The testing framework that finds winners.' },
-      { href: '/glossary/creative-fatigue', title: 'Creative Fatigue', text: 'How to spot it before costs rise.' }
+      { href: '/glossary/meta-ads-metrics', title: 'Creative Fatigue', text: 'How to spot it before costs rise.' }
     ],
     author,
     directAnswer: 'Under Meta Andromeda, creative variety decides how many people your ads can reach, so a creative strategy has to produce genuinely different ads, not small edits of one ad. Plan concepts from a hook and angle matrix: different buyer problems, promises, formats and creators. Run them in a few broad campaigns, test new concepts every week, iterate the winners, and retire ads that spend past your break-even cost per purchase without converting.',

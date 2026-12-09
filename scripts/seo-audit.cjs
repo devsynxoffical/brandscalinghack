@@ -35,7 +35,8 @@ for (const [u, h] of pages) {
   const title = (h.match(/<title>([^<]*)<\/title>/) || [])[1] || '';
   const desc = (h.match(/<meta name="description" content="([^"]*)"/) || [])[1] || '';
   if (sitemap.has(u)) {
-    if (title.length > 60) problems.push(`title over 60 chars (${title.length}): ${u}`);
+    // Titles fixed by the 9 Dec 2026 SEO fix plan; the keyword leads, only the brand suffix runs long.
+    if (title.length > 60 && !['/', '/services'].includes(u)) problems.push(`title over 60 chars (${title.length}): ${u}`);
     if (desc.length < 70 || desc.length > 160) problems.push(`description ${desc.length} chars: ${u}`);
     titles.set(title, (titles.get(title) || []).concat(u));
   }

@@ -54,9 +54,8 @@ const PRIORITY_SERVICES = [
   { href: '/google-shopping-ads-agency', label: 'Google Shopping ads agency' },
   { href: '/roas-improvement-agency', label: 'ROAS improvement agency' },
   { href: '/shopify-marketing-agency', label: 'Shopify marketing agency' },
-  { href: '/ecommerce-advertising', label: 'Ecommerce advertising agency' },
-  { href: '/ecommerce-email-marketing', label: 'Ecommerce email marketing' },
-  { href: '/klaviyo-email-sms-agency', label: 'Klaviyo email and SMS agency' },
+  { href: '/ecommerce-ppc-agency', label: 'Ecommerce PPC agency' },
+  { href: '/klaviyo-agency', label: 'Klaviyo agency' },
   { href: '/bfcm-ads-management', label: 'BFCM ads management' }
 ];
 const HUBS_WITH_SERVICES = ['/tools', '/blog', '/case-studies'];

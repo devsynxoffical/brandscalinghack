@@ -63,7 +63,7 @@ Example: a skincare brand sells a $60 order. COGS is $18, shipping and fulfilmen
         h2: 'How to read the result',
         content: `Your break-even ROAS is a floor, not a goal. Running exactly at that number means ads are paying for themselves but nothing is left for salaries, software, returns or profit. Most brands set a target ROAS comfortably above break-even for prospecting and accept something closer to break-even on campaigns that bring in new customers who are likely to reorder.
 
-The break-even CPA is often more useful day to day than the ROAS figure, because it maps directly to the cost per purchase column in Ads Manager. When a campaign's CPA sits under your break-even CPA, it is contributing profit on the first order. To understand where the margin itself comes from, read our guide to contribution margin at /glossary/contribution-margin.`,
+The break-even CPA is often more useful day to day than the ROAS figure, because it maps directly to the cost per purchase column in Ads Manager. When a campaign's CPA sits under your break-even CPA, it is contributing profit on the first order. To understand where the margin itself comes from, read our guide to contribution margin at /glossary/ecommerce-kpis.`,
       },
       {
         id: 'what-to-do-next',
@@ -114,7 +114,7 @@ The break-even CPA is often more useful day to day than the ROAS figure, because
         answer: `Improve contribution margin. You can raise prices, increase order value with bundles or upsells, negotiate lower product costs, reduce fulfilment fees or cut free shipping thresholds that erode margin. Each change lowers the ROAS your ads need to reach, which gives campaigns more room to scale before they hit the floor.`,
       },
     ],
-    related: ['/tools', '/ecommerce-advertising', '/tools/tiktok-shop-break-even-roas-calculator', '/glossary/contribution-margin', '/roas-calculator', '/roas-improvement-agency', '/meta-ads-audit', '/blog/good-roas-for-ecommerce'],
+    related: ['/tools', '/ecommerce-ppc-agency', '/tools/tiktok-shop-break-even-roas-calculator', '/glossary/ecommerce-kpis', '/roas-calculator', '/roas-improvement-agency', '/meta-ads-audit', '/blog/good-roas-for-ecommerce'],
     cta: {
       heading: 'Not sure your ROAS is profitable?',
       text: `Book a Brand Growth Audit. Gaurav reviews your ad account, creative, store and unit economics with you and shows where margin is leaking.`,
@@ -175,7 +175,7 @@ The gap between the two tells a story. Returning customers produced $100,000 tha
         h2: 'How to read the result',
         content: `There is no universal good MER. The right number depends on your gross margin, how much of revenue is repeat business and whether you are in a growth or profit phase. A useful way to set your own target is to work backwards from contribution margin: if your break-even ROAS is 2.0x, an MER well above 2.0 means marketing is covering itself with room to spare.
 
-Watch the trend more than the single reading. If you raise spend by 25% and MER drops only slightly, the extra budget is finding real buyers. If MER falls sharply, the new spend is mostly buying sales you would have made anyway. Our glossary entry on MER at /glossary/mer explains how it relates to blended ROAS.`,
+Watch the trend more than the single reading. If you raise spend by 25% and MER drops only slightly, the extra budget is finding real buyers. If MER falls sharply, the new spend is mostly buying sales you would have made anyway. Our glossary entry on MER at /glossary/ecommerce-kpis explains how it relates to blended ROAS.`,
       },
       {
         id: 'advertising-to-sales-ratio',
@@ -236,7 +236,7 @@ The two answer the same question from opposite sides: MER says how much revenue 
         answer: `Weekly is a good rhythm for most DTC brands spending meaningful budgets, with a monthly review to set targets. Daily MER swings too much because of order timing and payday cycles. Look at a rolling seven-day figure when you change budgets, and compare it with the same period before the change.`,
       },
     ],
-    related: ['/tools', '/glossary/mer', '/roas-calculator', '/growth', '/glossary/blended-roas'],
+    related: ['/tools', '/glossary/ecommerce-kpis', '/roas-calculator', '/growth', '/glossary/attribution'],
     cta: {
       heading: 'Want a clear MER target for your brand?',
       text: `Start with a Brand Growth Audit. We review your spend, attribution and unit economics together and set targets that match your margins.`,
@@ -302,7 +302,7 @@ That brand loses $11.25 on each new customer's first purchase. Whether that is a
         h2: 'How to read the result',
         content: `A positive first-order profit after CAC means you make money on day one, so you can scale spend as fast as cash flow and creative allow. A negative number is not automatically bad: many subscription, supplement and skincare brands deliberately lose money on the first order because repeat purchases pay it back. The danger is losing money on the first order without proof that customers return.
 
-Track CAC monthly and alongside spend. CAC almost always rises as budgets grow, because the cheapest buyers are reached first. The question is whether it rises slower than the value of the customers you add. For more on what drives CAC, see /glossary/cac and our guide at /blog/how-to-lower-cac.`,
+Track CAC monthly and alongside spend. CAC almost always rises as budgets grow, because the cheapest buyers are reached first. The question is whether it rises slower than the value of the customers you add. For more on what drives CAC, see /glossary/ecommerce-kpis and our guide at /blog/how-to-lower-cac.`,
       },
       {
         id: 'what-to-do-next',
@@ -352,7 +352,7 @@ Track CAC monthly and alongside spend. CAC almost always rises as budgets grow, 
         answer: `Monthly is the most useful cadence, because weekly figures are distorted by sales, payday cycles and delayed conversions. Review it whenever you make a large budget change or launch a new channel. Keep the definition of acquisition costs the same each month so you are comparing like with like over time.`,
       },
     ],
-    related: ['/tools', '/ecommerce-advertising', '/glossary/cac', '/roas-calculator', '/meta-ads-agency', '/blog/how-to-lower-cac', '/tools/ltv-calculator'],
+    related: ['/tools', '/ecommerce-ppc-agency', '/glossary/ecommerce-kpis', '/roas-calculator', '/meta-ads-agency', '/blog/how-to-lower-cac', '/tools/ltv-calculator'],
     cta: {
       heading: 'Is your CAC rising faster than your sales?',
       text: `Book a Brand Growth Audit. We review your ad account, creative and store together and find the levers that bring acquisition cost back down.`,
@@ -419,7 +419,7 @@ For payback, monthly gross profit per customer is $70 x 0.60 x 2.5 / 12 = $8.75.
         h2: 'How to read the result',
         content: `Use gross-profit LTV, not revenue LTV, when deciding what you can spend to acquire a customer. Revenue LTV looks impressive in a pitch deck but ignores the cost of the products you ship.
 
-LTV:CAC tells you how much value each acquisition dollar creates over time. Payback tells you how long your cash is tied up. Two brands can share the same ratio while one waits four months for payback and the other waits eighteen. The shorter the payback, the faster you can reinvest and scale. Our glossary entry at /glossary/ltv covers cohort-based LTV in more depth.`,
+LTV:CAC tells you how much value each acquisition dollar creates over time. Payback tells you how long your cash is tied up. Two brands can share the same ratio while one waits four months for payback and the other waits eighteen. The shorter the payback, the faster you can reinvest and scale. Our glossary entry at /glossary/ecommerce-kpis covers cohort-based LTV in more depth.`,
       },
       {
         id: 'what-to-do-next',
@@ -470,7 +470,7 @@ LTV:CAC tells you how much value each acquisition dollar creates over time. Payb
         answer: `Raise purchase frequency with replenishment reminders, post-purchase flows and subscriptions. Raise order value with bundles and upsells. Protect margin by limiting deep discounts to returning customers. Improve the product experience so fewer customers churn after the first order. Each change lifts gross-profit LTV and shortens the payback period on acquisition.`,
       },
     ],
-    related: ['/tools', '/ecommerce-email-marketing', '/cro-agency', '/glossary/ltv', '/roas-calculator', '/retention-marketing-agency', '/tools/cac-calculator', '/blog/ecommerce-email-flows'],
+    related: ['/tools', '/klaviyo-agency', '/cro-agency', '/glossary/ecommerce-kpis', '/roas-calculator', '/retention-marketing-agency', '/tools/cac-calculator', '/blog/ecommerce-email-flows'],
     cta: {
       heading: 'Want customers who come back?',
       text: `Book a Brand Growth Audit. We look at acquisition and retention together so your ad spend is set against what customers are really worth.`,
@@ -535,7 +535,7 @@ On the same 3,000 orders, that is $15,000 of extra monthly revenue with no extra
         h2: 'How to read the result',
         content: `Treat the bundle output as a scenario, not a forecast. Take rates depend on how the bundle is presented, how relevant the add-on is and how big the discount feels. Run the calculator with a cautious take rate and an optimistic one to see the range.
 
-Remember that AOV is an average. A handful of wholesale-sized orders can lift it without changing typical customer behaviour, so check the median order value in Shopify too. Read more about what moves AOV in our glossary entry at /glossary/aov.`,
+Remember that AOV is an average. A handful of wholesale-sized orders can lift it without changing typical customer behaviour, so check the median order value in Shopify too. Read more about what moves AOV in our glossary entry at /glossary/ecommerce-kpis.`,
       },
       {
         id: 'what-to-do-next',
@@ -586,7 +586,7 @@ Remember that AOV is an average. A handful of wholesale-sized orders can lift it
         answer: `AOV measures how much customers spend per order. Revenue per session measures how much you earn per visit, combining AOV with conversion rate. An offer can raise AOV but lower conversion rate, so revenue per session is the better test of whether a change actually grew revenue from the same traffic.`,
       },
     ],
-    related: ['/tools', '/glossary/aov', '/roas-calculator', '/cro-agency', '/tools/conversion-rate-calculator'],
+    related: ['/tools', '/glossary/ecommerce-kpis', '/roas-calculator', '/cro-agency', '/tools/conversion-rate-calculator'],
     cta: {
       heading: 'Want a bigger basket from the same traffic?',
       text: `Book a Brand Growth Audit. We review your offer, product pages and checkout and show where bundles and upsells fit.`,
@@ -652,7 +652,7 @@ As a rule of thumb, Meta's delivery system learns faster when an ad set or campa
         h2: 'How to read the result',
         content: `The output is a plan, not a promise. ROAS usually drops as spend rises, because each extra dollar reaches people less ready to buy. If you are currently spending $10,000 a month at 3.0x, do not expect $40,000 to hold the same return overnight. Scale in steps of 20 to 30% and watch CPA against your target.
 
-Target CPA is the number to manage daily. If cost per purchase holds at or below $26.67, the plan is on track even if ROAS swings from day to day. For how blended returns compare with what Meta reports, see /glossary/blended-roas.`,
+Target CPA is the number to manage daily. If cost per purchase holds at or below $26.67, the plan is on track even if ROAS swings from day to day. For how blended returns compare with what Meta reports, see /glossary/attribution.`,
       },
       {
         id: 'what-to-do-next',
@@ -702,7 +702,7 @@ Target CPA is the number to manage daily. If cost per purchase holds at or below
         answer: `A steady daily budget is the simplest starting point, and Meta already varies delivery within the day and week. Campaign budget optimisation can shift spend toward the best-performing ad sets automatically. Around launches or sales, raise budgets ahead of peak days rather than during them, so delivery has time to adjust.`,
       },
     ],
-    related: ['/tools', '/glossary/blended-roas', '/roas-calculator', '/meta-ads-agency', '/blog/how-to-scale-facebook-ads'],
+    related: ['/tools', '/glossary/attribution', '/roas-calculator', '/meta-ads-agency', '/blog/how-to-scale-facebook-ads'],
     cta: {
       heading: 'Ready to scale your Meta budget profitably?',
       text: `Book a Brand Growth Audit. Gaurav reviews your account, creative and unit economics and maps out a budget plan that fits your margins.`,
@@ -780,7 +780,7 @@ A low checkout rate points at shipping costs shown too late, forced account crea
         h2: 'How to read the result',
         content: `Compare your conversion rate with your own history, not a number from a forum. Conversion rate depends heavily on price point, traffic source and device mix. A store selling $300 products to cold TikTok traffic will convert differently from one selling $25 refills to email subscribers.
 
-Revenue per session is often the better single measure, because it captures both conversion rate and AOV. If a change raises conversion rate but cuts AOV, revenue per session tells you whether you actually came out ahead. Our glossary entry at /glossary/conversion-rate explains how to segment the number by traffic source and device.`,
+Revenue per session is often the better single measure, because it captures both conversion rate and AOV. If a change raises conversion rate but cuts AOV, revenue per session tells you whether you actually came out ahead. Our glossary entry at /glossary/ecommerce-kpis explains how to segment the number by traffic source and device.`,
       },
       {
         id: 'what-to-do-next',
@@ -835,7 +835,7 @@ Revenue per session is often the better single measure, because it captures both
         answer: 'Online conversion rates vary widely by category, price, traffic source and device, so a single average is a weak target. Compare your own rate over time and by source: paid social, email and returning visitors convert very differently. One clinical skincare store we work with converts at 5.25 percent, which is strong because the product page answers the main buying objection.'
       },
     ],
-    related: ['/tools', '/glossary/conversion-rate', '/roas-calculator', '/cro-agency', '/blog/shopify-conversion-rate-optimization'],
+    related: ['/tools', '/glossary/ecommerce-kpis', '/roas-calculator', '/cro-agency', '/blog/shopify-conversion-rate-optimization'],
     cta: {
       heading: 'Want more orders from the traffic you already pay for?',
       text: `Book a Brand Growth Audit. We review your product pages, checkout and ads together and show where conversion rate is being lost.`,

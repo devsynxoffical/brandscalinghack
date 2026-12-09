@@ -139,7 +139,7 @@ We work with brands that already spend at least $10K to $20K a month on ads, or 
         answer: 'Pricing is quoted after a free Brand Growth Audit, because the right model depends on your spend and margin. We work with brands that already spend at least $10K to $20K a month on ads, or the GBP equivalent. The audit is a video call with Gaurav, and you leave with a list of what to fix first.'
       }
     ],
-    related: ['/locations', '/locations/london', '/locations/manchester', '/case-studies', '/meta-ads-agency', '/glossary/conversions-api', '/tools/break-even-roas-calculator'],
+    related: ['/locations', '/locations/london', '/locations/manchester', '/case-studies', '/meta-ads-agency', '/glossary/attribution', '/tools/break-even-roas-calculator'],
     cta: {
       heading: 'Book a free Brand Growth Audit for your UK brand',
       text: 'Meet Gaurav on a video call in your afternoon. We review your ad account, creative, store and margins after VAT, and tell you what to fix first.'
@@ -289,7 +289,7 @@ We work with brands spending at least $10K to $20K a month on ads, or the GBP eq
         answer: 'Each England bank holiday gets two decisions made ahead of time: the offer, and the last order time for dispatch before the break. Both go into the ad copy. In 2027 the Christmas break has substitute bank holidays on Monday 27 and Tuesday 28 December, so we plan post-Christmas delivery promises with extra care.'
       }
     ],
-    related: ['/locations/united-kingdom', '/locations/london', '/locations', '/klaviyo-email-sms-agency', '/bfcm-ads-management', '/creative-strategy-agency', '/tools/break-even-roas-calculator'],
+    related: ['/locations/united-kingdom', '/locations/london', '/locations', '/klaviyo-agency', '/bfcm-ads-management', '/creative-strategy-agency', '/tools/break-even-roas-calculator'],
     cta: {
       heading: 'Book a free Brand Growth Audit from Manchester',
       text: 'Meet Gaurav on a video call at 2pm your time or later. We review your ad account, creative, store and delivery promise, and tell you what to fix first.'
@@ -434,7 +434,7 @@ We work with brands that spend at least $10K to $20K a month on ads, or the AUD 
         answer: 'Under the Spam Act, the ACMA says you need consent before sending commercial email or SMS, each message must identify your business, and each must include a working unsubscribe that is honored within five working days. You cannot send a message asking for consent. We build Klaviyo forms and flows around those rules. General information, not legal advice.'
       }
     ],
-    related: ['/locations', '/locations/sydney', '/locations/melbourne', '/meta-ads-agency', '/klaviyo-email-sms-agency', '/tools/break-even-roas-calculator', '/bfcm-ads-management'],
+    related: ['/locations', '/locations/sydney', '/locations/melbourne', '/meta-ads-agency', '/klaviyo-agency', '/tools/break-even-roas-calculator', '/bfcm-ads-management'],
     cta: {
       heading: 'Book a free Brand Growth Audit for your Australian brand',
       text: 'Meet Gaurav on a video call in your morning. We review your ad account, creative, store and margins after GST, and tell you what to fix first.'

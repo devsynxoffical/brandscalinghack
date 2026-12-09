@@ -87,7 +87,7 @@ Pricing is quoted after the audit. Agencies usually charge a monthly retainer, a
         answer: 'Yes. UK brands get a BFCM plan that starts in October, then a separate Boxing Day and January plan with its own offer and creative. Many accounts treat 26 December as an afterthought, but UK shoppers expect sales that week, so we brief the creative in advance and keep budgets ready instead of pausing after Christmas.'
       }
     ],
-    related: ['/locations', '/locations/new-york', '/locations/toronto', '/cases/118k-first-month-scaling-uk-skincare-brand', '/glossary/conversions-api', '/bfcm-ads-management'],
+    related: ['/locations', '/locations/new-york', '/locations/toronto', '/cases/118k-first-month-scaling-uk-skincare-brand', '/glossary/attribution', '/bfcm-ads-management'],
     cta: {
       heading: 'Book a UK Brand Growth Audit',
       text: 'Meet Gaurav on a video call in your afternoon. We review your ad account, creative, store and margins after VAT, and tell you what to fix first.'
@@ -179,7 +179,7 @@ Every engagement starts with a Brand Growth Audit with Gaurav, then runs through
         answer: 'Yes, but fix the landed cost first. If Canadian buyers pay duties or brokerage fees on delivery, repeat orders suffer and the ad account looks worse than it is. We check checkout duty collection, fulfilment options and delivery promises before scaling, then run Canadian campaigns in CAD with their own break-even targets.'
       }
     ],
-    related: ['/locations', '/locations/new-york', '/locations/london', '/meta-ads-agency', '/klaviyo-email-sms-agency', '/tools/break-even-roas-calculator'],
+    related: ['/locations', '/locations/new-york', '/locations/london', '/meta-ads-agency', '/klaviyo-agency', '/tools/break-even-roas-calculator'],
     cta: {
       heading: 'Book a Brand Growth Audit on Eastern time',
       text: 'Meet Gaurav on a video call during your working day. We review your ad account, creative, store and Canadian unit economics and tell you what to fix first.'

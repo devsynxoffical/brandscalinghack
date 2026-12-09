@@ -91,7 +91,7 @@ The break-even ROAS after the discount becomes your new floor for every campaign
       {
         id: 'common-mistakes',
         h2: 'Common discount planning mistakes',
-        content: `Most margin damage during sales comes from a few predictable errors. Each one makes the discount look cheaper than it is. For a deeper look at the margin maths, read our contribution margin guide at /glossary/contribution-margin.`,
+        content: `Most margin damage during sales comes from a few predictable errors. Each one makes the discount look cheaper than it is. For a deeper look at the margin maths, read our contribution margin guide at /glossary/ecommerce-kpis.`,
         list: [
           `Treating 25% off as a 25% cut in profit. Because costs stay fixed, the profit cut is much larger.`,
           `Keeping normal ROAS targets during the sale, so campaigns that look healthy are actually below the new break-even.`,
@@ -127,7 +127,7 @@ The break-even ROAS after the discount becomes your new floor for every campaign
         answer: `Often, because a bundle raises order value while the extra items cost you their product cost, not their retail price. That usually protects contribution margin better than a flat percentage off. Model both: enter the bundle price and combined COGS as one order, then compare its margin with the percentage discount version.`,
       },
     ],
-    related: ['/tools', '/roas-calculator', '/tools/break-even-roas-calculator', '/blog/bfcm-meta-ads-playbook', '/bfcm-ads-management', '/glossary/contribution-margin'],
+    related: ['/tools', '/roas-calculator', '/tools/break-even-roas-calculator', '/blog/bfcm-meta-ads-playbook', '/bfcm-ads-management', '/glossary/ecommerce-kpis'],
     cta: {
       heading: 'Planning a sale and worried about margin?',
       text: `Book a Brand Growth Audit. Gaurav reviews your offer, unit economics and ad account with you and helps set a discount and ROAS floor your margin can carry.`,
@@ -210,7 +210,7 @@ A negative net profit does not always mean stop. A first order can lose a little
       {
         id: 'common-mistakes',
         h2: 'Common profit margin mistakes',
-        content: `These errors make a store look more profitable than it is. For the reasoning behind each cost layer, see our contribution margin guide at /glossary/contribution-margin.`,
+        content: `These errors make a store look more profitable than it is. For the reasoning behind each cost layer, see our contribution margin guide at /glossary/ecommerce-kpis.`,
         list: [
           `Quoting gross margin as profit margin. Gross margin leaves out shipping, fees, ads and returns.`,
           `Using platform-reported CPA, which can over-count conversions and understate the real ad cost per order.`,
@@ -246,7 +246,7 @@ A negative net profit does not always mean stop. A first order can lose a little
         answer: `Work on the largest cost first. Lower CPA with stronger creative and better conversion rates, raise order value with bundles and upsells, negotiate product and fulfilment costs, and reduce returns with clearer product pages. Small gains on each line add up, because they all come out of the same order.`,
       },
     ],
-    related: ['/tools', '/roas-calculator', '/glossary/contribution-margin', '/tools/cac-calculator', '/cro-agency', '/meta-ads-agency'],
+    related: ['/tools', '/roas-calculator', '/glossary/ecommerce-kpis', '/tools/cac-calculator', '/cro-agency', '/meta-ads-agency'],
     cta: {
       heading: 'Growing revenue but not profit?',
       text: `Book a Brand Growth Audit. Gaurav walks through your ad account, store and unit economics with you to find where each order loses margin.`,
@@ -450,7 +450,7 @@ The brand keeps 35% of each sale after product cost, shipping, fees and returns.
       { question: 'Is ROAS the same as ACoS?', answer: 'They measure the same relationship between ad spend and sales, turned upside down. ROAS divides sales by spend and is shown as a multiple, such as 4x. ACoS divides spend by sales and is shown as a percentage, such as 25%. A higher ROAS always means a lower ACoS.' },
       { question: 'Why does my blended ROAS differ from platform ROAS?', answer: 'Each ad platform counts the sales it believes it caused, and several platforms can claim the same order. Blended ROAS, also called MER, divides total store revenue by total ad spend across all channels, so nothing is counted twice. Use platform ROAS to manage campaigns and blended ROAS to judge the business.' }
     ],
-    related: ['/tools', '/roas-calculator', '/tools/break-even-roas-calculator', '/tools/break-even-cpa-calculator', '/tools/mer-calculator', '/ecommerce-advertising', '/blog/what-is-roas', '/cases/dtc-case-study-16k-in-one-day'],
+    related: ['/tools', '/roas-calculator', '/tools/break-even-roas-calculator', '/tools/break-even-cpa-calculator', '/tools/mer-calculator', '/ecommerce-ppc-agency', '/blog/what-is-roas', '/cases/dtc-case-study-16k-in-one-day'],
     cta: {
       heading: 'Want ads that clear your break-even ROAS?',
       text: 'Book a free Brand Growth Audit. We set your break-even ROAS from your real margins and show which campaigns are above and below it.'
@@ -524,7 +524,7 @@ If the brand wants 10% of each order ($6.00) as profit, its target CPA is $30.20
       { question: 'How is break-even CPA related to break-even ROAS?', answer: 'They describe the same point. Break-even ROAS is order value divided by break-even CPA. A $60 order with a $30.20 break-even CPA has a break-even ROAS of 1.99x. Use CPA if you manage campaigns by cost per purchase, and ROAS if you manage by return on spend.' },
       { question: 'Which costs should not go into break-even CPA?', answer: 'Leave out fixed costs such as salaries, rent and software that do not change with each order. Break-even CPA is about the cost of each extra order. Fixed costs are covered by the profit left after ads, which is why a target CPA below break-even matters.' }
     ],
-    related: ['/tools', '/tools/break-even-roas-calculator', '/tools/cac-calculator', '/tools/roas-to-acos-calculator', '/tools/profit-margin-calculator', '/ecommerce-advertising', '/meta-ads-agency'],
+    related: ['/tools', '/tools/break-even-roas-calculator', '/tools/cac-calculator', '/tools/roas-to-acos-calculator', '/tools/profit-margin-calculator', '/ecommerce-ppc-agency', '/meta-ads-agency'],
     cta: {
       heading: 'Need ads that stay under your target CPA?',
       text: 'Book a free Brand Growth Audit. We work out your break-even and target CPA from your real numbers and show what to change first.'

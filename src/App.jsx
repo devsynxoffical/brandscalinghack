@@ -172,8 +172,8 @@ function App() {
     };
 
     const baseUrl = 'https://www.brandscalinghacks.com';
-    let title = 'DTC Marketing Agency for Ecommerce Brands | Brand Scaling';
-    let description = 'DTC marketing agency for brands doing $20K to $2M+ a month. $50M+ in Meta spend managed, 150+ verified case studies, ads, creative and CRO in one team.';
+    let title = 'Performance Marketing Agency for DTC Ecommerce Brands | Brand Scaling';
+    let description = 'Performance marketing agency for DTC ecommerce brands doing $20K to $2M+ a month. $50M+ in Meta spend managed, 150+ verified case studies, one team.';
     let pagePath = '/';
 
     let noindex = activePage === '404';
@@ -245,8 +245,8 @@ function App() {
           pagePath = '/tiktok-ads-agency';
           break;
         case 'services':
-          title = 'Ecommerce Marketing Services for DTC Brands | Brand Scaling';
-          description = 'Ecommerce marketing services for DTC brands: Meta ads, TikTok ads, Shopify CRO, direct-response creative and retention, run as one growth system.';
+          title = 'Ecommerce Marketing Agency: Meta, TikTok, CRO | Brand Scaling';
+          description = 'Ecommerce marketing agency for DTC brands: Meta ads, TikTok ads, Shopify CRO, direct-response creative and retention, run as one growth system.';
           pagePath = '/services';
           break;
         case 'book':
@@ -290,8 +290,8 @@ function App() {
           pagePath = '/404';
           break;
         default:
-          title = 'DTC Marketing Agency for Ecommerce Brands | Brand Scaling';
-          description = 'DTC marketing agency for brands doing $20K to $2M+ a month. $50M+ in Meta spend managed, 150+ verified case studies, ads, creative and CRO in one team.';
+          title = 'Performance Marketing Agency for DTC Ecommerce Brands | Brand Scaling';
+          description = 'Performance marketing agency for DTC ecommerce brands doing $20K to $2M+ a month. $50M+ in Meta spend managed, 150+ verified case studies, one team.';
           pagePath = '/';
           break;
       }

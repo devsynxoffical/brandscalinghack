@@ -153,7 +153,7 @@ If you are moving an existing store with traffic and ad history, a trial is a fi
       { question: 'How much is Shopify per month after the $1 offer?', answer: `On 1 December 2026 Shopify listed Basic at $39 a month paid monthly or $29 a month paid yearly, Grow at $105 or $79, Advanced at $399 or $299, and Plus from $2,300 a month. Prices can vary by location, so check Shopify's pricing page before choosing.` },
       { question: 'Does Brand Scaling earn a commission if I sign up for Shopify?', answer: `No. This page has no affiliate links and we do not earn anything if you start a Shopify trial. We are a Shopify agency and DTC marketing agency; we earn money from client work, which is quoted as a monthly fee after a free Brand Growth Audit, plus ad spend.` }
     ],
-    related: ['/shopify-agency', '/compare/shopify-alternatives', '/compare/shopify-vs-squarespace', '/glossary/shopify-payments', '/blog/free-shopify-themes', '/blog/how-to-start-an-ecommerce-business'],
+    related: ['/shopify-agency', '/compare/shopify-alternatives', '/compare/shopify-vs-squarespace', '/glossary/shopify-terms', '/blog/free-shopify-themes', '/blog/how-to-start-an-ecommerce-business'],
     cta: {
       heading: 'Building a Shopify store to run ads to?',
       text: 'Book a free Brand Growth Audit. We check your store, tracking and offer before you spend on ads and tell you what to fix first.'

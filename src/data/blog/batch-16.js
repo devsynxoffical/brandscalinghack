@@ -77,10 +77,10 @@ export default [
     readTime: '9 min read',
     category: 'Growth Channels',
     relatedLinks: [
-      { href: '/ecommerce-advertising', title: 'Ecommerce Advertising', text: 'Paid media across Meta, Google, TikTok and more.' },
+      { href: '/ecommerce-ppc-agency', title: 'Ecommerce Advertising', text: 'Paid media across Meta, Google, TikTok and more.' },
       { href: '/meta-ads-agency', title: 'Meta Ads Agency for Ecommerce', text: 'The channel most brands compare Pinterest against.' },
       { href: '/tools/cpc-calculator', title: 'CPC Calculator', text: 'Work out cost per click from spend and clicks.' },
-      { href: '/glossary/cpm', title: 'What Is CPM?', text: 'How cost per thousand impressions works.' },
+      { href: '/glossary/meta-ads-metrics', title: 'What Is CPM?', text: 'How cost per thousand impressions works.' },
       { href: '/blog/retargeting-for-dtc-brands', title: 'Retargeting for DTC Brands', text: 'How to bring back visitors who did not buy.' }
     ],
     author,
@@ -211,7 +211,7 @@ They are a weaker fit for brand-new stores with no proven product, very low-pric
     relatedLinks: [
       { href: '/tools/mer-calculator', title: 'MER Calculator', text: 'Total revenue divided by total ad spend, in seconds.' },
       { href: '/tools/conversion-rate-calculator', title: 'Conversion Rate Calculator', text: 'Orders divided by sessions, for any channel.' },
-      { href: '/glossary/blended-roas', title: 'What Is Blended ROAS?', text: 'Why total results beat platform-reported ROAS.' },
+      { href: '/glossary/attribution', title: 'What Is Blended ROAS?', text: 'Why total results beat platform-reported ROAS.' },
       { href: '/compare/northbeam-review', title: 'Northbeam Review', text: 'A look at a dedicated attribution tool.' },
       { href: '/growth', title: 'DTC Growth Partner', text: 'Have the numbers read and acted on for you.' }
     ],
@@ -352,10 +352,10 @@ Brands spending heavily across several channels, selling on more than one storef
     category: 'Retention',
     relatedLinks: [
       { href: '/retention-marketing-agency', title: 'Retention Marketing Agency', text: 'Turn first orders into repeat customers.' },
-      { href: '/ecommerce-email-marketing', title: 'Ecommerce Email Marketing', text: 'Post-purchase flows that cut support tickets.' },
+      { href: '/klaviyo-agency', title: 'Ecommerce Email Marketing', text: 'Post-purchase flows that cut support tickets.' },
       { href: '/blog/ecommerce-email-flows', title: 'Ecommerce Email Flows', text: 'The flows every store should run.' },
       { href: '/cro-agency', title: 'Ecommerce CRO Agency', text: 'Answer questions on the page before they become tickets.' },
-      { href: '/glossary/ltv', title: 'What Is LTV?', text: 'Why service quality shows up in lifetime value.' }
+      { href: '/glossary/ecommerce-kpis', title: 'What Is LTV?', text: 'Why service quality shows up in lifetime value.' }
     ],
     author,
     directAnswer: 'Ecommerce customer service is the help a store gives buyers before and after they order: answering product questions, tracking orders, and handling returns, exchanges and complaints. Good service is fast, consistent and easy to reach on the channels buyers use. It protects reviews, repeat purchases and ad performance, and it shows you what to fix.',
@@ -484,8 +484,8 @@ Strong service also makes the rest of your marketing work harder. A retention ma
     category: 'Strategy & Scaling',
     relatedLinks: [
       { href: '/tools/profit-margin-calculator', title: 'Profit Margin Calculator', text: 'See how packaging cost changes margin per order.' },
-      { href: '/glossary/contribution-margin', title: 'What Is Contribution Margin?', text: 'Where packaging and shipping costs belong.' },
-      { href: '/glossary/3pl', title: 'What Is a 3PL?', text: 'When to hand packing and shipping to a partner.' },
+      { href: '/glossary/ecommerce-kpis', title: 'What Is Contribution Margin?', text: 'Where packaging and shipping costs belong.' },
+      { href: '/glossary/shopify-terms', title: 'What Is a 3PL?', text: 'When to hand packing and shipping to a partner.' },
       { href: '/retention-marketing-agency', title: 'Retention Marketing Agency', text: 'Turn the unboxing into a second order.' },
       { href: '/blog/how-to-start-a-candle-business', title: 'How to Start a Candle Business', text: 'A product where packaging decides breakage and margin.' }
     ],
@@ -759,7 +759,7 @@ Consider a paid theme or custom work when you need a feature the free themes lac
     relatedLinks: [
       { href: '/compare/zendrop-review', title: 'Zendrop Review', text: 'What Zendrop does, its plans and its limits.' },
       { href: '/compare/autods-pricing', title: 'AutoDS Pricing', text: 'AutoDS plans explained from its own pages.' },
-      { href: '/glossary/shopify-collective', title: 'What Is Shopify Collective?', text: 'Selling other Shopify brands\' products.' },
+      { href: '/glossary/shopify-terms', title: 'What Is Shopify Collective?', text: 'Selling other Shopify brands\' products.' },
       { href: '/blog/best-dropshipping-suppliers', title: 'Best Dropshipping Suppliers', text: 'Where the products behind these apps come from.' },
       { href: '/for/dropshipping', title: 'Dropshipping Ads Agency', text: 'Paid ads for dropshipping stores ready to scale.' }
     ],

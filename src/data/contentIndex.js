@@ -25,10 +25,10 @@ export const CONTENT_INDEX = [
     "eyebrow": "Ecommerce CRO Agency"
   },
   {
-    "path": "/klaviyo-email-sms-agency",
+    "path": "/klaviyo-agency",
     "kind": "service",
-    "titleTag": "Klaviyo Agency for Email and SMS | Brand Scaling",
-    "metaDescription": "Klaviyo agency for DTC brands: email and SMS flows, campaigns, segmentation and deliverability built to lift LTV so your paid ads can afford a higher CAC.",
+    "titleTag": "Klaviyo Agency for Ecommerce Email and SMS | Brand Scaling",
+    "metaDescription": "Klaviyo agency and ecommerce email marketing agency for DTC brands: flows, campaigns, list growth and deliverability that lift LTV and blended ROAS.",
     "h1": "Klaviyo Agency for DTC Brands That Pay for Every New Customer",
     "eyebrow": "Klaviyo Email and SMS"
   },
@@ -100,25 +100,17 @@ export const CONTENT_INDEX = [
     "path": "/shopify-marketing-agency",
     "kind": "service",
     "titleTag": "Shopify Marketing Agency for DTC Brands | Brand Scaling",
-    "metaDescription": "Shopify marketing agency for stores doing $20K to $2M+ a month. Ads, creative, CRO and email, with published results like $146,184 in 27 days.",
+    "metaDescription": "Shopify marketing agency for stores doing $20K to $2M+ a month. Meta, TikTok and Google Shopping, store fixes and email, with published spend and ROAS.",
     "h1": "Shopify Marketing Agency for DTC Brands",
     "eyebrow": "Shopify Marketing"
   },
   {
-    "path": "/ecommerce-advertising",
+    "path": "/ecommerce-ppc-agency",
     "kind": "service",
-    "titleTag": "Ecommerce Advertising Agency for DTC Brands | Brand Scaling",
-    "metaDescription": "Ecommerce advertising for DTC brands: Meta, TikTok and Google Shopping ads run by one ecommerce ads agency, with budgets set from your break-even ROAS.",
-    "h1": "Ecommerce Advertising Agency That Scales Profitably",
-    "eyebrow": "Ecommerce Advertising"
-  },
-  {
-    "path": "/ecommerce-email-marketing",
-    "kind": "service",
-    "titleTag": "Email Marketing Agency for Ecommerce Brands | Brand Scaling",
-    "metaDescription": "Ecommerce email marketing for DTC brands: the Klaviyo flows that matter, campaigns, list growth, segmentation and deliverability, tied to your ad spend.",
-    "h1": "Email Marketing Agency for Ecommerce",
-    "eyebrow": "Email Marketing"
+    "titleTag": "Ecommerce PPC Agency: Google, Meta, TikTok | Brand Scaling",
+    "metaDescription": "Ecommerce PPC agency for DTC brands: Google Shopping, Performance Max, Meta and TikTok ads run as one plan, with bids set from your break-even ROAS.",
+    "h1": "Ecommerce PPC Agency for DTC Brands",
+    "eyebrow": "Ecommerce PPC"
   },
   {
     "path": "/shopify-migration-agency",
@@ -247,126 +239,6 @@ export const CONTENT_INDEX = [
     "metaDescription": "Subscription box marketing for DTC brands: first box offers, acquisition and retention working together, churn reduction and LTV to CAC payback planning.",
     "h1": "Subscription Box Marketing That Pays Back",
     "eyebrow": "Subscription Boxes"
-  },
-  {
-    "path": "/glossary/mer",
-    "kind": "glossary",
-    "titleTag": "What Is MER? Marketing Efficiency Ratio | Brand Scaling",
-    "metaDescription": "What is MER? Learn the marketing efficiency ratio formula, a worked example, what a healthy MER depends on and how DTC brands use it to scale paid ads.",
-    "h1": "What Is MER? The Marketing Efficiency Ratio Explained",
-    "eyebrow": "Glossary: MER"
-  },
-  {
-    "path": "/glossary/cac",
-    "kind": "glossary",
-    "titleTag": "What Is CAC? Customer Acquisition Cost | Brand Scaling",
-    "metaDescription": "What is CAC? See the customer acquisition cost formula, a worked example, what a healthy CAC depends on, and practical ways DTC brands bring it down.",
-    "h1": "What Is CAC? Customer Acquisition Cost Explained",
-    "eyebrow": "Glossary: CAC"
-  },
-  {
-    "path": "/glossary/ltv",
-    "kind": "glossary",
-    "titleTag": "What Is LTV? Customer Lifetime Value Formula | Brand Scaling",
-    "metaDescription": "What is LTV? Learn the customer lifetime value formula, a worked ecommerce example, what drives a healthy LTV and how to raise it with retention.",
-    "h1": "What Is LTV? Customer Lifetime Value for Ecommerce",
-    "eyebrow": "Glossary: LTV"
-  },
-  {
-    "path": "/glossary/aov",
-    "kind": "glossary",
-    "titleTag": "What Is AOV? Average Order Value Formula | Brand Scaling",
-    "metaDescription": "What is AOV? Get the average order value formula, a worked example, what a healthy AOV depends on and proven ways Shopify brands raise order size.",
-    "h1": "What Is AOV? Average Order Value Explained",
-    "eyebrow": "Glossary: AOV"
-  },
-  {
-    "path": "/glossary/cpm",
-    "kind": "glossary",
-    "titleTag": "What Is CPM? Cost Per Mille in Meta Ads | Brand Scaling",
-    "metaDescription": "What is CPM? Learn the cost per mille formula, a worked Meta ads example, what drives CPM up or down and how DTC brands keep impression costs in check.",
-    "h1": "What Is CPM? Cost Per Thousand Impressions Explained",
-    "eyebrow": "Glossary: CPM"
-  },
-  {
-    "path": "/glossary/cpc",
-    "kind": "glossary",
-    "titleTag": "What Is CPC? Cost Per Click Formula | Brand Scaling",
-    "metaDescription": "What is CPC? Learn the cost per click formula, a worked Meta ads example, what a healthy CPC depends on and how DTC brands lower it with better creative.",
-    "h1": "What Is CPC? Cost Per Click for Ecommerce Ads",
-    "eyebrow": "Glossary: CPC"
-  },
-  {
-    "path": "/glossary/ctr",
-    "kind": "glossary",
-    "titleTag": "What Is CTR? Click-Through Rate Formula | Brand Scaling",
-    "metaDescription": "What is CTR? Learn the click-through rate formula, a worked ad example, what a healthy CTR depends on, and how DTC brands raise it with better hooks.",
-    "h1": "What Is CTR? Click-Through Rate in Paid Ads",
-    "eyebrow": "Glossary: CTR"
-  },
-  {
-    "path": "/glossary/conversion-rate",
-    "kind": "glossary",
-    "titleTag": "Ecommerce Conversion Rate: Formula and Fixes | Brand Scaling",
-    "metaDescription": "Ecommerce conversion rate explained: the formula, a worked example, what a healthy rate depends on and practical ways Shopify brands improve it.",
-    "h1": "Ecommerce Conversion Rate: Definition, Formula and Fixes",
-    "eyebrow": "Glossary: Conversion Rate"
-  },
-  {
-    "path": "/glossary/advantage-plus",
-    "kind": "glossary",
-    "titleTag": "Advantage Plus Shopping Campaigns Explained | Brand Scaling",
-    "metaDescription": "Advantage plus shopping explained: how Meta's automated sales campaigns work, how to set them up, how to judge results and mistakes to avoid.",
-    "h1": "Advantage Plus Shopping Campaigns: What They Are and How They Work",
-    "eyebrow": "Glossary: Advantage+"
-  },
-  {
-    "path": "/glossary/conversions-api",
-    "kind": "glossary",
-    "titleTag": "Conversions API Explained for Shopify | Brand Scaling",
-    "metaDescription": "The Conversions API explained: how Meta CAPI sends server-side events, how to check match quality, why it matters for ad results and common errors.",
-    "h1": "Conversions API: What It Is and Why DTC Brands Need It",
-    "eyebrow": "Glossary: CAPI"
-  },
-  {
-    "path": "/glossary/attribution-window",
-    "kind": "glossary",
-    "titleTag": "Attribution Window: Meaning and Settings | Brand Scaling",
-    "metaDescription": "What an attribution window is, how click and view windows work in Meta ads, a worked example of how they change ROAS, and mistakes to avoid.",
-    "h1": "Attribution Window: What It Means for Your Ad Results",
-    "eyebrow": "Glossary: Attribution"
-  },
-  {
-    "path": "/glossary/creative-fatigue",
-    "kind": "glossary",
-    "titleTag": "Creative Fatigue: How to Spot and Fix It | Brand Scaling",
-    "metaDescription": "Creative fatigue explained: the signs in Meta and TikTok ads, a worked example of its cost, what drives it and how DTC brands keep creative fresh.",
-    "h1": "Creative Fatigue: How to Spot It and Fix It",
-    "eyebrow": "Glossary: Creative Fatigue"
-  },
-  {
-    "path": "/glossary/ugc",
-    "kind": "glossary",
-    "titleTag": "What Is UGC? User-Generated Content Ads | Brand Scaling",
-    "metaDescription": "What is UGC? Learn what user-generated content means for DTC ads, how to measure UGC creative, what makes it work and mistakes brands should avoid.",
-    "h1": "What Is UGC? User-Generated Content for DTC Ads",
-    "eyebrow": "Glossary: UGC"
-  },
-  {
-    "path": "/glossary/contribution-margin",
-    "kind": "glossary",
-    "titleTag": "Contribution Margin: Formula for DTC Brands | Brand Scaling",
-    "metaDescription": "Contribution margin explained for ecommerce: the formula, a worked example, how it sets break-even ROAS and how DTC brands improve it as they scale.",
-    "h1": "Contribution Margin: The Profit Metric DTC Brands Scale On",
-    "eyebrow": "Glossary: Contribution Margin"
-  },
-  {
-    "path": "/glossary/blended-roas",
-    "kind": "glossary",
-    "titleTag": "Blended ROAS: Formula and How to Use It | Brand Scaling",
-    "metaDescription": "Blended ROAS explained: the formula, a worked example against platform ROAS, what a healthy figure depends on and how DTC brands use it to scale.",
-    "h1": "Blended ROAS: What It Is and How to Calculate It",
-    "eyebrow": "Glossary: Blended ROAS"
   },
   {
     "path": "/compare/agency-vs-in-house-media-buyer",
@@ -681,30 +553,6 @@ export const CONTENT_INDEX = [
     "eyebrow": "Klaviyo vs Mailchimp"
   },
   {
-    "path": "/glossary/cpg",
-    "kind": "glossary",
-    "titleTag": "CPG Meaning: Consumer Packaged Goods | Brand Scaling",
-    "metaDescription": "CPG meaning explained: what consumer packaged goods are, examples by category, CPG vs DTC, and how CPG brands sell on their own store and marketplaces.",
-    "h1": "CPG Meaning: What Consumer Packaged Goods Are and How They Sell Online",
-    "eyebrow": "Glossary: CPG"
-  },
-  {
-    "path": "/glossary/3pl",
-    "kind": "glossary",
-    "titleTag": "What Is a 3PL? Third-Party Logistics | Brand Scaling",
-    "metaDescription": "What is a 3PL? Learn what third-party logistics companies do, how a 3PL differs from a fulfillment center, how pricing works and when to outsource.",
-    "h1": "What Is a 3PL? Third-Party Logistics for Ecommerce Brands",
-    "eyebrow": "Glossary: 3PL"
-  },
-  {
-    "path": "/glossary/bundle-pricing",
-    "kind": "glossary",
-    "titleTag": "Bundle Pricing: Examples and Margin Math | Brand Scaling",
-    "metaDescription": "Bundle pricing explained: types of bundles, a worked margin example, how to price a bundle without giving away profit, and when bundles raise AOV.",
-    "h1": "Bundle Pricing: How to Price Product Bundles Profitably",
-    "eyebrow": "Glossary: Bundle Pricing"
-  },
-  {
     "path": "/compare/northbeam-review",
     "kind": "comparison",
     "titleTag": "Northbeam Review: Attribution, Pricing, Fit | Brand Scaling",
@@ -791,46 +639,6 @@ export const CONTENT_INDEX = [
     "metaDescription": "PageFly review for Shopify brands: what the page builder does, pricing as published, limits, alternatives and how it fits a paid ads landing page workflow.",
     "h1": "PageFly Review: Is This Shopify Page Builder Right for You?",
     "eyebrow": "PageFly review"
-  },
-  {
-    "path": "/glossary/shop-pay",
-    "kind": "glossary",
-    "titleTag": "Shop Pay: What It Is, Installments and Fees | Brand Scaling",
-    "metaDescription": "What is Shop Pay? How it works for shoppers and merchants, Shop Pay Installments, fees as published by Shopify, and why it matters for DTC conversion rate.",
-    "h1": "Shop Pay: What It Is and How It Works for DTC Stores",
-    "eyebrow": "Glossary: Shop Pay"
-  },
-  {
-    "path": "/glossary/shopify-payments",
-    "kind": "glossary",
-    "titleTag": "Shopify Payments: Fees, Setup and vs Stripe | Brand Scaling",
-    "metaDescription": "Shopify Payments explained: card rates by plan as published, third-party transaction fees, setup steps, and how it compares with using Stripe directly.",
-    "h1": "Shopify Payments: Fees, Setup and How It Compares With Stripe",
-    "eyebrow": "Glossary: Shopify Payments"
-  },
-  {
-    "path": "/glossary/shopify-collective",
-    "kind": "glossary",
-    "titleTag": "Shopify Collective Explained: How It Works | Brand Scaling",
-    "metaDescription": "What Shopify Collective is, how the supplier and retailer sides work, eligibility as published by Shopify, and how it compares with dropshipping apps.",
-    "h1": "Shopify Collective: How It Works for Suppliers and Retailers",
-    "eyebrow": "Glossary: Shopify Collective"
-  },
-  {
-    "path": "/glossary/shopify-capital",
-    "kind": "glossary",
-    "titleTag": "Shopify Capital: How It Works and Repayment | Brand Scaling",
-    "metaDescription": "How Shopify Capital works: eligibility, application, fee structures and repayment from daily sales, as published by Shopify. General information only.",
-    "h1": "Shopify Capital: How It Works, Eligibility and Repayment",
-    "eyebrow": "Glossary: Shopify Capital"
-  },
-  {
-    "path": "/glossary/shopify-flow",
-    "kind": "glossary",
-    "titleTag": "Shopify Flow: Triggers, Actions and Examples | Brand Scaling",
-    "metaDescription": "What Shopify Flow is, how triggers, conditions and actions work, plan availability as published, and example workflows that save DTC teams time.",
-    "h1": "Shopify Flow: Triggers, Conditions, Actions and DTC Examples",
-    "eyebrow": "Glossary: Shopify Flow"
   },
   {
     "path": "/seo-experts",
@@ -999,6 +807,38 @@ export const CONTENT_INDEX = [
     "metaDescription": "Ecommerce marketing agency Dubai brands can hire remotely from New York: paid ads and Shopify growth planned around Dubai Shopping Festival and delivery.",
     "h1": "Ecommerce Marketing Agency Dubai: Remote Paid Growth from New York",
     "eyebrow": "Dubai, United Arab Emirates"
+  },
+  {
+    "path": "/glossary/ecommerce-kpis",
+    "kind": "glossary",
+    "titleTag": "Ecommerce KPIs: MER, CAC, LTV, AOV Explained | Brand Scaling",
+    "metaDescription": "Ecommerce KPIs for DTC brands: MER, CAC, LTV, AOV, contribution margin and conversion rate, each with a plain definition, formula and example.",
+    "h1": "Ecommerce KPIs: The Metrics That Decide Whether a DTC Brand Makes Money",
+    "eyebrow": "Ecommerce KPIs"
+  },
+  {
+    "path": "/glossary/meta-ads-metrics",
+    "kind": "glossary",
+    "titleTag": "Meta Ads Metrics: CPM, CPC, CTR and More | Brand Scaling",
+    "metaDescription": "Meta ads metrics and terms for ecommerce brands: CPM, CPC, CTR, Advantage+ Shopping, creative fatigue and UGC, with formulas and how to act on each.",
+    "h1": "Meta Ads Metrics and Terms for Ecommerce Brands",
+    "eyebrow": "Meta ads metrics"
+  },
+  {
+    "path": "/glossary/attribution",
+    "kind": "glossary",
+    "titleTag": "Ecommerce Attribution Explained for DTC | Brand Scaling",
+    "metaDescription": "Ecommerce attribution explained for DTC brands: blended ROAS, attribution windows and the Conversions API, and why Meta and Shopify numbers differ.",
+    "h1": "Ecommerce Attribution: Blended ROAS, Attribution Windows and the Conversions API",
+    "eyebrow": "Attribution"
+  },
+  {
+    "path": "/glossary/shopify-terms",
+    "kind": "glossary",
+    "titleTag": "Shopify Terms: Shop Pay, Payments, Flow | Brand Scaling",
+    "metaDescription": "Shopify terms for store owners: Shop Pay, Shopify Payments, Flow, Collective, Capital, bundle pricing, 3PL and CPG, explained in plain language.",
+    "h1": "Shopify and Ecommerce Store Terms Explained",
+    "eyebrow": "Shopify terms"
   },
   {
     "path": "/dropshipping",

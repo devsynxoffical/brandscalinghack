@@ -128,7 +128,7 @@ Always judge against your own break-even numbers, not against another brand's RO
       { href: '/tools/conversion-rate-calculator', title: 'Conversion Rate Calculator', text: 'See what a change in conversion rate is worth.' },
       { href: '/meta-ads-audit', title: 'Meta Ads Audit', text: 'Check the ad account when paid traffic is the cause.' },
       { href: '/blog/shopify-conversion-rate-optimization', title: 'Shopify CRO Tips', text: 'A 10-point conversion checklist.' },
-      { href: '/glossary/creative-fatigue', title: 'Creative Fatigue', text: 'The most common cause of falling paid sales.' },
+      { href: '/glossary/meta-ads-metrics', title: 'Creative Fatigue', text: 'The most common cause of falling paid sales.' },
       { href: '/cases/dtc-case-study-16k-in-one-day', title: '$16K in One Day at 2.06x ROAS', text: 'Why platform numbers can under-report what the store actually sold.' }
     ],
     author,

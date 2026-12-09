@@ -26,9 +26,9 @@ export default [
     readTime: '8 min read',
     category: 'Retention',
     relatedLinks: [
-      { href: '/klaviyo-email-sms-agency', title: 'Klaviyo Email & SMS Agency', text: 'Have the full flow stack built, written and tested for your store.' },
+      { href: '/klaviyo-agency', title: 'Klaviyo Email & SMS Agency', text: 'Have the full flow stack built, written and tested for your store.' },
       { href: '/retention-marketing-agency', title: 'Retention Marketing Agency', text: 'Flows, campaigns and offers that raise repeat purchase rate.' },
-      { href: '/glossary/ltv', title: 'What Is LTV?', text: 'The metric your post-purchase and win-back flows exist to grow.' },
+      { href: '/glossary/ecommerce-kpis', title: 'What Is LTV?', text: 'The metric your post-purchase and win-back flows exist to grow.' },
       { href: '/blog/facebook-ads-for-shopify', title: 'Facebook Ads for Shopify', text: 'The paid traffic setup that fills the top of your flows.' }
     ],
     author,
@@ -313,7 +313,7 @@ The common thread was preparation: the creative and audiences were tested before
     category: 'Metrics & Unit Economics',
     relatedLinks: [
       { href: '/tools/cac-calculator', title: 'Free CAC Calculator', text: 'Plug in your spend and new customers to see CAC and payback.' },
-      { href: '/glossary/cac', title: 'What Is CAC?', text: 'Definition, formula and blended versus paid CAC.' },
+      { href: '/glossary/ecommerce-kpis', title: 'What Is CAC?', text: 'Definition, formula and blended versus paid CAC.' },
       { href: '/cro-agency', title: 'Ecommerce CRO Agency', text: 'Raise conversion rate, the lever that lowers CAC on every channel.' },
       { href: '/blog/meta-andromeda', title: 'Meta Andromeda Explained', text: 'Why creative variety now drives acquisition cost on Meta.' }
     ],
@@ -454,7 +454,7 @@ A simple structure works for most brands spending in the tens of thousands a mon
     relatedLinks: [
       { href: '/blog/scale-ugc-production', title: 'How to Scale UGC Production', text: 'The system for making 30 to 50 UGC ads a month once you know what works.' },
       { href: '/viral-creatives', title: 'Direct-Response Creatives & UGC', text: 'Hooks and UGC ads from our creative engine.' },
-      { href: '/glossary/ugc', title: 'What Is UGC?', text: 'A short definition of user-generated content in advertising.' },
+      { href: '/glossary/meta-ads-metrics', title: 'What Is UGC?', text: 'A short definition of user-generated content in advertising.' },
       { href: '/creative-strategy-agency', title: 'Creative Strategy Agency', text: 'Angles, briefs and testing plans for paid social creative.' }
     ],
     author,
@@ -605,7 +605,7 @@ Usage rights decide where and how long you can run the content. Agree them in wr
     relatedLinks: [
       { href: '/blog/how-to-scale-facebook-ads', title: 'How to scale Meta ads for an 8-figure DTC brand', text: 'Consolidate, step budgets and feed creative so spend grows without CPA blowing up.' },
       { href: '/blog/meta-andromeda', title: 'Meta Andromeda Explained', text: 'The ad retrieval system that makes creative variety matter inside Advantage+.' },
-      { href: '/glossary/advantage-plus', title: 'What Is Advantage+?', text: 'A short definition of Meta\'s automated campaign options.' },
+      { href: '/glossary/meta-ads-metrics', title: 'What Is Advantage+?', text: 'A short definition of Meta\'s automated campaign options.' },
       { href: '/meta-ads-agency', title: 'Meta Ads Agency for Ecommerce', text: 'Have your Advantage+ and manual campaigns built and managed.' },
       { href: '/blog/facebook-ads-for-shopify', title: 'Facebook Ads for Shopify', text: 'Pixel, Conversions API and catalog setup to finish first.' }
     ],

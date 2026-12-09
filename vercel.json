@@ -886,6 +886,136 @@
       "source": "/cases/massive-win-books-98k-23-days-c8rgka",
       "destination": "/cases/fashion-case-study-98k-in-23-days",
       "statusCode": 301
+    },
+    {
+      "source": "/glossary/mer",
+      "destination": "/glossary/ecommerce-kpis#mer",
+      "permanent": true
+    },
+    {
+      "source": "/glossary/cac",
+      "destination": "/glossary/ecommerce-kpis#cac",
+      "permanent": true
+    },
+    {
+      "source": "/glossary/ltv",
+      "destination": "/glossary/ecommerce-kpis#ltv",
+      "permanent": true
+    },
+    {
+      "source": "/glossary/aov",
+      "destination": "/glossary/ecommerce-kpis#aov",
+      "permanent": true
+    },
+    {
+      "source": "/glossary/contribution-margin",
+      "destination": "/glossary/ecommerce-kpis#contribution-margin",
+      "permanent": true
+    },
+    {
+      "source": "/glossary/conversion-rate",
+      "destination": "/glossary/ecommerce-kpis#conversion-rate",
+      "permanent": true
+    },
+    {
+      "source": "/glossary/cpm",
+      "destination": "/glossary/meta-ads-metrics#cpm",
+      "permanent": true
+    },
+    {
+      "source": "/glossary/cpc",
+      "destination": "/glossary/meta-ads-metrics#cpc",
+      "permanent": true
+    },
+    {
+      "source": "/glossary/ctr",
+      "destination": "/glossary/meta-ads-metrics#ctr",
+      "permanent": true
+    },
+    {
+      "source": "/glossary/advantage-plus",
+      "destination": "/glossary/meta-ads-metrics#advantage-plus",
+      "permanent": true
+    },
+    {
+      "source": "/glossary/creative-fatigue",
+      "destination": "/glossary/meta-ads-metrics#creative-fatigue",
+      "permanent": true
+    },
+    {
+      "source": "/glossary/ugc",
+      "destination": "/glossary/meta-ads-metrics#ugc",
+      "permanent": true
+    },
+    {
+      "source": "/glossary/blended-roas",
+      "destination": "/glossary/attribution#blended-roas",
+      "permanent": true
+    },
+    {
+      "source": "/glossary/attribution-window",
+      "destination": "/glossary/attribution#attribution-window",
+      "permanent": true
+    },
+    {
+      "source": "/glossary/conversions-api",
+      "destination": "/glossary/attribution#conversions-api",
+      "permanent": true
+    },
+    {
+      "source": "/glossary/shop-pay",
+      "destination": "/glossary/shopify-terms#shop-pay",
+      "permanent": true
+    },
+    {
+      "source": "/glossary/shopify-payments",
+      "destination": "/glossary/shopify-terms#shopify-payments",
+      "permanent": true
+    },
+    {
+      "source": "/glossary/shopify-flow",
+      "destination": "/glossary/shopify-terms#shopify-flow",
+      "permanent": true
+    },
+    {
+      "source": "/glossary/shopify-collective",
+      "destination": "/glossary/shopify-terms#shopify-collective",
+      "permanent": true
+    },
+    {
+      "source": "/glossary/shopify-capital",
+      "destination": "/glossary/shopify-terms#shopify-capital",
+      "permanent": true
+    },
+    {
+      "source": "/glossary/bundle-pricing",
+      "destination": "/glossary/shopify-terms#bundle-pricing",
+      "permanent": true
+    },
+    {
+      "source": "/glossary/3pl",
+      "destination": "/glossary/shopify-terms#3pl",
+      "permanent": true
+    },
+    {
+      "source": "/glossary/cpg",
+      "destination": "/glossary/shopify-terms#cpg",
+      "permanent": true
+    },
+    {
+      "source": "/klaviyo-email-sms-agency",
+      "destination": "/klaviyo-agency",
+      "permanent": true
+    },
+    {
+      "source": "/ecommerce-email-marketing",
+      "destination": "/klaviyo-agency",
+      "permanent": true
+    },
+    {
+      "source": "/ecommerce-advertising",
+      "destination": "/ecommerce-ppc-agency",
+      "permanent": true
     }
   ],
   "headers": [

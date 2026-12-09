@@ -422,7 +422,7 @@ That is why the most reliable check is blended: total store revenue divided by t
         answer: `Often, yes. Meta ads make people aware of your brand, and some of them later search your brand or product name, which shows up as Google branded search and Shopping conversions. That is why pausing Meta can reduce Google results a few weeks later, even though Google reports no direct link.`,
       },
     ],
-    related: ['/google-shopping-ads-agency', '/meta-ads-agency', '/compare/meta-ads-vs-tiktok-ads', '/glossary/attribution-window', '/glossary/blended-roas', '/tools/mer-calculator'],
+    related: ['/google-shopping-ads-agency', '/meta-ads-agency', '/compare/meta-ads-vs-tiktok-ads', '/glossary/attribution', '/glossary/attribution', '/tools/mer-calculator'],
     cta: {
       heading: 'Get a clear view of what each channel really drives',
       text: `In a Brand Growth Audit we look at your Meta and Google accounts together, check tracking, and show you how blended results compare with what each platform reports.`,

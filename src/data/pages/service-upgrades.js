@@ -46,7 +46,7 @@ These are not separate products bolted on. They use the same team, the same crea
           { href: '/tiktok-shop-agency', text: 'TikTok Shop agency' },
           { href: '/google-shopping-ads-agency', text: 'Google Shopping ads agency' },
           { href: '/cro-agency', text: 'Ecommerce CRO agency' },
-          { href: '/klaviyo-email-sms-agency', text: 'Klaviyo email and SMS agency' },
+          { href: '/klaviyo-agency', text: 'Klaviyo email and SMS agency' },
           { href: '/retention-marketing-agency', text: 'Retention marketing agency' },
           { href: '/creative-strategy-agency', text: 'Creative strategy agency' },
           { href: '/meta-ads-audit', text: 'Meta ads audit' },
@@ -163,7 +163,7 @@ The two can run together, but the decision is separate. TikTok ads suit brands t
         content: `TikTok buyers often see an ad, leave, and buy later through search, Instagram or a direct visit, so TikTok's own dashboard and Shopify rarely agree. We judge the channel on three numbers together: the platform-reported cost per purchase, new-customer CAC in Shopify for the period, and blended MER before and after TikTok spend started. If MER holds or improves as TikTok spend grows, the channel is adding customers, even when its in-platform ROAS looks lower than Meta's.`,
         links: [
           { href: '/compare/meta-ads-vs-tiktok-ads', text: 'Meta ads vs TikTok ads' },
-          { href: '/glossary/mer', text: 'What is MER?' }
+          { href: '/glossary/ecommerce-kpis', text: 'What is MER?' }
         ]
       }
     ],
@@ -270,7 +270,7 @@ Most brands need both, in order. The rebuild fixes the obvious problems quickly.
         h2: 'After the first order: connecting the store to retention',
         content: `A Shopify store also collects the email addresses, phone numbers and purchase history that retention runs on. During a rebuild we set up sign-up capture, post-purchase pages and the customer data that Klaviyo needs, so welcome, abandoned cart and repeat purchase flows can start as soon as traffic arrives. Repeat orders are what let the ads pay more for the first one.`,
         links: [
-          { href: '/klaviyo-email-sms-agency', text: 'Klaviyo email and SMS agency' }
+          { href: '/klaviyo-agency', text: 'Klaviyo email and SMS agency' }
         ]
       }
     ],
@@ -428,7 +428,7 @@ Example: a $60 product with $24 of total costs leaves $36, which is 60% of the p
         links: [
           { href: '/tools/break-even-roas-calculator', text: 'Break-even ROAS calculator' },
           { href: '/blog/what-is-roas', text: 'What is ROAS?' },
-          { href: '/ecommerce-advertising', text: 'Ecommerce advertising agency' }
+          { href: '/ecommerce-ppc-agency', text: 'Ecommerce advertising agency' }
         ]
       },
       {

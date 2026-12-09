@@ -300,7 +300,7 @@ Stay generic for now if you are still testing products every week. Spending on p
       { href: '/blog/best-dropshipping-suppliers', title: 'Best Dropshipping Suppliers', text: 'A wider look at supplier options beyond the US.' },
       { href: '/compare/zendrop-review', title: 'Zendrop Review', text: 'A supplier platform with a US 3PL, reviewed from its own site.' },
       { href: '/compare/autods-pricing', title: 'AutoDS Pricing', text: 'What the AutoDS automation tool costs, as published.' },
-      { href: '/glossary/3pl', title: 'What Is a 3PL?', text: 'How third-party logistics works and when to use one.' }
+      { href: '/glossary/shopify-terms', title: 'What Is a 3PL?', text: 'How third-party logistics works and when to use one.' }
     ],
     author,
     directAnswer: 'Dropshipping suppliers in the USA are suppliers that hold stock in US warehouses and ship to US customers from there. The main types are US warehouse programs inside dropshipping platforms, US brands that dropship through networks such as Shopify Collective, print on demand printers and US wholesalers. They usually cost more per unit than overseas suppliers but deliver faster.',
