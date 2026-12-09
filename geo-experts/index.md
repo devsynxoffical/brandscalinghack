@@ -17,9 +17,7 @@ GEO experts help a brand get found, described correctly and cited by AI assistan
         
         
         
-          
-## What generative engine optimization is
-
+          What generative engine optimization is
           A generative engine is a product that writes an answer with a language model instead of returning a list of links. ChatGPT search, Perplexity, Microsoft Copilot and Google AI Mode are the main ones. Most of them fetch live web pages while answering and link to their sources. GEO, also called AI search optimization or LLM SEO, has two aims: that the assistant can retrieve your pages, and that what it says about your brand is accurate and favorable because good sources say so.
 GEO is not a replacement for SEO. Google states that optimizing for its generative AI features is still SEO. The other assistants also depend on crawled pages and search indexes. GEO adds work that classic SEO rarely covered: rules for AI crawlers, consistency of brand facts, and presence on the third-party sites that assistants quote.
 
@@ -30,9 +28,7 @@ GEO is not a replacement for SEO. Google states that optimizing for its generati
           Source: Google Search Central: Optimizing your website for generative AI features on Google Search
 
         
-          
-## GEO compared with SEO and AEO
-
+          GEO compared with SEO and AEO
           We keep the three apart so each has a clear scope and a clear measure. For the other two, see [SEO experts](https://www.brandscalinghacks.com/seo-experts) and [AEO experts](https://www.brandscalinghacks.com/aeo-experts).
 
           
@@ -41,9 +37,7 @@ GEO is not a replacement for SEO. Google states that optimizing for its generati
           
           
         
-          
-## How ChatGPT, Perplexity and Copilot reach your pages
-
+          How ChatGPT, Perplexity and Copilot reach your pages
           If an assistant's search crawler cannot read your store, nothing else in GEO matters. Each company documents its own bots. The facts below were checked on 7 December 2026. Many stores block these bots by accident through a robots.txt rule or a firewall setting copied from a template.
 
           
@@ -53,9 +47,7 @@ GEO is not a replacement for SEO. Google states that optimizing for its generati
           Source: OpenAI: Overview of OpenAI crawlers (OAI-SearchBot, GPTBot, ChatGPT-User), Perplexity: Perplexity crawlers (PerplexityBot, Perplexity-User), Bing Webmaster Guidelines
 
         
-          
-## llms.txt and other AI files: what they do and do not do
-
+          llms.txt and other AI files: what they do and do not do
           llms.txt is a proposed file that lists a site's key pages in Markdown for language models. It is an emerging convention. It is not a ranking factor. Google's guide says you do not need new machine-readable files, AI text files or Markdown to appear in Search, and that Google Search ignores them, so they neither help nor harm rankings there. We have not found official documentation from OpenAI, Perplexity or Microsoft stating that their search products rely on it.
 We still publish these files on our own site, because they are cheap to produce and useful to AI agents and developer tools that do ask for them. We set them up for clients on the same terms: a low-cost step with uncertain payoff, never the centerpiece of a GEO plan. Checked on 7 December 2026.
 
@@ -66,9 +58,7 @@ We still publish these files on our own site, because they are cheap to produce 
           Source: Google Search Central: Optimizing your website for generative AI features on Google Search
 
         
-          
-## What our generative engine optimization services include
-
+          What our generative engine optimization services include
           The scope follows the audit. These are the usual parts.
 
           
@@ -95,9 +85,7 @@ A monthly re-run of the prompt list, AI referral traffic in GA4, and Bing and Go
           
           
         
-          
-## Our GEO process and first 30 days
-
+          Our GEO process and first 30 days
           The first month is mostly diagnosis and access. Mentions take longer.
 
           - 1. Days 1 to 4, [Brand Growth Audit](https://www.brandscalinghacks.com/book): goals, priority products, and access to analytics, Search Console, Bing Webmaster Tools and server or CDN logs.
@@ -112,9 +100,7 @@ A monthly re-run of the prompt list, AI referral traffic in GA4, and Bing and Go
           
           
         
-          
-## What we run on brandscalinghacks.com
-
+          What we run on brandscalinghacks.com
           We test GEO ideas on our own site before we suggest them. You can verify each item below. We publish llms.txt and llms-full.txt. Every page has a Markdown version, served when a client sends the header Accept: text/markdown. Our robots.txt carries a Content-Signal line set to search=yes, ai-input=yes, ai-train=no, which states that search and AI answers may use the content and model training may not. We run an MCP server at /mcp with a server card at /.well-known/mcp/server-card.json, and expose WebMCP tools in the browser so AI agents can query the site directly. The site is prerendered, and its structured data passes with 0 validation errors in our build. These are our own experiments. They are not client results, and we do not claim they produced citations.
 
           
@@ -123,9 +109,7 @@ A monthly re-run of the prompt list, AI referral traffic in GA4, and Bing and Go
           
           
         
-          
-## How GEO is measured, who it suits, and how it works with ads
-
+          How GEO is measured, who it suits, and how it works with ads
           We measure three things. First, the fixed prompt list, re-run by hand each month: is the brand named, is it linked, and is the description correct. Replies differ between runs, so we look at trends over several months. Second, AI referral traffic in GA4: sessions and orders where the referrer is an assistant such as chatgpt.com or perplexity.ai. Third, webmaster data: Bing Webmaster Tools has an AI Performance report, launched in public preview in February 2026, that shows citation counts and cited pages across Copilot and Bing AI summaries, and Search Console has generative AI performance reports.
 GEO suits brands with real products, real reviews and a category people research. It does not suit a brand new store with no reviews or press, and it will not fix a weak product. Brand Scaling is first a paid media agency, with $50M+ in Meta ad spend managed and 30 to 50+ new ad creatives a month; the published [case studies](https://www.brandscalinghacks.com/case-studies) are paid media results only. Paid ads build the brand searches and reviews that assistants later draw on. Pricing is quoted after a free Brand Growth Audit at our New York office, 27 W 24th Street, Suite 702, or by video call.
 
@@ -203,24 +187,24 @@ Book a free Brand Growth Audit. We run buyer prompts in ChatGPT, Perplexity, Cop
 - [Google Shopping Ads](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 
 ### Industries we scale
+- [Marketing for skincare and beauty](https://www.brandscalinghacks.com/for/skincare-beauty)
+- [Marketing for supplements and nutrition](https://www.brandscalinghacks.com/for/supplements)
+- [Marketing for apparel and fashion](https://www.brandscalinghacks.com/for/apparel-fashion)
 - [Marketing for fitness brands](https://www.brandscalinghacks.com/for/fitness)
-- [Marketing for jewelry brands](https://www.brandscalinghacks.com/for/jewelry)
-- [Marketing for dropshipping stores](https://www.brandscalinghacks.com/for/dropshipping)
-- [Marketing for health and wellness](https://www.brandscalinghacks.com/for/health-wellness)
 
 ### Markets we serve
+- [Ecommerce marketing in Sydney and Australia](https://www.brandscalinghacks.com/locations/sydney)
 - [Ecommerce marketing in United Kingdom](https://www.brandscalinghacks.com/locations/united-kingdom)
 - [Ecommerce marketing in Manchester and the North West](https://www.brandscalinghacks.com/locations/manchester)
 - [Ecommerce marketing in Australia](https://www.brandscalinghacks.com/locations/australia)
-- [Ecommerce marketing in Melbourne and Victoria](https://www.brandscalinghacks.com/locations/melbourne)
 
 ### Free tools
+- [Facebook Ads Budget Calculator](https://www.brandscalinghacks.com/tools/meta-ads-budget-calculator)
 - [Ecommerce Conversion Rate Calculator](https://www.brandscalinghacks.com/tools/conversion-rate-calculator)
-- [Discount Break Even Calculator](https://www.brandscalinghacks.com/tools/discount-break-even-calculator)
 
 ### Compare and research
+- [Etsy Alternatives for Sellers](https://www.brandscalinghacks.com/compare/etsy-alternatives)
 - [PageFly Review: Pricing, Features and Limits](https://www.brandscalinghacks.com/compare/pagefly-review)
-- [Average Ecommerce ROAS Benchmarks by Niche](https://www.brandscalinghacks.com/benchmarks/ecommerce-roas)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

@@ -132,9 +132,9 @@ No. Many founders design pieces and work with a manufacturer, focusing on brand,
 - [Ecommerce Customer Service Guide](https://www.brandscalinghacks.com/blog/ecommerce-customer-service)
 
 ### Services
-- [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
 - [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
 - [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
+- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
 
 ### Industries
 - [Marketing for jewelry brands](https://www.brandscalinghacks.com/for/jewelry)

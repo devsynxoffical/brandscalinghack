@@ -59,7 +59,7 @@ Below the fold, the product page has one job: answer every objection before the 
 
         Reviews do the selling a salesperson would do in a shop. Put the star rating and review count next to the product title, then show photo and video reviews further down, ideally filterable by concern, size or skin type. Ask for reviews in your post-purchase emails so the count keeps growing.
 Offers and bundles raise order value, which means each visitor is worth more even if conversion rate stays the same. Quantity breaks such as buy two, save more suit consumables. Curated bundles suit routines and sets. A free gift above a spend threshold works well when the gift costs little but feels valuable. Show the saving clearly in money, not just as a percentage, and make the bundle the default choice where it suits most buyers.
-Check margin before you launch any offer. A bundle that lifts AOV but gives away most of the profit on each order can raise revenue while lowering [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin). Work out the profit on each bundle option at its discounted price, and design the ladder so the option you want most buyers to choose is also the one that earns you the most.
+Check margin before you launch any offer. A bundle that lifts AOV but gives away most of the profit on each order can raise revenue while lowering [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis). Work out the profit on each bundle option at its discounted price, and design the ladder so the option you want most buyers to choose is also the one that earns you the most.
 
         
         
@@ -78,7 +78,7 @@ Check margin before you launch any offer. A bundle that lifts AOV but gives away
         
         
 ### Checkout
-Shopify's checkout is already well optimised, so focus on what you control. Turn on express payment options such as [Shop Pay](https://www.brandscalinghacks.com/glossary/shop-pay), Apple Pay and Google Pay. Show shipping costs before checkout so there are no surprises. Keep discount code fields from sending shoppers off to hunt for codes, for example by applying offers automatically.
+Shopify's checkout is already well optimised, so focus on what you control. Turn on express payment options such as [Shop Pay](https://www.brandscalinghacks.com/glossary/shopify-terms), Apple Pay and Google Pay. Show shipping costs before checkout so there are no surprises. Keep discount code fields from sending shoppers off to hunt for codes, for example by applying offers automatically.
 
       
         
@@ -151,9 +151,9 @@ With low traffic, a formal A/B test can take too long to reach a reliable answer
 - [UGC Ads for DTC: Formats, Hooks and Scripts](https://www.brandscalinghacks.com/blog/ugc-ads-for-dtc)
 
 ### Services
-- [Ecommerce advertising agency](https://www.brandscalinghacks.com/ecommerce-advertising)
-- [Ecommerce email marketing](https://www.brandscalinghacks.com/ecommerce-email-marketing)
-- [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
+- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
+- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
 
 ### Industries
 - [Marketing for consumer electronics](https://www.brandscalinghacks.com/for/electronics)

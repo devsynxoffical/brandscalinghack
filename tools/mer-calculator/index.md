@@ -7,7 +7,7 @@ Summary: Free MER calculator for ecommerce brands: total revenue divided by tota
 
         By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-15
 
-        This [MER](https://www.brandscalinghacks.com/glossary/mer) calculator gives you the one efficiency number that platform dashboards cannot inflate. Enter total revenue from all channels and total marketing spend from all channels, and it returns your marketing efficiency ratio. Add new-customer revenue and it also returns new-customer MER, often called aMER, which shows how efficiently you are buying growth rather than reselling to existing buyers.
+        This [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) calculator gives you the one efficiency number that platform dashboards cannot inflate. Enter total revenue from all channels and total marketing spend from all channels, and it returns your marketing efficiency ratio. Add new-customer revenue and it also returns new-customer MER, often called aMER, which shows how efficiently you are buying growth rather than reselling to existing buyers.
 Meta, TikTok and Google each claim credit for overlapping sales, so adding up their reported ROAS usually overstates results. MER sidesteps the argument by comparing what came into the bank with what went out on marketing.
 
         
@@ -20,9 +20,7 @@ MER, or marketing efficiency ratio, is total store revenue divided by total mark
 Inputs: Total revenue, all channels ($), Total marketing spend, all channels ($), New-customer revenue ($). The calculator runs in your browser; nothing is stored.
 
         
-          
-## How to use the MER calculator
-
+          How to use the MER calculator
           Pick one period, usually a week or a month, and pull every figure for that same period. Mixing a calendar month of revenue with a 30-day rolling window of spend will distort the result.
 
           - Total revenue (all channels): net sales from Shopify or your store platform for the period, including organic, email, direct and paid traffic. Use net of refunds if you can.
@@ -34,9 +32,7 @@ Inputs: Total revenue, all channels ($), Total marketing spend, all channels ($)
           
           
         
-          
-## The MER formula with a worked example
-
+          The MER formula with a worked example
           MER = total revenue / total marketing spend
 New-customer MER (aMER) = new-customer revenue / total marketing spend
 Example: in October a [supplement brand](https://www.brandscalinghacks.com/case-studies/supplements-nutrition) did $250,000 in total revenue and spent $50,000 across Meta, TikTok and Google. MER is $250,000 / $50,000 = 5.0. Of that revenue, $150,000 came from first-time customers, so new-customer MER is $150,000 / $50,000 = 3.0.
@@ -48,11 +44,9 @@ The gap between the two tells a story. Returning customers produced $100,000 tha
           
           
         
-          
-## How to read the result
-
-          There is no universal good MER. The right number depends on your gross margin, how much of revenue is repeat business and whether you are in a growth or profit phase. A useful way to set your own target is to work backwards from [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin): if your [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) is 2.0x, an MER well above 2.0 means marketing is covering itself with room to spare.
-Watch the trend more than the single reading. If you raise spend by 25% and MER drops only slightly, the extra budget is finding real buyers. If MER falls sharply, the new spend is mostly buying sales you would have made anyway. Our glossary entry on MER at /glossary/mer explains how it relates to [blended ROAS](https://www.brandscalinghacks.com/glossary/blended-roas).
+          How to read the result
+          There is no universal good MER. The right number depends on your gross margin, how much of revenue is repeat business and whether you are in a growth or profit phase. A useful way to set your own target is to work backwards from contribution margin: if your [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) is 2.0x, an MER well above 2.0 means marketing is covering itself with room to spare.
+Watch the trend more than the single reading. If you raise spend by 25% and MER drops only slightly, the extra budget is finding real buyers. If MER falls sharply, the new spend is mostly buying sales you would have made anyway. Our glossary entry on MER at /glossary/ecommerce-kpis explains how it relates to [blended ROAS](https://www.brandscalinghacks.com/glossary/attribution).
 
           
           
@@ -60,9 +54,7 @@ Watch the trend more than the single reading. If you raise spend by 25% and MER 
           
           
         
-          
-## MER and the advertising-to-sales ratio
-
+          MER and the advertising-to-sales ratio
           The advertising-to-sales ratio is marketing spend divided by revenue, written as a percentage, which makes it the inverse of MER. A store with $250,000 of revenue and $50,000 of marketing spend has a 5x MER and a 20% advertising-to-sales ratio (50,000 / 250,000). The calculator above shows both, so you can use whichever figure your finance team or investors report.
 The two answer the same question from opposite sides: MER says how much revenue each marketing dollar brings in, the ratio says how much of each sales dollar goes back into marketing. To compare it with your margins, the ratio has to stay below your contribution margin before marketing, or every sale loses money once ads are paid.
 
@@ -72,9 +64,7 @@ The two answer the same question from opposite sides: MER says how much revenue 
           
           
         
-          
-## What to do next
-
+          What to do next
           
           - Find your floor with the break-even [ROAS calculator](https://www.brandscalinghacks.com/roas-calculator) at /tools/break-even-roas-calculator, then compare it with your MER.
 - Check individual campaign performance in the ROAS calculator at /roas-calculator, keeping in mind that platform ROAS and MER will rarely match.
@@ -85,9 +75,7 @@ The two answer the same question from opposite sides: MER says how much revenue 
           
           
         
-          
-## Common mistakes
-
+          Common mistakes
           MER is simple to calculate, which makes it easy to calculate inconsistently. Most problems come from mismatched dates or a definition of marketing spend that changes from month to month. Write your definition down once, share it with anyone who reports on the business, and keep using it. The mistakes below are the ones that most often make MER look better or worse than the business really is, and each one is easy to avoid once you know to look for it.
 
           - Leaving influencer, affiliate or agency creative fees out of marketing spend, which flatters MER.
@@ -123,18 +111,18 @@ ROAS usually refers to revenue a single ad platform attributes to its own campai
 aMER divides revenue from first-time customers by total marketing spend. It removes repeat purchases, which marketing often did not need to buy, so it shows how efficiently you are acquiring new buyers. A store with $150,000 of new-customer revenue on $50,000 of spend has an aMER of 3.0.
 
 ### Should email and SMS costs count as marketing spend in MER?
-It depends on what you want to measure. Many brands count only paid acquisition spend, because [email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) mostly drive repeat orders. Others include Klaviyo and agency costs for a fully loaded view. Pick one definition, write it down and use it every month so trends stay comparable.
+It depends on what you want to measure. Many brands count only paid acquisition spend, because [email and SMS](https://www.brandscalinghacks.com/klaviyo-agency) mostly drive repeat orders. Others include Klaviyo and agency costs for a fully loaded view. Pick one definition, write it down and use it every month so trends stay comparable.
 
 ### How often should I check MER?
-Weekly is a good rhythm for most DTC brands spending meaningful budgets, with a monthly review to set targets. Daily MER swings too much because of order timing and payday cycles. Look at a rolling seven-day figure when you change budgets, and compare it with the same period before the change.
+Weekly is a good rhythm for most [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) spending meaningful budgets, with a monthly review to set targets. Daily MER swings too much because of order timing and payday cycles. Look at a rolling seven-day figure when you change budgets, and compare it with the same period before the change.
 
         
 ## Related
 - [Free Ecommerce Calculators for DTC Brands](https://www.brandscalinghacks.com/tools)
-- [MER: Marketing Efficiency Ratio](https://www.brandscalinghacks.com/glossary/mer)
+- [Ecommerce KPIs: The Metrics That Decide Whether a DTC Brand Makes Money](https://www.brandscalinghacks.com/glossary/ecommerce-kpis)
 - [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
 - [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
-- [Blended ROAS: Blended return on ad spend](https://www.brandscalinghacks.com/glossary/blended-roas)
+- [Ecommerce Attribution: Blended ROAS, Attribution Windows and the Conversions API](https://www.brandscalinghacks.com/glossary/attribution)
 
         
 ## Want a clear MER target for your brand?

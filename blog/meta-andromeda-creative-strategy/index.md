@@ -111,7 +111,7 @@ An in-house creative strategist, a freelancer or a performance creative agency. 
 - [Performance Creative Agency](https://www.brandscalinghacks.com/creative-strategy-agency): Have the hook and angle matrix built and tested for you every week.
 - [Meta Ads Agency for Ecommerce](https://www.brandscalinghacks.com/meta-ads-agency): Account structure, bidding and scaling around the creative bank.
 - [Ad Creative Testing for Meta Ads](https://www.brandscalinghacks.com/blog/meta-ads-creative-testing): The testing framework that finds winners.
-- [Creative Fatigue](https://www.brandscalinghacks.com/glossary/creative-fatigue): How to spot it before costs rise.
+- [Creative Fatigue](https://www.brandscalinghacks.com/glossary/meta-ads-metrics): How to spot it before costs rise.
 
       [Browse all ecommerce playbooks](https://www.brandscalinghacks.com/blog) | [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Explore 150+ verified case studies](https://www.brandscalinghacks.com/case-studies) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
 
@@ -124,9 +124,9 @@ An in-house creative strategist, a freelancer or a performance creative agency. 
 - [Is Dropshipping Legal? Rules to Know](https://www.brandscalinghacks.com/blog/is-dropshipping-legal)
 
 ### Services
-- [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
-- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
-- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
+- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
 
 ### Industries
 - [Marketing for jewelry brands](https://www.brandscalinghacks.com/for/jewelry)

@@ -6,7 +6,7 @@ Summary: Shopify and Facebook ads agency for Dallas and DFW DTC brands: Meta ads
 [Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / Dallas
 
         
-        Brand Scaling is a Shopify and Facebook ads agency for Dallas and Dallas-Fort Worth DTC brands. There is no Dallas office: we work with Texas brands remotely from New York, one hour ahead of Central time, with weekly calls and a shared reporting dashboard.
+        Brand Scaling is a Shopify and Facebook ads agency for Dallas and Dallas-Fort Worth [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands). There is no Dallas office: we work with Texas brands remotely from New York, one hour ahead of Central time, with weekly calls and a shared reporting dashboard.
 The work covers the whole funnel: Meta ads with weekly creative tests, [Google Shopping](https://www.brandscalinghacks.com/google-shopping-ads-agency) for search demand, and Shopify changes that lift conversion rate and order value. Partners typically do $20K to $2M+ a month and spend at least $10,000 to $20,000 a month on ads. The fee is quoted after a free [Brand Growth Audit](https://www.brandscalinghacks.com/book), and the first 14 days fix tracking, the offer and the landing pages.
 
         
@@ -16,9 +16,7 @@ Brand Scaling runs Facebook and Instagram ads, Google Shopping and Shopify CRO f
         
         
         
-          
-## Dallas market snapshot
-
+          Dallas market snapshot
           Dallas is one of the largest cities in Texas and the center of the DFW metro. Census figures for the city itself:
 
           - Dallas had an estimated 1,302,868 residents on July 1, 2023.
@@ -31,10 +29,8 @@ Brand Scaling runs Facebook and Instagram ads, Google Shopping and Shopify CRO f
           Source: US Census Bureau QuickFacts, Dallas city
 
         
-          
-## Search and social working together
-
-          Meta ads create demand; Google Shopping catches the people who search for the product afterwards. We run both from one plan, split brand and non-brand search so branded clicks do not inflate results, and judge the whole system on blended [MER](https://www.brandscalinghacks.com/glossary/mer) and new-customer CAC.
+          Search and social working together
+          Meta ads create demand; Google Shopping catches the people who search for the product afterwards. We run both from one plan, split brand and non-brand search so branded clicks do not inflate results, and judge the whole system on blended [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) and new-customer CAC.
 On the store side, we rebuild the first screen of the product page, add bundles and post-purchase offers, and remove checkout friction, because every lift in conversion rate makes every ad dollar cheaper.
 
           
@@ -43,24 +39,20 @@ On the store side, we rebuild the first screen of the product page, add bundles 
           
           
         
-          
-## Services for Dallas DTC brands
-
+          Services for Dallas DTC brands
           Dallas partners usually work with us on:
 
           - Facebook and Instagram ads with weekly creative testing
 - Google Shopping and search for existing demand
 - [Shopify CRO](https://www.brandscalinghacks.com/cro-agency) for product pages, offers and checkout
-- [Klaviyo email](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) and SMS for repeat revenue
+- [Klaviyo email](https://www.brandscalinghacks.com/klaviyo-agency) and SMS for repeat revenue
 
           
           
           
           
         
-          
-## The first 90 days with a Dallas brand
-
+          The first 90 days with a Dallas brand
           Days 1 to 14 are the foundation: tracking checked against Shopify orders, the offer and margins reviewed, and the product page rebuilt for paid traffic. Days 15 to 45 are testing, with new hooks and angles going live every week. Days 45 to 90 move budget into the winners in steps of about 20% while new-customer CAC holds, and add Google Shopping and email where they pay back.
 You see the plan, the numbers it is judged on and what changed each week in one shared dashboard.
 
@@ -70,9 +62,7 @@ You see the plan, the numbers it is judged on and what changed each week in one 
           
           
         
-          
-## Proof from real accounts
-
+          Proof from real accounts
           We have no Dallas client [case studies](https://www.brandscalinghacks.com/case-studies) we can publish, so this proof is national. Each result links to its case study.
 
           
@@ -81,9 +71,7 @@ You see the plan, the numbers it is judged on and what changed each week in one 
           
           
         
-          
-## Pricing for Dallas brands
-
+          Pricing for Dallas brands
           We quote after the free audit. Expect a monthly fee, sometimes combined with a share of ad spend or a performance fee, plus your ad spend paid to the platforms directly.
 
           
@@ -92,9 +80,7 @@ You see the plan, the numbers it is judged on and what changed each week in one 
           
           
         
-          
-## Areas we serve around Dallas
-
+          Areas we serve around Dallas
           Fort Worth, Plano, Frisco, Irving, Arlington, McKinney, Richardson and the wider DFW metro, all served remotely.
 
           

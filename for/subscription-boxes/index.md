@@ -6,7 +6,7 @@ Summary: Subscription box marketing for DTC brands: first box offers, acquisitio
 [Home](https://www.brandscalinghacks.com/) / [Industries](https://www.brandscalinghacks.com/for) / Subscription Boxes
 
         
-        A subscription box can look unprofitable in the ad manager and still be a great business, or look brilliant on day one and lose money by month three. Subscription box marketing is about the whole subscriber life: the first box offer that gets someone in, the unboxing that makes them stay and the payback period that decides how much you can spend to acquire them. Brand Scaling is a [performance marketing agency](https://www.brandscalinghacks.com/blog/performance-marketing-agency) for Shopify brands across 30+ niches. This page covers how we approach acquisition, churn and LTV to CAC for subscription brands.
+        A subscription box can look unprofitable in the ad manager and still be a great business, or look brilliant on day one and lose money by month three. Subscription box marketing is about the whole subscriber life: the first box offer that gets someone in, the unboxing that makes them stay and the payback period that decides how much you can spend to acquire them. Brand Scaling is a [performance marketing agency](https://www.brandscalinghacks.com/) for Shopify brands across 30+ niches. This page covers how we approach acquisition, churn and LTV to CAC for subscription brands.
 We have not published a subscription box case study. Proof below is agency-wide or from repeat-purchase niches, labelled as such.
 
         
@@ -16,9 +16,7 @@ Subscription box marketing balances acquisition and retention. Paid ads bring in
         
         
         
-          
-## Acquisition versus retention
-
+          Acquisition versus retention
           Most subscription brands that struggle are not bad at acquisition. They acquire subscribers who cancel after the first box. The way to fix that is to judge acquisition by the quality of subscribers it brings, not just the cost. A campaign with a cheaper first box offer may bring in deal hunters who leave immediately, while a slightly more expensive campaign brings subscribers who stay for months.
 We report on both sides together: cost per new subscriber from paid channels alongside churn, average months retained and revenue per subscriber by acquisition cohort, offer and creative angle. That lets you see which ads bring in long-term subscribers and shift budget toward them.
 
@@ -28,9 +26,7 @@ We report on both sides together: cost per new subscriber from paid channels alo
           
           
         
-          
-## The first box offer and creative angles
-
+          The first box offer and creative angles
           The first box offer is the most important lever in subscription box marketing. It has to be attractive enough to get a trial and honest enough that the second charge does not feel like a surprise. We test offer structures such as a discounted first box, a bonus item in the first box, or a reduced price for the first few months, and judge each one on retained subscribers rather than signups.
 Creative for subscription boxes sells the experience as much as the products:
 
@@ -46,9 +42,7 @@ Creative for subscription boxes sells the experience as much as the products:
           
           
         
-          
-## Reducing churn
-
+          Reducing churn
           Churn is usually highest after the first and second boxes, so the onboarding period matters most. A welcome series that sets expectations, builds anticipation for the next box and explains how to use the products reduces early cancellations. Asking subscribers about their preferences and using that data in curation makes the box feel personal.
 Cancellation flows should offer alternatives such as skipping a month, pausing, changing frequency or switching box type before the subscriber leaves. Failed payment recovery through dunning emails and SMS saves subscribers who did not mean to cancel at all. Winback campaigns to cancelled subscribers, timed around a strong upcoming box, bring some of them back.
 
@@ -58,11 +52,9 @@ Cancellation flows should offer alternatives such as skipping a month, pausing, 
           
           
         
-          
-## LTV to CAC and payback planning
-
-          How much you can spend to acquire a subscriber depends on how much [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) they generate and how quickly. As a worked example: if each box earns $15 of contribution margin after product, fulfilment and shipping, and the average subscriber stays four months, that subscriber is worth $60. A $40 acquisition cost gives an LTV to CAC ratio of 1.5 and a payback period of about three boxes.
-Cash flow matters as much as the ratio. A brand that pays back in two boxes can scale faster than one that pays back in six, even with the same [lifetime value](https://www.brandscalinghacks.com/glossary/ltv). We set acquisition targets with you based on your margin, churn curve and cash position, then review them as cohort data comes in.
+          LTV to CAC and payback planning
+          How much you can spend to acquire a subscriber depends on how much [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) they generate and how quickly. As a worked example: if each box earns $15 of contribution margin after product, fulfilment and shipping, and the average subscriber stays four months, that subscriber is worth $60. A $40 acquisition cost gives an LTV to CAC ratio of 1.5 and a payback period of about three boxes.
+Cash flow matters as much as the ratio. A brand that pays back in two boxes can scale faster than one that pays back in six, even with the same lifetime value. We set acquisition targets with you based on your margin, churn curve and cash position, then review them as cohort data comes in.
 
           
           
@@ -70,12 +62,10 @@ Cash flow matters as much as the ratio. A brand that pays back in two boxes can 
           
           
         
-          
-## How we work with subscription box brands
+          How we work with subscription box brands
+          We start with a [Brand Growth Audit](https://www.brandscalinghacks.com/book) with Gaurav covering the ad account, creative, store, subscription setup and cohort economics. Then we work through four phases, with Meta and TikTok for acquisition and [Klaviyo email](https://www.brandscalinghacks.com/klaviyo-agency) and SMS for retention.
 
-          We start with a [Brand Growth Audit](https://www.brandscalinghacks.com/book) with Gaurav covering the ad account, creative, store, subscription setup and cohort economics. Then we work through four phases, with Meta and TikTok for acquisition and [Klaviyo email](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) and SMS for retention.
-
-          - Foundation, days 1 to 14: tracking and [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) including subscription events, cohort reporting, contribution margin per box and a review of the first box offer.
+          - Foundation, days 1 to 14: tracking and [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) including subscription events, cohort reporting, contribution margin per box and a review of the first box offer.
 - Test, days 15 to 45: weekly unboxing and value creative through the hook and angle matrix, plus first box offer tests judged on retained subscribers.
 - Optimize, days 45 to 90: conversion rate, onboarding flows, cancellation saves and payback period by cohort.
 - Scale, day 90 onwards: 20 to 30 percent budget steps where payback holds, 40+ new assets a month, gifting campaigns and new markets.
@@ -85,9 +75,7 @@ Cash flow matters as much as the ratio. A brand that pays back in two boxes can 
           
           
         
-          
-## Pricing and fit
-
+          Pricing and fit
           We quote after the audit, typically as a monthly retainer, a percentage of ad spend, a performance fee or a mix. We fit subscription brands doing roughly $20K to $2M+ a month with product-market fit and at least $10K to $20K a month on ads, with cohort data we can learn from.
 
           
@@ -132,7 +120,7 @@ The best offer is the one that brings in subscribers who stay, not the one with 
 Meta is usually the main acquisition channel because unboxing and value creative perform well across broad audiences and subscription events can be tracked through Conversions API. TikTok can work for boxes with a strong reveal moment and a younger audience. Whichever channel you use, judge it by the retention of the subscribers it brings in, not just cost per signup.
 
 ### Why does first-order ROAS mislead subscription brands?
-First-order ROAS only counts the first box, which is often discounted. A campaign can look unprofitable on day one and pay back well by the third box, or look strong and bring in subscribers who cancel immediately. Judge campaigns on cohort LTV, payback period and churn, and use blended metrics like [MER](https://www.brandscalinghacks.com/glossary/mer) to keep an eye on overall efficiency.
+First-order ROAS only counts the first box, which is often discounted. A campaign can look unprofitable on day one and pay back well by the third box, or look strong and bring in subscribers who cancel immediately. Judge campaigns on cohort LTV, payback period and churn, and use blended metrics like MER to keep an eye on overall efficiency.
 
 ### Do you have subscription box case studies?
 Not yet. Our published results come from other niches, including repeat-purchase brands like supplements. We will not present those as subscription box results. In a Brand Growth Audit we review your cohort data, first box offer and creative against the playbook on this page and give you a clear view of what we would test first.
@@ -170,9 +158,9 @@ Book a Brand Growth Audit and we will review your offer, cohorts, churn and acqu
 - [Ecommerce marketing in Dubai, United Arab Emirates](https://www.brandscalinghacks.com/locations/dubai)
 
 ### Services
-- [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
 - [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
 - [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
+- [Direct-response creatives and UGC](https://www.brandscalinghacks.com/viral-creatives)
 
 ### Guides
 - [TikTok Shop Affiliate Commission Rate Guide](https://www.brandscalinghacks.com/blog/tiktok-shop-affiliate-commission)

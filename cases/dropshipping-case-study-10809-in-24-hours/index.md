@@ -51,7 +51,9 @@ If you wanna start your own dropshipping brand and actually make it work, DM me 
 - [Dropshipping Case Study: $21K in 1 Day](https://www.brandscalinghacks.com/cases/dropshipping-case-study-21k-in-one-day)
 - [Dropshipping Case Study: $80,227 in 7 Days at 3.97x ROAS](https://www.brandscalinghacks.com/cases/dropshipping-case-study-80227-in-7-days)
 
-        [All Dropshipping & DTC Stores case studies](https://www.brandscalinghacks.com/case-studies/dropshipping-dtc) | [All case studies](https://www.brandscalinghacks.com/case-studies) | [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Ecommerce growth agency](https://www.brandscalinghacks.com/growth) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
+        [All Dropshipping & DTC Stores case studies](https://www.brandscalinghacks.com/case-studies/dropshipping-dtc) | [All case studies](https://www.brandscalinghacks.com/case-studies) | [Ecommerce growth agency](https://www.brandscalinghacks.com/growth) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
+
+        Services behind this result: [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency) | [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency) | [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

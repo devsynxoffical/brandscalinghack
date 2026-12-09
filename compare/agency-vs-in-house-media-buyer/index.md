@@ -17,9 +17,7 @@ Most DTC brands spending under roughly $50K a month on ads get more coverage per
         
         
         
-          
-## Agency vs in-house media buyer at a glance
-
+          Agency vs in-house media buyer at a glance
           The table below is a general comparison, not a promise about any one agency or hire. Quality varies a lot within both options, so treat it as a list of what to check rather than a verdict.
 
           
@@ -28,9 +26,7 @@ Most DTC brands spending under roughly $50K a month on ads get more coverage per
           
           
         
-          
-## The real cost of each option
-
+          The real cost of each option
           The most common mistake is comparing an agency fee with a salary. A media buyer on payroll is only one line of what it takes to run paid social well. The other lines are tools, creative production and the hours you or a manager spend directing the work.
 The example below uses round, made-up numbers purely to show the arithmetic. Plug in your own salary quotes, tool bills and creative costs.
 
@@ -52,11 +48,9 @@ At $150,000 a month in spend, the same hypothetical fee becomes $18,000 a month,
           
           
         
-          
-## Speed to results
-
+          Speed to results
           An in-house hire has to be found, interviewed, onboarded and given time to learn the account before you can judge them. That often eats a full quarter. If the first hire does not work out, you start again.
-An established agency arrives with tested processes. At Brand Scaling, for example, engagements start with a [Brand Growth Audit](https://www.brandscalinghacks.com/book) and follow a four-phase plan: Foundation in days 1 to 14 (tracking and [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api), offer, margins, product page), Test in days 15 to 45 (weekly creative and a hook and angle matrix), Optimize from day 45 to 90 (conversion rate, AOV, ROAS) and Scale from day 90 onwards. The timeline is the point: you know when to expect a read on performance.
+An established agency arrives with tested processes. At Brand Scaling, for example, engagements start with a [Brand Growth Audit](https://www.brandscalinghacks.com/book) and follow a four-phase plan: Foundation in days 1 to 14 (tracking and [Conversions API](https://www.brandscalinghacks.com/glossary/attribution), offer, margins, product page), Test in days 15 to 45 (weekly creative and a hook and angle matrix), Optimize from day 45 to 90 (conversion rate, AOV, ROAS) and Scale from day 90 onwards. The timeline is the point: you know when to expect a read on performance.
 The flip side is that an agency needs time to learn your brand voice and customer, and a good in-house buyer who already knows the product can move faster on day-to-day decisions.
 
           
@@ -65,11 +59,9 @@ The flip side is that an agency needs time to learn your brand voice and custome
           
           
         
-          
-## Skills coverage: one person or a team
-
+          Skills coverage: one person or a team
           [Scaling a DTC brand](https://www.brandscalinghacks.com/blog/how-to-scale-a-dtc-brand) on paid social needs more than campaign setup. It needs [creative strategy](https://www.brandscalinghacks.com/creative-strategy-agency), a steady supply of new ads, clean tracking, a product page that converts, and usually retention flows that turn first orders into repeat revenue. One person rarely covers all of that at a high level.
-An agency spreads those skills across specialists. As a reference point, Brand Scaling produces 30 to 50+ new ad creatives and angles a month for partner brands and works across Meta, TikTok, Google, [Shopify CRO](https://www.brandscalinghacks.com/cro-agency) and [Klaviyo](https://www.brandscalinghacks.com/klaviyo-email-sms-agency). An in-house media buyer can be excellent at buying, but you will likely need a creative producer, an editor and someone for email as well.
+An agency spreads those skills across specialists. As a reference point, Brand Scaling produces 30 to 50+ new ad creatives and angles a month for partner brands and works across Meta, TikTok, Google, [Shopify CRO](https://www.brandscalinghacks.com/cro-agency) and [Klaviyo](https://www.brandscalinghacks.com/klaviyo-agency). An in-house media buyer can be excellent at buying, but you will likely need a creative producer, an editor and someone for email as well.
 
           
           
@@ -77,9 +69,7 @@ An agency spreads those skills across specialists. As a reference point, Brand S
           
           
         
-          
-## When each option makes sense
-
+          When each option makes sense
           
           
           
@@ -99,9 +89,7 @@ An agency spreads those skills across specialists. As a reference point, Brand S
           
           
         
-          
-## Hybrid models that work
-
+          Hybrid models that work
           The choice is not always binary. Plenty of brands combine the two once they pass a certain size, and the split can change over time.
 
           - Agency strategy plus in-house execution: the agency sets testing plans and reviews the account; your buyer runs it daily.
@@ -114,9 +102,7 @@ An agency spreads those skills across specialists. As a reference point, Brand S
           
           
         
-          
-## How do you decide between an agency and an in-house media buyer?
-
+          How do you decide between an agency and an in-house media buyer?
           Use these steps to make the choice on facts rather than on the monthly fee alone.
 
           - 1. Write down monthly ad spend and how many channels you run.
@@ -130,9 +116,7 @@ An agency spreads those skills across specialists. As a reference point, Brand S
           
           
         
-          
-## What about hiring a freelance media buyer instead?
-
+          What about hiring a freelance media buyer instead?
           A freelancer sits between the two: usually cheaper than an agency and quicker to start than a full-time hire, but one person covering the ad account rather than a team. It works well when creative, store and tracking are already strong. Our agency vs freelancer media buyer comparison covers that choice in detail.
 
           
@@ -200,10 +184,10 @@ Book a Brand Growth Audit. We review your ad account, creative, store and unit e
 ## Explore more
 
 ### Services
-- [Retention Marketing](https://www.brandscalinghacks.com/retention-marketing-agency)
 - [BFCM Ads Management](https://www.brandscalinghacks.com/bfcm-ads-management)
 - [ROAS Improvement](https://www.brandscalinghacks.com/roas-improvement-agency)
 - [Shopify Plus](https://www.brandscalinghacks.com/shopify-plus-agency)
+- [Shopify Marketing](https://www.brandscalinghacks.com/shopify-marketing-agency)
 
 ### Free tools
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)

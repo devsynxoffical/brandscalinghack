@@ -86,7 +86,7 @@ Choose the host carefully. A founder or team member who knows the product and en
         ToolWhat it doesBest useSpark AdsRuns an existing organic or creator post as an ad, keeping its likes, comments and handleScaling creator videos that already sell organicallyGMV MaxTikTok's automated Shop campaign that optimises for total gross merchandise value across videos, LIVE and product cardsThe main paid engine for Shop products once you have content and sales history
         
 ### How to feed GMV Max
-[GMV Max](https://www.brandscalinghacks.com/blog/tiktok-gmv-max) works with the content it can access, so its results depend on how many good videos exist for each product. Keep authorising strong creator posts, set a realistic return target based on your [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) and give the campaign time to learn before judging it. Our GMV Max guide covers ROI targets, Max delivery and what to do when a campaign will not spend.
+[GMV Max](https://www.brandscalinghacks.com/blog/tiktok-gmv-max) works with the content it can access, so its results depend on how many good videos exist for each product. Keep authorising strong creator posts, set a realistic return target based on your [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) and give the campaign time to learn before judging it. Our GMV Max guide covers ROI targets, Max delivery and what to do when a campaign will not spend.
 
       
         
@@ -150,9 +150,9 @@ Some customers who would have bought on Shopify will buy in-app instead, but Tik
 - [Ecommerce Email Flows: The Klaviyo Setup](https://www.brandscalinghacks.com/blog/ecommerce-email-flows)
 
 ### Services
-- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
-- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
 - [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
+- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
+- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
 
 ### Industries
 - [Marketing for food and beverage](https://www.brandscalinghacks.com/for/food-beverage)

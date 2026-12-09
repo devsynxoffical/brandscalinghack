@@ -44,7 +44,9 @@ Gaurav Kapoor (AKA Gaurav Ecom)
 - [DTC Ecommerce Case Study: $43,970 in 1 Day at 4.36x ROAS on $10,077 Ad Spend](https://www.brandscalinghacks.com/cases/dtc-case-study-43970-in-one-day)
 - [DTC Ecommerce Case Study: $64,000 in 24 Days](https://www.brandscalinghacks.com/cases/dtc-case-study-64000-in-24-days)
 
-        [All Dropshipping & DTC Stores case studies](https://www.brandscalinghacks.com/case-studies/dropshipping-dtc) | [All case studies](https://www.brandscalinghacks.com/case-studies) | [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Ecommerce growth agency](https://www.brandscalinghacks.com/growth) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
+        [All Dropshipping & DTC Stores case studies](https://www.brandscalinghacks.com/case-studies/dropshipping-dtc) | [All case studies](https://www.brandscalinghacks.com/case-studies) | [Ecommerce growth agency](https://www.brandscalinghacks.com/growth) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
+
+        Services behind this result: [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency) | [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

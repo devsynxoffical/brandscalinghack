@@ -20,9 +20,7 @@ ROI is net profit divided by the amount invested. Subtract the investment from w
 Inputs: Amount invested ($), Amount returned ($). The calculator runs in your browser; nothing is stored.
 
         
-          
-## What is the ROI formula?
-
+          What is the ROI formula?
           ROI = (amount returned - amount invested) / amount invested
 Net profit = amount returned - amount invested
 Return multiple = amount returned / amount invested
@@ -34,10 +32,8 @@ For marketing ROI, the amount returned should be gross profit from the sales the
           
           
         
-          
-## Worked example: ROI on an ad campaign
-
-          A brand spends $10,000 on ads. The ads produce $36,250 in sales at a 40% [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) before ads, which is $14,500 of contribution. The return is $14,500 against $10,000 invested, so ROI is ($14,500 - $10,000) / $10,000 = 45%, and the return multiple is 1.45x.
+          Worked example: ROI on an ad campaign
+          A brand spends $10,000 on ads. The ads produce $36,250 in sales at a 40% [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) before ads, which is $14,500 of contribution. The return is $14,500 against $10,000 invested, so ROI is ($14,500 - $10,000) / $10,000 = 45%, and the return multiple is 1.45x.
 The same campaign has a ROAS of 3.63x ($36,250 / $10,000). That is why ROAS and ROI must not be compared directly: ROAS uses revenue, ROI uses profit.
 
           
@@ -46,9 +42,7 @@ The same campaign has a ROAS of 3.63x ($36,250 / $10,000). That is why ROAS and 
           
           
         
-          
-## ROI vs ROAS: which should you use?
-
+          ROI vs ROAS: which should you use?
           Use ROAS to manage ad campaigns day to day, and ROI to decide whether a channel, agency or project is worth the money.
 
           
@@ -57,9 +51,7 @@ The same campaign has a ROAS of 3.63x ($36,250 / $10,000). That is why ROAS and 
           
           
         
-          
-## How to measure marketing ROI properly
-
+          How to measure marketing ROI properly
           A sound ROI figure depends on what you count on each side.
 
           - 1. Count every cost on the investment side: ad spend, agency fees, creative and tools.
@@ -73,10 +65,8 @@ The same campaign has a ROAS of 3.63x ($36,250 / $10,000). That is why ROAS and 
           
           
         
-          
-## How to improve ROI
-
-          ROI rises when profit per dollar invested rises. In ecommerce that usually means raising margin and order value, improving conversion rate so the same traffic sells more, refreshing ad creative before it fatigues, and building [email and SMS flows](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) that bring customers back without another ad.
+          How to improve ROI
+          ROI rises when profit per dollar invested rises. In ecommerce that usually means raising margin and order value, improving conversion rate so the same traffic sells more, refreshing ad creative before it fatigues, and building [email and SMS flows](https://www.brandscalinghacks.com/klaviyo-agency) that bring customers back without another ad.
 
           
           
@@ -111,7 +101,7 @@ Annualized ROI adjusts a return to a yearly rate so investments of different len
 - [ROAS to ACoS Calculator](https://www.brandscalinghacks.com/tools/roas-to-acos-calculator)
 - [MER Calculator](https://www.brandscalinghacks.com/tools/mer-calculator)
 - [What Is ROAS? Formula, Meaning & Examples](https://www.brandscalinghacks.com/blog/what-is-roas)
-- [Ecommerce Advertising Agency That Scales Profitably](https://www.brandscalinghacks.com/ecommerce-advertising)
+- [Ecommerce PPC Agency for DTC Brands](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 
         
 ## Want to know the real ROI of your ads?
@@ -142,8 +132,8 @@ Book a free Brand Growth Audit. We work through your margins, fees and ad number
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
-- [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
-- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
+- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
+- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 
 ### Guides
 - [Branded Dropshipping: From Generic to Brand](https://www.brandscalinghacks.com/blog/branded-dropshipping)

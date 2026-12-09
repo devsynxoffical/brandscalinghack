@@ -59,7 +59,9 @@ Adjusted bid caps daily to stay competitive and prevent overspending.
 - [Skincare Case Study: $1.6M in One Year](https://www.brandscalinghacks.com/cases/skincare-case-study-1-6m-in-one-year)
 - [DTC Ecommerce Case Study: $1M in 6 Months](https://www.brandscalinghacks.com/cases/dtc-case-study-1m-in-6-months)
 
-        [All Fashion & Jewelry case studies](https://www.brandscalinghacks.com/case-studies/apparel-fashion) | [All case studies](https://www.brandscalinghacks.com/case-studies) | [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Ecommerce growth agency](https://www.brandscalinghacks.com/growth) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
+        [All Fashion & Jewelry case studies](https://www.brandscalinghacks.com/case-studies/apparel-fashion) | [All case studies](https://www.brandscalinghacks.com/case-studies) | [Ecommerce growth agency](https://www.brandscalinghacks.com/growth) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
+
+        Services behind this result: [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency) | [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

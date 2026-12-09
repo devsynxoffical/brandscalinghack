@@ -124,10 +124,10 @@ Unanswered complaints under ads hurt click-through and trust for every new viewe
       
 ## Go deeper
 - [Retention Marketing Agency](https://www.brandscalinghacks.com/retention-marketing-agency): Turn first orders into repeat customers.
-- [Ecommerce Email Marketing](https://www.brandscalinghacks.com/ecommerce-email-marketing): Post-purchase flows that cut support tickets.
+- [Ecommerce Email Marketing](https://www.brandscalinghacks.com/klaviyo-agency): Post-purchase flows that cut support tickets.
 - [Ecommerce Email Flows](https://www.brandscalinghacks.com/blog/ecommerce-email-flows): The flows every store should run.
 - [Ecommerce CRO Agency](https://www.brandscalinghacks.com/cro-agency): Answer questions on the page before they become tickets.
-- [What Is LTV?](https://www.brandscalinghacks.com/glossary/ltv): Why service quality shows up in lifetime value.
+- [What Is LTV?](https://www.brandscalinghacks.com/glossary/ecommerce-kpis): Why service quality shows up in lifetime value.
 
       [Browse all ecommerce playbooks](https://www.brandscalinghacks.com/blog) | [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Explore 150+ verified case studies](https://www.brandscalinghacks.com/case-studies) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
 
@@ -137,12 +137,12 @@ Unanswered complaints under ads hurt click-through and trust for every new viewe
 ### More playbooks
 - [Free Shopify Themes: All 24 Compared](https://www.brandscalinghacks.com/blog/free-shopify-themes)
 - [Shopify Dropshipping Apps Compared](https://www.brandscalinghacks.com/blog/shopify-dropshipping-apps)
-- [BFCM Ads 2026: Black Friday Meta Playbook](https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook)
+- [DTC Brands: What They Are and How They Grow](https://www.brandscalinghacks.com/blog/dtc-brands)
 
 ### Services
-- [Ecommerce advertising agency](https://www.brandscalinghacks.com/ecommerce-advertising)
-- [Ecommerce email marketing](https://www.brandscalinghacks.com/ecommerce-email-marketing)
-- [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
+- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
+- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
 
 ### Industries
 - [Marketing for pet brands](https://www.brandscalinghacks.com/for/pet-brands)

@@ -6,7 +6,7 @@ Summary: Outdoor brand marketing for gear brands: seasonal campaign planning, fi
 [Home](https://www.brandscalinghacks.com/) / [Industries](https://www.brandscalinghacks.com/for) / Outdoor Brands
 
         
-        Outdoor buyers are some of the most informed shoppers online. A hiker comparing jackets knows the difference between waterproof ratings, a camper reads every review about weight and pack size, and an angler can spot a staged photo instantly. Outdoor brand marketing has to respect that knowledge while still reaching weekend adventurers who just want gear that works. Brand Scaling is a [performance marketing agency](https://www.brandscalinghacks.com/blog/performance-marketing-agency) for Shopify brands across 30+ niches. This page covers how we plan seasonal campaigns, demo creative and audiences for outdoor brands.
+        Outdoor buyers are some of the most informed shoppers online. A hiker comparing jackets knows the difference between waterproof ratings, a camper reads every review about weight and pack size, and an angler can spot a staged photo instantly. Outdoor brand marketing has to respect that knowledge while still reaching weekend adventurers who just want gear that works. Brand Scaling is a [performance marketing agency](https://www.brandscalinghacks.com/) for Shopify brands across 30+ niches. This page covers how we plan seasonal campaigns, demo creative and audiences for outdoor brands.
 We have no published outdoor case study. Proof below is agency-wide or from adjacent active lifestyle niches, labelled clearly.
 
         
@@ -16,9 +16,7 @@ Outdoor brand marketing works when creative proves the gear in real conditions, 
         
         
         
-          
-## Gear demos and winning angles
-
+          Gear demos and winning angles
           Outdoor creative earns trust through proof. The viewer wants to see the tent go up in wind, the jacket shed rain, the cooler keep ice after days, the pack carry a real load up a real trail. Footage shot outside, with imperfect light and weather, usually beats a studio shoot.
 
           - Field tests: the product used and abused in the conditions it was built for, with a simple on-screen result.
@@ -33,9 +31,7 @@ Outdoor brand marketing works when creative proves the gear in real conditions, 
           
           
         
-          
-## Seasonal campaigns and weather planning
-
+          Seasonal campaigns and weather planning
           Outdoor demand moves with the seasons, and often with the weather forecast. A good plan sets out when each product family peaks, then works backwards: creative production, stock and offers ready before the window opens, so ads are learning while competitors are still briefing.
 We build a seasonal calendar for each brand, which might include spring trail season, summer camping and water sports, autumn hunting and hiking, winter snow sports and Q4 gifting. Within each window, local weather matters. An unseasonable cold snap or an early heatwave can shift demand by region, so we keep creative ready for those moments and adjust budget by geography where the data supports it.
 Off-season is not dead time. It is when we test new angles at lower cost, build email lists with planning content, and run gifting campaigns for enthusiasts.
@@ -46,9 +42,7 @@ Off-season is not dead time. It is when we test new angles at lower cost, build 
           
           
         
-          
-## Enthusiast audiences, offers and funnel
-
+          Enthusiast audiences, offers and funnel
           Outdoor brands typically sell to two groups: dedicated enthusiasts who know exactly what they need and casual buyers who need guidance. Broad targeting on Meta lets the creative find each group, which means the creative itself has to signal who it is for. Technical hooks attract experts. Lifestyle and problem hooks attract newcomers.
 Higher price points mean a longer consideration window. [Retargeting](https://www.brandscalinghacks.com/blog/retargeting-for-dtc-brands) with reviews, spec comparisons, warranty details and returns policy helps the buyer commit. Bundles built around a trip or activity (a sleep system, a starter fishing kit, a layering set) raise AOV and make the decision simpler. Durable gear has a natural repeat purchase problem, so email focuses on adjacent categories, care and repair content and new season launches.
 
@@ -58,11 +52,9 @@ Higher price points mean a longer consideration window. [Retargeting](https://ww
           
           
         
-          
-## Channel mix for outdoor brands
-
+          Channel mix for outdoor brands
           Meta drives most new customer demand with field demo video. [Google Shopping](https://www.brandscalinghacks.com/google-shopping-ads-agency) and search are especially important in outdoor because enthusiasts search for specific products, model names and specs, and compare prices across retailers. YouTube suits longer reviews and trip stories. TikTok can reach younger adventurers with short, fast demos and creator content.
-[Klaviyo email](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) and SMS carry the off-season: trip planning guides, early access to new season stock and loyalty offers. A brand with strong email can launch a season to its own list first and use paid ads to extend the reach.
+[Klaviyo email](https://www.brandscalinghacks.com/klaviyo-agency) and SMS carry the off-season: trip planning guides, early access to new season stock and loyalty offers. A brand with strong email can launch a season to its own list first and use paid ads to extend the reach.
 
           
           
@@ -70,12 +62,10 @@ Higher price points mean a longer consideration window. [Retargeting](https://ww
           
           
         
-          
-## How we work with outdoor brands
-
+          How we work with outdoor brands
           We start with a [Brand Growth Audit](https://www.brandscalinghacks.com/book) with Gaurav to review the ad account, creative, store and margins by product family and season. Then the four phases run on a seasonal clock.
 
-          - Foundation, days 1 to 14: tracking and [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api), a seasonal demand calendar, product feed and spec-rich product pages.
+          - Foundation, days 1 to 14: tracking and [Conversions API](https://www.brandscalinghacks.com/glossary/attribution), a seasonal demand calendar, product feed and spec-rich product pages.
 - Test, days 15 to 45: weekly field demo and enthusiast creative through the hook and angle matrix, timed ahead of the next season.
 - Optimize, days 45 to 90: conversion rate, AOV through trip bundles, and ROAS by product family and region.
 - Scale, day 90 onwards: 20 to 30 percent budget steps into peak windows, cost caps to protect efficiency, 40+ new assets a month and new markets with opposite seasons.
@@ -85,9 +75,7 @@ Higher price points mean a longer consideration window. [Retargeting](https://ww
           
           
         
-          
-## Pricing and fit
-
+          Pricing and fit
           Pricing is quoted after the audit, using a monthly retainer, a percentage of ad spend, a performance fee or a mix. We generally fit outdoor brands doing roughly $20K to $2M+ a month with product-market fit and at least $10K to $20K a month on ads, with enough stock to meet peak season demand.
 Inventory deserves its own conversation. Outdoor brands often order stock months before a season, so the media plan and the buying plan should be built together. If a hero product is likely to sell out in week three of peak season, we would rather shift spend toward a product with deeper stock than pay to send traffic to an out of stock page. We review stock levels weekly during peak windows and adjust creative and budget to match what can actually ship.
 
@@ -168,9 +156,9 @@ Book a Brand Growth Audit and we will review your account, creative and seasonal
 - [Ecommerce marketing in Berlin](https://www.brandscalinghacks.com/locations/berlin)
 
 ### Services
-- [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
 - [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
 - [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
+- [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
 
 ### Guides
 - [TikTok Shop vs Shopify for DTC Brands](https://www.brandscalinghacks.com/blog/tiktok-shop-vs-shopify)

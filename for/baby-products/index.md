@@ -6,7 +6,7 @@ Summary: Baby product marketing for DTC brands: trust-led creative, safety claim
 [Home](https://www.brandscalinghacks.com/) / [Industries](https://www.brandscalinghacks.com/for) / Baby Products
 
         
-        Few buyers research as carefully as new parents. Baby product marketing works when it answers the questions a tired parent asks at 2am: is this safe, what is it made of, will it actually help, and what do other parents say? Brand Scaling is a [performance marketing agency](https://www.brandscalinghacks.com/blog/performance-marketing-agency) for Shopify brands across 30+ niches. This page explains how we approach trust-led creative, ad policy, community and registry demand for DTC baby brands.
+        Few buyers research as carefully as new parents. Baby product marketing works when it answers the questions a tired parent asks at 2am: is this safe, what is it made of, will it actually help, and what do other parents say? Brand Scaling is a [performance marketing agency](https://www.brandscalinghacks.com/) for Shopify brands across 30+ niches. This page explains how we approach trust-led creative, ad policy, community and registry demand for DTC baby brands.
 We have not published a baby products case study, so proof here is agency-wide or drawn from claims-sensitive niches like skincare, clearly labelled.
 
         
@@ -16,9 +16,7 @@ Baby product marketing has to earn trust before it earns a sale. Parents check s
         
         
         
-          
-## Trust-led angles and creative for baby brands
-
+          Trust-led angles and creative for baby brands
           Baby creative should feel like advice from a friend who has been there. Parents scroll past glossy brand ads quickly, but stop for a real parent explaining what worked for their family. The strongest angles combine an emotional moment with practical detail.
 
           - Real parent testimonials: honest, specific, filmed at home, including what they were worried about before trying the product.
@@ -33,9 +31,7 @@ Baby product marketing has to earn trust before it earns a sale. Parents check s
           
           
         
-          
-## Safety claims and ad policy
-
+          Safety claims and ad policy
           Baby products sit close to health, safety and children, which means stricter review on every platform. Ads that make unsubstantiated safety or health claims, imply medical benefits, or use fear heavily are likely to be rejected or limited. Meta's personal attributes policy also matters: copy that asserts or implies the viewer is pregnant or a new parent (for example, "Are you a new mom?") can be rejected. We write hooks that describe the situation, not the person.
 Every claim in an ad needs a source the brand can produce: a certification, a lab report, a materials specification. We keep a claims sheet per product so the creative team, creators and the media buyer use the same approved language. Ad accounts in this category can face rejections, so we check policy before launches and keep compliant backup variations ready rather than appealing at the last minute.
 
@@ -45,12 +41,10 @@ Every claim in an ad needs a source the brand can produce: a certification, a la
           
           
         
-          
-## Offers, registries and the parent funnel
-
+          Offers, registries and the parent funnel
           Baby purchases cluster around predictable moments: pregnancy, the baby shower, the first weeks home and each new developmental stage. That gives baby brands a funnel that can be planned in advance. We look at three entry points.
 Expecting parents researching and building a registry respond to comparison content, buying guides and registry-friendly product pages. Gift buyers want simple choices, gift sets and clear delivery dates. Parents with a baby already home buy under pressure, so speed, reviews and easy returns matter most.
-Product pages need generous detail: dimensions, age ranges, weight limits, materials, washing instructions and a frequently asked questions block that addresses safety directly. [Klaviyo flows](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) can follow a baby's stage when the parent shares a due date or birth month at sign-up, sending the right product at the right time instead of generic discounts.
+Product pages need generous detail: dimensions, age ranges, weight limits, materials, washing instructions and a frequently asked questions block that addresses safety directly. [Klaviyo flows](https://www.brandscalinghacks.com/klaviyo-agency) can follow a baby's stage when the parent shares a due date or birth month at sign-up, sending the right product at the right time instead of generic discounts.
 
           
           
@@ -58,9 +52,7 @@ Product pages need generous detail: dimensions, age ranges, weight limits, mater
           
           
         
-          
-## Channel mix and parent communities
-
+          Channel mix and parent communities
           Meta remains the main acquisition channel for most baby brands because parents spend time on Instagram and Facebook and creative can be shown across many formats. Parent creators and community voices carry unusual weight in this niche, so influencer partnerships and whitelisted creator ads often outperform brand-produced content. TikTok works for products with a clear demonstration, such as clever feeding or travel gear.
 Google search is important at the research stage, when parents type specific questions and product comparisons. Email and SMS do much of the retention work, especially for consumables like nappies, wipes and skincare.
 
@@ -70,12 +62,10 @@ Google search is important at the research stage, when parents type specific que
           
           
         
-          
-## How we work with baby product brands
-
+          How we work with baby product brands
           We begin with a [Brand Growth Audit](https://www.brandscalinghacks.com/book) with Gaurav covering the ad account, creative, store, claims and unit economics. Then we work in four phases.
 
-          - Foundation, days 1 to 14: tracking and [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api), a claims sheet per product, product page safety and specification details, and registry and gift offers.
+          - Foundation, days 1 to 14: tracking and [Conversions API](https://www.brandscalinghacks.com/glossary/attribution), a claims sheet per product, product page safety and specification details, and registry and gift offers.
 - Test, days 15 to 45: weekly drops of parent testimonial, explainer and stage-based creative through the hook and angle matrix.
 - Optimize, days 45 to 90: conversion rate, AOV through bundles and gift sets, ROAS by entry point.
 - Scale, day 90 onwards: 20 to 30 percent budget steps, creator and whitelisting programs, 40+ new assets a month and new markets.
@@ -85,9 +75,7 @@ Google search is important at the research stage, when parents type specific que
           
           
         
-          
-## Pricing and fit
-
+          Pricing and fit
           We quote after the audit, using a monthly retainer, a percentage of ad spend, a performance fee or a mix. We tend to suit baby brands doing roughly $20K to $2M+ a month with product-market fit, at least $10K to $20K a month on ads, and safety documentation in order.
 When you compare agencies for a baby brand, ask how they handle claims and rejections, not just how they scale spend. A partner who launches fast but triggers repeated policy flags can put the whole ad account at risk. Ask to see how creative is briefed, who signs off claims language, and how creator content is checked before it runs. The answers tell you more about fit than any headline ROAS figure.
 
@@ -168,9 +156,9 @@ Book a Brand Growth Audit and we will review your creative, claims, store and ec
 - [Ecommerce marketing in Germany](https://www.brandscalinghacks.com/locations/germany)
 
 ### Services
-- [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer)
 - [Shopify Web Design](https://www.brandscalinghacks.com/shopify-web-design)
 - [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
+- [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
 
 ### Guides
 - [Ecommerce Profit Margin per Order](https://www.brandscalinghacks.com/blog/ecommerce-profit-margin)

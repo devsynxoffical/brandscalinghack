@@ -41,7 +41,7 @@ In Shopify admin, open the Shopify App Store and install the Facebook and Instag
 The app walks you through choosing the Business account, ad account, Facebook page, Instagram account and pixel (dataset). Pick the assets owned by your Business account. If you see assets you do not recognise, stop and clean up access in Business Settings first.
 
 ### 3. Set data sharing to maximum
-The app offers several data sharing levels. Choose the maximum level. This turns on the [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api), which sends purchase events from Shopify's servers to Meta as well as from the browser. Browser-only tracking misses a share of purchases because of ad blockers and privacy settings; server events fill that gap, and Meta deduplicates the two.
+The app offers several data sharing levels. Choose the maximum level. This turns on the [Conversions API](https://www.brandscalinghacks.com/glossary/attribution), which sends purchase events from Shopify's servers to Meta as well as from the browser. Browser-only tracking misses a share of purchases because of ad blockers and privacy settings; server events fill that gap, and Meta deduplicates the two.
 
 ### 4. Verify your domain and sync the catalog
 In Meta Business Settings, add and verify your store domain. Then confirm that the product catalog has synced from Shopify and that products show as approved. A synced catalog unlocks Advantage+ catalog ads and dynamic [retargeting](https://www.brandscalinghacks.com/blog/retargeting-for-dtc-brands) later.
@@ -105,7 +105,7 @@ Before briefing creative, search your product category and your competitors in t
         
 ## Reading results and scaling
 
-        Give a new campaign 7 days before big changes. Then read it on cost per purchase and blended [MER](https://www.brandscalinghacks.com/glossary/mer) (total revenue divided by total ad spend), not on clicks or platform ROAS alone.
+        Give a new campaign 7 days before big changes. Then read it on cost per purchase and blended [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) (total revenue divided by total ad spend), not on clicks or platform ROAS alone.
 
         
         
@@ -174,9 +174,9 @@ Yes. Search the brand or product in the Meta Ads Library to see all of its activ
 - [How to Scale Facebook Ads Profitably](https://www.brandscalinghacks.com/blog/how-to-scale-facebook-ads)
 
 ### Services
-- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
 - [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
 - [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
+- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 
 ### Industries
 - [Marketing for dropshipping stores](https://www.brandscalinghacks.com/for/dropshipping)

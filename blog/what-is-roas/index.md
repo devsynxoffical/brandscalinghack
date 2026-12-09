@@ -45,7 +45,7 @@ It measures revenue, not profit. A 4x ROAS means $4 of sales for every $1 of ads
 ## Break-even ROAS: the number that matters
 
         [Break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) is the ROAS at which an order pays for its product, fulfilment and ad cost with nothing left over.
-Break-even ROAS = 1 / [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) %, where contribution margin is what is left of the order value after product cost (COGS), shipping and fulfilment, and payment fees.
+Break-even ROAS = 1 / [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) %, where contribution margin is what is left of the order value after product cost (COGS), shipping and fulfilment, and payment fees.
 Example: an $80 order with $24 product cost, $9 shipping and a 3 percent payment fee leaves $44.60, a 55.75 percent contribution margin. Break-even ROAS = 1 / 0.5575 = 1.79x. Below 1.79x that order loses money on ads; above it, the difference is profit. Work out your own with the break-even [ROAS calculator](https://www.brandscalinghacks.com/roas-calculator) before setting any target.
 
         
@@ -65,8 +65,8 @@ Use ROAS to compare ads and campaigns day to day, because it is fast and every p
         
 ## ROAS vs MER: which should you scale on?
 
-        Since iOS 14.5 and browser privacy changes, platform-reported ROAS misses some sales and double counts others. [MER](https://www.brandscalinghacks.com/glossary/mer) (marketing efficiency ratio) avoids attribution entirely: total store revenue divided by total marketing spend across every channel.
-Run campaigns on platform ROAS, because it is the only number available at ad level. Judge the business on MER and new-[customer acquisition cost](https://www.brandscalinghacks.com/glossary/cac), because they match what actually lands in Shopify. If Meta ROAS dips but MER holds, the ads are usually still working and the purchases are being credited elsewhere.
+        Since iOS 14.5 and browser privacy changes, platform-reported ROAS misses some sales and double counts others. MER (marketing efficiency ratio) avoids attribution entirely: total store revenue divided by total marketing spend across every channel.
+Run campaigns on platform ROAS, because it is the only number available at ad level. Judge the business on MER and new-customer acquisition cost, because they match what actually lands in Shopify. If Meta ROAS dips but MER holds, the ads are usually still working and the purchases are being credited elsewhere.
 
         
         
@@ -80,7 +80,7 @@ The gap matters most for brands with high return rates or heavy discounting. If 
 
         - ROAS tracking tools: Meta Ads Manager, [TikTok Ads](https://www.brandscalinghacks.com/tiktok-ads-agency) Manager and Google Ads report platform (gross) ROAS per campaign and ad.
 - Shopify analytics shows net sales after returns and discounts, which you need for net ROAS and MER.
-- Server-side tracking (Meta [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api), TikTok Events API) recovers purchases that browser pixels miss.
+- Server-side tracking (Meta [Conversions API](https://www.brandscalinghacks.com/glossary/attribution), TikTok Events API) recovers purchases that browser pixels miss.
 - Attribution tools such as Triple Whale or Northbeam combine store and ad data in one view; a spreadsheet of daily Shopify net sales against total ad spend gives you MER for free.
 
         

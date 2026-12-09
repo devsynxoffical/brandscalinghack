@@ -7,7 +7,7 @@ Summary: Free ecommerce CAC calculator. Add ad spend, agency and creative costs 
 
         By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-05
 
-        This ecommerce CAC calculator shows what it really costs you to win one new customer, and whether that customer's first order pays the cost back. Enter your marketing spend, the other costs of acquisition, the number of new customers, your average first-order value and your gross margin. It returns your [customer acquisition cost](https://www.brandscalinghacks.com/glossary/cac), first-order gross profit and first-order profit after CAC.
+        This ecommerce CAC calculator shows what it really costs you to win one new customer, and whether that customer's first order pays the cost back. Enter your marketing spend, the other costs of acquisition, the number of new customers, your average first-order value and your gross margin. It returns your [customer acquisition cost](https://www.brandscalinghacks.com/glossary/ecommerce-kpis), first-order gross profit and first-order profit after CAC.
 Ad platforms report cost per purchase, but that figure counts repeat buyers and leaves out agency fees, [UGC production](https://www.brandscalinghacks.com/blog/scale-ugc-production) and software. A fully loaded CAC gives you a number you can plan a business around.
 
         
@@ -20,9 +20,7 @@ Add total marketing spend to other acquisition costs such as agency fees, creati
 Inputs: Total marketing spend ($), Other acquisition costs (agency, creative, tools) ($), New customers acquired, Average first-order value ($), Gross margin (%). The calculator runs in your browser; nothing is stored.
 
         
-          
-## How to use the CAC calculator
-
+          How to use the CAC calculator
           Use the same period for every input, ideally a full month so short-term swings even out.
 
           - Total marketing spend: paid media across Meta, TikTok, Google and any other acquisition channel.
@@ -36,9 +34,7 @@ Inputs: Total marketing spend ($), Other acquisition costs (agency, creative, to
           
           
         
-          
-## The CAC formula with a worked example
-
+          The CAC formula with a worked example
           CAC = (marketing spend + other acquisition costs) / new customers
 First-order gross profit = average first-order value x gross margin %
 First-order profit after CAC = first-order gross profit - CAC
@@ -51,11 +47,9 @@ That brand loses $11.25 on each new customer's first purchase. Whether that is a
           
           
         
-          
-## How to read the result
-
+          How to read the result
           A positive first-order profit after CAC means you make money on day one, so you can scale spend as fast as cash flow and creative allow. A negative number is not automatically bad: many subscription, supplement and skincare brands deliberately lose money on the first order because repeat purchases pay it back. The danger is losing money on the first order without proof that customers return.
-Track CAC monthly and alongside spend. CAC almost always rises as budgets grow, because the cheapest buyers are reached first. The question is whether it rises slower than the value of the customers you add. For more on what drives CAC, see /glossary/cac and our guide at /blog/how-to-lower-cac.
+Track CAC monthly and alongside spend. CAC almost always rises as budgets grow, because the cheapest buyers are reached first. The question is whether it rises slower than the value of the customers you add. For more on what drives CAC, see /glossary/ecommerce-kpis and our guide at /blog/how-to-lower-cac.
 
           
           
@@ -63,9 +57,7 @@ Track CAC monthly and alongside spend. CAC almost always rises as budgets grow, 
           
           
         
-          
-## What to do next
-
+          What to do next
           
           - Run the same customer through the LTV calculator at /tools/ltv-calculator to get an LTV:CAC ratio and payback period.
 - Check that your campaign ROAS is above break-even with the [ROAS calculator](https://www.brandscalinghacks.com/roas-calculator) at /roas-calculator.
@@ -76,9 +68,7 @@ Track CAC monthly and alongside spend. CAC almost always rises as budgets grow, 
           
           
         
-          
-## Common mistakes
-
+          Common mistakes
           CAC is one of the easiest numbers to flatter by accident. A low figure feels like good news, so few founders question how it was built. Before you use CAC to set bids or budgets, check that none of the errors below have crept into your inputs. Each one makes acquisition look cheaper or first orders look more profitable than they really are, which can lead to scaling spend on campaigns that are quietly losing money.
 
           - Dividing by total orders instead of new customers, which makes CAC look far cheaper than it is.
@@ -119,8 +109,8 @@ Monthly is the most useful cadence, because weekly figures are distorted by sale
         
 ## Related
 - [Free Ecommerce Calculators for DTC Brands](https://www.brandscalinghacks.com/tools)
-- [Ecommerce Advertising Agency That Scales Profitably](https://www.brandscalinghacks.com/ecommerce-advertising)
-- [CAC: Customer Acquisition Cost](https://www.brandscalinghacks.com/glossary/cac)
+- [Ecommerce PPC Agency for DTC Brands](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
+- [Ecommerce KPIs: The Metrics That Decide Whether a DTC Brand Makes Money](https://www.brandscalinghacks.com/glossary/ecommerce-kpis)
 - [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
 - [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
 - [How to Lower CAC: 7 Levers for DTC Brands](https://www.brandscalinghacks.com/blog/how-to-lower-cac)
@@ -155,8 +145,8 @@ Book a Brand Growth Audit. We review your ad account, creative and store togethe
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
-- [Ecommerce advertising agency](https://www.brandscalinghacks.com/ecommerce-advertising)
-- [Ecommerce email marketing](https://www.brandscalinghacks.com/ecommerce-email-marketing)
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
 
 ### Guides
 - [How to Scale Facebook Ads Profitably](https://www.brandscalinghacks.com/blog/how-to-scale-facebook-ads)

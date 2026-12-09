@@ -8,7 +8,7 @@ Summary: Omnisend pricing as published on 1 December 2026: Free, Standard and Pr
         By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-01
 
         Omnisend is an email, SMS and web push platform built for ecommerce stores. Its price depends on two things: which plan you pick and how many contacts you send to. This page sets out the plans and prices exactly as Omnisend published them on its pricing page, checked on 1 December 2026, so you can estimate your monthly bill before you sign up.
-Brand Scaling has not tested Omnisend first-hand for this review; it is based on Omnisend's own website and public documentation as of 1 December 2026. We run [Klaviyo email](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) and SMS for our DTC clients, so we say where that shapes our view. Prices and plans change, so confirm the current figures on Omnisend's pricing page before you commit.
+Brand Scaling has not tested Omnisend first-hand for this review; it is based on Omnisend's own website and public documentation as of 1 December 2026. We run [Klaviyo email](https://www.brandscalinghacks.com/klaviyo-agency) and SMS for our DTC clients, so we say where that shapes our view. Prices and plans change, so confirm the current figures on Omnisend's pricing page before you commit.
 
         
 ## How much does Omnisend cost?
@@ -17,9 +17,7 @@ Omnisend has a Free plan for up to 250 contacts and 500 emails a month. Paid pla
         
         
         
-          
-## What are the Omnisend pricing plans?
-
+          What are the Omnisend pricing plans?
           Omnisend lists four options on its pricing page: Free, Standard, Pro and Custom. Free and Standard focus on email. Pro adds unlimited email sends and SMS, which Omnisend sells as credits on top of the plan fee. Custom is for very large lists or brands with special needs, and is quoted by the sales team.
 The table below summarizes each plan as Omnisend described it, checked on 1 December 2026. Prices are the regular monthly prices in US dollars, billed monthly.
 
@@ -30,9 +28,7 @@ The table below summarizes each plan as Omnisend described it, checked on 1 Dece
           Source: Omnisend pricing page, checked on 1 December 2026
 
         
-          
-## How much does Omnisend cost by list size?
-
+          How much does Omnisend cost by list size?
           Omnisend prices by contact tiers. You pick the size band that matches the people you send to, and the price for Standard and Pro moves up as the list grows. Omnisend says you are billed for subscribers and non-subscribers who received automated messages, and that unsubscribed contacts are not billed. That matters for stores that send order and shipping messages to buyers who never opted into marketing.
 We moved the list size selector on Omnisend's pricing page and recorded these regular monthly prices on 1 December 2026. Pro has a flat price up to 2,500 contacts, which is why it costs the same at 500 and 2,500 contacts.
 
@@ -43,9 +39,7 @@ We moved the list size selector on Omnisend's pricing page and recorded these re
           Source: Omnisend pricing page list size selector, checked on 1 December 2026
 
         
-          
-## How does Omnisend SMS pricing work?
-
+          How does Omnisend SMS pricing work?
           SMS is not part of the Free or Standard plan fee. On Pro, you add global SMS credits to the plan. Omnisend's pricing page said SMS started at $0.007 per message on 1 December 2026, and noted that the price per SMS varies by country and volume, with the starting rate applying to high-volume US sends.
 In practice, a smaller US brand sending a few thousand texts a month should expect to pay more per message than that headline rate. Use the SMS calculator on Omnisend's pricing page with your real country mix and monthly volume. Then add that figure to the Pro plan fee to get a true monthly total. If SMS is central to your retention plan, compare that total, not the plan fee alone, against other platforms.
 
@@ -56,9 +50,7 @@ In practice, a smaller US brand sending a few thousand texts a month should expe
           Source: Omnisend pricing page, SMS section, checked on 1 December 2026
 
         
-          
-## What limits and extra costs should you know about?
-
+          What limits and extra costs should you know about?
           The plan fee is only part of the bill. These are the limits and extras Omnisend listed on its pricing page on 1 December 2026.
 
           - Free plan: 500 emails and 250 contacts a month, and newsletters carry a "Powered by Omnisend" badge.
@@ -74,9 +66,7 @@ In practice, a smaller US brand sending a few thousand texts a month should expe
           Source: Omnisend pricing page, plan details and feature table, checked on 1 December 2026
 
         
-          
-## Is Omnisend cheaper than Klaviyo?
-
+          Is Omnisend cheaper than Klaviyo?
           At most list sizes we checked, Omnisend's Standard plan was cheaper than Klaviyo's Email plan. Omnisend markets itself on this point and says on its site that brands can save up to 35% compared with Klaviyo. That is Omnisend's own claim, and the real difference depends on your list size and which plan you compare.
 Here are the published regular monthly prices from both pricing pages, checked on 1 December 2026. Klaviyo prices by "active profiles", which it defines as any contact you can market to.
 
@@ -90,9 +80,7 @@ The plans do not include the same things. Klaviyo's Email plan sends up to 10 ti
           Source: Omnisend pricing page, checked on 1 December 2026, Klaviyo pricing page, checked on 1 December 2026
 
         
-          
-## How do you choose the right Omnisend plan?
-
+          How do you choose the right Omnisend plan?
           Work through these steps with your own numbers before you pick a plan.
 
           - 1. Count the contacts you will actually send to, including buyers who receive automated order messages.
@@ -108,12 +96,10 @@ The plans do not include the same things. Klaviyo's Email plan sends up to 10 ti
           
           
         
-          
-## Who is Omnisend a good fit for?
-
+          Who is Omnisend a good fit for?
           Based on its published plans, Omnisend suits ecommerce brands that want email, SMS and web push in one place at a lower entry price. The flat Pro price up to 2,500 contacts makes it easy to test SMS early. Omnisend also says it offers a free migration completed within five days and 24/7 live chat and email support on every plan, including Free.
 It may suit you less if you need deep customer data tools, a large app ecosystem or a single platform for email, reviews and customer service. In those cases, Klaviyo is the usual comparison.
-How it fits a DTC ad workflow: paid social brings new visitors, and email and SMS turn them into first and repeat orders. Whichever platform you use, the flows matter more than the logo. Welcome, browse abandonment, cart abandonment and post-purchase flows tied to the offers in your ads do most of the work. Brand Scaling runs Klaviyo email and SMS for clients as part of our [ecommerce email marketing](https://www.brandscalinghacks.com/ecommerce-email-marketing) service. If you already run Omnisend well, we will not tell you to switch for the sake of it.
+How it fits a DTC ad workflow: paid social brings new visitors, and email and SMS turn them into first and repeat orders. Whichever platform you use, the flows matter more than the logo. Welcome, browse abandonment, cart abandonment and post-purchase flows tied to the offers in your ads do most of the work. Brand Scaling runs Klaviyo email and SMS for clients as part of our ecommerce email marketing service. If you already run Omnisend well, we will not tell you to switch for the sake of it.
 
           
           
@@ -164,8 +150,7 @@ Brand Scaling runs Klaviyo email and SMS for DTC clients and has not tested Omni
 - [Omnisend vs Klaviyo: Which Email Platform Fits Your Store?](https://www.brandscalinghacks.com/compare/omnisend-vs-klaviyo)
 - [Klaviyo Alternatives: Cheaper and Simpler Options Compared](https://www.brandscalinghacks.com/compare/klaviyo-alternatives)
 - [Klaviyo vs Mailchimp: Which Is Better for an Online Store?](https://www.brandscalinghacks.com/compare/klaviyo-vs-mailchimp)
-- [Klaviyo Agency for DTC Brands That Pay for Every New Customer](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
-- [Email Marketing Agency for Ecommerce](https://www.brandscalinghacks.com/ecommerce-email-marketing)
+- [Klaviyo Agency for DTC Brands That Pay for Every New Customer](https://www.brandscalinghacks.com/klaviyo-agency)
 - [Ecommerce Email Flows: The Klaviyo Setup](https://www.brandscalinghacks.com/blog/ecommerce-email-flows)
 
         
@@ -176,10 +161,10 @@ Book a free Brand Growth Audit. We review your email platform, flows and offers 
 ## Explore more
 
 ### Services
-- [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
 - [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
 - [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
 - [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
+- [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
 
 ### Free tools
 - [Facebook Ads Budget Calculator](https://www.brandscalinghacks.com/tools/meta-ads-budget-calculator)

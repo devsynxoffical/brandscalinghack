@@ -6,7 +6,7 @@ Summary: Shopify agency in New York for DTC brands: Meta and TikTok ads, creativ
 [Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / New York Office
 
         
-        Brand Scaling is a [Shopify agency](https://www.brandscalinghacks.com/shopify-agency) in New York for DTC brands that already sell and want to scale profitably. We run paid acquisition on Meta, TikTok and Google, produce the ad creative, and improve the Shopify store so paid traffic converts. Our partners usually do about $20K to $2M+ a month in revenue and spend at least $10,000 to $20,000 a month on ads. The fee is quoted after a free [Brand Growth Audit](https://www.brandscalinghacks.com/book), so you see the plan before you commit.
+        Brand Scaling is a [Shopify agency](https://www.brandscalinghacks.com/shopify-agency) in New York for [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) that already sell and want to scale profitably. We run paid acquisition on Meta, TikTok and Google, produce the ad creative, and improve the Shopify store so paid traffic converts. Our partners usually do about $20K to $2M+ a month in revenue and spend at least $10,000 to $20,000 a month on ads. The fee is quoted after a free [Brand Growth Audit](https://www.brandscalinghacks.com/book), so you see the plan before you commit.
 Work starts fast: the first 14 days fix tracking, the offer and the landing pages, and weekly creative testing begins in the first month. New York brands can do the audit at our Manhattan office by appointment.
 
         
@@ -16,9 +16,7 @@ Yes. Brand Scaling is headquartered at 27 W 24th Street, Suite 702, New York, NY
         
         
         
-          
-## New York at a glance for DTC brands
-
+          New York at a glance for DTC brands
           New York City is the most populous city in the US. Three public figures frame the local audience:
 
           - New York City had an estimated 8,478,072 residents on July 1, 2024.
@@ -31,9 +29,7 @@ Yes. Brand Scaling is headquartered at 27 W 24th Street, Suite 702, New York, NY
           Source: US Census Bureau QuickFacts, New York city
 
         
-          
-## An in-person audit at our Manhattan office
-
+          An in-person audit at our Manhattan office
           Every engagement starts with a Brand Growth Audit: a 1-on-1 review with founder Gaurav Kapoor of your ad account, creative, Shopify store and unit economics. Most audits run on video, but if you are in the city you can ask to do it at 27 W 24th Street, near Madison Square Park.
 Founders often prefer this because the ad account, the Shopify admin and the margin sheet can be opened on one table and worked through together. You leave with a written list of what to fix first, whether or not you hire us.
 
@@ -43,25 +39,21 @@ Founders often prefer this because the ad account, the Shopify admin and the mar
           
           
         
-          
-## What we run for New York Shopify brands
-
+          What we run for New York Shopify brands
           The work is the same system we run for every partner, set up around your category and margins:
 
-          - Meta ads as the main acquisition engine, with [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) tracking checked against Shopify orders
+          - Meta ads as the main acquisition engine, with [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) tracking checked against Shopify orders
 - [Shopify CRO](https://www.brandscalinghacks.com/cro-agency): product pages, bundles, post-purchase upsells and a cleaner checkout for paid traffic
 - [TikTok ads](https://www.brandscalinghacks.com/tiktok-ads-agency) and [TikTok Shop](https://www.brandscalinghacks.com/tiktok-shop-agency) for creator-led discovery
 - [Google Shopping](https://www.brandscalinghacks.com/google-shopping-ads-agency) for buyers already searching for the product
-- [Klaviyo email](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) and SMS so the second order does not depend on more ad spend
+- [Klaviyo email](https://www.brandscalinghacks.com/klaviyo-agency) and SMS so the second order does not depend on more ad spend
 
           
           
           
           
         
-          
-## Results from real ad accounts
-
+          Results from real ad accounts
           We have no New York client [case studies](https://www.brandscalinghacks.com/case-studies) we can publish, so the proof below is national. Each result links to the full case study with the dashboard screenshots.
 
           
@@ -70,9 +62,7 @@ Founders often prefer this because the ad account, the Shopify admin and the mar
           
           
         
-          
-## Shopify agency pricing in New York
-
+          Shopify agency pricing in New York
           We quote after the audit because the right model depends on your spend and margin. Agencies usually charge a monthly retainer, a percentage of ad spend, a performance fee or a mix. Your ad spend is paid directly to Meta, TikTok and Google on top. Being local does not change the price; it only changes where the audit can happen.
 
           
@@ -81,9 +71,7 @@ Founders often prefer this because the ad account, the Shopify admin and the mar
           
           
         
-          
-## Areas we serve around New York
-
+          Areas we serve around New York
           Manhattan, Brooklyn, Queens, the Bronx and Staten Island, plus Jersey City, Hoboken, Long Island and Westchester. All day-to-day work runs on Eastern time through calls, a shared reporting dashboard and messaging.
 
           
@@ -124,7 +112,7 @@ Yes. You can ask for your Brand Growth Audit to take place at the Manhattan offi
 We rebuild product pages, landing pages and offers for conversion and handle store builds for paid traffic. For heavy custom app development we work alongside your developer.
 
 ### Do you run Facebook ads for New York brands?
-Yes. Meta (Facebook and Instagram) is usually the main acquisition channel, run on broad and [Advantage+ campaigns](https://www.brandscalinghacks.com/glossary/advantage-plus) with weekly creative testing and tracking checked against Shopify orders.
+Yes. Meta (Facebook and Instagram) is usually the main acquisition channel, run on broad and Advantage+ campaigns with weekly creative testing and tracking checked against Shopify orders.
 
 ### How much does a Shopify agency in New York cost?
 Fees are usually a monthly retainer, a share of ad spend, a performance fee or a mix. We quote after the free audit; partners typically spend at least $10,000 to $20,000 a month on ads.

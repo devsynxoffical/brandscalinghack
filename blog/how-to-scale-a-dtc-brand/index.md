@@ -14,7 +14,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
         
 ## What scaling a DTC brand actually means
 
-        Most founders asking how to scale a DTC brand mean one thing: how do I spend more on ads without the numbers falling apart. That is part of it, but ad spend is usually the last lever, not the first. Revenue that grows while [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) shrinks is not scaling, it is buying a bigger problem.
+        Most founders asking how to scale a DTC brand mean one thing: how do I spend more on ads without the numbers falling apart. That is part of it, but ad spend is usually the last lever, not the first. Revenue that grows while [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) shrinks is not scaling, it is buying a bigger problem.
 Real scaling happens when the brand can add customers profitably and keep them. That depends on a chain of things: a product people want and come back for, margins that leave room to pay for acquisition, creative that keeps finding new buyers, more than one channel, and enough cash and people to fulfil the orders. Each link becomes the constraint at a different point in a brand's life.
 After 12+ years in ecommerce and $50M+ in Meta ad spend managed, the pattern we see most often is a brand trying to solve a stage 2 problem with a stage 3 tactic, such as launching on TikTok or Google when Meta is unprofitable because the margins do not work. This guide walks through each stage, what to fix and what to measure, so you can work on the constraint that is actually holding you back.
 
@@ -36,7 +36,7 @@ After 12+ years in ecommerce and $50M+ in Meta ad spend managed, the pattern we 
 
         Before scaling, you need evidence that strangers want the product at a price that works. The signs are practical: people buy from cold traffic without heavy discounts, they leave reviews without being chased, some come back to reorder and the comments under your ads ask about the product rather than argue with it.
 If those signs are missing, more spend just buys more expensive proof that the offer is not ready. Fix the basics first. Sharpen the positioning so the ad and the product page make one clear promise. Make the product page answer the questions buyers actually ask. Test the offer: bundles, a starter kit, a guarantee or a price point that changes perceived value.
-This is also where tracking needs to be right. Without [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) and clean purchase events, you cannot tell whether a test worked. The typical clients we take on already have product-market fit and are doing about $20K a month or more, because before that point the work is mostly product and offer, not media buying.
+This is also where tracking needs to be right. Without [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) and clean purchase events, you cannot tell whether a test worked. The typical clients we take on already have product-market fit and are doing about $20K a month or more, because before that point the work is mostly product and offer, not media buying.
 
         
         
@@ -60,8 +60,8 @@ Creative testing becomes a system at this stage. Our partner brands typically ge
 ## Stage 3: Channel expansion
 
         When Meta is profitable and stable, scale it first. It is usually cheaper to grow a channel that already works than to open a new one. Raise budgets in steps of about 20 to 30 percent, use cost caps where volume allows and keep feeding new creative so the account does not fatigue. Our guide on how to scale Facebook ads covers the budget mechanics.
-Add channels when the main one starts to cap out: CAC rising faster than budget, frequency climbing, or new customer share falling. The usual next steps for DTC brands are TikTok, through in-feed ads, [Spark Ads](https://www.brandscalinghacks.com/tiktok-ads-agency) and [TikTok Shop](https://www.brandscalinghacks.com/tiktok-shop-agency) with creator affiliates, and Google, through Shopping, [Performance Max](https://www.brandscalinghacks.com/google-shopping-ads-agency) and brand search to capture the demand that social creates. New markets such as the UK, Canada or Australia are another form of expansion once fulfilment and currency are sorted.
-Some of our case results came from this stage. A UK [skincare brand](https://www.brandscalinghacks.com/case-studies/skincare-beauty) generated EUR 118,000 in its first month with us, and one DTC brand reached $2.3M in sales at 11.6x ROAS on $200K of Meta spend over a year. Neither number is typical, and both depended on the earlier stages already working. Judge expansion on blended [MER](https://www.brandscalinghacks.com/glossary/mer) and total new customers, not on each platform's own report.
+Add channels when the main one starts to cap out: CAC rising faster than budget, frequency climbing, or new customer share falling. The usual next steps for [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) are TikTok, through in-feed ads, [Spark Ads](https://www.brandscalinghacks.com/tiktok-ads-agency) and [TikTok Shop](https://www.brandscalinghacks.com/tiktok-shop-agency) with creator affiliates, and Google, through Shopping, [Performance Max](https://www.brandscalinghacks.com/google-shopping-ads-agency) and brand search to capture the demand that social creates. New markets such as the UK, Canada or Australia are another form of expansion once fulfilment and currency are sorted.
+Some of our case results came from this stage. A UK [skincare brand](https://www.brandscalinghacks.com/case-studies/skincare-beauty) generated EUR 118,000 in its first month with us, and one DTC brand reached $2.3M in sales at 11.6x ROAS on $200K of Meta spend over a year. Neither number is typical, and both depended on the earlier stages already working. Judge expansion on blended MER and total new customers, not on each platform's own report.
 
         
         
@@ -71,7 +71,7 @@ Some of our case results came from this stage. A UK [skincare brand](https://www
 ## Stage 4: Retention and lifetime value
 
         Acquisition gets harder as you scale because you move past the easiest buyers. Retention is what lets you keep paying more for each new customer without losing money, because each one is worth more over time.
-Start with the owned channels. [Klaviyo email](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) and SMS flows (welcome, abandonment, post-purchase, replenishment and win-back) should be live and tested before you push spend hard. Then add structural reasons to return: subscriptions or subscribe and save for consumables, refill reminders timed to real usage, a product range that gives buyers a logical second purchase, and loyalty perks that cost less than a discount.
+Start with the owned channels. [Klaviyo email](https://www.brandscalinghacks.com/klaviyo-agency) and SMS flows (welcome, abandonment, post-purchase, replenishment and win-back) should be live and tested before you push spend hard. Then add structural reasons to return: subscriptions or subscribe and save for consumables, refill reminders timed to real usage, a product range that gives buyers a logical second purchase, and loyalty perks that cost less than a discount.
 Measure LTV by cohort, for example the revenue per customer 90 and 180 days after their first order, and compare it with what you paid to acquire them. When that ratio improves, you can afford higher CAC targets, which means more room to scale on paid social. Our LTV calculator and the ecommerce email flows guide are good starting points.
 
         
@@ -131,7 +131,7 @@ No, but you need the skills an agency provides: media buying, creative productio
 ## Go deeper
 - [How to Scale Facebook Ads](https://www.brandscalinghacks.com/blog/how-to-scale-facebook-ads): Budget steps and structure once Meta is profitable.
 - [Break-Even ROAS Calculator](https://www.brandscalinghacks.com/tools/break-even-roas-calculator): Find the ROAS your margins need before you raise spend.
-- [What Is Contribution Margin?](https://www.brandscalinghacks.com/glossary/contribution-margin): The number that tells you whether growth is making money.
+- [What Is Contribution Margin?](https://www.brandscalinghacks.com/glossary/ecommerce-kpis): The number that tells you whether growth is making money.
 - [Growth Engine](https://www.brandscalinghacks.com/growth): Meta, TikTok, Google and CRO run as one scaling system.
 
       [Browse all ecommerce playbooks](https://www.brandscalinghacks.com/blog) | [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Explore 150+ verified case studies](https://www.brandscalinghacks.com/case-studies) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
@@ -145,9 +145,9 @@ No, but you need the skills an agency provides: media buying, creative productio
 - [Meta Ads Learning Phase: How to Exit It](https://www.brandscalinghacks.com/blog/meta-ads-learning-phase)
 
 ### Services
-- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
-- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
-- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
+- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
+- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 
 ### Industries
 - [Marketing for dropshipping stores](https://www.brandscalinghacks.com/for/dropshipping)

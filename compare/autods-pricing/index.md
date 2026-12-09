@@ -17,9 +17,7 @@ On 1 December 2026, AutoDS listed Import at $26.90, Starter at $39.90 and Advanc
         
         
         
-          
-## What are the AutoDS plans and prices?
-
+          What are the AutoDS plans and prices?
           AutoDS sorts its plans by how many products you can list. The annual toggle is labelled "25% off". These are the figures shown on the pricing page on 1 December 2026, in US dollars.
 
           
@@ -29,9 +27,7 @@ On 1 December 2026, AutoDS listed Import at $26.90, Starter at $39.90 and Advanc
           Source: AutoDS: Pricing page (monthly and annual views)
 
         
-          
-## Which AutoDS features cost extra?
-
+          Which AutoDS features cost extra?
           Several features many sellers expect in the base plan are sold as monthly add-ons. AutoDS's pricing FAQ also says extra Finder or auto order credits can be bought at any time at an additional charge. These were the listed add-on prices on 1 December 2026.
 
           
@@ -49,9 +45,7 @@ Add up the plan and the add-ons you will actually use.
           Source: AutoDS: Pricing page, add-ons and FAQ
 
         
-          
-## Does AutoDS have a free trial?
-
+          Does AutoDS have a free trial?
           Not a free one in the strict sense. On 1 December 2026, the pricing page headline offered a 3-day trial for $0.99, and the plan buttons read "Start now for $1", with "cancel any time". Treat the trial as a short window: three days is enough to connect a store and import a few products, not enough to judge whether a product will sell. Set a reminder to cancel or continue before it ends.
 
           
@@ -61,9 +55,7 @@ Add up the plan and the add-ons you will actually use.
           Source: AutoDS: Pricing page trial offer
 
         
-          
-## What does AutoDS do beyond importing products?
-
+          What does AutoDS do beyond importing products?
           The AutoDS site lists a wide feature set. On 1 December 2026, its feature menu included product finding, ads spy tools, an AI store builder, an AI video ad generator, print on demand, a products importer, automatic orders, automatic price optimization, Fulfilled by AutoDS, inventory management, a product title and description generator and [TikTok Shop](https://www.brandscalinghacks.com/tiktok-shop-agency) analytics.
 It also lists the channels it connects to: eBay, Shopify, Facebook Marketplace, Wix, WooCommerce, Amazon, Etsy and TikTok Shop. That spread is useful for sellers who run more than one marketplace. For a single Shopify store, the core value is the sync: price and stock changes from suppliers reach your listings without manual edits.
 
@@ -74,9 +66,7 @@ It also lists the channels it connects to: eBay, Shopify, Facebook Marketplace, 
           Source: AutoDS: Site navigation, features and supported channels
 
         
-          
-## Which AutoDS plan is right for you?
-
+          Which AutoDS plan is right for you?
           Import suits a new store testing a small catalog on one channel. Starter is the plan most sellers will grow into, because bulk importing and automatic tracking updates save real hours once orders arrive each day. Advanced makes sense when you run up to three stores or need more than 500 products. Enterprise is for large catalogs above 1,000 products.
 Be honest about the catalog you need. Many stores that grow through paid ads sell a handful of products well rather than hundreds poorly. If your plan is to find one winner and build a brand around it, a lower tier plus strong creative usually beats a bigger catalog. Our dropshipping page covers that path.
 
@@ -86,9 +76,7 @@ Be honest about the catalog you need. Many stores that grow through paid ads sel
           
           
         
-          
-## What are the limits of AutoDS, and what are the alternatives?
-
+          What are the limits of AutoDS, and what are the alternatives?
           AutoDS handles operations. It does not make your ads, landing pages or offer work. Its limits, based on its own pricing page: features like auto ordering and the product finding hub cost extra, the plan you need rises with product count, and the annual discount requires paying for a year up front.
 Here is how it compares with Zendrop, another dropshipping platform, on figures each company published on 1 December 2026.
 
@@ -99,10 +87,8 @@ Here is how it compares with Zendrop, another dropshipping platform, on figures 
           Source: Zendrop: Pricing page (monthly view)
 
         
-          
-## How does AutoDS fit a store that runs paid ads?
-
-          Automation tools save time, but profit in dropshipping comes from margin and ad efficiency. Before you scale spend, check that the product price covers supplier cost, shipping, fees, refunds and your target cost per purchase. Then track [blended ROAS](https://www.brandscalinghacks.com/glossary/blended-roas) and [MER](https://www.brandscalinghacks.com/glossary/mer), not only the ROAS Meta reports.
+          How does AutoDS fit a store that runs paid ads?
+          Automation tools save time, but profit in dropshipping comes from margin and ad efficiency. Before you scale spend, check that the product price covers supplier cost, shipping, fees, refunds and your target cost per purchase. Then track [blended ROAS](https://www.brandscalinghacks.com/glossary/attribution) and [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis), not only the ROAS Meta reports.
 When a product starts to sell steadily, many brands move from pure dropshipping toward their own branding, packaging and creative. That is the point where a [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) or [DTC marketing agency](https://www.brandscalinghacks.com/) adds more than another tool. A free [Brand Growth Audit](https://www.brandscalinghacks.com/book) will tell you whether your store is ready to scale.
 
           
@@ -153,7 +139,7 @@ AutoDS splits plans by number of products listed, from $26.90 a month on monthly
 - [How to Find Winning Products in 2026](https://www.brandscalinghacks.com/blog/how-to-find-winning-products)
 - [Zendrop Review: Features, Pricing and Alternatives](https://www.brandscalinghacks.com/compare/zendrop-review)
 - [MER Calculator](https://www.brandscalinghacks.com/tools/mer-calculator)
-- [Blended ROAS: Blended return on ad spend](https://www.brandscalinghacks.com/glossary/blended-roas)
+- [Ecommerce Attribution: Blended ROAS, Attribution Windows and the Conversions API](https://www.brandscalinghacks.com/glossary/attribution)
 - [Facebook Ads for Dropshipping: 2026 Guide](https://www.brandscalinghacks.com/blog/facebook-ads-for-dropshipping)
 - [ShopHunter Review: Shopify Sales Tracking for Product Research](https://www.brandscalinghacks.com/compare/shophunter-review)
 
@@ -165,10 +151,10 @@ Book a free Brand Growth Audit. We review your margins, ads and store and show y
 ## Explore more
 
 ### Services
-- [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
 - [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
 - [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
 - [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
+- [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
 
 ### Free tools
 - [LTV Calculator](https://www.brandscalinghacks.com/tools/ltv-calculator)

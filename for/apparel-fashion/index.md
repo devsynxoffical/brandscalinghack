@@ -16,9 +16,7 @@ A fashion brand ads agency plans around collections, drops and seasonal peaks, p
         
         
         
-          
-## What makes fashion ads harder than other categories
-
+          What makes fashion ads harder than other categories
           A [skincare brand](https://www.brandscalinghacks.com/case-studies/skincare-beauty) might scale one hero product for a year. A fashion brand might launch twelve collections in the same period, each with its own creative needs, inventory limits and sell-through targets. That rhythm breaks a lot of ad accounts, because the learning built on last month's products does not transfer cleanly to this month's.
 Returns are the second issue. A sale that comes back is worse than no sale, since you paid for the click, the shipping and the processing. Ads that set the wrong expectation about fit, fabric or colour show up later as returns.
 
@@ -28,9 +26,7 @@ Returns are the second issue. A sale that comes back is worse than no sale, sinc
           
           
         
-          
-## Winning angles and creative for fashion brands
-
+          Winning angles and creative for fashion brands
           Fashion creative has to do two jobs at once: make the piece desirable and show exactly how it fits. We build around a hook and angle matrix and ship 30 to 50+ new creatives a month, which matters more in apparel than almost anywhere else because the catalog keeps changing.
 
           - Try-on hauls on different body types, with sizes stated on screen
@@ -44,10 +40,8 @@ Returns are the second issue. A sale that comes back is worse than no sale, sinc
           
           
         
-          
-## Offers and funnel for collections and drops
-
-          We avoid discounting the whole catalog, because it trains customers to wait. Instead we use offers that raise [average order value](https://www.brandscalinghacks.com/glossary/aov) and move the right inventory: buy-two bundles, outfit sets, free shipping thresholds and early access for [email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) subscribers before a drop opens to everyone.
+          Offers and funnel for collections and drops
+          We avoid discounting the whole catalog, because it trains customers to wait. Instead we use offers that raise [average order value](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) and move the right inventory: buy-two bundles, outfit sets, free shipping thresholds and early access for [email and SMS](https://www.brandscalinghacks.com/klaviyo-agency) subscribers before a drop opens to everyone.
 On the product page, fit is the conversion lever. Clear size charts, model measurements, fit notes from reviews and an easy exchange policy raise conversion rate and cut returns at the same time.
 
           
@@ -59,9 +53,7 @@ Fashion revenue clusters around launches, holidays and [BFCM](https://www.brands
           
           
         
-          
-## Channel mix for apparel brands
-
+          Channel mix for apparel brands
           Meta carries most apparel acquisition, with catalog ads and broad campaigns working together once a brand has enough products. TikTok is strong for try-on and styling content and for younger buyers. [Google Shopping](https://www.brandscalinghacks.com/google-shopping-ads-agency) and Performance Max catch people searching for a specific item, and email and SMS drive launch-day revenue from people who already know the brand.
 
           - Meta: broad campaigns for hero products, catalog [retargeting](https://www.brandscalinghacks.com/blog/retargeting-for-dtc-brands) across the range
@@ -74,9 +66,7 @@ Fashion revenue clusters around launches, holidays and [BFCM](https://www.brands
           
           
         
-          
-## How we work with fashion brands
-
+          How we work with fashion brands
           We begin with a Brand Growth Audit with Gaurav: ad account, creative, product pages, return rate and unit economics. Then we run the four phases, adjusted for your launch calendar.
 Foundation (days 1 to 14) sets up tracking, the offer and the product page fit content. Test (days 15 to 45) runs weekly creative across the current collection. Optimize (days 45 to 90) works on conversion rate, AOV and returns. Scale (90+) raises budgets in 20 to 30% steps and plans creative for each drop in advance. Results can move quickly once the creative is right: one fashion apparel brand turned $2,210 of ad spend into $12,496 in a single day.
 
@@ -86,9 +76,7 @@ Foundation (days 1 to 14) sets up tracking, the offer and the product page fit c
           
           
         
-          
-## Measuring fashion ads after returns
-
+          Measuring fashion ads after returns
           In-platform ROAS counts a sale the moment it happens, even if half the order comes back two weeks later. For fashion brands we report net revenue after returns alongside platform numbers, and we look at return rate by product, size and even by ad angle. An angle that sells well but drives a high return rate is not a winner, and cutting it often improves profit more than finding a new hook.
 We also track sell-through by collection, so ad spend can move toward stock that needs to clear before the next drop instead of only toward the bestsellers that would sell anyway.
 
@@ -98,9 +86,7 @@ We also track sell-through by collection, so ad spend can move toward stock that
           
           
         
-          
-## Pricing for fashion ads management
-
+          Pricing for fashion ads management
           We quote after the audit. Agencies usually charge a monthly retainer, a percentage of ad spend, a performance fee or a mix. For fashion we pay close attention to how a performance fee treats returns, since gross revenue can overstate what the brand keeps. Most fashion partners already spend at least $10K to $20K a month on ads.
 
           

@@ -6,7 +6,7 @@ Summary: Ecommerce marketing agency UAE brands can hire remotely from New York: 
 [Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / United Arab Emirates
 
         
-        If you are looking for an [ecommerce marketing agency](https://www.brandscalinghacks.com/) UAE founders can work with on paid growth, start with the facts. Brand Scaling has one office: 27 W 24th Street, Suite 702, New York. We have no office, team or meetings in the United Arab Emirates. All work is remote, and all of it is in English.
+        If you are looking for an [ecommerce marketing agency](https://www.brandscalinghacks.com/services) UAE founders can work with on paid growth, start with the facts. Brand Scaling has one office: 27 W 24th Street, Suite 702, New York. We have no office, team or meetings in the United Arab Emirates. All work is remote, and all of it is in English.
 We have no published result from a UAE brand yet, so every number on this page is agency-wide. What follows is what changes when an account sells to buyers in the Emirates: tax and pricing, privacy, the working week and the sales calendar. Tax and privacy points here are general information, not legal or tax advice.
 
         
@@ -16,9 +16,7 @@ Yes, with clear limits. Brand Scaling works remotely from New York, in English o
         
         
         
-          
-## Time difference and the UAE working week
-
+          Time difference and the UAE working week
           The UAE keeps Gulf Standard Time, four hours ahead of UTC, all year. It does not change its clocks. New York does, so the gap moves: the UAE is nine hours ahead of New York in winter and eight hours ahead when New York is on daylight saving time.
 The working week lines up with ours. Since 1 January 2022 the federal government has worked Monday to Thursday plus a half day on Friday, with Saturday and Sunday as the weekend. Private companies can set their own days, and many follow the same pattern. So we share four full working days and a short Friday.
 The honest picture: our morning is your evening. Live calls happen at the end of your day, and most other work is written and asynchronous. The [Dubai page](https://www.brandscalinghacks.com/locations/dubai) shows how a week runs hour by hour.
@@ -30,9 +28,7 @@ The honest picture: our morning is your evening. Live calls happen at the end of
           Source: timeanddate.com: time zone in the United Arab Emirates, UAE Government portal: working hours in the public sector
 
         
-          
-## AED pricing and 5 percent VAT
-
+          AED pricing and 5 percent VAT
           VAT has applied across the UAE since 1 January 2018, at a standard rate of 5 percent (checked on 7 December 2026). The Federal Tax Authority has said that prices shown to consumers must include VAT, so the price in the ad and on the product page is the price the buyer pays.
 The margin effect is smaller than in Europe but still real. A product priced at AED 105 carries AED 5 of VAT, so the business keeps AED 100 before product cost, shipping and ad spend. We build [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) on the figure after VAT, because the purchase value sent to Meta usually includes it.
 The Ministry of Finance says a business must register for VAT when its taxable supplies and imports pass AED 375,000. Registration rules for sellers based outside the UAE differ, so a US brand should confirm its own position with a tax adviser.
@@ -45,12 +41,10 @@ Currency is simple for an American team. The dirham is pegged to the US dollar, 
           Source: UAE Ministry of Finance: Value Added Tax, WAM (Emirates News Agency): FTA says businesses must display VAT inclusive prices, Central Bank of the UAE: published exchange rates, September 2026, PwC Worldwide Tax Summaries: United Arab Emirates, other taxes
 
         
-          
-## The federal data protection law and tracking
-
+          The federal data protection law and tracking
           The UAE has a federal privacy law: Federal Decree-Law No. 45 of 2021 on the Protection of Personal Data, often called the PDPL. The UAE Government portal says it came into force on 2 January 2022. A separate decree set up the UAE Data Office as the federal regulator. Two financial free zones, DIFC in Dubai and ADGM in Abu Dhabi, have their own data protection laws instead.
 Legal summaries of the PDPL describe consent as the default basis for processing personal data, with listed exceptions, and say the law can reach businesses outside the UAE that process the data of people who live there. That matters for a US brand running pixels and email flows for UAE buyers.
-Our part is the marketing setup, not the legal sign-off. In the Foundation phase we set up the [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) next to your consent tool, keep [email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) sign-up wording clear, and judge the account on blended Shopify revenue, so a gap in platform tracking is not read as a drop in sales. Your own counsel should confirm what the law requires of your business.
+Our part is the marketing setup, not the legal sign-off. In the Foundation phase we set up the [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) next to your consent tool, keep [email and SMS](https://www.brandscalinghacks.com/klaviyo-agency) sign-up wording clear, and judge the account on blended Shopify revenue, so a gap in platform tracking is not read as a drop in sales. Your own counsel should confirm what the law requires of your business.
 
           
           
@@ -59,9 +53,7 @@ Our part is the marketing setup, not the legal sign-off. In the Foundation phase
           Source: UAE Government portal: data protection laws, UAE Legislation portal: Federal Decree-Law No. 45 of 2021 (text), DLA Piper Data Protection Laws of the World: UAE
 
         
-          
-## The national sales calendar: Ramadan, Eid and White Friday
-
+          The national sales calendar: Ramadan, Eid and White Friday
           The UAE year does not peak where the American year does, and the biggest dates move. Ramadan and the two Eid holidays follow the Islamic lunar calendar, so they fall about ten or eleven days earlier each year and are confirmed by moon sighting. UAE press reports of astronomical calculations put the start of Ramadan 2027 around 8 February, with Eid Al Fitr around 9 to 11 March and Eid Al Adha around 18 May. Treat those as expected dates, not fixed ones.
 November has its own name. Amazon.ae calls its event the White Friday Sale, and in 2026 it ran from 19 to 30 November. Noon runs a rival event called Yellow Friday. Eid Al Etihad, the national day, follows on 2 and 3 December.
 For planning, this means two things. First, the calendar has to be rebuilt every year, because a Ramadan plan copied from last year will be about ten days late. Second, the year has more than one peak. A UAE account can have a Ramadan and Eid season in the first half of the year and a White Friday season in November, each with its own offer, creative and budget. We plan each of these in advance, with offers that are ready before the date is confirmed.
@@ -78,9 +70,7 @@ For planning, this means two things. First, the calendar has to be rebuilt every
           Source: UAE Government portal: public holidays, Gulf News: UAE public holidays 2027, expected dates, Khaleej Times: UAE holidays 2027, expected dates, Gulf News: Amazon.ae White Friday Sale, 19 to 30 November 2026
 
         
-          
-## Language: we work in English only
-
+          Language: we work in English only
           Our strategy, ad copy, landing pages, emails and reports are written in English. We do not write Arabic copy and we will not claim to. If your brand needs Arabic ads, an Arabic storefront or Arabic customer emails, that copy needs a native writer or reviewer on your side. We can brief it, structure the tests and run the campaigns, but a native speaker has to own the words.
 In practice this suits brands whose UAE buyers already shop in English, and US brands testing the market with English creative first. If Arabic is central to your audience, tell us in the audit and we will say honestly whether we are the right fit.
 The same applies to cultural review. Creative for Ramadan and Eid should be checked by someone who knows the market from the inside, and that person should be on your team or hired by you. We bring the testing method, the media buying and the numbers.
@@ -91,9 +81,7 @@ The same applies to cultural review. Creative for Ramadan and Eid should be chec
           
           
         
-          
-## How a UAE engagement runs
-
+          How a UAE engagement runs
           Every engagement starts with a free [Brand Growth Audit](https://www.brandscalinghacks.com/book) with Gaurav over video, covering your ad account, creative, store and unit economics. The four phases are the same as for any client: Foundation in days 1 to 14, Test in days 15 to 45, Optimize in days 45 to 90 and Scale from day 90.
 Pricing is quoted after the audit. Most brands we work with already spend at least $10K to $20K a month on ads, which is roughly AED 37,000 to AED 73,000 at the pegged rate. If your brand is based in Dubai, the Dubai page covers the city's own calendar, licensing context and delivery expectations.
 
@@ -172,9 +160,9 @@ Meet Gaurav on a video call at the end of your working day. We review your ad ac
 - [Marketing for dropshipping stores](https://www.brandscalinghacks.com/for/dropshipping)
 
 ### Services
-- [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency)
-- [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer)
 - [Shopify Web Design](https://www.brandscalinghacks.com/shopify-web-design)
+- [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
+- [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
 
 ### Guides
 - [How to Start an Online Boutique](https://www.brandscalinghacks.com/blog/how-to-start-an-online-boutique)

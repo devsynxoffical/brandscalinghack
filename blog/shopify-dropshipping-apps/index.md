@@ -42,7 +42,7 @@ All facts below come from each app's Shopify App Store listing, checked on 1 Dec
 DSers describes itself as an AI-automated dropship solution for AliExpress, 1688, Alibaba and TikTok products. The free Basic plan includes product recommendations, one-click listing with auto-pricing, bulk ordering and tracking sync. Advanced adds cost-change alerts, automatic price updates and a branded tracking page. Pro adds AI supplier selection and mapping, multi-store and multi-supplier management and 24/7 live support. The listing notes an extra fee if products exceed the plan's limit. It launched on the App Store on October 26, 2018.
 
 ### Zendrop
-Zendrop lists a catalog of 1M+ items from US and global suppliers, AI product finding, AI ad generation, automated fulfillment, print on demand, custom packaging and [3PL](https://www.brandscalinghacks.com/glossary/3pl). Plans are tiered by linked products: the free plan allows none, Beginner 1 to 20, Pro 21 to 100 and Plus 101 or more. The listing warns that external charges may be billed by Zendrop separately from your Shopify invoice. See our Zendrop review for more detail.
+Zendrop lists a catalog of 1M+ items from US and global suppliers, AI product finding, AI ad generation, automated fulfillment, print on demand, custom packaging and [3PL](https://www.brandscalinghacks.com/glossary/shopify-terms). Plans are tiered by linked products: the free plan allows none, Beginner 1 to 20, Pro 21 to 100 and Plus 101 or more. The listing warns that external charges may be billed by Zendrop separately from your Shopify invoice. See our Zendrop review for more detail.
 
 ### AutoDS
 AutoDS lists product sourcing from US and EU suppliers, one-click import, order fulfillment, custom branding, product image editing and an AI store builder. Plans are tiered by how many products you can import: 200, 500 or 1,000. The listing says a hand-picked winning products selection costs $14.97, while the full marketplace is free. Our AutoDS pricing page breaks the plans down.
@@ -68,7 +68,7 @@ Choose Printful if you want production in its own facilities and one consistent 
         
 ## Shopify Collective vs third-party dropshipping apps
 
-        [Shopify Collective](https://www.brandscalinghacks.com/glossary/shopify-collective) is Shopify's own option, listed as free and developed by Shopify. Instead of overseas suppliers, it lets you import products from eligible Shopify brands, with real-time sync of details, pricing and inventory. Suppliers fulfill the orders, payments are processed when they ship, and returns can be automated. The listing launched on April 28, 2025.
+        Shopify Collective is Shopify's own option, listed as free and developed by Shopify. Instead of overseas suppliers, it lets you import products from eligible Shopify brands, with real-time sync of details, pricing and inventory. Suppliers fulfill the orders, payments are processed when they ship, and returns can be automated. The listing launched on April 28, 2025.
 The trade-off is range and margin. Third-party apps give access to very large catalogs and lower product costs, which suits testing many products. Collective gives you products from established brands with domestic shipping and less risk of quality complaints, but fewer products and less room to set your own margin. Many stores use Collective to add complementary products, and a third-party app for their core range.
 
         
@@ -139,7 +139,7 @@ It works in a similar way. Shopify Collective lets you import products from elig
 ## Go deeper
 - [Zendrop Review](https://www.brandscalinghacks.com/compare/zendrop-review): What Zendrop does, its plans and its limits.
 - [AutoDS Pricing](https://www.brandscalinghacks.com/compare/autods-pricing): AutoDS plans explained from its own pages.
-- [What Is Shopify Collective?](https://www.brandscalinghacks.com/glossary/shopify-collective): Selling other Shopify brands' products.
+- [What Is Shopify Collective?](https://www.brandscalinghacks.com/glossary/shopify-terms): Selling other Shopify brands' products.
 - [Best Dropshipping Suppliers](https://www.brandscalinghacks.com/blog/best-dropshipping-suppliers): Where the products behind these apps come from.
 - [Dropshipping Ads Agency](https://www.brandscalinghacks.com/for/dropshipping): Paid ads for dropshipping stores ready to scale.
 
@@ -149,14 +149,14 @@ It works in a similar way. Shopify Collective lets you import products from elig
 ## Explore more
 
 ### More playbooks
+- [BFCM Ads 2026: Black Friday Meta Playbook](https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook)
 - [What Is ROAS? Formula, Meaning & Examples](https://www.brandscalinghacks.com/blog/what-is-roas)
 - [DTC Performance Marketing Agency Explained](https://www.brandscalinghacks.com/blog/performance-marketing-agency)
-- [Facebook Ad Library (Meta Ads Library): Find Winning Ads](https://www.brandscalinghacks.com/blog/meta-ads-library)
 
 ### Services
-- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
-- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 - [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
+- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 
 ### Industries
 - [Marketing for baby products](https://www.brandscalinghacks.com/for/baby-products)

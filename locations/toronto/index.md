@@ -6,7 +6,7 @@ Summary: An ecommerce marketing agency Toronto brands work with on Eastern time:
 [Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / Toronto and Canada
 
         
-        Searching for an [ecommerce marketing agency](https://www.brandscalinghacks.com/) Toronto teams can work with day to day usually means you want someone who keeps your hours and understands Canadian buyers. Brand Scaling is a New York agency with no Toronto office or local team. We serve Canadian brands remotely, and because Toronto and New York share Eastern time, it rarely feels remote: we work the same hours you do.
+        Searching for an [ecommerce marketing agency](https://www.brandscalinghacks.com/services) Toronto teams can work with day to day usually means you want someone who keeps your hours and understands Canadian buyers. Brand Scaling is a New York agency with no Toronto office or local team. We serve Canadian brands remotely, and because Toronto and New York share Eastern time, it rarely feels remote: we work the same hours you do.
 We have not published a Canadian client result, so the numbers on this page are agency-wide. What follows is how we adapt the work for a brand selling to Canadians, whether you are based in Toronto or selling into Canada from the US.
 
         
@@ -16,9 +16,7 @@ Look for an agency that runs paid ads, creative and retention for Canadian buyer
         
         
         
-          
-## Same clock, same working day
-
+          Same clock, same working day
           There is no time-zone planning with Toronto. A Monday morning call, a midday creative review and an end-of-day budget check all happen while both teams are at their desks. When a campaign spikes on a Friday afternoon, we see it at the same moment you do.
 That matters most in high-pressure weeks. During [BFCM](https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook) and Boxing Day we can make changes in real time with your team rather than leaving notes for the next morning.
 
@@ -28,9 +26,7 @@ That matters most in high-pressure weeks. During [BFCM](https://www.brandscaling
           
           
         
-          
-## CAD pricing and provincial sales tax
-
+          CAD pricing and provincial sales tax
           Canadian shoppers see prices in Canadian dollars, and an ad that quotes USD, or a store that converts at checkout, loses trust quickly. We set up ads, product pages and offers in CAD with price points that look deliberate rather than converted.
 Sales tax is the part that catches brands out. Canada has a federal GST, some provinces combine it with provincial tax into a single HST, and others charge a separate provincial sales tax on top. The rate a buyer pays depends on where the order ships, so the same product carries a different total in Ontario, Alberta or Quebec. Unlike the UK, Canadian prices are normally shown before tax, with tax added at checkout, which means your [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) should be built on the pre-tax figure and your free-shipping threshold should be tested with tax in mind.
 
@@ -40,9 +36,7 @@ Sales tax is the part that catches brands out. Canada has a federal GST, some pr
           
           
         
-          
-## Cross-border shipping and duties from the US
-
+          Cross-border shipping and duties from the US
           Many brands selling to Canada ship from a US warehouse. That can work, but duties, brokerage fees and taxes collected at the door are one of the most common reasons Canadian buyers stop ordering. A customer who pays an unexpected fee on delivery rarely comes back, and that shows up later as a weak repeat rate rather than as an obvious ad problem.
 Before we scale Canadian spend for a US brand we look at whether duties can be collected at checkout, whether a Canadian fulfilment partner makes sense, and what delivery time the ad can honestly promise. Trade and tariff rules between the two countries change, so we treat this as something to confirm with your logistics provider, not something to guess.
 
@@ -55,11 +49,9 @@ Before we scale Canadian spend for a US brand we look at whether duties can be c
           
           
         
-          
-## Quebec French, PIPEDA and email consent
-
+          Quebec French, PIPEDA and email consent
           If you sell to Quebec, French is not optional. Quebec's language rules require French for commercial content aimed at its consumers, including product information and websites. In practice that means French ad creative for Quebec audiences, a properly translated store rather than a machine-translated one, and French versions of key emails and SMS. We run French and English campaigns separately so each language is tested on its own merits.
-On privacy, PIPEDA governs how businesses collect personal information across most of Canada, and Quebec has its own, stricter privacy law. Canada's anti-spam law requires consent before you send commercial email or SMS, so [Klaviyo](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) sign-up forms and flows need clear consent language. On the tracking side we set up the [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) alongside your consent tool so ad platforms get clean data within those rules.
+On privacy, PIPEDA governs how businesses collect personal information across most of Canada, and Quebec has its own, stricter privacy law. Canada's anti-spam law requires consent before you send commercial email or SMS, so [Klaviyo](https://www.brandscalinghacks.com/klaviyo-agency) sign-up forms and flows need clear consent language. On the tracking side we set up the [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) alongside your consent tool so ad platforms get clean data within those rules.
 
           
           
@@ -67,9 +59,7 @@ On privacy, PIPEDA governs how businesses collect personal information across mo
           
           
         
-          
-## The Canadian calendar and how we work
-
+          The Canadian calendar and how we work
           Black Friday and Cyber Monday are major in Canada, and Boxing Day remains a big sales event, so Q4 for a Canadian brand runs from late October to the end of December. Canadian Thanksgiving falls in October, earlier than the American one, which shifts some gifting and family-sale timing.
 Every engagement starts with a [Brand Growth Audit](https://www.brandscalinghacks.com/book) with Gaurav, then runs through Foundation, Test, Optimize and Scale over the first 90 days and beyond. Pricing is quoted after the audit, using a retainer, a percentage of ad spend, a performance fee or a mix depending on your spend and margin.
 
@@ -122,7 +112,7 @@ Yes, but fix the landed cost first. If Canadian buyers pay duties or brokerage f
 - [Shopify Agency in New York (NYC)](https://www.brandscalinghacks.com/locations/new-york)
 - [Ecommerce Marketing Agency London: Paid Growth for UK DTC Brands](https://www.brandscalinghacks.com/locations/london)
 - [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
-- [Klaviyo Agency for DTC Brands That Pay for Every New Customer](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Klaviyo Agency for DTC Brands That Pay for Every New Customer](https://www.brandscalinghacks.com/klaviyo-agency)
 - [Break-Even ROAS Calculator](https://www.brandscalinghacks.com/tools/break-even-roas-calculator)
 
         
@@ -147,9 +137,9 @@ Meet Gaurav on a video call during your working day. We review your ad account, 
 - [Marketing for skincare and beauty](https://www.brandscalinghacks.com/for/skincare-beauty)
 
 ### Services
-- [Ecommerce Advertising](https://www.brandscalinghacks.com/ecommerce-advertising)
-- [Email Marketing](https://www.brandscalinghacks.com/ecommerce-email-marketing)
+- [Ecommerce PPC](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 - [Shopify Migration](https://www.brandscalinghacks.com/shopify-migration-agency)
+- [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency)
 
 ### Guides
 - [Advantage Plus Shopping Campaigns Guide](https://www.brandscalinghacks.com/blog/meta-advantage-plus-guide)

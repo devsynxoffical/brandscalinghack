@@ -30,7 +30,7 @@ Choose an ecommerce growth agency that can show real results in your price range
 ## Frequently Asked Questions
 
 ### How do I choose an ecommerce growth agency?
-Choose an agency that shows real account results with the ad spend visible, owns creative production, reports profit metrics like [MER](https://www.brandscalinghacks.com/glossary/mer) and new-customer CAC, and has a clear plan for your first 90 days. Also ask who owns your ad accounts and how many new creatives you get each month.
+Choose an agency that shows real account results with the ad spend visible, owns creative production, reports profit metrics like [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) and new-customer CAC, and has a clear plan for your first 90 days. Also ask who owns your ad accounts and how many new creatives you get each month.
 
 ### What does an ecommerce growth agency do?
 It runs every lever that grows revenue: paid ads, creative, conversion rate, offers and retention, as one connected system.
@@ -42,7 +42,7 @@ Fees are usually a monthly retainer or a share of spend. Ours is quoted after an
 The first 14 days fix tracking, offers and landing pages. Weekly creative testing follows, and scaling starts once new-customer CAC holds. Results vary by product and margin.
 
 ### Which channels do you scale?
-Meta, TikTok, [Google Shopping](https://www.brandscalinghacks.com/google-shopping-ads-agency), [TikTok Shop](https://www.brandscalinghacks.com/tiktok-shop-agency) and [Klaviyo email](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) and SMS.
+Meta, TikTok, [Google Shopping](https://www.brandscalinghacks.com/google-shopping-ads-agency), [TikTok Shop](https://www.brandscalinghacks.com/tiktok-shop-agency) and [Klaviyo email](https://www.brandscalinghacks.com/klaviyo-agency) and SMS.
 
       
 ## The ecommerce growth engine at a glance
@@ -86,7 +86,7 @@ Meta, TikTok, [Google Shopping](https://www.brandscalinghacks.com/google-shoppin
       
 ## Which channels the growth engine scales
 
-      The growth engine is channel-led by where your customers already buy. Most DTC brands start on Meta, add [TikTok ads](https://www.brandscalinghacks.com/tiktok-ads-agency) once creative output is steady, and add [Google Shopping](https://www.brandscalinghacks.com/google-shopping-ads-agency) to capture the demand those ads create. Brands that sell impulse-friendly products can also run [TikTok Shop scaling services](https://www.brandscalinghacks.com/tiktok-shop-agency) alongside, where the sale happens inside the TikTok app through creator affiliates and [GMV Max](https://www.brandscalinghacks.com/blog/tiktok-gmv-max).
+      The growth engine is channel-led by where your customers already buy. Most [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) start on Meta, add [TikTok ads](https://www.brandscalinghacks.com/tiktok-ads-agency) once creative output is steady, and add [Google Shopping](https://www.brandscalinghacks.com/google-shopping-ads-agency) to capture the demand those ads create. Brands that sell impulse-friendly products can also run [TikTok Shop scaling services](https://www.brandscalinghacks.com/tiktok-shop-agency) alongside, where the sale happens inside the TikTok app through creator affiliates and [GMV Max](https://www.brandscalinghacks.com/blog/tiktok-gmv-max).
 
       
       
@@ -108,7 +108,7 @@ Meta, TikTok, [Google Shopping](https://www.brandscalinghacks.com/google-shoppin
 - [TikTok Shop Agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 - [Google Shopping Ads](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 - [Ecommerce CRO Agency](https://www.brandscalinghacks.com/cro-agency)
-- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-agency)
 - [Affiliate Program Management](https://www.brandscalinghacks.com/dtc-affiliate-program-management)
 - [Influencer Marketing](https://www.brandscalinghacks.com/influencer-marketing-agency)
 

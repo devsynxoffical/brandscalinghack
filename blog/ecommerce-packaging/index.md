@@ -39,13 +39,13 @@ For a DTC brand that pays to acquire each customer through ads, the unboxing is 
 - Printing and customization, such as custom print inside and out.
 - Size and weight, because carriers price many parcels on dimensional weight as well as actual weight. Check your carrier's published rules before you pick a box size.
 - Filler, inserts, tissue and stickers added to each order.
-- Packing time, since complex packaging slows every order at your warehouse or [3PL](https://www.brandscalinghacks.com/glossary/3pl).
+- Packing time, since complex packaging slows every order at your warehouse or [3PL](https://www.brandscalinghacks.com/glossary/shopify-terms).
 - Damage and returns, which cost far more than slightly better protection.
 
         
         
 ### Put packaging into your unit economics
-Add packaging per order to your product cost when you calculate [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) and [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator). A $1.50 difference per order sounds small until you multiply it by every order you ship in a year, or set it against a $40 [average order value](https://www.brandscalinghacks.com/glossary/aov).
+Add packaging per order to your product cost when you calculate [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) and [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator). A $1.50 difference per order sounds small until you multiply it by every order you ship in a year, or set it against a $40 average order value.
 
       
         
@@ -121,8 +121,8 @@ Switch once your product is proven, order volume is steady enough to meet suppli
       
 ## Go deeper
 - [Profit Margin Calculator](https://www.brandscalinghacks.com/tools/profit-margin-calculator): See how packaging cost changes margin per order.
-- [What Is Contribution Margin?](https://www.brandscalinghacks.com/glossary/contribution-margin): Where packaging and shipping costs belong.
-- [What Is a 3PL?](https://www.brandscalinghacks.com/glossary/3pl): When to hand packing and shipping to a partner.
+- [What Is Contribution Margin?](https://www.brandscalinghacks.com/glossary/ecommerce-kpis): Where packaging and shipping costs belong.
+- [What Is a 3PL?](https://www.brandscalinghacks.com/glossary/shopify-terms): When to hand packing and shipping to a partner.
 - [Retention Marketing Agency](https://www.brandscalinghacks.com/retention-marketing-agency): Turn the unboxing into a second order.
 - [How to Start a Candle Business](https://www.brandscalinghacks.com/blog/how-to-start-a-candle-business): A product where packaging decides breakage and margin.
 
@@ -133,13 +133,13 @@ Switch once your product is proven, order volume is steady enough to meet suppli
 
 ### More playbooks
 - [Shopify Dropshipping Apps Compared](https://www.brandscalinghacks.com/blog/shopify-dropshipping-apps)
+- [DTC Brands: What They Are and How They Grow](https://www.brandscalinghacks.com/blog/dtc-brands)
 - [BFCM Ads 2026: Black Friday Meta Playbook](https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook)
-- [What Is ROAS? Formula, Meaning & Examples](https://www.brandscalinghacks.com/blog/what-is-roas)
 
 ### Services
-- [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
-- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
 - [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
+- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
+- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 
 ### Industries
 - [Marketing for home goods](https://www.brandscalinghacks.com/for/home-goods)

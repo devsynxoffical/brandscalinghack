@@ -6,7 +6,7 @@ Summary: Shopify and Facebook ads agency for Austin DTC brands: Meta and TikTok 
 [Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / Austin
 
         
-        Brand Scaling is a Shopify and Facebook ads agency for Austin DTC brands that have found product-market fit and now need paid growth that stays profitable. We have no Austin office; we work with Texas brands remotely from New York, and the one-hour time difference means calls and approvals fit easily in the same working day.
+        Brand Scaling is a Shopify and Facebook ads agency for Austin [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) that have found product-market fit and now need paid growth that stays profitable. We have no Austin office; we work with Texas brands remotely from New York, and the one-hour time difference means calls and approvals fit easily in the same working day.
 We run Meta and [TikTok ads](https://www.brandscalinghacks.com/tiktok-ads-agency), produce the ad creative and fix the Shopify store so paid traffic converts. Partners typically do $20K to $2M+ a month and spend at least $10,000 to $20,000 a month on ads. The fee is quoted after a free [Brand Growth Audit](https://www.brandscalinghacks.com/book), and the first 14 days fix tracking, the offer and the landing pages before budgets grow.
 
         
@@ -16,9 +16,7 @@ Brand Scaling works with Austin DTC brands remotely from New York, one hour ahea
         
         
         
-          
-## Austin by the numbers
-
+          Austin by the numbers
           Austin has grown quickly over the last decade. Census figures:
 
           - Austin had an estimated 979,882 residents on July 1, 2023.
@@ -31,11 +29,9 @@ Brand Scaling works with Austin DTC brands remotely from New York, one hour ahea
           Source: US Census Bureau QuickFacts, Austin city
 
         
-          
-## From founder-run ads to a growth system
-
+          From founder-run ads to a growth system
           Many brands reach us after the founder has run the ads alone for the first year. The account works, but it has too many small campaigns, tracking that does not match Shopify, and creative that depends on whoever had time that week. We consolidate the account, fix tracking against real orders, and set up a weekly creative cadence from a 45+ cell hook and angle matrix so new winners keep arriving.
-The goal for the first 90 days is simple: a stable CPA at a higher daily budget, measured on blended [MER](https://www.brandscalinghacks.com/glossary/mer) and [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin), not just platform ROAS.
+The goal for the first 90 days is simple: a stable CPA at a higher daily budget, measured on blended [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) and contribution margin, not just platform ROAS.
 
           
           
@@ -43,9 +39,7 @@ The goal for the first 90 days is simple: a stable CPA at a higher daily budget,
           
           
         
-          
-## What we run for Austin brands
-
+          What we run for Austin brands
           Depending on the category and margin, Austin partners use:
 
           - Facebook and Instagram ads as the main acquisition engine
@@ -59,9 +53,7 @@ The goal for the first 90 days is simple: a stable CPA at a higher daily budget,
           
           
         
-          
-## Published results
-
+          Published results
           We have no Austin client [case studies](https://www.brandscalinghacks.com/case-studies) we can publish, so these results are national. Each links to the full case study.
 
           
@@ -70,9 +62,7 @@ The goal for the first 90 days is simple: a stable CPA at a higher daily budget,
           
           
         
-          
-## Pricing
-
+          Pricing
           A monthly fee quoted after the free audit, sometimes combined with a share of ad spend, plus your ad spend paid directly to the platforms. Working remotely does not change the price.
 
           
@@ -81,9 +71,7 @@ The goal for the first 90 days is simple: a stable CPA at a higher daily budget,
           
           
         
-          
-## Areas we serve around Austin
-
+          Areas we serve around Austin
           Round Rock, Cedar Park, Georgetown, Pflugerville, Leander, Kyle, San Marcos and the rest of Central Texas, all served remotely.
 
           
@@ -121,7 +109,7 @@ No. Our only office is in New York. We serve Austin and Central Texas brands rem
 Yes, for growth: we improve product pages, offers and checkout for paid traffic and run the ads that bring the traffic. For custom app development we work with your developer.
 
 ### Do you run Facebook ads for Austin ecommerce brands?
-Yes. Meta is usually the main channel, run on broad and [Advantage+ campaigns](https://www.brandscalinghacks.com/glossary/advantage-plus) with weekly creative testing and tracking checked against Shopify orders.
+Yes. Meta is usually the main channel, run on broad and [Advantage+ campaigns](https://www.brandscalinghacks.com/glossary/meta-ads-metrics) with weekly creative testing and tracking checked against Shopify orders.
 
 ### What size of Austin brand do you work with?
 DTC brands with proven demand, doing about $20K to $2M+ a month and spending at least $10,000 to $20,000 a month on ads.

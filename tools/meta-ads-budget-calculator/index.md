@@ -7,7 +7,7 @@ Summary: Free Facebook ads budget calculator. Enter a revenue goal, AOV and targ
 
         By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-05
 
-        This Facebook ads budget calculator turns a revenue goal into a Meta budget you can actually set in Ads Manager. Enter the monthly revenue you want from ads, your [average order value](https://www.brandscalinghacks.com/glossary/aov) and your target ROAS. It returns the monthly spend required, the number of purchases needed, your target CPA, a daily budget and the weekly purchase volume you would be feeding the algorithm.
+        This Facebook ads budget calculator turns a revenue goal into a Meta budget you can actually set in Ads Manager. Enter the monthly revenue you want from ads, your [average order value](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) and your target ROAS. It returns the monthly spend required, the number of purchases needed, your target CPA, a daily budget and the weekly purchase volume you would be feeding the algorithm.
 Most budget advice starts with a percentage of revenue. That approach ignores your margins and your offer. Planning from a revenue goal and a ROAS you know is profitable gives a budget you can defend and a CPA you can manage to every day.
 
         
@@ -20,9 +20,7 @@ Work backwards from revenue. Divide your target monthly revenue from ads by your
 Inputs: Target monthly revenue from ads ($), Average order value ($), Target ROAS (x). The calculator runs in your browser; nothing is stored.
 
         
-          
-## How to use the Facebook ads budget calculator
-
+          How to use the Facebook ads budget calculator
           Use a target ROAS you have checked against your margins. If you do not know your floor yet, run the [break-even ROAS calculator](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) first and set your target above it.
 
           - Target monthly revenue from ads: the revenue you want Meta to drive this month, not total store revenue.
@@ -34,9 +32,7 @@ Inputs: Target monthly revenue from ads ($), Average order value ($), Target ROA
           
           
         
-          
-## The budget formulas with a worked example
-
+          The budget formulas with a worked example
           Required monthly ad spend = target revenue / target ROAS
 Purchases needed = target revenue / AOV
 Target CPA = AOV / target ROAS
@@ -51,11 +47,9 @@ As a rule of thumb, Meta's delivery system learns faster when an ad set or campa
           
           
         
-          
-## How to read the result
-
+          How to read the result
           The output is a plan, not a promise. ROAS usually drops as spend rises, because each extra dollar reaches people less ready to buy. If you are currently spending $10,000 a month at 3.0x, do not expect $40,000 to hold the same return overnight. Scale in steps of 20 to 30% and watch CPA against your target.
-Target CPA is the number to manage daily. If cost per purchase holds at or below $26.67, the plan is on track even if ROAS swings from day to day. For how blended returns compare with what Meta reports, see /glossary/blended-roas.
+Target CPA is the number to manage daily. If cost per purchase holds at or below $26.67, the plan is on track even if ROAS swings from day to day. For how blended returns compare with what Meta reports, see /glossary/attribution.
 
           
           
@@ -63,9 +57,7 @@ Target CPA is the number to manage daily. If cost per purchase holds at or below
           
           
         
-          
-## What to do next
-
+          What to do next
           
           - Check your target ROAS is profitable with the break-even [ROAS calculator](https://www.brandscalinghacks.com/roas-calculator) at /tools/break-even-roas-calculator.
 - Measure actual results against the plan with the ROAS calculator at /roas-calculator.
@@ -76,9 +68,7 @@ Target CPA is the number to manage daily. If cost per purchase holds at or below
           
           
         
-          
-## Common mistakes
-
+          Common mistakes
           A budget plan is only useful if the assumptions behind it hold up when the money is spent. Most budget plans fail because the target ROAS was unrealistic for the margins, or because the account structure could not absorb the extra spend. Before you raise budgets, check the plan against the mistakes below. Each one is common among brands moving from a few thousand dollars a month to a serious Meta budget for the first time.
 
           - Choosing a target ROAS from someone else's results instead of your own margins.
@@ -119,7 +109,7 @@ A steady daily budget is the simplest starting point, and Meta already varies de
         
 ## Related
 - [Free Ecommerce Calculators for DTC Brands](https://www.brandscalinghacks.com/tools)
-- [Blended ROAS: Blended return on ad spend](https://www.brandscalinghacks.com/glossary/blended-roas)
+- [Ecommerce Attribution: Blended ROAS, Attribution Windows and the Conversions API](https://www.brandscalinghacks.com/glossary/attribution)
 - [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
 - [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
 - [How to Scale Facebook Ads Profitably](https://www.brandscalinghacks.com/blog/how-to-scale-facebook-ads)
@@ -153,8 +143,8 @@ Book a Brand Growth Audit. Gaurav reviews your account, creative and unit econom
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
-- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 - [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
+- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
 
 ### Guides
 - [Advantage Plus Shopping Campaigns Guide](https://www.brandscalinghacks.com/blog/meta-advantage-plus-guide)

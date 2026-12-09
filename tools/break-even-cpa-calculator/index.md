@@ -7,7 +7,7 @@ Summary: Free break even CPA calculator for ecommerce. Find the most you can pay
 
         By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-30
 
-        This break even CPA calculator tells you the most you can pay in ad spend to win one order without losing money. Enter your [average order value](https://www.brandscalinghacks.com/glossary/aov), product cost, shipping, payment fee and return rate, and it returns your break-even CPA (cost per acquisition), a target CPA that leaves the profit you want, and the [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) that matches it.
+        This break even CPA calculator tells you the most you can pay in ad spend to win one order without losing money. Enter your [average order value](https://www.brandscalinghacks.com/glossary/ecommerce-kpis), product cost, shipping, payment fee and return rate, and it returns your break-even CPA (cost per acquisition), a target CPA that leaves the profit you want, and the [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) that matches it.
 Use the target CPA as the number your media buyer manages to. Cost per purchase in Meta, TikTok or Google Ads above it means each order is less profitable than planned; above the break-even CPA, each order loses money.
 
         
@@ -20,10 +20,8 @@ Break-even CPA is your contribution margin per order: order value minus product 
 Inputs: Average order value ($), Product cost (COGS) per order ($), Shipping and fulfilment per order ($), Payment processing fee (%), Returns and refunds (%), Target profit per order (%). The calculator runs in your browser; nothing is stored.
 
         
-          
-## What is the break-even CPA formula?
-
-          [Contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) per order = order value - product cost - shipping - (order value x payment fee %) - (order value x returns %)
+          What is the break-even CPA formula?
+          Contribution margin per order = order value - product cost - shipping - (order value x payment fee %) - (order value x returns %)
 Break-even CPA = contribution margin per order
 Target CPA = contribution margin per order - (order value x target profit %)
 Break-even ROAS = order value / break-even CPA
@@ -34,9 +32,7 @@ Break-even ROAS = order value / break-even CPA
           
           
         
-          
-## Worked example: a $60 order
-
+          Worked example: a $60 order
           A store with a $60 average order pays $18 for the product and $7 for shipping and fulfilment. Payment fees take 3% ($1.80) and returns cost 5% of sales ($3.00). Contribution margin is $60 - $18 - $7 - $1.80 - $3.00 = $30.20. That is the break-even CPA.
 If the brand wants 10% of each order ($6.00) as profit, its target CPA is $30.20 - $6.00 = $24.20. Break-even ROAS is $60 / $30.20 = 1.99x.
 
@@ -46,10 +42,8 @@ If the brand wants 10% of each order ($6.00) as profit, its target CPA is $30.20
           
           
         
-          
-## Break-even CPA vs CAC: what is the difference?
-
-          CPA in an ad platform is the ad cost of each purchase it reports, including repeat buyers. CAC ([customer acquisition cost](https://www.brandscalinghacks.com/glossary/cac)) is total acquisition spend, including agency, creative and tools, divided by new customers only. Break-even CPA tells you whether a single order pays for its ads; CAC tells you whether winning a new customer pays back over time. Use the CAC calculator alongside this one.
+          Break-even CPA vs CAC: what is the difference?
+          CPA in an ad platform is the ad cost of each purchase it reports, including repeat buyers. CAC (customer acquisition cost) is total acquisition spend, including agency, creative and tools, divided by new customers only. Break-even CPA tells you whether a single order pays for its ads; CAC tells you whether winning a new customer pays back over time. Use the CAC calculator alongside this one.
 
           
           
@@ -57,15 +51,13 @@ If the brand wants 10% of each order ($6.00) as profit, its target CPA is $30.20
           
           
         
-          
-## How to raise your break-even CPA
-
+          How to raise your break-even CPA
           A higher break-even CPA gives your ads more room to find customers. You raise it by keeping more of each order.
 
           - 1. Raise order value with bundles, quantity breaks and post-purchase upsells.
 - 2. Lower product and shipping cost per order: supplier terms, packaging and carrier rates.
 - 3. Cut returns with clearer product pages, sizing help and honest ad claims.
-- 4. Bring customers back through [email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency), so the first order can run closer to break-even.
+- 4. Bring customers back through [email and SMS](https://www.brandscalinghacks.com/klaviyo-agency), so the first order can run closer to break-even.
 - 5. Test new creative every week to bring actual CPA down towards the target.
 
           
@@ -85,7 +77,7 @@ A good CPA is one below your target CPA, which is your contribution margin per o
 Yes. A returned order still cost you the ad spend and often shipping, but you refund the sale. Include an allowance for returns and refunds as a percentage of order value, based on your own history. Leaving it out makes your break-even CPA look higher than it really is.
 
 ### Can I run ads above my break-even CPA?
-Only on purpose, when you know repeat purchases will pay back the loss on the first order. Brands with strong repeat rates sometimes accept a first-order loss. Measure it with [lifetime value](https://www.brandscalinghacks.com/glossary/ltv) and new-customer CAC, and set a limit on how far above break-even you will go.
+Only on purpose, when you know repeat purchases will pay back the loss on the first order. Brands with strong repeat rates sometimes accept a first-order loss. Measure it with lifetime value and new-customer CAC, and set a limit on how far above break-even you will go.
 
 ### How is break-even CPA related to break-even ROAS?
 They describe the same point. Break-even ROAS is order value divided by break-even CPA. A $60 order with a $30.20 break-even CPA has a break-even ROAS of 1.99x. Use CPA if you manage campaigns by cost per purchase, and ROAS if you manage by return on spend.
@@ -100,7 +92,7 @@ Leave out fixed costs such as salaries, rent and software that do not change wit
 - [CAC Calculator](https://www.brandscalinghacks.com/tools/cac-calculator)
 - [ROAS to ACoS Calculator](https://www.brandscalinghacks.com/tools/roas-to-acos-calculator)
 - [Ecommerce Profit Margin Calculator](https://www.brandscalinghacks.com/tools/profit-margin-calculator)
-- [Ecommerce Advertising Agency That Scales Profitably](https://www.brandscalinghacks.com/ecommerce-advertising)
+- [Ecommerce PPC Agency for DTC Brands](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 - [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
 
         
@@ -132,8 +124,8 @@ Book a free Brand Growth Audit. We work out your break-even and target CPA from 
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
-- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
-- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
 
 ### Guides
 - [Shopify Sales Dropped? Diagnostic Checklist](https://www.brandscalinghacks.com/blog/shopify-sales-dropped)

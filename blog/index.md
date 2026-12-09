@@ -65,6 +65,7 @@ Field-tested growth insights, algorithmic teardowns, and unit economics benchmar
 - [Ecommerce Packaging: Types, Costs and How to Choose for Your Store](https://www.brandscalinghacks.com/blog/ecommerce-packaging): Ecommerce packaging explained: box, mailer and poly options, what drives shipping cost, branded vs stock packaging, and a step by step selection process.
 - [Free Shopify Themes: Every Free Theme in the Theme Store and How to Choose](https://www.brandscalinghacks.com/blog/free-shopify-themes): Free Shopify themes compared: all 24 free themes in the Shopify Theme Store, what each is designed for, their shared features and when to pay instead.
 - [Shopify Dropshipping Apps Compared: Features and Published Pricing](https://www.brandscalinghacks.com/blog/shopify-dropshipping-apps): Shopify dropshipping apps compared from their App Store listings: DSers, Zendrop, AutoDS, Spocket, Syncee, Printful, Printify and Shopify Collective.
+- [DTC Brands: What They Are, How They Grow and What They Measure](https://www.brandscalinghacks.com/blog/dtc-brands): DTC brands sell straight to shoppers through their own store. See how they work, well-known examples, the numbers they run on and how the best ones scale.
 
 ## Explore more
 
@@ -75,9 +76,8 @@ Field-tested growth insights, algorithmic teardowns, and unit economics benchmar
 - [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 - [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
 - [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
-- [Ecommerce advertising agency](https://www.brandscalinghacks.com/ecommerce-advertising)
-- [Ecommerce email marketing](https://www.brandscalinghacks.com/ecommerce-email-marketing)
-- [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
 - [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
 
 ---

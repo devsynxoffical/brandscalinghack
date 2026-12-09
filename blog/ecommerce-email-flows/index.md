@@ -14,8 +14,8 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
         
 ## What are ecommerce email flows?
 
-        Ecommerce email flows are the automated messages that go out when a shopper does something on your store: joins your list, looks at a product, leaves a cart, places an order or stops buying. In [Klaviyo](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) each flow starts from a trigger (a list, a segment, a metric such as Started Checkout, or a date property) and then runs a fixed sequence of emails, SMS, delays and conditional splits.
-Flows matter more than campaigns for most DTC brands because they talk to people at the moment their intent is highest, and they keep working while the team is busy with launches. Every customer you pay Meta or TikTok to acquire passes through them. When the flows are thin, a large share of the traffic you bought leaves without a second touch.
+        Ecommerce email flows are the automated messages that go out when a shopper does something on your store: joins your list, looks at a product, leaves a cart, places an order or stops buying. In [Klaviyo](https://www.brandscalinghacks.com/klaviyo-agency) each flow starts from a trigger (a list, a segment, a metric such as Started Checkout, or a date property) and then runs a fixed sequence of emails, SMS, delays and conditional splits.
+Flows matter more than campaigns for most [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) because they talk to people at the moment their intent is highest, and they keep working while the team is busy with launches. Every customer you pay Meta or TikTok to acquire passes through them. When the flows are thin, a large share of the traffic you bought leaves without a second touch.
 This guide covers the eight flows we build first, how many messages each needs, when SMS earns its place, and how to read flow revenue without fooling yourself.
 
         
@@ -52,7 +52,7 @@ Run these as separate flows with flow filters so a shopper never receives both. 
         
 ## Post-purchase, cross-sell and replenishment
 
-        After the first order the job changes from conversion to [lifetime value](https://www.brandscalinghacks.com/glossary/ltv). This is where most stores leave the most money, because a second purchase costs far less to win than a new customer.
+        After the first order the job changes from conversion to [lifetime value](https://www.brandscalinghacks.com/glossary/ecommerce-kpis). This is where most stores leave the most money, because a second purchase costs far less to win than a new customer.
 The post-purchase flow reduces regret and refunds: confirm the order, set delivery expectations, send how-to-use content timed to delivery, then ask for a review once the customer has had time to see results. Split first-time buyers from repeat buyers, since a fifth-time customer does not need onboarding.
 The cross-sell flow recommends the product most often bought second. Pull this from your order data rather than guessing. A cleanser buyer might get the moisturizer, a hoodie buyer the matching joggers.
 Replenishment only works for consumables. Set the delay from the real usage period of each SKU (a 30-day supply gets a reminder around day 23 to 25) and offer a subscription option in the final message.
@@ -104,7 +104,7 @@ Use the same segments in your paid media. Customer lists exported from Klaviyo f
         
 ## How to measure flow revenue
 
-        Klaviyo attributes revenue to a flow when a recipient orders within its [attribution window](https://www.brandscalinghacks.com/glossary/attribution-window) after opening or clicking. That number is useful for comparing flows with each other, but it overstates what the flows actually caused, because some of those buyers would have ordered anyway.
+        Klaviyo attributes revenue to a flow when a recipient orders within its [attribution window](https://www.brandscalinghacks.com/glossary/attribution) after opening or clicking. That number is useful for comparing flows with each other, but it overstates what the flows actually caused, because some of those buyers would have ordered anyway.
 Read flow performance on three levels. First, revenue per recipient for each flow and each message, which shows where to rewrite. Second, the share of total store revenue that comes from flows over time. Third, and most honest, a holdout test: keep a small random group out of a flow for a few weeks and compare their order rate with the group that received it. The gap is the flow's real lift.
 Then connect it to your unit economics. Better flows raise repeat purchase rate and LTV, which raises how much you can afford to pay for a new customer on paid social. That is the real return on email work: it widens the room your ads have to scale.
 
@@ -136,9 +136,9 @@ Review flow metrics monthly and rewrite the weakest message in each flow every q
       
       
 ## Go deeper
-- [Klaviyo Email & SMS Agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency): Have the full flow stack built, written and tested for your store.
+- [Klaviyo Email & SMS Agency](https://www.brandscalinghacks.com/klaviyo-agency): Have the full flow stack built, written and tested for your store.
 - [Retention Marketing Agency](https://www.brandscalinghacks.com/retention-marketing-agency): Flows, campaigns and offers that raise repeat purchase rate.
-- [What Is LTV?](https://www.brandscalinghacks.com/glossary/ltv): The metric your post-purchase and win-back flows exist to grow.
+- [What Is LTV?](https://www.brandscalinghacks.com/glossary/ecommerce-kpis): The metric your post-purchase and win-back flows exist to grow.
 - [Facebook Ads for Shopify](https://www.brandscalinghacks.com/blog/facebook-ads-for-shopify): The paid traffic setup that fills the top of your flows.
 
       [Browse all ecommerce playbooks](https://www.brandscalinghacks.com/blog) | [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Explore 150+ verified case studies](https://www.brandscalinghacks.com/case-studies) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
@@ -152,9 +152,9 @@ Review flow metrics monthly and rewrite the weakest message in each flow every q
 - [Advantage Plus Shopping Campaigns Guide](https://www.brandscalinghacks.com/blog/meta-advantage-plus-guide)
 
 ### Services
-- [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
-- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
-- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
+- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
+- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
+- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 
 ### Industries
 - [Marketing for subscription boxes](https://www.brandscalinghacks.com/for/subscription-boxes)

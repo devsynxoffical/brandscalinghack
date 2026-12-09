@@ -6,7 +6,7 @@ Summary: Ecommerce marketing agency Canada DTC brands can work with remotely fro
 [Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / Canada
 
         
-        If you are looking for an [ecommerce marketing agency](https://www.brandscalinghacks.com/) Canada based brands can hand their paid growth to, start with the facts. Brand Scaling has one office, at 27 W 24th Street, Suite 702, New York, NY 10010. We have no office, team or meetings anywhere in Canada. The work is done remotely from New York.
+        If you are looking for an [ecommerce marketing agency](https://www.brandscalinghacks.com/services) Canada based brands can hand their paid growth to, start with the facts. Brand Scaling has one office, at 27 W 24th Street, Suite 702, New York, NY 10010. We have no office, team or meetings anywhere in Canada. The work is done remotely from New York.
 We have no published result from a Canadian client yet, so every number on this page is agency-wide. What this page covers is the national picture: how sales tax works, what the privacy and anti-spam rules mean for tracking and email, what to check before a US brand ships north, and how the calendar differs. Tax and privacy points here are general information, not legal or tax advice. For city detail, see our Toronto and Vancouver pages.
 
         
@@ -16,9 +16,7 @@ Yes. Brand Scaling works with Canadian brands remotely from its one office in Ne
         
         
         
-          
-## GST, HST and provincial sales tax: one country, several rates
-
+          GST, HST and provincial sales tax: one country, several rates
           Canada does not have one sales tax rate. There is a 5 percent federal GST. Some provinces combine it with their own tax into a single HST. Others add a separate provincial tax on top. The rate a buyer pays depends on where the order is delivered, not where the store is based. The rates below were checked on 7 December 2026.
 For an ad account this matters in two ways. First, the same C$100 basket costs the buyer C$105 in Alberta and C$115 in New Brunswick, so a free shipping threshold or bundle price does not feel the same everywhere. Second, the tax is not your revenue, so targets must be built on the pre-tax figure.
 
@@ -29,11 +27,9 @@ For an ad account this matters in two ways. First, the same C$100 basket costs t
           Source: Canada Revenue Agency: Charge and collect the GST/HST, which rate to charge, Canada Revenue Agency: GST/HST calculator and rates, TaxTips.ca: 2026 sales tax rates by province
 
         
-          
-## CAD prices shown before tax, and what that does to ROAS
-
+          CAD prices shown before tax, and what that does to ROAS
           Canadian stores normally show prices in Canadian dollars before sales tax, and the tax is added at checkout. The Competition Bureau's rules against drip pricing make an exception for charges that the government imposes on the buyer, such as sales tax. Every other mandatory fee has to be in the advertised price.
-We set [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) on pre-tax revenue, and we check what purchase value your store sends to Meta and Google. If the value includes tax, platform ROAS is overstated by a different amount in each province. We also judge the account on blended numbers from Shopify, such as [MER](https://www.brandscalinghacks.com/glossary/mer), so a reporting quirk is not mistaken for performance.
+We set [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) on pre-tax revenue, and we check what purchase value your store sends to Meta and Google. If the value includes tax, platform ROAS is overstated by a different amount in each province. We also judge the account on blended numbers from Shopify, such as [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis), so a reporting quirk is not mistaken for performance.
 
           - Ads, product pages and offers priced in CAD, not converted from USD at checkout
 - Break-even ROAS built on revenue before GST, HST, PST or QST
@@ -46,11 +42,9 @@ We set [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas
           Source: Competition Bureau Canada: Drip pricing
 
         
-          
-## PIPEDA, provincial privacy laws and CASL
-
+          PIPEDA, provincial privacy laws and CASL
           PIPEDA is the federal law for personal information collected in the course of commercial activity. Alberta, British Columbia and Quebec have their own private sector privacy laws that have been deemed substantially similar, and those apply inside each province instead. Information that crosses a provincial or national border still falls under PIPEDA. For a store that sells nationwide, that means the privacy notice and consent setup should be reviewed with all of these in mind.
-[Email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) are covered by Canada's anti-spam legislation, CASL. The CRTC sets out three requirements for a commercial electronic message: consent from the recipient, either express or implied, clear identification of the sender with contact information, and a working unsubscribe mechanism. Text messages are covered too. In practice we build Klaviyo sign-up forms with plain consent wording, keep a record of when and how each subscriber joined, and set up the [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) alongside your consent tool.
+[Email and SMS](https://www.brandscalinghacks.com/klaviyo-agency) are covered by Canada's anti-spam legislation, CASL. The CRTC sets out three requirements for a commercial electronic message: consent from the recipient, either express or implied, clear identification of the sender with contact information, and a working unsubscribe mechanism. Text messages are covered too. In practice we build Klaviyo sign-up forms with plain consent wording, keep a record of when and how each subscriber joined, and set up the [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) alongside your consent tool.
 
           
           
@@ -59,9 +53,7 @@ We set [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas
           Source: Office of the Privacy Commissioner of Canada: Provincial laws that may apply instead of PIPEDA, CRTC: Frequently asked questions about Canada's anti-spam legislation
 
         
-          
-## Quebec and French
-
+          Quebec and French
           Quebec's Charter of the French Language treats websites and social media used to market products as commercial publications, and it requires a French version for enterprises it covers. Legal commentary notes that the language office focuses on businesses with an establishment in Quebec, so whether the rule applies to you is a question for a lawyer, not for an agency.
 The commercial case is simpler. If Quebec is a real share of your sales, plan French ads, a French store and French emails, and run them as separate campaigns. Brand Scaling works in English. French copy needs a native writer or reviewer on your side, and we build the testing structure around it.
 
@@ -72,9 +64,7 @@ The commercial case is simpler. If Quebec is a real share of your sales, plan Fr
           Source: Educaloi: Language legislation, does your website comply?, Smart and Biggar: French language requirements for commercial publications, websites and social media
 
         
-          
-## Selling into Canada from the US
-
+          Selling into Canada from the US
           Many of the brands that ask us about Canada are American. The first thing we check is landed cost. Under the Canada-United States-Mexico Agreement, courier shipments from the US or Mexico get relief from customs duties up to C$150 and from taxes up to C$40, checked on 7 December 2026. The Canada Border Services Agency states that postal shipments were not changed by the agreement, and a lower C$20 threshold applies to courier shipments from other countries. So the carrier you choose changes what your customer pays at the door.
 A fee at the door is one of the fastest ways to lose a repeat customer. Before scaling Canadian spend we look at whether duties and taxes can be collected at checkout, whether stock should sit with a Canadian fulfilment partner, and what delivery time the ad can honestly promise. Whether you need to register for GST/HST as a non-resident depends on your setup, and the Canada Revenue Agency has specific rules for digital economy businesses and for goods held in Canadian fulfilment warehouses. Confirm that with a tax adviser before launch.
 
@@ -85,9 +75,7 @@ A fee at the door is one of the fastest ways to lose a repeat customer. Before s
           Source: Canada Border Services Agency: CUSMA, what importers need to know about low value shipments, Canada Border Services Agency: Memorandum D8-2-16, Courier Imports Remission, Canada Revenue Agency: GST/HST for digital economy businesses, overview
 
         
-          
-## The Canadian calendar and how an engagement runs
-
+          The Canadian calendar and how an engagement runs
           The Canadian retail year is close to the American one, with three differences worth planning for. Canada Day is 1 July. Thanksgiving is the second Monday of October, which is 11 October in 2027, more than six weeks before the American one. Boxing Day on 26 December is a major sale day. [Black Friday](https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook) falls on 26 November 2027, so Q4 for a Canadian brand runs from early October to the end of December. Our BFCM planning for Canadian accounts includes a separate Boxing Day offer and creative.
 Every engagement starts with a free [Brand Growth Audit](https://www.brandscalinghacks.com/book) with Gaurav over video. Then four phases: Foundation in days 1 to 14, Test in days 15 to 45, Optimize in days 45 to 90, and Scale from day 90. Pricing is quoted after the audit. We work with brands spending at least $10K to $20K a month on ads, or the CAD equivalent.
 
@@ -141,7 +129,7 @@ No. We work in English. If Quebec matters to your sales, French ads, a French st
 - [Ecommerce Marketing Agency Vancouver: Paid Growth on Pacific Time](https://www.brandscalinghacks.com/locations/vancouver)
 - [Shopify Agency in New York (NYC)](https://www.brandscalinghacks.com/locations/new-york)
 - [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
-- [Klaviyo Agency for DTC Brands That Pay for Every New Customer](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Klaviyo Agency for DTC Brands That Pay for Every New Customer](https://www.brandscalinghacks.com/klaviyo-agency)
 - [Break-Even ROAS Calculator](https://www.brandscalinghacks.com/tools/break-even-roas-calculator)
 
         
@@ -166,9 +154,9 @@ Meet Gaurav on a video call. We review your ad account, creative, store and pre-
 - [Marketing for outdoor brands](https://www.brandscalinghacks.com/for/outdoor)
 
 ### Services
-- [Affiliate Program Management](https://www.brandscalinghacks.com/dtc-affiliate-program-management)
 - [Influencer Marketing](https://www.brandscalinghacks.com/influencer-marketing-agency)
 - [Creative Strategy](https://www.brandscalinghacks.com/creative-strategy-agency)
+- [Meta Ads Audit](https://www.brandscalinghacks.com/meta-ads-audit)
 
 ### Guides
 - [Shopify Sales Dropped? Diagnostic Checklist](https://www.brandscalinghacks.com/blog/shopify-sales-dropped)

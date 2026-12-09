@@ -17,9 +17,7 @@ The strongest Etsy alternatives are Amazon Handmade for reach with handmade good
         
         
         
-          
-## What does selling on Etsy cost today?
-
+          What does selling on Etsy cost today?
           It helps to know what you are comparing against. Etsy's help center, checked on 1 December 2026, listed these fees for US sellers. Fees vary by country, and Etsy also charges a one-time set-up fee for new shops that varies by location.
 
           
@@ -29,9 +27,7 @@ The strongest Etsy alternatives are Amazon Handmade for reach with handmade good
           Source: Etsy Help: What are the Fees and Taxes for Selling on Etsy? (checked 1 December 2026), Etsy Help: What are Payment Processing Fees for Selling on Etsy? (checked 1 December 2026)
 
         
-          
-## Which sites are like Etsy, and how do they compare?
-
+          Which sites are like Etsy, and how do they compare?
           The options fall into two groups: marketplaces that bring buyers, and store builders that give you control. Here is how the main ones compare.
 
           
@@ -41,9 +37,7 @@ The strongest Etsy alternatives are Amazon Handmade for reach with handmade good
           Source: Amazon Sell: Amazon Handmade (checked 1 December 2026), Amazon Sell: selling plans and referral fees (checked 1 December 2026), eBay Help: Selling fees (checked 1 December 2026), Shopify pricing page (checked 1 December 2026), Squarespace pricing page (checked 1 December 2026)
 
         
-          
-## Is Amazon Handmade a good Etsy alternative?
-
+          Is Amazon Handmade a good Etsy alternative?
           Amazon Handmade is the closest match to Etsy for makers. Amazon's page, read on 1 December 2026, said Handmade requires a Professional selling plan, which "typically costs $39.99 per month," and that after a one-time, first-month payment the monthly fee is waived for approved Handmade sellers. You apply and go through an approval process meant to keep the store to genuine handcrafted items. Referral fees, a percentage of each sale that varies by category, still apply.
 The upside is reach: Amazon shoppers are used to buying quickly. The downsides are stricter rules, strong price comparison and very little control over branding.
 
@@ -54,9 +48,7 @@ The upside is reach: Amazon shoppers are used to buying quickly. The downsides a
           Source: Amazon Sell: Amazon Handmade (checked 1 December 2026), Amazon Sell: selling plans and referral fees (checked 1 December 2026)
 
         
-          
-## Should you sell on eBay instead of Etsy?
-
+          Should you sell on eBay instead of Etsy?
           eBay suits vintage, collectibles, parts and one-off items better than new handmade goods. Its fees page, checked on 1 December 2026, said sellers get up to 250 zero insertion fee listings a month, with insertion fees charged after that. When an item sells, eBay charges a final value fee: a percentage of the total sale that depends on the category, plus a per-order fee of $0.30 for orders of $10.00 or less and $0.40 for orders over $10.00. eBay said you do not pay separate third-party payment processing fees on top.
 
           
@@ -66,9 +58,7 @@ The upside is reach: Amazon shoppers are used to buying quickly. The downsides a
           Source: eBay Help: Selling fees (checked 1 December 2026)
 
         
-          
-## Should you open your own store instead of using Etsy?
-
+          Should you open your own store instead of using Etsy?
           Your own store on Shopify or Squarespace removes per-sale marketplace fees and gives you the customer list, but it removes the free traffic too. Every visitor has to come from you: social posts, search, email, influencers or ads.
 That trade is worth it once you have products with proven demand and margins that can pay for advertising. A useful rule of thumb is to check whether your gross margin per order, after product cost and shipping, leaves room to pay for the ad clicks that bring a buyer. If it does not, stay on a marketplace while you work on price, bundles or product cost.
 Our Shopify vs Etsy page compares fees and control in detail, and our [Etsy fee calculator](https://www.brandscalinghacks.com/tools/etsy-fee-calculator) shows what Etsy takes from each order today.
@@ -79,9 +69,7 @@ Our Shopify vs Etsy page compares fees and control in detail, and our [Etsy fee 
           
           
         
-          
-## How do you choose the right Etsy alternative?
-
+          How do you choose the right Etsy alternative?
           Work through these steps with your real numbers.
 
           - 1. List your products and check each platform's rules: handmade, vintage, supplies or manufactured.
@@ -97,9 +85,7 @@ Our Shopify vs Etsy page compares fees and control in detail, and our [Etsy fee 
           
           
         
-          
-## Who should leave Etsy, and who should stay?
-
+          Who should leave Etsy, and who should stay?
           Stay on Etsy if most of your sales come from Etsy search, you sell handmade or vintage items, and you do not want to run ads. Add Amazon Handmade or eBay if you want more marketplace reach without building traffic yourself.
 Add your own Shopify store if you want to build a brand, collect emails, sell bundles and subscriptions, or run paid social. That is where a [Shopify agency](https://www.brandscalinghacks.com/shopify-agency) or a [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency) can help you grow sales you own, rather than sales you rent.
 
@@ -158,10 +144,10 @@ Book a free Brand Growth Audit. We look at your products, margins and channels a
 ## Explore more
 
 ### Services
-- [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
 - [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
 - [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
 - [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
+- [Direct-response creatives and UGC](https://www.brandscalinghacks.com/viral-creatives)
 
 ### Free tools
 - [Ecommerce Conversion Rate Calculator](https://www.brandscalinghacks.com/tools/conversion-rate-calculator)

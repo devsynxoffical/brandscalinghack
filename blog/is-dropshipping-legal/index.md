@@ -60,7 +60,7 @@ The practical point is simple. If your supplier ships from overseas, do not adve
 ## Is dropshipping allowed on eBay, Amazon and Shopify?
 
         Platform rules are contracts, not laws, but breaking them can close your account. eBay's dropshipping policy, checked on 1 December 2026, says dropshipping where you fulfill orders directly from a wholesale supplier is allowed on eBay. It also says listing an item on eBay and then buying it from another retailer or marketplace that ships directly to your customer is not allowed. eBay adds that you remain responsible for safe delivery within the time frame in your listing and for the buyer's satisfaction.
-Shopify presents dropshipping as a supported way to run a store and offers tools for it, including [Shopify Collective](https://www.brandscalinghacks.com/glossary/shopify-collective), which lets Shopify stores sell other Shopify brands' products without holding inventory.
+Shopify presents dropshipping as a supported way to run a store and offers tools for it, including [Shopify Collective](https://www.brandscalinghacks.com/glossary/shopify-terms), which lets Shopify stores sell other Shopify brands' products without holding inventory.
 Amazon and other marketplaces have their own dropshipping rules. Read the current policy on each platform before you list, since they differ on who must appear as the seller and on packaging.
 
         
@@ -88,7 +88,7 @@ Amazon and other marketplaces have their own dropshipping rules. Read the curren
 ## Who should get professional advice?
 
         Everyone benefits from a short session with a lawyer and an accountant before launch, but it matters most if you sell in regulated categories, sell into several countries, use an overseas supplier for products that need safety testing, or plan to build a brand on a name you have not cleared. Professional advice costs far less than a product recall, a chargeback wave or a trademark claim.
-Dropshipping vs holding stock is not a legal choice: both models face the same consumer rules. Holding stock gives you more control over quality and delivery, which makes it easier to keep promises. Many stores dropship to test, then move proven products to their own stock or a [3PL](https://www.brandscalinghacks.com/glossary/3pl).
+Dropshipping vs holding stock is not a legal choice: both models face the same consumer rules. Holding stock gives you more control over quality and delivery, which makes it easier to keep promises. Many stores dropship to test, then move proven products to their own stock or a 3PL.
 
         
         
@@ -140,9 +140,9 @@ There is generally no rule that you must say the word dropshipping. What matters
 - [Branded Dropshipping: From Generic to Brand](https://www.brandscalinghacks.com/blog/branded-dropshipping)
 
 ### Services
-- [Ecommerce advertising agency](https://www.brandscalinghacks.com/ecommerce-advertising)
-- [Ecommerce email marketing](https://www.brandscalinghacks.com/ecommerce-email-marketing)
-- [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
+- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 
 ### Industries
 - [Marketing for pet brands](https://www.brandscalinghacks.com/for/pet-brands)

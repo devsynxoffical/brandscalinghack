@@ -6,7 +6,7 @@ Summary: Ecommerce marketing agency locations: our New York office plus remote w
 [Home](https://www.brandscalinghacks.com/) / Where we work
 
         
-        These are the [ecommerce marketing agency](https://www.brandscalinghacks.com/) locations we serve. Our only office is in New York, and every other market is run remotely from there, with reporting and calls scheduled around your time zone.
+        These are the [ecommerce marketing agency](https://www.brandscalinghacks.com/services) locations we serve. Our only office is in New York, and every other market is run remotely from there, with reporting and calls scheduled around your time zone.
 Country pages cover the national rules, and city pages link back to them. Each page covers what actually changes for a DTC brand in that market: pricing with sales tax or VAT, consent rules that affect tracking, shipping expectations and the local sales calendar.
 
         
@@ -16,9 +16,7 @@ Brand Scaling has one office, in New York at 27 W 24th Street, Suite 702. We run
         
         
         
-          
-## Markets we serve
-
+          Markets we serve
           
           
           
@@ -50,7 +48,7 @@ Brand Scaling has one office, in New York at 27 W 24th Street, Suite 702. We run
 ## Frequently asked questions
 
 ### Do you only work with brands in these cities?
-No. These pages cover the markets we are asked about most. We work with DTC brands anywhere in the United States, the United Kingdom, Canada, Australia, Germany and the United Arab Emirates, all managed from our New York office. What matters more than the city is your margin, your offer and whether you are ready to spend at least $10K to $20K a month on ads.
+No. These pages cover the markets we are asked about most. We work with [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) anywhere in the United States, the United Kingdom, Canada, Australia, Germany and the United Arab Emirates, all managed from our New York office. What matters more than the city is your margin, your offer and whether you are ready to spend at least $10K to $20K a month on ads.
 
 ### Can I meet the team in person?
 Yes, in New York. Brand Growth Audits can be held at our office at 27 W 24th Street, Suite 702 by appointment. For every other market the audit and the ongoing work run over video calls, shared dashboards and written weekly reports, which is how most of our client relationships work anyway.

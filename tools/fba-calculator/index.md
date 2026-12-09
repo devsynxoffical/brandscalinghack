@@ -20,9 +20,7 @@ Take the selling price and subtract product cost, the referral fee, the FBA fulf
 Inputs: Selling price ($), Product cost (landed) ($), Referral fee (%), Referral fee minimum ($), FBA fulfillment fee per unit ($), Storage, inbound and other fees per unit ($), Ad cost per unit sold ($). The calculator runs in your browser; nothing is stored.
 
         
-          
-## What fees does Amazon charge FBA sellers?
-
+          What fees does Amazon charge FBA sellers?
           Amazon's pricing page, checked on 1 December 2026, lists two selling plans and two types of selling fees.
 
           
@@ -32,9 +30,7 @@ Inputs: Selling price ($), Product cost (landed) ($), Referral fee (%), Referral
           Source: Amazon: Selling on Amazon fees and pricing
 
         
-          
-## What is the FBA profit formula?
-
+          What is the FBA profit formula?
           Referral fee = the greater of (price x referral %) and the referral minimum
 Amazon fees per unit = referral fee + FBA fulfillment fee + storage and other fees
 Profit per unit = price - product cost - Amazon fees - ad cost per unit
@@ -46,9 +42,7 @@ Break-even ACoS = (price - product cost - Amazon fees) / price
           
           
         
-          
-## Worked example (illustrative fees)
-
+          Worked example (illustrative fees)
           A product sells for $30 and costs $7 landed. In a 15% referral category the referral fee is $4.50. Using an illustrative $5.00 FBA fee and $0.50 of storage and other fees, Amazon fees total $10.00 per unit. Before ads the product keeps $13.00, which is a break-even ACoS of 43.3%. With $4.00 of ad cost per unit, profit is $9.00, a 30% net margin.
 Replace the illustrative FBA and storage fees with the exact figures for your product from Amazon before you rely on the result.
 
@@ -58,9 +52,7 @@ Replace the illustrative FBA and storage fees with the exact figures for your pr
           
           
         
-          
-## How to check an FBA product before you order stock
-
+          How to check an FBA product before you order stock
           Run these checks on every product idea.
 
           - 1. Find the referral fee and minimum for the product's category on Amazon's pricing page.
@@ -74,10 +66,8 @@ Replace the illustrative FBA and storage fees with the exact figures for your pr
           
           
         
-          
-## Amazon FBA vs your own Shopify store
-
-          Amazon brings buyers who are already searching, but takes a referral fee on every sale and owns the customer relationship. A Shopify store keeps the margin and the customer data, but you have to bring every visitor with ads, email and content. Many DTC brands run both: Amazon for demand that already exists, their own store for new customers and repeat buyers.
+          Amazon FBA vs your own Shopify store
+          Amazon brings buyers who are already searching, but takes a referral fee on every sale and owns the customer relationship. A Shopify store keeps the margin and the customer data, but you have to bring every visitor with ads, email and content. Many [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) run both: Amazon for demand that already exists, their own store for new customers and repeat buyers.
 
           
           
@@ -112,7 +102,7 @@ Yes. Brand Scaling works with DTC brands on Amazon as well as on their own Shopi
 - [ROAS to ACoS Calculator](https://www.brandscalinghacks.com/tools/roas-to-acos-calculator)
 - [Markup Calculator](https://www.brandscalinghacks.com/tools/markup-calculator)
 - [Ecommerce Profit Margin Calculator](https://www.brandscalinghacks.com/tools/profit-margin-calculator)
-- [Ecommerce Advertising Agency That Scales Profitably](https://www.brandscalinghacks.com/ecommerce-advertising)
+- [Ecommerce PPC Agency for DTC Brands](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 
         
 ## Selling on Amazon and your own store?
@@ -143,8 +133,8 @@ Book a free Brand Growth Audit. We work through your margins, fees and ad number
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
-- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
-- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
+- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
+- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
 
 ### Guides
 - [How to Start a Clothing Brand in 10 Steps](https://www.brandscalinghacks.com/blog/how-to-start-a-clothing-brand)

@@ -17,9 +17,7 @@ An ecommerce CRO agency finds why visitors leave without buying and tests fixes.
         
         
         
-          
-## Key facts
-
+          Key facts
           The essentials in one table. Updated 29 November 2026 by Gaurav Kapoor, founder of Brand Scaling. Agency: Brand Scaling, 27 W 24th Street, Suite 702, New York, NY 10010; pricing is a monthly fee quoted after the free audit, plus your own ad spend.
 
           
@@ -28,9 +26,7 @@ An ecommerce CRO agency finds why visitors leave without buying and tests fixes.
           
           
         
-          
-## Research before redesign
-
+          Research before redesign
           We never start with a redesign. We start with data: where visitors drop off, what they ask before buying and what stops mobile shoppers at checkout.
 
           - Funnel data from Shopify and analytics: product view to add to cart, cart to checkout, checkout to purchase, split by device and traffic source.
@@ -44,9 +40,7 @@ An ecommerce CRO agency finds why visitors leave without buying and tests fixes.
           
           
         
-          
-## Speed and product pages
-
+          Speed and product pages
           Paid social traffic is almost all mobile and very impatient. We remove unused apps, compress media, defer scripts that block the first view and simplify the theme where it is heavy. Speed work is often the cheapest conversion gain available.
 On the product page, we focus on the first screen. The visitor should see the product, what it does, the price and the offer, and the add to cart button without scrolling. Below that, we order the content by the objections we found in research: proof, how it works, ingredients or materials, sizing, shipping and returns. [UGC](https://www.brandscalinghacks.com/viral-creatives) clips and before and after images from the ads often belong on the page too.
 
@@ -56,9 +50,7 @@ On the product page, we focus on the first screen. The visitor should see the pr
           
           
         
-          
-## Offers, bundles and order value
-
+          Offers, bundles and order value
           A store that converts at 3% instead of 2% can afford to pay much more per click and keep the same margin. Bundles, thresholds and post-purchase offers raise AOV so every ad dollar works harder.
 Post-purchase upsells shown after payment and before the thank-you page are one of the most reliable AOV gains on Shopify, because they add revenue without adding friction to the first purchase. We set them up with products that pair naturally with what was just bought.
 
@@ -68,9 +60,7 @@ Post-purchase upsells shown after payment and before the thank-you page are one 
           
           
         
-          
-## Landing pages matched to the ad angle
-
+          Landing pages matched to the ad angle
           When an ad promises one benefit and lands on a generic product page, people bounce. We build landing pages that continue the exact hook of the ad.
 We map each winning ad angle to a landing experience. Sometimes that is the product page with a different first screen, sometimes a dedicated landing page or advertorial for colder audiences, and sometimes a bundle page for an offer-led ad. Because our creative team ships new angles every week, landing pages are updated on the same rhythm, not once a year.
 We judge these pages on revenue per visitor from the ad that feeds them, not on site-wide averages. A page can lift conversion for one angle and do nothing for another, so the read has to be specific to the traffic source.
@@ -81,9 +71,7 @@ We judge these pages on revenue per visitor from the ad that feeds them, not on 
           
           
         
-          
-## Checkout and A/B testing
-
+          Checkout and A/B testing
           Shopify checkout is already well built, so the wins here are usually about removing doubt: clear shipping costs and delivery times before checkout, express payment options visible, trust signals near the button, and a cart drawer that does not push people back into browsing.
 For testing, we run one clear hypothesis at a time on high-traffic pages, with a stated metric and a minimum sample before calling a result. Lower-traffic stores test bigger changes, since small tweaks need far more visitors to read. Every test, win or lose, goes into a log so learning compounds instead of being repeated.
 
@@ -93,9 +81,7 @@ For testing, we run one clear hypothesis at a time on high-traffic pages, with a
           
           
         
-          
-## How a CRO engagement runs
-
+          How a CRO engagement runs
           For brands that need dedicated funnels or advertorial landing pages for cold traffic, we build those too, using the frameworks from our sister site FunnelsThatPrint.
 
           - Weeks 1 to 2: research, speed audit, funnel benchmarks and a ranked list of fixes.
@@ -108,9 +94,7 @@ For testing, we run one clear hypothesis at a time on high-traffic pages, with a
           
           
         
-          
-## Shopify CRO test examples: what we test first
-
+          Shopify CRO test examples: what we test first
           As a Shopify CRO agency we start where paid traffic lands and where the money leaks. These are typical first tests; the order comes from the research on your store, not from a template.
 
           
@@ -119,9 +103,7 @@ For testing, we run one clear hypothesis at a time on high-traffic pages, with a
           
           
         
-          
-## DTC CRO results
-
+          DTC CRO results
           A clinical skincare store we work with reached a 5.25% store conversion rate in a $61,000 month. Use the conversion rate calculator to see what a half-point lift is worth at your own traffic and order value before you decide whether CRO is worth paying for.
 
           
@@ -130,9 +112,7 @@ For testing, we run one clear hypothesis at a time on high-traffic pages, with a
           
           
         
-          
-## Who it is for and how pricing works
-
+          Who it is for and how pricing works
           CRO pays back fastest for brands with steady traffic, typically $20K to $2M+ a month in revenue and at least $10K to $20K a month in ad spend. Pricing is quoted after a CRO audit. Most partners run CRO alongside our [Shopify marketing](https://www.brandscalinghacks.com/shopify-marketing-agency) and [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) work, as one [growth engine](https://www.brandscalinghacks.com/growth).
 CRO agencies usually charge a monthly retainer, a fixed project fee for an audit and rebuild, a performance fee tied to conversion or revenue lift, or a mix. We quote after a [Brand Growth Audit](https://www.brandscalinghacks.com/book), where Gaurav reviews your store, ads and unit economics with you. You can check your current numbers with our conversion rate calculator at /tools/conversion-rate-calculator before the call.
 

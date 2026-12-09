@@ -14,7 +14,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
         
 ## Step 1: split the drop into its three parts
 
-        Compare the last 7 or 14 days with the period before, and with the same period last year if you have it. In Shopify analytics, look at sessions, conversion rate and [average order value](https://www.brandscalinghacks.com/glossary/aov) side by side.
+        Compare the last 7 or 14 days with the period before, and with the same period last year if you have it. In Shopify analytics, look at sessions, conversion rate and [average order value](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) side by side.
 If sessions fell, the problem is traffic. If sessions held but conversion rate fell, the problem is on the store or in the quality of the traffic. If both held but order value fell, look at offers, bundles and discounts. Most drops show up clearly in one of the three.
 
         
@@ -59,7 +59,7 @@ If sessions fell, the problem is traffic. If sessions held but conversion rate f
         
 ## When to get outside help
 
-        If you have ruled out site problems and tracking and the drop is in conversion rate, an [ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency) can research why visitors stop buying and test fixes. If the drop is in paid traffic, a [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit) will show whether the cause is [creative fatigue](https://www.brandscalinghacks.com/glossary/creative-fatigue), account structure or tracking. Brand Scaling covers both in its free [Brand Growth Audit](https://www.brandscalinghacks.com/book). One clinical skincare store we work with reached a 5.25% store conversion rate in a $61,000 month after this kind of work.
+        If you have ruled out site problems and tracking and the drop is in conversion rate, an [ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency) can research why visitors stop buying and test fixes. If the drop is in paid traffic, a [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit) will show whether the cause is [creative fatigue](https://www.brandscalinghacks.com/glossary/meta-ads-metrics), account structure or tracking. Brand Scaling covers both in its free [Brand Growth Audit](https://www.brandscalinghacks.com/book). One clinical skincare store we work with reached a 5.25% store conversion rate in a $61,000 month after this kind of work.
 
         
         
@@ -90,7 +90,7 @@ No. Conversion rate also falls when traffic quality changes, for example when ad
 - [Conversion Rate Calculator](https://www.brandscalinghacks.com/tools/conversion-rate-calculator): See what a change in conversion rate is worth.
 - [Meta Ads Audit](https://www.brandscalinghacks.com/meta-ads-audit): Check the ad account when paid traffic is the cause.
 - [Shopify CRO Tips](https://www.brandscalinghacks.com/blog/shopify-conversion-rate-optimization): A 10-point conversion checklist.
-- [Creative Fatigue](https://www.brandscalinghacks.com/glossary/creative-fatigue): The most common cause of falling paid sales.
+- [Creative Fatigue](https://www.brandscalinghacks.com/glossary/meta-ads-metrics): The most common cause of falling paid sales.
 - [$16K in One Day at 2.06x ROAS](https://www.brandscalinghacks.com/cases/dtc-case-study-16k-in-one-day): Why platform numbers can under-report what the store actually sold.
 
       [Browse all ecommerce playbooks](https://www.brandscalinghacks.com/blog) | [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Explore 150+ verified case studies](https://www.brandscalinghacks.com/case-studies) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
@@ -104,9 +104,9 @@ No. Conversion rate also falls when traffic quality changes, for example when ad
 - [Best Dropshipping Suppliers: How to Choose](https://www.brandscalinghacks.com/blog/best-dropshipping-suppliers)
 
 ### Services
+- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
+- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
 - [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
-- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
-- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
 
 ### Industries
 - [Marketing for health and wellness](https://www.brandscalinghacks.com/for/health-wellness)

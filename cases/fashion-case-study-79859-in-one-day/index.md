@@ -64,7 +64,9 @@ A nostalgic unboxing video showing the sneakers as “the perfect holiday surpri
 - [Fashion Case Study: $59,241 at 3.56x ROAS on $16,630 Ad Spend](https://www.brandscalinghacks.com/cases/fashion-case-study-59241-bfcm-at-3-56x-roas)
 - [Dropshipping Case Study: $2.3M at 11.6x ROAS](https://www.brandscalinghacks.com/cases/dtc-case-study-2-3m-sales-at-11-6x-roas)
 
-        [All Fashion & Jewelry case studies](https://www.brandscalinghacks.com/case-studies/apparel-fashion) | [All case studies](https://www.brandscalinghacks.com/case-studies) | [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Ecommerce growth agency](https://www.brandscalinghacks.com/growth) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
+        [All Fashion & Jewelry case studies](https://www.brandscalinghacks.com/case-studies/apparel-fashion) | [All case studies](https://www.brandscalinghacks.com/case-studies) | [Ecommerce growth agency](https://www.brandscalinghacks.com/growth) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
+
+        Services behind this result: [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency) | [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency) | [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

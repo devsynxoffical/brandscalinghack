@@ -6,7 +6,7 @@ Summary: Ecommerce marketing agency Berlin DTC teams can work with in English, r
 [Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / Berlin
 
         
-        If you are searching for an [ecommerce marketing agency](https://www.brandscalinghacks.com/) Berlin teams can work with in English, here is the plain version. Brand Scaling has one office, at 27 W 24th Street, Suite 702, New York. We have no office, team or meetings in Berlin or anywhere in Germany. We work remotely, in English, and we have no published result from a German client yet, so the proof on this page is agency-wide.
+        If you are searching for an [ecommerce marketing agency](https://www.brandscalinghacks.com/services) Berlin teams can work with in English, here is the plain version. Brand Scaling has one office, at 27 W 24th Street, Suite 702, New York. We have no office, team or meetings in Berlin or anywhere in Germany. We work remotely, in English, and we have no published result from a German client yet, so the proof on this page is agency-wide.
 This page covers what is specific to Berlin: the working day we share, the city's own public holidays, its data protection authority and its local business tax. The national rules on VAT, cookie consent, returns and packaging are on our [Germany page](https://www.brandscalinghacks.com/locations/germany). Tax and privacy points are general information, not legal or tax advice.
 
         
@@ -16,11 +16,9 @@ Remotely and in English. Berlin is normally six hours ahead of New York, so live
         
         
         
-          
-## The Berlin afternoon is the New York morning
-
+          The Berlin afternoon is the New York morning
           Berlin is normally six hours ahead of New York. A 9am New York start is 3pm in Berlin, so the live window is your late afternoon. That window is short, and we plan around it. Calls and decisions go into the Berlin afternoon. Everything else is written.
-The pattern works like this. Our team works on the account through your evening. A written report covers spend, revenue, [MER](https://www.brandscalinghacks.com/glossary/mer), winning and losing creatives, and what we changed, and it is waiting when you start your day. Questions you send in your morning are answered when New York opens.
+The pattern works like this. Our team works on the account through your evening. A written report covers spend, revenue, [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis), winning and losing creatives, and what we changed, and it is waiting when you start your day. Questions you send in your morning are answered when New York opens.
 Twice a year the gap is five hours for a short time. The US changes its clocks on the second Sunday of March and the first Sunday of November. The EU changes on the last Sunday of March and the last Sunday of October. In 2027 that means 14 to 28 March and 31 October to 7 November. We move recurring calls in those weeks so they do not shift on you.
 
           
@@ -30,9 +28,7 @@ Twice a year the gap is five hours for a short time. The US changes its clocks o
           Source: NIST: Daylight saving time rules in the United States, Time.is: Daylight saving time changes in 2027
 
         
-          
-## Berlin's holiday calendar is not Munich's
-
+          Berlin's holiday calendar is not Munich's
           German public holidays are set by each state, and Berlin has ten, among the fewest of any state. One of them is distinctive. International Women's Day on 8 March has been a public holiday in Berlin since 2019. It is a normal working day in most of Germany, so on 8 March your Berlin team is off while your customers in most other states are not, and your ads keep running.
 In 2027, 8 March is a Monday, which makes a long weekend. We collect approvals by the Thursday before any Berlin holiday so launches do not stall. Berlin also does not observe several holidays that other states have, such as Reformation Day on 31 October, so do not assume a calendar built for another state fits your team.
 
@@ -43,9 +39,7 @@ In 2027, 8 March is a Monday, which makes a long weekend. We collect approvals b
           Source: Berlin Senate Department for the Interior: Sunday and public holiday law, Berlin.de: International Women's Day, a public holiday in Berlin since 2019, Feiertage Deutschland: Public holidays in Berlin
 
         
-          
-## Your data protection authority is in Berlin
-
+          Your data protection authority is in Berlin
           Data protection in Germany is supervised state by state. Private companies with their seat in Berlin fall under the Berlin Commissioner for Data Protection and Freedom of Information. A brand registered in another state answers to a different authority, even though the underlying law is the same.
 We are not your privacy counsel, and we do not give legal advice. What we do is build tracking that a careful reviewer can sign off: a consent tool that blocks advertising tags until the visitor agrees, server-side events that respect that choice, and a written record of what fires and when. If your data protection officer wants changes, we make them before spend goes up. The consent rules themselves are explained on the Germany page.
 
@@ -56,9 +50,7 @@ We are not your privacy counsel, and we do not give legal advice. What we do is 
           Source: Berlin Senate Department for the Interior: Data protection supervision in Berlin, Berlin Commissioner for Data Protection and Freedom of Information
 
         
-          
-## VAT is national, trade tax is local
-
+          VAT is national, trade tax is local
           VAT does not change with your address. A Berlin store charges the same rates as a store anywhere else in Germany, and the pricing rules are on the Germany page.
 The tax that does vary by location is trade tax, which each municipality sets through its own multiplier. Berlin's multiplier is 410 percent, and it has been unchanged since 1999, checked on 7 December 2026. Trade tax is charged on profit, not on sales, so it does not alter your [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator). It does affect what is left after a profitable month, which is a conversation for your tax adviser.
 
@@ -69,9 +61,7 @@ The tax that does vary by location is trade tax, which each municipality sets th
           Source: Berlin Senate Department for Finance: Trade tax FAQ, IHK Berlin: Trade tax in Berlin, DIHK: Municipal trade tax multipliers
 
         
-          
-## English with us, German with your writer
-
+          English with us, German with your writer
           We work with your team in English. That covers calls, briefs, reports and creative direction. We do not write German ad copy.
 For a Berlin brand that sells to German shoppers, the split is this. We set the angles, hooks, formats and test plan. Your native German writer or reviewer turns the brief into final wording and signs it off. We launch, read the results and report back in English. If you also sell in English to other markets, we write that copy ourselves.
 
@@ -84,9 +74,7 @@ For a Berlin brand that sells to German shoppers, the split is this. We set the 
           
           
         
-          
-## How a Berlin engagement runs
-
+          How a Berlin engagement runs
           It starts with a free [Brand Growth Audit](https://www.brandscalinghacks.com/book) with Gaurav over video, booked in your afternoon. Then four phases: Foundation in days 1 to 14, Test in days 15 to 45, Optimize in days 45 to 90, and Scale from day 90.
 Pricing is quoted after the audit. We work with brands spending at least $10K to $20K a month on ads, or the EUR equivalent.
 
@@ -141,7 +129,7 @@ We can run them, but we do not write them. We work in English and plan the angle
 - [Shopify Agency in New York (NYC)](https://www.brandscalinghacks.com/locations/new-york)
 - [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
 - [Performance Creative Agency for Ecommerce Ad Accounts](https://www.brandscalinghacks.com/creative-strategy-agency)
-- [MER: Marketing Efficiency Ratio](https://www.brandscalinghacks.com/glossary/mer)
+- [Ecommerce KPIs: The Metrics That Decide Whether a DTC Brand Makes Money](https://www.brandscalinghacks.com/glossary/ecommerce-kpis)
 
         
 ## Book a free Brand Growth Audit in your Berlin afternoon
@@ -165,9 +153,9 @@ Meet Gaurav on a video call, in English, between 3pm and 6pm your time. We revie
 - [Marketing for fitness brands](https://www.brandscalinghacks.com/for/fitness)
 
 ### Services
-- [Ecommerce Advertising](https://www.brandscalinghacks.com/ecommerce-advertising)
-- [Email Marketing](https://www.brandscalinghacks.com/ecommerce-email-marketing)
 - [Shopify Migration](https://www.brandscalinghacks.com/shopify-migration-agency)
+- [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency)
+- [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer)
 
 ### Guides
 - [How to Start a Clothing Brand in 10 Steps](https://www.brandscalinghacks.com/blog/how-to-start-a-clothing-brand)

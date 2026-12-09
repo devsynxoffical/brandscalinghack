@@ -36,8 +36,8 @@ Top performing Shopify brands do not wait until Thanksgiving morning to launch c
         Black Friday 2026 falls on Friday 27 November and Cyber Monday on 30 November, so the second week of November is the last point where changes can still be tested before spend peaks. Anything you launch after about 20 November is running on guesswork, because the auction gets more expensive every day and there is no time left to read results.
 Work through this list in order this week. Each item is something we check on partner accounts before Thanksgiving week.
 
-        - Confirm tracking: the Meta pixel and [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) both fire on purchase, and Events Manager shows a healthy event match quality score. Fix this first; nothing else can be judged without it.
-- Lock the offer: one headline discount or bundle, the same on ads, product pages, [email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency). Changing the offer mid-week resets everything you have learned.
+        - Confirm tracking: the Meta pixel and [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) both fire on purchase, and Events Manager shows a healthy event match quality score. Fix this first; nothing else can be judged without it.
+- Lock the offer: one headline discount or bundle, the same on ads, product pages, [email and SMS](https://www.brandscalinghacks.com/klaviyo-agency). Changing the offer mid-week resets everything you have learned.
 - Work out your [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) at the discounted price, not the full price. A 30 percent discount can push the break-even point up sharply, so set CPA and ROAS floors from the new margin.
 - Finish the creative bank: at least three angles with several hook variations each, plus a static and a video version of the offer, so fatigue never forces you to launch untested ads in Cyber Week.
 - Build the early access list now: email and SMS sign-ups collected in November are the cheapest buyers you will reach on Black Friday.
@@ -57,7 +57,7 @@ Use this order, with the dates for 2026.
 - 18 to 22 Nov: submit everything for review. Upload every BFCM ad, including Cyber Monday and last-chance versions, so Meta reviews them before the rush; ad review can take longer as Black Friday gets closer.
 - 20 to 24 Nov: warm the early access list. Run the early access offer to past buyers, email and SMS lists and engaged audiences, and send the cold traffic campaigns to the sign-up page rather than straight to a discount.
 - 24 to 26 Nov: set the guardrails. Confirm the daily budget steps, the CPA or ROAS level that triggers a pull-back and who checks the account each morning, then leave the structure alone.
-- Every day: watch blended [MER](https://www.brandscalinghacks.com/glossary/mer) from Shopify alongside Meta ROAS, because attribution gets noisier when every channel is pushing the same offer at once.
+- Every day: watch blended [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) from Shopify alongside Meta ROAS, because attribution gets noisier when every channel is pushing the same offer at once.
 
         
         
@@ -96,7 +96,7 @@ Swap every ad to a Cyber Monday or "ends tonight" version on Sunday evening so n
         During the first two weeks of November, your priority is creative volume over aggressive ad spend. You need 20 to 30 distinct direct response video variations ready before Thanksgiving week.
 Key angles to test immediately:
 1. Urgency & Limited Supply: Emphasize inventory caps on best selling SKUs.
-2. Gift Giving & Bundles: Multi item kits that instantly push your [Average Order Value](https://www.brandscalinghacks.com/glossary/aov) (AOV) above $120.
+2. Gift Giving & Bundles: Multi item kits that instantly push your Average Order Value (AOV) above $120.
 3. Founder & Behind The Scenes Hooks: Raw, high trust direct to camera explanations of why this is the only major discount of the year.
 4. Offer in the First Second: Clear text overlay stating the exact percentage or tiered savings before 0:02.
 
@@ -118,7 +118,7 @@ In our client [case studies](https://www.brandscalinghacks.com/case-studies), sc
 ## Phase 3 (26 to 30 Nov): Scale without burning margin
 
         During peak Cyber Week, manual micro adjustments will kill ad delivery. Structure your ad account with two core engines:
-[Advantage+ Shopping](https://www.brandscalinghacks.com/glossary/advantage-plus) Campaign (ASC): Allow Meta to dynamically allocate budget to your top 5 to 10 validated creative assets across broad demographics.
+[Advantage+ Shopping](https://www.brandscalinghacks.com/glossary/meta-ads-metrics) Campaign (ASC): Allow Meta to dynamically allocate budget to your top 5 to 10 validated creative assets across broad demographics.
 Cost Controlled Scaling Campaign: Duplicate top performing ad sets with [bid caps](https://www.brandscalinghacks.com/cases/why-your-facebook-ads-aren-scaling-fix-these-manual-bidding) and cost caps set at your target break even CPA to absorb high intent volume without overspending.
 In our client accounts, this combination allowed a women's [fashion brand](https://www.brandscalinghacks.com/case-studies/apparel-fashion) to scale $16,630 in spend into $59,241 in revenue (3.56x ROAS) during the 4 day peak.
 
@@ -129,7 +129,7 @@ In our client accounts, this combination allowed a women's [fashion brand](https
         
 ## BFCM offers that work on Meta
 
-        Flat sitewide discounts often hurt net profit margins. Structuring tiered offers protects your [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) while increasing cart sizes:
+        Flat sitewide discounts often hurt net profit margins. Structuring tiered offers protects your contribution margin while increasing cart sizes:
 
         
         Offer ArchitectureBest Suited ForMargin ImpactReal-World ExampleTiered Spend & SaveStores with wide catalog & variable pricesLow to ModerateSpend $100 get $20 off, spend $200 get $50 offCurated BundlesSkincare, supplements, apparel essentialsLowest (Preserves Margin)Buy 3 Step Routine, get free full size toner ($135 value)Quantity BreaksSingle hero SKU stores, consumablesLowBuy 2 get 10% off, Buy 3 get 25% off + free shippingGift With Purchase (GWP)Luxury goods, jewelry, high AOV brandsVery LowFree travel leather pouch on orders over $150
@@ -138,10 +138,10 @@ In our client accounts, this combination allowed a women's [fashion brand](https
         
 ## What the best BFCM ads have in common
 
-        Analyzing hundreds of winning Black Friday campaigns from the Meta Ads Library reveals 6 non negotiable patterns:
+        Analyzing hundreds of winning Black Friday campaigns from the [Meta Ads Library](https://www.brandscalinghacks.com/blog/meta-ads-library) reveals 6 non negotiable patterns:
 Offer in the first 2 seconds: State the savings immediately in heavy contrast text overlay.
 Clear expiration date: Specify Sunday midnight or Cyber Monday end date to enforce genuine scarcity.
-Product demonstrated in use: High clarity UGC showing unboxing, application, or fit within 5 seconds.
+Product demonstrated in use: High clarity [UGC](https://www.brandscalinghacks.com/viral-creatives) showing unboxing, application, or fit within 5 seconds.
 Social proof overlay: Trust badges (10,000+ 5 Star Reviews, As Seen in Vogue).
 Clear price anchoring: Show the regular price crossed out next to the bundle price.
 Single unambiguous CTA: Direct users to Shop the Black Friday Sale with no confusing multi links.

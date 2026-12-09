@@ -17,9 +17,7 @@ Ecomhunt is a product research tool that posts curated dropshipping products dai
         
         
         
-          
-## What does Ecomhunt do?
-
+          What does Ecomhunt do?
           Ecomhunt's homepage describes it as a curated hunting ground for new products, with AI-powered insights, market intelligence, supplier comparison and sales data. Each product card on 1 December 2026 listed data fields such as profit, analytics, engagement, links, Facebook ads, video, TikTok videos, targeting and AliExpress reviews. The homepage also lists Shopify explorer, online saturation, advice, free plus shipping, funnel and retail price.
 Its feature menu names five tools:
 
@@ -35,9 +33,7 @@ Its feature menu names five tools:
           Source: Ecomhunt: homepage and feature menu
 
         
-          
-## How much does Ecomhunt cost?
-
+          How much does Ecomhunt cost?
           Ecomhunt has three paid plans with monthly or yearly billing. On 1 December 2026, the monthly view showed Suite at $69 against a struck-through $89. All figures are as published that day.
 
           
@@ -53,25 +49,21 @@ Ecomhunt's pricing FAQ says it offers a 30-day, 100% money-back guarantee, has n
           Source: Ecomhunt: Pricing page (monthly and yearly views) and FAQ
 
         
-          
-## How do you use Ecomhunt to pick a product?
-
+          How do you use Ecomhunt to pick a product?
           A curated list saves time, but anyone else paying for Ecomhunt sees the same products. Use it as a starting list and do your own work on top.
 
           - 1. Shortlist products from the daily feed that fit a niche you understand.
 - 2. Check saturation and how many stores already run ads for each product.
 - 3. Work out margin: retail price minus product cost, shipping, payment fees and a realistic cost per purchase.
 - 4. Study the existing ads and find an angle or offer they are not using.
-- 5. Run a small test, then judge it on [blended ROAS](https://www.brandscalinghacks.com/glossary/blended-roas) and [MER](https://www.brandscalinghacks.com/glossary/mer), not on the data Ecomhunt showed.
+- 5. Run a small test, then judge it on [blended ROAS](https://www.brandscalinghacks.com/glossary/attribution) and [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis), not on the data Ecomhunt showed.
 
           
           
           
           
         
-          
-## Who is Ecomhunt for?
-
+          Who is Ecomhunt for?
           Ecomhunt suits beginners and early dropshippers who want [product ideas](https://www.brandscalinghacks.com/blog/product-ideas) served to them, with the data and ad examples in one place. The Pro and Suite plans add courses and a consultant, which points at the same audience. Its FAQ says it does not limit the number of stores or the platforms you sell on, and that products from Ecomhunt Classic can be imported to Shopify with one button.
 It suits brands less. A brand with a proven product needs creative volume, conversion work and retention far more than new product ideas. That is where a [DTC marketing agency](https://www.brandscalinghacks.com/) or [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) fits.
 
@@ -82,9 +74,7 @@ It suits brands less. A brand with a proven product needs creative volume, conve
           Source: Ecomhunt pricing FAQ: platforms and import to store
 
         
-          
-## What are Ecomhunt's limits, and what are the alternatives?
-
+          What are Ecomhunt's limits, and what are the alternatives?
           The main limit is shared visibility: curated products reach every subscriber at the same time, so the best picks can saturate quickly. Product and sales data are tied to AliExpress and public signals, so they guide rather than prove. Lower plans also cap live products, tracker sessions and history.
 Here is how Ecomhunt compares with two other research tools, using what each published on 1 December 2026.
 
@@ -95,9 +85,7 @@ Here is how Ecomhunt compares with two other research tools, using what each pub
           Source: Koala Inspector: Pricing page, ShopHunter: homepage
 
         
-          
-## How does Ecomhunt fit a DTC ad workflow?
-
+          How does Ecomhunt fit a DTC ad workflow?
           Ecomhunt sits at the very start: idea generation. After that, the work is the same as any store. Build ads with a clear angle, send traffic to a page that converts, and watch blended ROAS and MER weekly. If a product holds up, consider moving from a generic listing to your own branding and creative, which is where most [dropshipping stores](https://www.brandscalinghacks.com/for/dropshipping) that last make the jump.
 
           
@@ -149,7 +137,7 @@ Ecomhunt gives you a curated daily feed of products with data attached. Koala In
 - [Koala Inspector Review: The Shopify Spy Extension Explained](https://www.brandscalinghacks.com/compare/koala-inspector-review)
 - [ShopHunter Review: Shopify Sales Tracking for Product Research](https://www.brandscalinghacks.com/compare/shophunter-review)
 - [AutoDS Pricing: Plans, Add-ons and What You Actually Pay](https://www.brandscalinghacks.com/compare/autods-pricing)
-- [Blended ROAS: Blended return on ad spend](https://www.brandscalinghacks.com/glossary/blended-roas)
+- [Ecommerce Attribution: Blended ROAS, Attribution Windows and the Conversions API](https://www.brandscalinghacks.com/glossary/attribution)
 - [MER Calculator](https://www.brandscalinghacks.com/tools/mer-calculator)
 
         
@@ -160,10 +148,10 @@ Book a free Brand Growth Audit. We look at your product, margins, ads and store,
 ## Explore more
 
 ### Services
-- [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
 - [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
 - [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
 - [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
+- [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
 
 ### Free tools
 - [AOV Calculator](https://www.brandscalinghacks.com/tools/aov-calculator)

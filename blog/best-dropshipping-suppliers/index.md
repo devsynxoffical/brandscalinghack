@@ -48,7 +48,7 @@ CJdropshipping's Shopify App Store listing says it offers product sourcing and a
 DSers' Shopify App Store listing describes it as a dropshipping app for AliExpress, 1688 and Alibaba, with one-click listing, bulk ordering, automatic stock, price and order sync, and AI supplier optimization. The listing shows a free plan and paid tiers.
 
 ### Shopify Collective
-Shopify's Collective page says Shopify stores can import and sell products from other Shopify brands without holding inventory, that orders route to suppliers at checkout, and that retailers pay suppliers for products sold once they ship. Shopify says Collective is free to use with any Shopify plan for eligible stores, which need an active plan, a supported country and currency, and [Shopify Payments](https://www.brandscalinghacks.com/glossary/shopify-payments).
+Shopify's Collective page says Shopify stores can import and sell products from other Shopify brands without holding inventory, that orders route to suppliers at checkout, and that retailers pay suppliers for products sold once they ship. Shopify says Collective is free to use with any Shopify plan for eligible stores, which need an active plan, a supported country and currency, and [Shopify Payments](https://www.brandscalinghacks.com/glossary/shopify-terms).
 
 ### Spocket
 Spocket's Shopify App Store listing says it connects stores to suppliers in the US, UK, Europe, Canada, Brazil and India, with print on demand, branded invoicing, no minimum order, and automated AliExpress and Alibaba dropshipping. The listing shows a free plan and a free trial, and notes that some charges may be billed by Spocket separately from the Shopify invoice.
@@ -57,7 +57,7 @@ Spocket's Shopify App Store listing says it connects stores to suppliers in the 
 Syncee's Shopify App Store listing says it connects stores with verified suppliers in the US, Canada, EU, UK and Brazil, keeps products and orders in sync, and includes an AI product search. It shows a free plan and a free trial.
 
 ### Zendrop
-Zendrop's homepage describes an all-in-one dropshipping platform with an AI-built store, a product catalog it says has over 1 million items, product sourcing, print on demand, US-based [3PL](https://www.brandscalinghacks.com/glossary/3pl) warehousing and fulfillment, China 3PL fulfillment and an AI ad generator. Our Zendrop review covers it in more depth.
+Zendrop's homepage describes an all-in-one dropshipping platform with an AI-built store, a product catalog it says has over 1 million items, product sourcing, print on demand, US-based 3PL warehousing and fulfillment, China 3PL fulfillment and an AI ad generator. Our Zendrop review covers it in more depth.
 
       
         
@@ -100,7 +100,7 @@ Supplier quality decides refunds, but it does not create demand. Even the best s
         
 ## Which supplier type fits your store?
 
-        If you are testing your first products, start with a marketplace or a supplier platform. If you have a product selling every day to US buyers, look at US warehousing or a sourcing agent. If you run a branded store and want to add complementary products without stock, look at [Shopify Collective](https://www.brandscalinghacks.com/glossary/shopify-collective). If you sell on eBay, use a wholesale supplier, since eBay's policy bans buying from other retailers to fill orders.
+        If you are testing your first products, start with a marketplace or a supplier platform. If you have a product selling every day to US buyers, look at US warehousing or a sourcing agent. If you run a branded store and want to add complementary products without stock, look at Shopify Collective. If you sell on eBay, use a wholesale supplier, since eBay's policy bans buying from other retailers to fill orders.
 Once supply is solid, growth comes from creative and ads. Brand Scaling works with stores doing about $20K to $2M+ a month as a [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) and creative partner. Pricing is a monthly fee quoted after a free [Brand Growth Audit](https://www.brandscalinghacks.com/book), plus ad spend.
 
         
@@ -158,9 +158,9 @@ If most of your customers are in the US and your product already sells, US-based
 - [TikTok Dropshipping: Ads and TikTok Shop](https://www.brandscalinghacks.com/blog/tiktok-dropshipping)
 
 ### Services
+- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
 - [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
 - [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
-- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 
 ### Industries
 - [Marketing for food and beverage](https://www.brandscalinghacks.com/for/food-beverage)

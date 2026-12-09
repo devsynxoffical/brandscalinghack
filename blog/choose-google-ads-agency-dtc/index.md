@@ -14,7 +14,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
         
 ## What a Google Ads agency for DTC brands should do
 
-        A good Google Ads agency for DTC brands does more than set up campaigns and send a monthly report. Google is mostly a demand capture channel for ecommerce: people search for a product type, compare prices in Shopping results or look up your brand after seeing an ad elsewhere. The agency's job is to show up for the searches that lead to profitable orders, with the right product, at a bid your margins can carry.
+        A good Google Ads agency for [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) does more than set up campaigns and send a monthly report. Google is mostly a demand capture channel for ecommerce: people search for a product type, compare prices in Shopping results or look up your brand after seeing an ad elsewhere. The agency's job is to show up for the searches that lead to profitable orders, with the right product, at a bid your margins can carry.
 We will not rank or name other agencies here. Instead, this guide sets out what the work should include, what to ask and what to avoid, so you can judge any agency, including ours, on the same terms. At minimum, the scope should cover these campaign types.
 
         - Shopping campaigns, standard or within [Performance Max](https://www.brandscalinghacks.com/google-shopping-ads-agency), built from your Merchant Center product feed.
@@ -57,7 +57,7 @@ A useful question is: what share of new customers came from non-brand traffic la
         - Who will run my account day to day, and how many other brands do they manage?
 - What will you change in our Merchant Center feed in the first month?
 - How do you separate brand and non-brand results in reporting?
-- Which metric will you report against: platform ROAS, [MER](https://www.brandscalinghacks.com/glossary/mer), [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) or new customer CAC?
+- Which metric will you report against: platform ROAS, [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis), contribution margin or new customer CAC?
 - How do you structure Performance Max, and how do you stop it relying on branded searches?
 - How do Google results get compared with Meta and TikTok so we do not double count orders?
 - What does the first 90 days look like, and what would make you recommend spending less?
@@ -144,9 +144,9 @@ It depends on search demand for your category and brand, not a fixed percentage.
 - [TikTok Shop vs Shopify for DTC Brands](https://www.brandscalinghacks.com/blog/tiktok-shop-vs-shopify)
 
 ### Services
-- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
-- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
-- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
+- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
 
 ### Industries
 - [Marketing for health and wellness](https://www.brandscalinghacks.com/for/health-wellness)

@@ -8,7 +8,7 @@ Summary: Average ecommerce ROAS from our 25 published case studies: median 3.97x
         By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-12
 
         Searching for the average ecommerce ROAS usually turns up a single number with no source. We would rather show you exactly where our numbers come from and what they cannot tell you.
-This page is built only from the ROAS figures stated in the client results we have published on this site. That makes it transparent, but also small and biased toward accounts that went well. Use it to sense-check your own results, alongside your [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) and blended [MER](https://www.brandscalinghacks.com/glossary/mer), not as a target you must hit.
+This page is built only from the ROAS figures stated in the client results we have published on this site. That makes it transparent, but also small and biased toward accounts that went well. Use it to sense-check your own results, alongside your [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) and blended [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis), not as a target you must hit.
 
         
 ## What is the average ecommerce ROAS in your case studies?
@@ -17,9 +17,7 @@ Across the 25 published Brand Scaling case studies that state a ROAS, the median
         
         
         
-          
-## The headline numbers
-
+          The headline numbers
           Of the [case studies](https://www.brandscalinghacks.com/case-studies) published on this site, 25 state a ROAS figure. Taken together:
 
           - Median ROAS: 3.97x.
@@ -35,9 +33,7 @@ One result at 11.6x would pull a simple average upwards and make the typical cas
           
           
         
-          
-## ROAS by niche in our published case studies
-
+          ROAS by niche in our published case studies
           The table groups the same 25 cases by niche. Some niches have only one or two cases, so a range here describes our published results, not what every brand in that category achieves.
 
           - Dropshipping has the widest range, from short high-volume pushes to the 11.6x year-long result.
@@ -49,9 +45,7 @@ One result at 11.6x would pull a simple average upwards and make the typical cas
           
           
         
-          
-## Methodology and limitations
-
+          Methodology and limitations
           We want this to be useful, which means being clear about what it is and is not.
 
           - Source: the ROAS stated in client result posts published on this site, nothing else.
@@ -69,11 +63,9 @@ Read these numbers as what success has looked like in our published work, not as
           
           
         
-          
-## How to compare your own ROAS
-
+          How to compare your own ROAS
           Before comparing yourself with any benchmark, work out your break-even ROAS. It is the ROAS at which ad spend exactly uses up your gross profit, and it comes from your margin, not from anyone else's results.
-Break-even ROAS = 1 / [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) before ad spend. For example, if a $100 order leaves $40 after product cost, shipping, payment fees and discounts, your margin is 40% and your break-even ROAS is 1 / 0.40 = 2.5x. At 2.5x you make no profit on that order; above it you do. A brand with a 60% margin breaks even at about 1.67x, so a 3x ROAS means something very different for each.
+Break-even ROAS = 1 / contribution margin before ad spend. For example, if a $100 order leaves $40 after product cost, shipping, payment fees and discounts, your margin is 40% and your break-even ROAS is 1 / 0.40 = 2.5x. At 2.5x you make no profit on that order; above it you do. A brand with a 60% margin breaks even at about 1.67x, so a 3x ROAS means something very different for each.
 Then check blended MER: total store revenue divided by total marketing spend across every channel. MER shows whether your overall ad spend is paying back, regardless of which platform claims the sale.
 
           - Calculate break-even ROAS from your real contribution margin.
@@ -86,9 +78,7 @@ Then check blended MER: total store revenue divided by total marketing spend acr
           
           
         
-          
-## What moves ROAS up or down in our published cases
-
+          What moves ROAS up or down in our published cases
           Looking across the published results, a few patterns explain much of the spread between the low and high ends of the range. None of them is a rule, but they help you read any ROAS figure in context.
 Time window matters. A single strong day or week can show a higher or lower ROAS than a full month, because short windows capture spikes such as a launch, a sale or a viral creative. Spend level matters too. The lowest figures in our general DTC group come from heavy scaling periods, where the goal was more revenue and more new customers rather than the highest possible ratio. Seasonality plays a part: several cases come from Q4 and [BFCM](https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook), when demand is high but auction costs rise as well.
 Finally, the offer and the product page set the ceiling. The same ads sent to a faster, clearer product page with a stronger bundle can lift ROAS without touching the ad account at all.
@@ -99,11 +89,9 @@ Finally, the offer and the product page set the ceiling. The same ads sent to a 
           
           
         
-          
-## Why platform ROAS and blended ROAS differ
-
-          Platform ROAS is what Meta, TikTok or Google report inside their own dashboards. Each platform counts a sale if someone clicked or viewed an ad within its [attribution window](https://www.brandscalinghacks.com/glossary/attribution-window), using its own model. Several platforms can claim the same order, and some sales are missed entirely when tracking is blocked or incomplete.
-[Blended ROAS](https://www.brandscalinghacks.com/glossary/blended-roas), often called MER, ignores who claims what. It divides total revenue by total ad spend. It includes repeat customers, organic sales and email revenue, and it is not inflated by double counting. It is less precise for deciding which ad to scale, but more honest about whether the business is making money.
+          Why platform ROAS and blended ROAS differ
+          Platform ROAS is what Meta, TikTok or Google report inside their own dashboards. Each platform counts a sale if someone clicked or viewed an ad within its [attribution window](https://www.brandscalinghacks.com/glossary/attribution), using its own model. Several platforms can claim the same order, and some sales are missed entirely when tracking is blocked or incomplete.
+Blended ROAS, often called MER, ignores who claims what. It divides total revenue by total ad spend. It includes repeat customers, organic sales and email revenue, and it is not inflated by double counting. It is less precise for deciding which ad to scale, but more honest about whether the business is making money.
 Use platform ROAS to make decisions inside a platform, such as which creative or audience to scale. Use blended MER and new customer cost to decide total budget.
 
           
@@ -139,7 +127,7 @@ Use platform ROAS to make decisions inside a platform, such as which creative or
 [A good ROAS](https://www.brandscalinghacks.com/blog/good-roas-for-ecommerce) is any figure comfortably above your break-even ROAS, which you calculate as 1 divided by your contribution margin before ad spend. A brand with a 40% margin breaks even at 2.5x. In our published cases the median is 3.97x, but those are success-biased examples, not a universal target.
 
 ### Is a 4x ROAS good for ecommerce?
-For many DTC brands with healthy margins, 4x platform ROAS is profitable, and it sits close to the 3.97x median in our published cases. Whether it is good for you depends on your margins, your repeat purchase rate and whether blended MER confirms what the platform reports. Always check against your break-even first.
+For many [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) with healthy margins, 4x platform ROAS is profitable, and it sits close to the 3.97x median in our published cases. Whether it is good for you depends on your margins, your repeat purchase rate and whether blended MER confirms what the platform reports. Always check against your break-even first.
 
 ### Why is my ROAS lower than these case studies?
 These are published wins, mostly platform-reported, from accounts we chose to share. They skew toward strong results, and some cover single days or short pushes. Your ROAS may also differ because of margins, price point, attribution settings or a focus on new customers. Compare against your own break-even ROAS instead.
@@ -170,10 +158,10 @@ In a Brand Growth Audit we work out your break-even ROAS and blended MER from yo
 ## Explore more
 
 ### Services
-- [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
 - [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
 - [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
 - [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
+- [Direct-response creatives and UGC](https://www.brandscalinghacks.com/viral-creatives)
 
 ### Free tools
 - [Ecommerce Conversion Rate Calculator](https://www.brandscalinghacks.com/tools/conversion-rate-calculator)

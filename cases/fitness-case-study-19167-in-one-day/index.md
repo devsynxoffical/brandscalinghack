@@ -50,7 +50,9 @@ DM me "Fitness" and I’ll send it your way.
 - [Fitness Case Study: $80K in 24 Hours](https://www.brandscalinghacks.com/cases/fitness-case-study-80k-in-24-hours)
 - [Fitness Case Study: $307,950 in 30 Days](https://www.brandscalinghacks.com/cases/307950-revenue-fitness-brand-2053-units-30-days)
 
-        [All Fitness & Health case studies](https://www.brandscalinghacks.com/case-studies/fitness-health) | [All case studies](https://www.brandscalinghacks.com/case-studies) | [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Ecommerce growth agency](https://www.brandscalinghacks.com/growth) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
+        [All Fitness & Health case studies](https://www.brandscalinghacks.com/case-studies/fitness-health) | [All case studies](https://www.brandscalinghacks.com/case-studies) | [Ecommerce growth agency](https://www.brandscalinghacks.com/growth) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
+
+        Services behind this result: [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency) | [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

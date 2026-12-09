@@ -6,7 +6,7 @@ Summary: Ecommerce marketing agency UK brands can hire remotely from New York: M
 [Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / United Kingdom
 
         
-        If you are searching for an [ecommerce marketing agency](https://www.brandscalinghacks.com/) UK brands can trust with paid growth, start with the facts. Brand Scaling has one office, at 27 W 24th Street, Suite 702, New York. We have no office, team or meetings anywhere in the United Kingdom. UK work is done remotely from New York, in English, and we have one published UK result: a [skincare brand](https://www.brandscalinghacks.com/case-studies/skincare-beauty) that did €118,000 in its first month with us.
+        If you are searching for an [ecommerce marketing agency](https://www.brandscalinghacks.com/services) UK brands can trust with paid growth, start with the facts. Brand Scaling has one office, at 27 W 24th Street, Suite 702, New York. We have no office, team or meetings anywhere in the United Kingdom. UK work is done remotely from New York, in English, and we have one published UK result: a [skincare brand](https://www.brandscalinghacks.com/case-studies/skincare-beauty) that did €118,000 in its first month with us.
 This page covers the national rules that shape a UK ad account: VAT, selling into the UK from the US, consent for tracking and email, and the retail calendar. Tax and privacy points here are general information, not legal or tax advice.
 
         
@@ -16,9 +16,7 @@ Yes. Brand Scaling runs Meta, TikTok and Google ads, Shopify CRO and Klaviyo ret
         
         
         
-          
-## VAT and how UK prices must be shown
-
+          VAT and how UK prices must be shown
           The standard rate of UK VAT is 20 percent, as listed by GOV.UK when we checked on 7 December 2026. Some goods carry a reduced rate of 5 percent or a zero rate, so confirm the rate for your own products with an accountant.
 UK advertising rules expect prices aimed at consumers to include VAT. The Advertising Standards Authority says quoted prices in ads should include VAT unless everyone the ad addresses pays no VAT or can recover it. For a DTC brand that means the price in the ad, on the product page and at checkout is one VAT-inclusive GBP figure.
 That changes the margin math. At 20 percent, one sixth of a VAT-inclusive price is tax. A £60 order leaves £50 before product cost, shipping and ad spend. Meta usually receives the VAT-inclusive order value, so reported ROAS overstates what the business keeps. We set [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) on the figure after VAT.
@@ -33,9 +31,7 @@ That changes the margin math. At 20 percent, one sixth of a VAT-inclusive price 
           Source: GOV.UK: VAT rates, ASA: Compulsory costs and charges, VAT
 
         
-          
-## Selling into the UK from the United States
-
+          Selling into the UK from the United States
           US brands often test the UK from an American warehouse. HMRC guidance sets a threshold that matters here. For goods outside the UK sold directly to customers in Great Britain, consignments worth £135 or less have UK VAT charged by the seller at the point of sale, and overseas sellers are generally required to register for UK VAT. Above £135, normal import VAT and customs rules apply. Northern Ireland follows a different model. These rules were as described by GOV.UK on 7 December 2026.
 The government has also consulted on reforming the customs treatment of low value imports, so check the current position with your customs broker before you scale.
 For the ad account the lesson is simple. A British buyer who is asked for extra money at the door rarely orders again. We look at how tax is collected and what delivery time the ad can honestly promise before UK spend goes up.
@@ -47,13 +43,11 @@ For the ad account the lesson is simple. A British buyer who is asked for extra 
           Source: GOV.UK: VAT and overseas goods sold directly to customers in the UK, GOV.UK: Reforming the customs treatment of low value imports
 
         
-          
-## UK GDPR, PECR and consent for ads and email
-
+          UK GDPR, PECR and consent for ads and email
           Two sets of rules sit behind UK tracking and email: UK GDPR and the Privacy and Electronic Communications Regulations, known as PECR. The regulator is the Information Commissioner's Office, the ICO.
 The ICO published its final guidance on storage and access technologies on 29 April 2026. It covers cookies, tracking pixels and similar tools, and reflects the Data (Use and Access) Act 2025. That Act added some narrow exceptions to consent, but the ICO guidance keeps consent as the rule for online advertising purposes, including ad measurement. In practice the Meta pixel and similar tags still wait for a yes. We checked this on 7 December 2026.
-[Email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) have their own rule. The ICO says you need consent to send marketing email or texts to individuals, with a soft opt-in exception for your own customers that has conditions attached. Klaviyo forms and flows for UK lists should be built with that in mind.
-On our side, the Foundation phase pairs the consent tool with the [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api), and we judge the account on blended Shopify numbers rather than platform reports alone.
+[Email and SMS](https://www.brandscalinghacks.com/klaviyo-agency) have their own rule. The ICO says you need consent to send marketing email or texts to individuals, with a soft opt-in exception for your own customers that has conditions attached. Klaviyo forms and flows for UK lists should be built with that in mind.
+On our side, the Foundation phase pairs the consent tool with the [Conversions API](https://www.brandscalinghacks.com/glossary/attribution), and we judge the account on blended Shopify numbers rather than platform reports alone.
 
           
           
@@ -62,9 +56,7 @@ On our side, the Foundation phase pairs the consent tool with the [Conversions A
           Source: ICO: Final storage and access technologies guidance published, ICO: How do the rules apply to online advertising?, ICO: Electronic mail marketing
 
         
-          
-## The UK retail calendar for 2027
-
+          The UK retail calendar for 2027
           The British year has dates an American calendar misses. The biggest is Mother's Day. In the UK it is Mothering Sunday, which falls in March, not May. A US brand that reuses its May campaign arrives two months late.
 Bank holidays also differ inside the UK. England and Wales, Scotland and Northern Ireland each have their own list on GOV.UK, so a promotion tied to a long weekend may not be a long weekend everywhere.
 [Black Friday](https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook) and Cyber Monday work much as they do in the US, on the same dates. The British addition is the period after Christmas. Boxing Day, 26 December, is a traditional sale day, and in 2027 the substitute bank holidays stretch the break to Tuesday 28 December. We plan that week as its own campaign, with its own offer, creative and budget, instead of letting the account idle after the last Christmas delivery date. The dates below were checked on 7 December 2026.
@@ -76,9 +68,7 @@ Bank holidays also differ inside the UK. England and Wales, Scotland and Norther
           Source: GOV.UK: UK bank holidays, Office Holidays: Mothering Sunday in the United Kingdom, 2027
 
         
-          
-## Currency, clocks and where the city pages fit
-
+          Currency, clocks and where the city pages fit
           UK accounts run in pounds sterling, with budgets, targets and reports in GBP. The whole of the UK keeps one time zone. New York is five hours behind for most of the year. GOV.UK lists the 2027 clock changes as 28 March and 31 October. US clocks change on different Sundays, so for a short spell in spring and autumn the gap is four hours.
 How that works day to day is covered on the city pages. See /locations/london for London and /locations/manchester for Manchester and the North West, including the 2027 bank holiday dates for England.
 
@@ -89,9 +79,7 @@ How that works day to day is covered on the city pages. See /locations/london fo
           Source: GOV.UK: When do the clocks change?, NIST: Daylight Saving Time rules
 
         
-          
-## How a UK engagement runs
-
+          How a UK engagement runs
           Every engagement starts with a free [Brand Growth Audit](https://www.brandscalinghacks.com/book) with Gaurav Kapoor on a video call. We review the ad account, creative, store and unit economics in GBP. Then four phases follow: Foundation in days 1 to 14, Test in days 15 to 45, Optimize in days 45 to 90 and Scale from day 90.
 For a UK account, Foundation has three extra checks. Is every price VAT-inclusive and in GBP? Does the consent tool pass choices to the pixel and the Conversions API correctly? Does the delivery promise in the ads match what the warehouse does? Problems in any of these make ad results look worse than they are, so we fix them before testing creative.
 We work with brands that already spend at least $10K to $20K a month on ads, or the GBP equivalent. Pricing is quoted after the audit. All work is in English, written by our team in New York.
@@ -146,7 +134,7 @@ Pricing is quoted after a free Brand Growth Audit, because the right model depen
 - [Ecommerce Marketing Agency Manchester: Remote Paid Growth From New York](https://www.brandscalinghacks.com/locations/manchester)
 - [150+ verified case studies](https://www.brandscalinghacks.com/case-studies)
 - [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
-- [Conversions API: CAPI](https://www.brandscalinghacks.com/glossary/conversions-api)
+- [Ecommerce Attribution: Blended ROAS, Attribution Windows and the Conversions API](https://www.brandscalinghacks.com/glossary/attribution)
 - [Break-Even ROAS Calculator](https://www.brandscalinghacks.com/tools/break-even-roas-calculator)
 
         
@@ -171,9 +159,9 @@ Meet Gaurav on a video call in your afternoon. We review your ad account, creati
 - [Marketing for jewelry brands](https://www.brandscalinghacks.com/for/jewelry)
 
 ### Services
-- [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
 - [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
 - [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
+- [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
 
 ### Guides
 - [Meta Ads Learning Phase: How to Exit It](https://www.brandscalinghacks.com/blog/meta-ads-learning-phase)

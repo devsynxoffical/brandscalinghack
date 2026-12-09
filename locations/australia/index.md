@@ -6,7 +6,7 @@ Summary: Ecommerce marketing agency Australia brands can hire remotely from New 
 [Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / Australia
 
         
-        If you are weighing up an [ecommerce marketing agency](https://www.brandscalinghacks.com/) Australia wide, here is our position in plain words. Brand Scaling's only office is at 27 W 24th Street, Suite 702, New York. We have no office, team or meetings in Australia. We work with Australian brands remotely, in English. We also have no published result from an Australian brand yet, so every number on this page is agency-wide.
+        If you are weighing up an [ecommerce marketing agency](https://www.brandscalinghacks.com/services) Australia wide, here is our position in plain words. Brand Scaling's only office is at 27 W 24th Street, Suite 702, New York. We have no office, team or meetings in Australia. We work with Australian brands remotely, in English. We also have no published result from an Australian brand yet, so every number on this page is agency-wide.
 What follows are the national rules that shape an Australian ad account: GST and price display, selling in from overseas, privacy and spam law, time zones and the calendar. Tax and privacy points here are general information, not legal or tax advice.
 
         
@@ -16,9 +16,7 @@ Yes, remotely. Brand Scaling has no office or team in Australia and no published
         
         
         
-          
-## GST and the single total price
-
+          GST and the single total price
           Australia's goods and services tax is 10 percent. The Australian Taxation Office describes the GST in a price as one eleventh of the amount you charge. On an A$110 order, A$10 is GST and A$100 is left before product, freight and ad costs. Checked on 7 December 2026.
 Price display has its own rule. The consumer regulator, the ACCC, says that if you show part of a price, you must also show the total as a single figure, at least as prominently, and that the total must include GST and other compulsory charges. For a DTC brand the safe pattern is one GST-inclusive AUD price in the ad and on the product page.
 Ad platforms usually receive the GST-inclusive order value, so reported ROAS looks better than the margin really is. We build [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) on the ex-GST figure.
@@ -33,9 +31,7 @@ Ad platforms usually receive the GST-inclusive order value, so reported ROAS loo
           Source: ATO: How Australian GST works, ACCC: Advertising and selling guide, component pricing
 
         
-          
-## Selling into Australia from the US
-
+          Selling into Australia from the US
           A US brand can ship to Australian customers without a local company, but two thresholds apply. Both come from Australian government guidance checked on 7 December 2026.
 The first is A$1,000. The ATO treats imported goods with a customs value of A$1,000 or less as low value goods, and GST on them is collected by the seller at the point of sale rather than at the border. The Australian Border Force says most goods at or under that value attract no duty at the border, with alcohol and tobacco as exceptions. Above A$1,000, GST and any duty are paid at the border.
 The second is A$75,000. A business outside Australia must register for GST once its sales connected with Australia reach A$75,000 over a 12 month period.
@@ -48,13 +44,11 @@ For the ad account, this decides whether the price a shopper sees is the price t
           Source: ATO: GST on low value imported goods, ATO: Non-resident businesses and GST, Australian Border Force: Buying online
 
         
-          
-## The Privacy Act and the Spam Act
-
+          The Privacy Act and the Spam Act
           Two laws matter most to a DTC marketing setup in Australia.
 The Privacy Act 1988 and its Australian Privacy Principles cover how organizations handle personal information. The regulator, the OAIC, says small businesses with annual turnover of A$3 million or less are generally exempt, with several exceptions. Do not assume you are exempt without checking.
-The Spam Act 2003 covers commercial [email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency), and it is the one Klaviyo setups run into. The communications regulator, the ACMA, sets out three requirements: you need consent before you send, each message must identify the sender, and each message must carry a working unsubscribe that is honored within five working days. The ACMA also says you cannot send a message to ask for consent. We checked both regulators on 7 December 2026.
-In practice we build sign-up forms with clear consent wording, keep proof of consent in Klaviyo, and set up the [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) so purchase data reaches the ad platforms reliably.
+The Spam Act 2003 covers commercial [email and SMS](https://www.brandscalinghacks.com/klaviyo-agency), and it is the one Klaviyo setups run into. The communications regulator, the ACMA, sets out three requirements: you need consent before you send, each message must identify the sender, and each message must carry a working unsubscribe that is honored within five working days. The ACMA also says you cannot send a message to ask for consent. We checked both regulators on 7 December 2026.
+In practice we build sign-up forms with clear consent wording, keep proof of consent in Klaviyo, and set up the [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) so purchase data reaches the ad platforms reliably.
 
           
           
@@ -63,9 +57,7 @@ In practice we build sign-up forms with clear consent wording, keep proof of con
           Source: OAIC: Privacy guidance for small business, ACMA: Avoid sending spam
 
         
-          
-## One country, several clocks
-
+          One country, several clocks
           Australia has three main time zones. Eastern time covers Queensland, New South Wales, Victoria, Tasmania and the ACT. Central time covers South Australia and the Northern Territory. Western time covers Western Australia.
 Daylight saving splits them further. New South Wales, Victoria, South Australia, Tasmania and the ACT observe it, from the first Sunday in October to the first Sunday in April. Queensland, the Northern Territory and Western Australia do not. So in summer Brisbane is an hour behind Sydney and Melbourne.
 For ads, this matters when you schedule a sale. "Ends midnight tonight" means a different moment in Perth than in Sydney. We set sale start and end times by the time zone your store runs on and say so in the copy.
@@ -78,9 +70,7 @@ Every Australian city is more than half a day ahead of New York, so the work is 
           Source: Australian Government: Time zones and daylight saving
 
         
-          
-## The national sales calendar
-
+          The national sales calendar
           The Australian income year runs from 1 July to 30 June, according to the ATO. That is why end of financial year sales cluster in June, and why June is a second peak for many Australian stores.
 Public holidays are partly national and partly set by each state. The Fair Work Ombudsman lists New Year's Day, Australia Day, Good Friday, Easter Monday, Anzac Day, the King's Birthday, Christmas Day and Boxing Day as the national set. States add their own days, and even the King's Birthday falls on different dates in different states. [Black Friday](https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook) in 2027 is 26 November. Christmas Day 2027 is a Saturday, so most states add holidays on Monday 27 and Tuesday 28 December.
 We plan the year around three pushes: June, late November and the days after Christmas. State holidays are handled on the city pages.
@@ -92,9 +82,7 @@ We plan the year around three pushes: June, late November and the days after Chr
           Source: ATO: Preparing your tax return, income year dates, Fair Work Ombudsman: 2027 public holidays
 
         
-          
-## How we work with Australian brands
-
+          How we work with Australian brands
           It starts with a free [Brand Growth Audit](https://www.brandscalinghacks.com/book) with Gaurav Kapoor on a video call, held in your morning. The work then runs in four phases: Foundation in days 1 to 14, Test in days 15 to 45, Optimize in days 45 to 90 and Scale from day 90.
 We work with brands that spend at least $10K to $20K a month on ads, or the AUD equivalent. Pricing is quoted after the audit. We have no published Australian result yet. Until we do, judge us on the agency-wide numbers below and on what the audit finds.
 
@@ -147,7 +135,7 @@ Under the Spam Act, the ACMA says you need consent before sending commercial ema
 - [Ecommerce Marketing Agency Sydney: Growth for Australian DTC Brands](https://www.brandscalinghacks.com/locations/sydney)
 - [Ecommerce Marketing Agency Melbourne: Remote Paid Growth From New York](https://www.brandscalinghacks.com/locations/melbourne)
 - [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
-- [Klaviyo Agency for DTC Brands That Pay for Every New Customer](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Klaviyo Agency for DTC Brands That Pay for Every New Customer](https://www.brandscalinghacks.com/klaviyo-agency)
 - [Break-Even ROAS Calculator](https://www.brandscalinghacks.com/tools/break-even-roas-calculator)
 - [BFCM Ads Management for Ecommerce Brands](https://www.brandscalinghacks.com/bfcm-ads-management)
 
@@ -173,9 +161,9 @@ Meet Gaurav on a video call in your morning. We review your ad account, creative
 - [Marketing for pet brands](https://www.brandscalinghacks.com/for/pet-brands)
 
 ### Services
-- [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
 - [Direct-response creatives and UGC](https://www.brandscalinghacks.com/viral-creatives)
 - [TikTok Shop Agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
+- [Google Shopping Ads](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 
 ### Guides
 - [Facebook Ads for Dropshipping: 2026 Guide](https://www.brandscalinghacks.com/blog/facebook-ads-for-dropshipping)

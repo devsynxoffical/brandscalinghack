@@ -43,7 +43,9 @@ This is the time to double down, not sit back.
 - [Skincare Case Study: $115,416 in 20 Days at 4.39x ROAS on $26,271 Ad Spend](https://www.brandscalinghacks.com/cases/skincare-case-study-115416-in-20-days)
 - [Skincare Case Study: $100K in One Month](https://www.brandscalinghacks.com/cases/skincare-case-study-100k-in-one-month)
 
-        [All Skincare & Beauty case studies](https://www.brandscalinghacks.com/case-studies/skincare-beauty) | [All case studies](https://www.brandscalinghacks.com/case-studies) | [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Ecommerce growth agency](https://www.brandscalinghacks.com/growth) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
+        [All Skincare & Beauty case studies](https://www.brandscalinghacks.com/case-studies/skincare-beauty) | [All case studies](https://www.brandscalinghacks.com/case-studies) | [Ecommerce growth agency](https://www.brandscalinghacks.com/growth) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
+
+        Services behind this result: [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency) | [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

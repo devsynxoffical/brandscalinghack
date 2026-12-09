@@ -6,7 +6,7 @@ Summary: Skincare brand marketing agency for DTC beauty brands: Meta, TikTok and
 [Home](https://www.brandscalinghacks.com/) / [Industries](https://www.brandscalinghacks.com/for) / Skincare and Beauty
 
         
-        Brand Scaling is a [skincare brand](https://www.brandscalinghacks.com/case-studies/skincare-beauty) marketing agency for DTC beauty brands selling on Shopify. We run Meta ads, [TikTok ads](https://www.brandscalinghacks.com/tiktok-ads-agency), creative production, product page CRO and [Klaviyo](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) retention as one system, because in skincare the ad, the product page and the reorder email all have to tell the same story about the same result.
+        Brand Scaling is a [skincare brand](https://www.brandscalinghacks.com/case-studies/skincare-beauty) marketing agency for DTC beauty brands selling on Shopify. We run Meta ads, [TikTok ads](https://www.brandscalinghacks.com/tiktok-ads-agency), creative production, product page CRO and [Klaviyo](https://www.brandscalinghacks.com/klaviyo-agency) retention as one system, because in skincare the ad, the product page and the reorder email all have to tell the same story about the same result.
 The brands we fit best already have a hero product people repurchase, are doing somewhere between $20K and $2M a month, and want to scale spend without watching ROAS collapse. If you want to see the published accounts first, the skincare and beauty case study hub lists them. This page is about how we actually run growth for a skincare brand.
 
         
@@ -16,14 +16,12 @@ A skincare brand marketing agency plans and runs paid growth for beauty brands: 
         
         
         
-          
-## Why skincare ad accounts stall
-
+          Why skincare ad accounts stall
           Skincare looks easy from the outside: high margins, repeat purchase, endless creators. In practice most skincare accounts we audit hit the same ceiling. They run one serum as a single-SKU offer, rely on three or four creatives that worked last quarter, and send paid traffic to a product page that reads like a label instead of an argument.
 The other problem is proof. Skincare buyers have been burned by products that did nothing, so a claim without a visible result is ignored. Accounts that scale show the skin, the texture and the timeline. Accounts that stall show the bottle on a marble countertop.
 
-          - Single-SKU offers that cap [average order value](https://www.brandscalinghacks.com/glossary/aov) around one product price
-- [Creative fatigue](https://www.brandscalinghacks.com/glossary/creative-fatigue) because new angles are not briefed every week
+          - Single-SKU offers that cap [average order value](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) around one product price
+- [Creative fatigue](https://www.brandscalinghacks.com/glossary/meta-ads-metrics) because new angles are not briefed every week
 - Product pages that list ingredients without explaining what they do for the buyer
 - No post-purchase flow, so the second order depends on the customer remembering you
 
@@ -32,9 +30,7 @@ The other problem is proof. Skincare buyers have been burned by products that di
           
           
         
-          
-## Winning angles and creative for skincare brands
-
+          Winning angles and creative for skincare brands
           We build skincare creative around a hook and angle matrix: five angles, three hook styles and three formats, which gives 45+ combinations to test before anything repeats. Partner brands get 30 to 50+ new creatives a month, so the account always has fresh winners coming through.
 The angles that carry skincare accounts are consistent across brands, although the order they win in varies by product. A vitamin C serum we analysed in our [Meta Ads Library](https://www.brandscalinghacks.com/blog/meta-ads-library) breakdown did $376,000 in 25 days at about a $150 AOV, and its creative leaned on visible results and a clear routine rather than on brand polish.
 
@@ -49,9 +45,7 @@ The angles that carry skincare accounts are consistent across brands, although t
           
           
         
-          
-## Offers and funnel: routines, not single bottles
-
+          Offers and funnel: routines, not single bottles
           The single biggest lever we pull in skincare is the offer. A routine bundle (cleanser, serum, moisturiser) lifts average order value, gives the buyer a reason to expect results, and makes the reorder more likely because the customer is now using a system.
 On the store side we rebuild the product page around the objection the buyer actually has: will this work on my skin. That means results above the fold, a short "how to use" section, skin-type guidance and reviews filtered by concern. One clinical skincare store we worked on reached a 5.25% conversion rate and a $61,000 month after this kind of rebuild.
 
@@ -67,9 +61,7 @@ On the store side we rebuild the product page around the objection the buyer act
           
           
         
-          
-## Channel mix for skincare brands
-
+          Channel mix for skincare brands
           Meta does most of the acquisition work for skincare because broad targeting with strong creative finds buyers across age ranges. TikTok is where we test raw creator content and where Spark Ads extend organic winners. [Google Shopping](https://www.brandscalinghacks.com/google-shopping-ads-agency) and Performance Max catch people searching for a specific ingredient or concern, and email and SMS carry the reorder.
 
           
@@ -78,11 +70,9 @@ On the store side we rebuild the product page around the objection the buyer act
           
           
         
-          
-## How we work with skincare brands
-
+          How we work with skincare brands
           Every engagement starts with a [Brand Growth Audit](https://www.brandscalinghacks.com/book) with Gaurav: ad account, creative, product page and unit economics, including how much a first order can cost when the reorder rate is known. From there we run four phases.
-Foundation (days 1 to 14) fixes [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) tracking, the offer and the product page. Test (days 15 to 45) runs the hook and angle matrix weekly. Optimize (days 45 to 90) works on conversion rate, AOV and ROAS. Scale (90+) raises budgets in 20 to 30% steps with cost caps, 40+ creative assets a month and new markets. A UK skincare brand we took on did €118,000 in its first month, which shows how much a clean foundation matters when the product is already good.
+Foundation (days 1 to 14) fixes [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) tracking, the offer and the product page. Test (days 15 to 45) runs the hook and angle matrix weekly. Optimize (days 45 to 90) works on conversion rate, AOV and ROAS. Scale (90+) raises budgets in 20 to 30% steps with cost caps, 40+ creative assets a month and new markets. A UK skincare brand we took on did €118,000 in its first month, which shows how much a clean foundation matters when the product is already good.
 
           
           
@@ -90,9 +80,7 @@ Foundation (days 1 to 14) fixes [Conversions API](https://www.brandscalinghacks.
           
           
         
-          
-## The objections skincare creative has to answer
-
+          The objections skincare creative has to answer
           Most skincare buyers do not say no because they dislike the product. They hesitate because of a specific doubt, and each doubt needs its own creative. We map the objections from reviews, support tickets and comments, then brief at least one angle against each so the account is never relying on a single argument.
 
           - "I have sensitive skin": patch-test content and ingredient explanations from people with reactive skin
@@ -105,9 +93,7 @@ Foundation (days 1 to 14) fixes [Conversions API](https://www.brandscalinghacks.
           
           
         
-          
-## Pricing for skincare growth work
-
+          Pricing for skincare growth work
           We quote after the audit, because the right model depends on spend, margin and how much creative you need. Agencies in this space usually charge a monthly retainer, a percentage of ad spend, a performance fee, or a mix. Most skincare brands that work with us already spend at least $10K to $20K a month on paid ads. If you are below that, the audit will still tell you what to fix first.
 
           

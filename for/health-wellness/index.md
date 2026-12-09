@@ -6,7 +6,7 @@ Summary: Wellness brand marketing for DTC brands: compliant, education-led Meta 
 [Home](https://www.brandscalinghacks.com/) / [Industries](https://www.brandscalinghacks.com/for) / Health and Wellness
 
         
-        Brand Scaling offers wellness brand marketing for DTC brands selling sleep, stress, recovery, personal care and everyday wellbeing products on Shopify. We run Meta and [TikTok ads](https://www.brandscalinghacks.com/tiktok-ads-agency), education-led creative, product page CRO and retention flows for brands that need to grow without making claims that get ads rejected or accounts restricted.
+        Brand Scaling offers wellness brand marketing for [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) selling sleep, stress, recovery, personal care and everyday wellbeing products on Shopify. We run Meta and [TikTok ads](https://www.brandscalinghacks.com/tiktok-ads-agency), education-led creative, product page CRO and retention flows for brands that need to grow without making claims that get ads rejected or accounts restricted.
 To be clear about our record: we have not published [case studies](https://www.brandscalinghacks.com/case-studies) for wellness brands specifically. What we have are results in the two closest categories, supplements and fitness, which share the same compliance rules, trust challenges and repeat-purchase economics. We use those adjacent results on this page and label them that way.
 
         
@@ -16,9 +16,7 @@ Wellness brand marketing has stricter ad policies, more sceptical buyers and a l
         
         
         
-          
-## Compliance and claims in wellness advertising
-
+          Compliance and claims in wellness advertising
           Wellness sits close to health, and ad platforms treat it that way. Products that touch sleep, stress, pain, weight or mood attract extra review, and copy that sounds like a medical promise is the fastest way to lose approval. The answer is not vague ads, it is precise ones: say what the product is, how it is used and what it is designed to support, and let education do the persuading.
 
           - No claims to diagnose, treat, cure or prevent any condition
@@ -32,9 +30,7 @@ Wellness brand marketing has stricter ad policies, more sceptical buyers and a l
           
           
         
-          
-## Winning angles and education-led creative
-
+          Winning angles and education-led creative
           Wellness buyers want to understand before they buy. The creative that works teaches something useful in the first few seconds, then connects it to the product. We ship 30 to 50+ new creatives a month from a 45+ cell hook and angle matrix, and for wellness the matrix is weighted toward education and ritual formats rather than hard offers.
 
           - Explainer: one useful idea about sleep, recovery or routine, then the product as the practical step
@@ -48,9 +44,7 @@ Wellness brand marketing has stricter ad policies, more sceptical buyers and a l
           
           
         
-          
-## Offers and funnel: trust before the sale
-
+          Offers and funnel: trust before the sale
           Because wellness buyers take longer to decide, the funnel needs more than a product page. We often put an education page or advertorial between the ad and the store, use [retargeting](https://www.brandscalinghacks.com/blog/retargeting-for-dtc-brands) windows long enough for people to come back, and build product pages that answer the trust questions directly: what is in it, how it is made, who it is not for and what happens if it does not suit you.
 Offers lean on low-risk trials, starter kits and subscriptions with easy pausing, since a buyer who feels trapped is a buyer who leaves a bad review.
 
@@ -66,10 +60,8 @@ Offers lean on low-risk trials, starter kits and subscriptions with easy pausing
           
           
         
-          
-## Channel mix for wellness brands
-
-          Meta is usually the main acquisition channel, using broad campaigns and education creative. TikTok can work for routine and sensory content, although its health policies are strict and vary by market. Google Search is valuable in wellness because people actively research problems like poor sleep, and a well-structured search campaign captures that intent. [Email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) carry most of the long-term value through education sequences and replenishment.
+          Channel mix for wellness brands
+          Meta is usually the main acquisition channel, using broad campaigns and education creative. TikTok can work for routine and sensory content, although its health policies are strict and vary by market. Google Search is valuable in wellness because people actively research problems like poor sleep, and a well-structured search campaign captures that intent. [Email and SMS](https://www.brandscalinghacks.com/klaviyo-agency) carry most of the long-term value through education sequences and replenishment.
 
           
           
@@ -77,9 +69,7 @@ Offers lean on low-risk trials, starter kits and subscriptions with easy pausing
           
           
         
-          
-## Which wellness brands we are a good fit for
-
+          Which wellness brands we are a good fit for
           We work with wellness brands selling physical products on Shopify, such as sleep aids, recovery tools, personal care, aromatherapy and daily wellbeing products, where the product has a clear use and a repeat or add-on purchase. We are a weaker fit for brands whose growth depends on medical claims, practitioner-only products or services delivered in person.
 If your category sits close to supplements, our supplements page covers the extra subscription and claims detail. If your products overlap with exercise or recovery, the fitness page is the closer match.
 
@@ -89,9 +79,7 @@ If your category sits close to supplements, our supplements page covers the extr
           
           
         
-          
-## How we work with wellness brands
-
+          How we work with wellness brands
           We begin with a [Brand Growth Audit](https://www.brandscalinghacks.com/book) with Gaurav covering the ad account, claims, creative, store and unit economics. Then we run four phases: Foundation (days 1 to 14) for tracking, a claims review, the offer and product page; Test (days 15 to 45) for weekly education-led creative; Optimize (days 45 to 90) for conversion rate, AOV and retention; and Scale (90+) with budget steps of 20 to 30%, cost caps and 40+ assets a month.
 The adjacent results show what this approach does in practice. A [supplement brand](https://www.brandscalinghacks.com/case-studies/supplements-nutrition) we run did $137,620 in a month at 3.89x ROAS with compliant, mechanism-led creative, and a [fitness brand](https://www.brandscalinghacks.com/case-studies/fitness-health) did $80,000 in 24 hours with 862 orders on a planned flash sale.
 
@@ -101,10 +89,8 @@ The adjacent results show what this approach does in practice. A [supplement bra
           
           
         
-          
-## Pricing for wellness brand marketing
-
-          We quote after the audit. Agencies usually charge a monthly retainer, a percentage of ad spend, a performance fee or a mix. Wellness brands with subscription revenue should agree up front how [lifetime value](https://www.brandscalinghacks.com/glossary/ltv) is counted in any performance fee. Most brands we work with spend at least $10K to $20K a month on paid ads.
+          Pricing for wellness brand marketing
+          We quote after the audit. Agencies usually charge a monthly retainer, a percentage of ad spend, a performance fee or a mix. Wellness brands with subscription revenue should agree up front how [lifetime value](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) is counted in any performance fee. Most brands we work with spend at least $10K to $20K a month on paid ads.
 
           
           
@@ -158,7 +144,7 @@ Yes, carefully. Creators who genuinely use the product make strong education and
 - [Supplement Brand Meta Ads Case Studies](https://www.brandscalinghacks.com/case-studies/supplements-nutrition)
 - [Fitness Brand Meta Ads Case Studies](https://www.brandscalinghacks.com/case-studies/fitness-health)
 - [Performance Creative Agency for Ecommerce Ad Accounts](https://www.brandscalinghacks.com/creative-strategy-agency)
-- [Klaviyo Agency for DTC Brands That Pay for Every New Customer](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Klaviyo Agency for DTC Brands That Pay for Every New Customer](https://www.brandscalinghacks.com/klaviyo-agency)
 - [CAC Calculator](https://www.brandscalinghacks.com/tools/cac-calculator)
 - [Supplement Marketing Agency for DTC Nutrition Brands](https://www.brandscalinghacks.com/for/supplements)
 - [Fitness Brand Marketing for DTC Equipment and Activewear](https://www.brandscalinghacks.com/for/fitness)

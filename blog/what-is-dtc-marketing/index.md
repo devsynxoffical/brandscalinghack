@@ -24,7 +24,7 @@ That control is the advantage and the burden. A DTC brand keeps the retailer's m
         
 ## The channels DTC brands use
 
-        Most DTC brands grow on a small number of channels, added in a sensible order rather than all at once.
+        Most [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) grow on a small number of channels, added in a sensible order rather than all at once.
 
         
         
@@ -42,7 +42,7 @@ In paid social the ad creative does most of the targeting. Brands that scale mak
 Product pages, offers, bundles and mobile checkout decide how much of the paid traffic turns into orders. [Conversion rate optimization](https://www.brandscalinghacks.com/cro-agency) (CRO) is part of DTC marketing, not a separate project.
 
 ### Email and SMS
-[Klaviyo flows](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) (welcome, abandoned cart, post-purchase, win-back) bring customers back without paying for the click again. Repeat orders are what make a higher acquisition cost affordable.
+[Klaviyo flows](https://www.brandscalinghacks.com/klaviyo-agency) (welcome, abandoned cart, post-purchase, win-back) bring customers back without paying for the click again. Repeat orders are what make a higher acquisition cost affordable.
 
 ### Creators, affiliates and influencers
 Creators make content that works as ads and send their own audience. Affiliate programs pay only on sales, which suits brands with healthy margins.
@@ -54,11 +54,11 @@ Creators make content that works as ads and send their own audience. Affiliate p
         DTC marketing is easy to measure badly. Each ad platform claims credit for the same sale, so the platform ROAS in each dashboard usually adds up to more revenue than the store actually took. These are the numbers worth running the business on.
 
         - New-customer CAC: what it costs, in total marketing spend, to win one first-time buyer.
-- [Contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) per order: price minus product cost, shipping, payment fees, returns and the ad cost of that order.
+- [Contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) per order: price minus product cost, shipping, payment fees, returns and the ad cost of that order.
 - [Break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator): 1 divided by your margin share. A brand with 40% left after costs breaks even at 2.5x.
-- Blended [MER](https://www.brandscalinghacks.com/glossary/mer): total store revenue divided by total marketing spend, which cannot be double counted.
-- [Lifetime value](https://www.brandscalinghacks.com/glossary/ltv) (LTV): how much profit a customer brings over repeat orders, which sets how much you can pay to win them.
-- Conversion rate and [average order value](https://www.brandscalinghacks.com/glossary/aov): the two store levers that lower CAC without touching the ads.
+- Blended MER: total store revenue divided by total marketing spend, which cannot be double counted.
+- Lifetime value (LTV): how much profit a customer brings over repeat orders, which sets how much you can pay to win them.
+- Conversion rate and average order value: the two store levers that lower CAC without touching the ads.
 
         
         
@@ -69,7 +69,7 @@ Creators make content that works as ads and send their own audience. Affiliate p
         The order matters more than the tactics. Brands that skip steps usually spend more to learn the same lessons.
 
         - 1. Fix the economics first: know your margin per order and your break-even ROAS before you raise spend.
-- 2. Fix tracking: Meta pixel plus [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api), checked against real Shopify orders.
+- 2. Fix tracking: Meta pixel plus [Conversions API](https://www.brandscalinghacks.com/glossary/attribution), checked against real Shopify orders.
 - 3. Make the store convert on mobile: a product page that matches the ad, clear offer, fast checkout.
 - 4. Start one main paid channel, usually Meta, with broad targeting and weekly creative tests.
 - 5. Build the core email and SMS flows so first-time buyers come back.
@@ -91,8 +91,8 @@ Creators make content that works as ads and send their own audience. Affiliate p
         
 ## When to hire a DTC marketing agency
 
-        A DTC marketing agency makes sense once the product sells and the problem becomes doing more of everything at once: more creative, more channels, a store that converts colder traffic, and retention. In practice that is usually a brand doing roughly $20K to $2M+ a month, spending or ready to spend $10K to $20K+ a month on ads.
-Before that point, the best money is usually spent finding the offer and the product that sell, and a retainer rarely pays back. When you do hire, look for one team that owns ads, creative and the store together and reports on Shopify revenue and margin rather than platform ROAS. Brand Scaling is a DTC marketing agency in New York that works this way, and every engagement starts with a free Brand Growth Audit.
+        A [DTC marketing agency](https://www.brandscalinghacks.com/) makes sense once the product sells and the problem becomes doing more of everything at once: more creative, more channels, a store that converts colder traffic, and retention. In practice that is usually a brand doing roughly $20K to $2M+ a month, spending or ready to spend $10K to $20K+ a month on ads.
+Before that point, the best money is usually spent finding the offer and the product that sell, and a retainer rarely pays back. When you do hire, look for one team that owns ads, creative and the store together and reports on Shopify revenue and margin rather than platform ROAS. Brand Scaling is a DTC marketing agency in New York that works this way, and every engagement starts with a free [Brand Growth Audit](https://www.brandscalinghacks.com/book).
 
         
         
@@ -151,9 +151,9 @@ Work back from margin rather than a percentage of revenue. Your break-even ROAS 
 - [Shopify Sales Dropped? Diagnostic Checklist](https://www.brandscalinghacks.com/blog/shopify-sales-dropped)
 
 ### Services
-- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
-- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
-- [Ecommerce advertising agency](https://www.brandscalinghacks.com/ecommerce-advertising)
+- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
+- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
+- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 
 ### Industries
 - [Marketing for apparel and fashion](https://www.brandscalinghacks.com/for/apparel-fashion)

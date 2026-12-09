@@ -17,9 +17,7 @@ On 1 December 2026, Shopify's pricing page offered a 3-day free trial with no cr
         
         
         
-          
-## How long is the Shopify free trial, and what does it include?
-
+          How long is the Shopify free trial, and what does it include?
           When we checked on 1 December 2026, the Shopify pricing page said: "Try 3 days free, then $1/month for 3 months." The pricing FAQ adds that the trial needs no credit card, and that after the trial "most plans start at just $1 per month for the first 3 months, then switch to standard monthly pricing." The [Shopify Plus](https://www.brandscalinghacks.com/shopify-plus-agency) card on the same page offered a separate "Try for $399" option.
 Shopify's help center says the free trial lets you test the Basic, Grow and Advanced plans, and that some stores may also be eligible for a Shopify Plus trial. It also says the trial begins when you first sign up, not when you start working on the store, and that the length of the trial can vary. To see the exact length and any promotion available to you, Shopify tells you to enter your email on its free trial page.
 One exception is worth knowing. The help center says stores created with an AI tool, such as the Stripe Projects CLI, or with a "vibe code partner" start with a free trial that is currently 4 months. That applies only to stores created that way.
@@ -31,11 +29,9 @@ One exception is worth knowing. The help center says stores created with an AI t
           Source: Shopify pricing page (checked 1 December 2026), Shopify free trial page (checked 1 December 2026), Shopify Help Center: Trying Shopify with a free trial (checked 1 December 2026)
 
         
-          
-## What does Shopify cost after the free trial?
-
+          What does Shopify cost after the free trial?
           After the trial and any promotional period, you pay the standard price of the plan you chose. These are the prices shown in US dollars on the Shopify pricing page on 1 December 2026. Yearly billing is charged upfront and works out cheaper per month than paying monthly.
-Shopify also lists card rates for [Shopify Payments](https://www.brandscalinghacks.com/glossary/shopify-payments) by plan, and a third-party transaction fee if you use a payment provider other than Shopify Payments. The pricing FAQ says there are no setup fees on any plan. Apps, themes, domains and shipping labels are separate costs, so budget for them on top of the plan.
+Shopify also lists card rates for [Shopify Payments](https://www.brandscalinghacks.com/glossary/shopify-terms) by plan, and a third-party transaction fee if you use a payment provider other than Shopify Payments. The pricing FAQ says there are no setup fees on any plan. Apps, themes, domains and shipping labels are separate costs, so budget for them on top of the plan.
 
           
           PlanPaid monthlyPaid yearly (per month)Online card rate fromThird-party transaction feeBasic$39$292.9% + 30¢2%Grow$105$792.7% + 30¢1%Advanced$399$2992.5% + 30¢0.6%PlusStarts at $2,300Not listed2.25% + 30¢0.2%
@@ -47,9 +43,7 @@ Shopify listed a POS Pro add-on at $89 a month per location for physical stores,
           Source: Shopify pricing page (checked 1 December 2026)
 
         
-          
-## What happens after the Shopify free trial ends?
-
+          What happens after the Shopify free trial ends?
           Shopify's help center is clear on this. If you do not pick a paid plan by the end of the trial, your store is frozen until you choose one. Nothing you built is lost when you do pick a plan: products, designs and settings carry over.
 If you choose a plan during the trial, billing starts only when the trial ends. You can switch plans during the trial and the new plan takes effect immediately. Charges from apps you install during the trial appear on your next Shopify bill, so a trial is not a free way to test paid apps.
 To cancel during the trial without choosing a plan, you do not need to do anything; the account is frozen. If you already chose a plan, you must deactivate the store yourself to avoid being charged. Shopify also says charges made during a promotional pricing period are not refunded if you deactivate during it.
@@ -66,9 +60,7 @@ To cancel during the trial without choosing a plan, you do not need to do anythi
           Source: Shopify Help Center: Trying Shopify with a free trial (checked 1 December 2026)
 
         
-          
-## What should you set up during the Shopify free trial?
-
+          What should you set up during the Shopify free trial?
           A short trial rewards preparation. Gather product photos, descriptions, prices, shipping rates and your logo before you sign up, then use the trial days for the work only the platform can do. Shopify's help center notes that a trial store starts in private mode or with checkout inactive, and that you need a payment provider set up before you can take orders.
 
           - 1. Before signing up, write product titles, descriptions and prices in a spreadsheet and collect photos.
@@ -86,10 +78,8 @@ To cancel during the trial without choosing a plan, you do not need to do anythi
           
           
         
-          
-## Which Shopify plan should you choose after the trial?
-
-          Most new DTC brands start on Basic. It includes the online store, checkout and the core selling tools, and the gap to Grow is mainly lower card rates and staff accounts. Move up when the saving on card rates or the need for staff accounts pays for the higher fee.
+          Which Shopify plan should you choose after the trial?
+          Most new [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) start on Basic. It includes the online store, checkout and the core selling tools, and the gap to Grow is mainly lower card rates and staff accounts. Move up when the saving on card rates or the need for staff accounts pays for the higher fee.
 A simple test: multiply your expected monthly online sales by the difference in card rates between two plans. If that saving is larger than the difference in plan price, the higher plan pays for itself. Shopify Plus is for brands with complex needs such as custom checkout, many staff, B2B catalogs or multiple stores; our Shopify Plus agency page covers when that step makes sense.
 
           
@@ -98,9 +88,7 @@ A simple test: multiply your expected monthly online sales by the difference in 
           
           
         
-          
-## How does the Shopify trial compare with other platforms?
-
+          How does the Shopify trial compare with other platforms?
           Squarespace's pricing page offered 14 days free when we checked on 1 December 2026, which is longer than Shopify's 3 days but without Shopify's $1 a month follow-on offer. Squarespace's plans ran from $25 a month paid monthly for Basic to $139 for Advanced. Its Basic plan charged a 2% online store transaction fee; higher plans showed none.
 WooCommerce is a free WordPress plugin, so there is no trial in the same sense; you pay for hosting, plugins and development instead. For the full picture, read our pages on Shopify vs Squarespace, Shopify vs WooCommerce and [Shopify alternatives](https://www.brandscalinghacks.com/compare/shopify-alternatives).
 
@@ -111,9 +99,7 @@ WooCommerce is a free WordPress plugin, so there is no trial in the same sense; 
           Source: Squarespace pricing page (checked 1 December 2026)
 
         
-          
-## Who is the Shopify free trial for?
-
+          Who is the Shopify free trial for?
           The trial suits anyone who wants to test the Shopify admin, themes and checkout before paying. It is most useful for founders who already have products, photos and copy ready, because three days is enough to build a store but not to plan one.
 If you are moving an existing store with traffic and ad history, a trial is a fine place to build, but plan redirects and tracking before launch. A Shopify agency or [Shopify migration agency](https://www.brandscalinghacks.com/shopify-migration-agency) can map URLs and rebuild Meta and Google tracking so you do not lose sales or rankings on switch day.
 
@@ -163,7 +149,7 @@ No. This page has no affiliate links and we do not earn anything if you start a 
 - [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
 - [Shopify Alternatives: Which Platform Fits Your Brand?](https://www.brandscalinghacks.com/compare/shopify-alternatives)
 - [Shopify vs Squarespace: Which Is Better for Selling Online?](https://www.brandscalinghacks.com/compare/shopify-vs-squarespace)
-- [Shopify Payments: Shopify built-in payment processor](https://www.brandscalinghacks.com/glossary/shopify-payments)
+- [Shopify and Ecommerce Store Terms Explained](https://www.brandscalinghacks.com/glossary/shopify-terms)
 - [Free Shopify Themes: All 24 Compared](https://www.brandscalinghacks.com/blog/free-shopify-themes)
 - [How to Start an Ecommerce Business](https://www.brandscalinghacks.com/blog/how-to-start-an-ecommerce-business)
 
@@ -175,10 +161,10 @@ Book a free Brand Growth Audit. We check your store, tracking and offer before y
 ## Explore more
 
 ### Services
-- [Shopify Migration](https://www.brandscalinghacks.com/shopify-migration-agency)
 - [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency)
 - [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer)
 - [Shopify Web Design](https://www.brandscalinghacks.com/shopify-web-design)
+- [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
 
 ### Free tools
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)

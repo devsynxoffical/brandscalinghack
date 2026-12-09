@@ -17,9 +17,7 @@ A Meta ads audit reviews account structure, tracking and Conversions API quality
         
         
         
-          
-## What the audit reviews
-
+          What the audit reviews
           Every account is different, but the same seven areas decide whether Meta can scale profitably. We look at each and rank what is costing you the most.
 
           
@@ -29,7 +27,7 @@ A Meta ads audit reviews account structure, tracking and Conversions API quality
 How many campaigns and ad sets are splitting the budget, whether they exit the learning phase, and whether Advantage+ shopping campaigns are used where they fit. Fragmented structures are one of the most common reasons spend stalls.
 
 ### Tracking, Conversions API and event match quality
-Whether the pixel and [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) are both sending purchase events, whether they are deduplicated, how event match quality scores look, and whether Meta-reported purchases line up with Shopify orders. If tracking is off, every other decision is made on bad data.
+Whether the pixel and [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) are both sending purchase events, whether they are deduplicated, how event match quality scores look, and whether Meta-reported purchases line up with Shopify orders. If tracking is off, every other decision is made on bad data.
 
 ### Creative fatigue and diversity
 How long winners have been running, how frequency and click-through are trending, and how many genuinely different angles are live. We map your ads against our hook and angle matrix to find what is missing.
@@ -49,9 +47,7 @@ Gross margin, shipping, fees and AOV, turned into a [break-even ROAS](https://ww
           
           
         
-          
-## What you receive
-
+          What you receive
           The output is a 90-day plan built around the four phases we use with partner brands, so you can see what happens in what order and why.
 
           - Foundation, days 1 to 14: tracking and CAPI fixes, offer and margin changes, product page fixes and the first creative brief.
@@ -66,10 +62,8 @@ Gross margin, shipping, fees and AOV, turned into a [break-even ROAS](https://ww
           
           
         
-          
-## Who the audit is for
-
-          The audit is built for DTC brands with product-market fit doing roughly $20K to $2M+ a month, usually spending at least $10K to $20K a month on paid ads. That is the range where structure, tracking and creative problems cost real money and where fixing them changes the trajectory of the business.
+          Who the audit is for
+          The audit is built for [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) with product-market fit doing roughly $20K to $2M+ a month, usually spending at least $10K to $20K a month on paid ads. That is the range where structure, tracking and creative problems cost real money and where fixing them changes the trajectory of the business.
 It is a good fit if ROAS has dropped and you cannot tell why, if spend will not go up without CPA rising sharply, if Meta and Shopify numbers disagree, or if you are deciding between an agency and an [in-house media buyer](https://www.brandscalinghacks.com/compare/agency-vs-in-house-media-buyer) and want an independent view of the account first. It is a poor fit for pre-launch brands or stores without consistent sales, because there is not yet enough data to audit.
 
           
@@ -78,9 +72,7 @@ It is a good fit if ROAS has dropped and you cannot tell why, if spend will not 
           
           
         
-          
-## What audits usually find
-
+          What audits usually find
           Most accounts we review have two or three problems doing most of the damage, and they are rarely the ones the founder expected. The most frequent are a Conversions API setup that sends events without enough customer data to match well, a structure with too many ad sets splitting a modest budget, and a creative library where every live ad shares the same angle.
 Behind those sit commercial issues: a target ROAS set without reference to margin, an AOV too low to support the CAC the market now charges, or a product page that loses mobile visitors before they see the offer. The audit separates account problems from business problems, because no amount of media buying fixes a margin that cannot pay for a customer.
 
@@ -90,9 +82,7 @@ Behind those sit commercial issues: a target ROAS set without reference to margi
           
           
         
-          
-## How to book and what it costs
-
+          How to book and what it costs
           It starts with a call. You book through the contact page, we confirm fit, and you grant view access to the ad account, Shopify analytics and any reporting you use. Gaurav then reviews the account and walks you through the findings one-on-one.
 We do not publish a price for the audit or for ongoing management. The scope depends on how many accounts, markets and channels are involved, and any management proposal that follows is quoted after the review, as a monthly retainer, a percentage of ad spend, a performance fee or a mix. You see the plan and the numbers before any fee is agreed.
 
@@ -102,12 +92,10 @@ We do not publish a price for the audit or for ongoing management. The scope dep
           
           
         
-          
-## What to prepare before the call
-
+          What to prepare before the call
           A few numbers make the audit sharper. If you have them ready, we spend the call on decisions rather than gathering data.
 
-          - [Average order value](https://www.brandscalinghacks.com/glossary/aov) and gross margin per order after product, shipping and fees
+          - [Average order value](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) and gross margin per order after product, shipping and fees
 - Last 90 days of Meta spend and Shopify revenue by month
 - Your current target ROAS or CAC, and how it was set
 - Any recent changes: new offers, price changes, site rebuilds or tracking apps
@@ -117,9 +105,7 @@ We do not publish a price for the audit or for ongoing management. The scope dep
           
           
         
-          
-## How does the Meta ads audit work?
-
+          How does the Meta ads audit work?
           The audit follows the same steps every time, so nothing is missed.
 
           - 1. You book a time and share view access to the ad account and Shopify.
@@ -133,9 +119,7 @@ We do not publish a price for the audit or for ongoing management. The scope dep
           
           
         
-          
-## Meta ads audit vs checking the account yourself
-
+          Meta ads audit vs checking the account yourself
           You can check much of an account yourself with Ads Manager and Events Manager. An outside audit adds a fresh view and comparison with many other DTC accounts.
 
           
@@ -191,7 +175,7 @@ No. The 90-day plan is written so your team or another agency can run it. Many b
 - [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
 - [Ecommerce ROAS Improvement Agency for DTC Brands](https://www.brandscalinghacks.com/roas-improvement-agency)
 - [Break-Even ROAS Calculator](https://www.brandscalinghacks.com/tools/break-even-roas-calculator)
-- [Conversions API: CAPI](https://www.brandscalinghacks.com/glossary/conversions-api)
+- [Ecommerce Attribution: Blended ROAS, Attribution Windows and the Conversions API](https://www.brandscalinghacks.com/glossary/attribution)
 - [How to Scale Facebook Ads Profitably](https://www.brandscalinghacks.com/blog/how-to-scale-facebook-ads)
 - [All ecommerce marketing services](https://www.brandscalinghacks.com/services)
 - [Break Even CPA Calculator](https://www.brandscalinghacks.com/tools/break-even-cpa-calculator)
@@ -209,8 +193,8 @@ Start with a call. Gaurav will review your ad account, creative, store and unit 
 - [ROAS Improvement](https://www.brandscalinghacks.com/roas-improvement-agency)
 - [Shopify Plus](https://www.brandscalinghacks.com/shopify-plus-agency)
 - [Shopify Marketing](https://www.brandscalinghacks.com/shopify-marketing-agency)
-- [Ecommerce Advertising](https://www.brandscalinghacks.com/ecommerce-advertising)
-- [Email Marketing](https://www.brandscalinghacks.com/ecommerce-email-marketing)
+- [Ecommerce PPC](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
+- [Shopify Migration](https://www.brandscalinghacks.com/shopify-migration-agency)
 
 ### Industries we scale
 - [Marketing for health and wellness](https://www.brandscalinghacks.com/for/health-wellness)

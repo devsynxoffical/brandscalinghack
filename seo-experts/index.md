@@ -7,7 +7,7 @@ Summary: SEO experts for ecommerce and DTC brands: technical fixes, collection a
 
         By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-07
 
-        Most DTC brands we meet grew on paid social first. Organic search was left to the Shopify theme defaults: thin collection pages, duplicate product URLs, no structured data beyond what an app added, and a blog nobody planned. That leaves demand on the table, because people who search for a product type are already looking to buy.
+        Most [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) we meet grew on paid social first. Organic search was left to the Shopify theme defaults: thin collection pages, duplicate product URLs, no structured data beyond what an app added, and a blog nobody planned. That leaves demand on the table, because people who search for a product type are already looking to buy.
 Our SEO experts work on the store you already have. We fix what blocks crawling and indexing, rebuild the pages that should rank for buying searches, and measure the result in Search Console. We have not published client SEO, AEO or GEO results yet; this page describes the work and how we measure it. Every engagement starts with a free [Brand Growth Audit](https://www.brandscalinghacks.com/book).
 
         
@@ -17,9 +17,7 @@ SEO experts make a store easy for search engines to crawl, understand and rank. 
         
         
         
-          
-## What SEO is, and how it differs from AEO and GEO
-
+          What SEO is, and how it differs from AEO and GEO
           Search engine optimization (SEO) is the work of earning visits from the regular search results on Google and Bing. It is the base layer. [Answer engine optimization](https://www.brandscalinghacks.com/aeo-experts) (AEO) and [generative engine optimization](https://www.brandscalinghacks.com/geo-experts) (GEO) build on it. Google says this directly: in its guide to generative AI features, checked on 7 December 2026, it describes optimizing for AI search as still SEO, and says a page must be indexed and eligible to show with a snippet before it can appear as a supporting link in AI Overviews or AI Mode. If the SEO base is weak, the other two have nothing to stand on. We offer all three, and we start with SEO for most stores. See our pages for AEO experts and GEO experts.
 
           
@@ -29,9 +27,7 @@ SEO experts make a store easy for search engines to crawl, understand and rank. 
           Source: Google Search Central: Optimizing your website for generative AI features on Google Search
 
         
-          
-## What our ecommerce SEO experts work on
-
+          What our ecommerce SEO experts work on
           The scope is set after the audit. For most stores it covers six areas.
 
           
@@ -59,9 +55,7 @@ A monthly report built from Search Console and GA4. It shows which pages gained 
           Source: Schema.org home page
 
         
-          
-## Our SEO process and the first 30 days
-
+          Our SEO process and the first 30 days
           The order is the same for every store. The first four steps fit inside the first 30 days.
 
           - 1. Days 1 to 5, Brand Growth Audit and access: Search Console, GA4, Shopify or your platform, and a call about margins and priority products.
@@ -76,9 +70,7 @@ A monthly report built from Search Console and GA4. It shows which pages gained 
           
           
         
-          
-## What we run on our own site
-
+          What we run on our own site
           We do not have client SEO [case studies](https://www.brandscalinghacks.com/case-studies) to show, so here is what you can check yourself on brandscalinghacks.com. The site is prerendered, so crawlers receive full HTML without running JavaScript. It lists more than 240 pages in its XML sitemaps. It carries Organization, ProfessionalService, FAQPage and BreadcrumbList structured data, with 0 validation errors in our build. Service pages open with a quick answer block and include FAQ sections and facts tables. You can view the page source and run any page through a structured data validator to confirm this. These are things we built on our own site. They are not client results, and we do not quote our own traffic or rankings.
 
           
@@ -87,9 +79,7 @@ A monthly report built from Search Console and GA4. It shows which pages gained 
           
           
         
-          
-## How we handle content and AI writing tools
-
+          How we handle content and AI writing tools
           Google's spam policies define scaled content abuse as generating many pages for the primary purpose of manipulating search rankings and not helping users. Its guidance on generative AI content says that producing many pages with such tools without adding value for users may violate that policy. The method does not matter; the purpose and the value do. So we do not publish hundreds of near-identical pages to catch every keyword variation. Each page we write has a reason to exist: a real search, a real product group, and something useful to say that a competitor's page does not. A person on our team edits every page and checks every fact before it goes live. Checked on 7 December 2026.
 
           
@@ -99,12 +89,10 @@ A monthly report built from Search Console and GA4. It shows which pages gained 
           Source: Google Search Central: Spam policies for Google web search (scaled content abuse), Google Search Central: Guidance on using generative AI content on your website
 
         
-          
-## How SEO results are measured
-
+          How SEO results are measured
           We agree the measures before work starts, and you have direct access to every tool.
 
-          - Search Console: clicks, impressions, [click-through rate](https://www.brandscalinghacks.com/glossary/ctr) and average position, split by page and by search.
+          - Search Console: clicks, impressions, [click-through rate](https://www.brandscalinghacks.com/glossary/meta-ads-metrics) and average position, split by page and by search.
 - Indexing: how many of your important pages are indexed, and why the others are not.
 - GA4: sessions, orders and revenue from organic search, by landing page.
 - Non-brand share: clicks from searches that do not include your brand name, since those are new demand.
@@ -116,9 +104,7 @@ A monthly report built from Search Console and GA4. It shows which pages gained 
           Source: Google Search Central: Optimizing your website for generative AI features on Google Search, Google Search Central Blog: Introducing Search Generative AI performance reports in Search Console
 
         
-          
-## Who should hire SEO experts, and who should not
-
+          Who should hire SEO experts, and who should not
           SEO fits brands with products people search for by type, such as "linen duvet cover" or "magnesium glycinate", and a catalogue with enough range to deserve collection pages. It fits brands that can wait: organic search usually takes months, not weeks, to show a clear change, and no honest agency can promise a position.
 It is a poor fit if you need sales this month, if you sell one impulse product nobody searches for, or if your store has no product-market fit yet. In those cases paid social is the faster test, and we will tell you so in the audit.
 
@@ -128,9 +114,7 @@ It is a poor fit if you need sales this month, if you sell one impulse product n
           
           
         
-          
-## How SEO works with paid ads
-
+          How SEO works with paid ads
           Brand Scaling is first a paid media agency. On the paid side we have managed $50M+ in Meta ad spend and produce 30 to 50+ new ad creatives a month, with published case studies. Those are paid media results, not SEO results. The two channels help each other in plain ways. Paid ads create brand searches, and a store with clean SEO captures those visits without paying for the click twice. Search Console shows the words buyers use, which feed ad copy and creative briefs. Collection pages rebuilt for search also convert paid traffic better. Pricing for SEO is quoted after the free Brand Growth Audit. Our office is at 27 W 24th Street, Suite 702, New York.
 
           
@@ -203,24 +187,24 @@ Book a free Brand Growth Audit. We check crawling, indexing, collection pages an
 - [Direct-response creatives and UGC](https://www.brandscalinghacks.com/viral-creatives)
 
 ### Industries we scale
+- [Marketing for home goods](https://www.brandscalinghacks.com/for/home-goods)
+- [Marketing for food and beverage](https://www.brandscalinghacks.com/for/food-beverage)
+- [Marketing for baby products](https://www.brandscalinghacks.com/for/baby-products)
 - [Marketing for outdoor brands](https://www.brandscalinghacks.com/for/outdoor)
-- [Marketing for consumer electronics](https://www.brandscalinghacks.com/for/electronics)
-- [Marketing for subscription boxes](https://www.brandscalinghacks.com/for/subscription-boxes)
-- [Marketing for skincare and beauty](https://www.brandscalinghacks.com/for/skincare-beauty)
 
 ### Markets we serve
+- [Ecommerce marketing in London and the UK](https://www.brandscalinghacks.com/locations/london)
 - [Ecommerce marketing in Toronto and Canada](https://www.brandscalinghacks.com/locations/toronto)
 - [Ecommerce marketing in Sydney and Australia](https://www.brandscalinghacks.com/locations/sydney)
 - [Ecommerce marketing in United Kingdom](https://www.brandscalinghacks.com/locations/united-kingdom)
-- [Ecommerce marketing in Manchester and the North West](https://www.brandscalinghacks.com/locations/manchester)
 
 ### Free tools
+- [LTV Calculator](https://www.brandscalinghacks.com/tools/ltv-calculator)
 - [AOV Calculator](https://www.brandscalinghacks.com/tools/aov-calculator)
-- [Facebook Ads Budget Calculator](https://www.brandscalinghacks.com/tools/meta-ads-budget-calculator)
 
 ### Compare and research
+- [Shopify vs Etsy: Fees, Control and Growth](https://www.brandscalinghacks.com/compare/shopify-vs-etsy)
 - [Shopify vs Squarespace for Ecommerce](https://www.brandscalinghacks.com/compare/shopify-vs-squarespace)
-- [Etsy Alternatives for Sellers](https://www.brandscalinghacks.com/compare/etsy-alternatives)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

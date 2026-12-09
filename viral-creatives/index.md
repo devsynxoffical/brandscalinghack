@@ -17,7 +17,7 @@ Direct response video ads are short paid videos built to make a viewer act now: 
       
 ## Direct response video ads vs brand video
 
-      A brand video is made to be remembered. A direct response video ad is made to be acted on, and it is judged by numbers you can see within days: thumb-stop rate, [click-through rate](https://www.brandscalinghacks.com/glossary/ctr), cost per purchase and ROAS. That changes how it is made. Brand video is usually one polished piece with a long life. Direct response creative is many rougher variations, each testing a different hook or angle, with most of them retired within weeks.
+      A brand video is made to be remembered. A direct response video ad is made to be acted on, and it is judged by numbers you can see within days: thumb-stop rate, [click-through rate](https://www.brandscalinghacks.com/glossary/meta-ads-metrics), cost per purchase and ROAS. That changes how it is made. Brand video is usually one polished piece with a long life. Direct response creative is many rougher variations, each testing a different hook or angle, with most of them retired within weeks.
 The library on this page shows that approach across ecommerce and lead generation. Our core work is for DTC ecommerce brands, where the video's job is to sell a product to someone who had never heard of it a few seconds earlier.
 
       
@@ -94,7 +94,7 @@ Look at hook rate (3-second views divided by impressions), hold rate, click-thro
 ### Related services
 - [Google Shopping Ads](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 - [Ecommerce CRO Agency](https://www.brandscalinghacks.com/cro-agency)
-- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-agency)
 - [Affiliate Program Management](https://www.brandscalinghacks.com/dtc-affiliate-program-management)
 - [Influencer Marketing](https://www.brandscalinghacks.com/influencer-marketing-agency)
 - [Creative Strategy](https://www.brandscalinghacks.com/creative-strategy-agency)

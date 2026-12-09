@@ -43,13 +43,13 @@ Hire a TikTok ads agency once Meta is stable and you can supply native creator v
 ## Frequently Asked Questions
 
 ### What does a TikTok ads agency do for an ecommerce brand?
-A TikTok ads agency produces native creator videos, runs in-feed and Spark Ads campaigns, and manages [TikTok Shop](https://www.brandscalinghacks.com/tiktok-shop-agency) and affiliate creators where the product fits. Brand Scaling runs TikTok alongside Meta from one creative engine, so winning hooks are recut for both platforms and measured on blended [MER](https://www.brandscalinghacks.com/glossary/mer).
+A TikTok ads agency produces native creator videos, runs in-feed and Spark Ads campaigns, and manages [TikTok Shop](https://www.brandscalinghacks.com/tiktok-shop-agency) and affiliate creators where the product fits. Brand Scaling runs TikTok alongside Meta from one creative engine, so winning hooks are recut for both platforms and measured on blended [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis).
 
 ### Do you also run TikTok Shop?
 Yes, as a separate service from TikTok ads. We set up or audit the shop listing, recruit and brief affiliate creators, structure commissions and sample seeding, and run [GMV Max](https://www.brandscalinghacks.com/blog/tiktok-gmv-max) and Spark Ads on the best affiliate videos, all tied to the same offer and margin model as your Shopify store. The details are on our TikTok Shop scaling services page.
 
 ### Are TikTok ads better than Meta ads for ecommerce?
-Neither is better in general. Meta usually scales more predictably for most DTC brands; TikTok can win for visual, demo-friendly and impulse products with a younger audience. We test TikTok once creative supply and tracking are solid, and keep the budget on whichever channel delivers the lower new-customer CAC.
+Neither is better in general. Meta usually scales more predictably for most [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands); TikTok can win for visual, demo-friendly and impulse products with a younger audience. We test TikTok once creative supply and tracking are solid, and keep the budget on whichever channel delivers the lower new-customer CAC.
 
 ### How much should I spend on TikTok ads to start?
 Plan on enough budget to exit learning on one campaign: roughly 20 to 50 times your target cost per purchase over the first two weeks, plus a creative budget for 8 to 12 new videos a week. Brand Scaling partners typically spend $10,000 to $20,000+ a month across paid social.
@@ -77,7 +77,7 @@ No. Many Shopify brands advertise on TikTok and send traffic to their own store.
 ## TikTok ads or TikTok Shop: which one you need
 
       This page is about TikTok advertising: in-feed and Spark Ads that send people to your own store. [TikTok Shop](https://www.brandscalinghacks.com/tiktok-shop-agency) is a different model. The sale happens inside the app, affiliate creators earn a commission on each order, and the work is listings, samples and creator management as much as ads. It now has its own page.
-The two can run together, but the decision is separate. TikTok ads suit brands that want customers and data on their own Shopify store, with [email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) follow-up afterwards. TikTok Shop suits impulse-friendly products with healthy margins after commission, and brands willing to manage fulfilment and creator relationships inside TikTok.
+The two can run together, but the decision is separate. TikTok ads suit brands that want customers and data on their own Shopify store, with [email and SMS](https://www.brandscalinghacks.com/klaviyo-agency) follow-up afterwards. TikTok Shop suits impulse-friendly products with healthy margins after commission, and brands willing to manage fulfilment and creator relationships inside TikTok.
 
       
       
@@ -104,13 +104,13 @@ The two can run together, but the decision is separate. TikTok ads suit brands t
       
 ## How to judge TikTok results fairly
 
-      TikTok buyers often see an ad, leave, and buy later through search, Instagram or a direct visit, so TikTok's own dashboard and Shopify rarely agree. We judge the channel on three numbers together: the platform-reported cost per purchase, new-customer CAC in Shopify for the period, and blended [MER](https://www.brandscalinghacks.com/glossary/mer) before and after TikTok spend started. If MER holds or improves as TikTok spend grows, the channel is adding customers, even when its in-platform ROAS looks lower than Meta's.
+      TikTok buyers often see an ad, leave, and buy later through search, Instagram or a direct visit, so TikTok's own dashboard and Shopify rarely agree. We judge the channel on three numbers together: the platform-reported cost per purchase, new-customer CAC in Shopify for the period, and blended [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) before and after TikTok spend started. If MER holds or improves as TikTok spend grows, the channel is adding customers, even when its in-platform ROAS looks lower than Meta's.
 
       
       
       
       - [Meta ads vs TikTok ads](https://www.brandscalinghacks.com/compare/meta-ads-vs-tiktok-ads)
-- [What is MER?](https://www.brandscalinghacks.com/glossary/mer)
+- [What is MER?](https://www.brandscalinghacks.com/glossary/ecommerce-kpis)
 
     
 ## Guides from the Brand Scaling playbook
@@ -126,7 +126,7 @@ The two can run together, but the decision is separate. TikTok ads suit brands t
 - [TikTok Shop Agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 - [Google Shopping Ads](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 - [Ecommerce CRO Agency](https://www.brandscalinghacks.com/cro-agency)
-- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-agency)
 
 ### Industries we scale
 - [Marketing for fitness brands](https://www.brandscalinghacks.com/for/fitness)

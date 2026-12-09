@@ -14,9 +14,9 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
         
 ## Why ecommerce marketing agency cost varies so much
 
-        Ask five agencies for a quote and you will get five structures that are hard to compare. [Ecommerce marketing agency](https://www.brandscalinghacks.com/) cost is not one number, because agencies sell different things under the same label. One runs your Meta account and nothing else. Another writes creative, edits [UGC](https://www.brandscalinghacks.com/viral-creatives), rebuilds your product page and runs [Klaviyo flows](https://www.brandscalinghacks.com/klaviyo-email-sms-agency). A third mostly reports on what the platforms already do automatically.
+        Ask five agencies for a quote and you will get five structures that are hard to compare. [Ecommerce marketing agency](https://www.brandscalinghacks.com/services) cost is not one number, because agencies sell different things under the same label. One runs your Meta account and nothing else. Another writes creative, edits [UGC](https://www.brandscalinghacks.com/viral-creatives), rebuilds your product page and runs [Klaviyo flows](https://www.brandscalinghacks.com/klaviyo-agency). A third mostly reports on what the platforms already do automatically.
 So before you compare fees, compare scope. Write down which channels the agency will manage, how many new ads it will ship each month, who produces the footage, whether store and conversion work is included, and who owns tracking. Two quotes that look far apart can be close once you price in the work one of them leaves for you.
-The other reason costs vary is risk. An agency paid only on results carries more risk, so it prices that in, chooses clients carefully, or both. A flat retainer moves the risk to you. Neither is better by default. The right structure is the one that rewards the agency for the outcome you actually care about, which for most DTC brands is profitable new customer growth.
+The other reason costs vary is risk. An agency paid only on results carries more risk, so it prices that in, chooses clients carefully, or both. A flat retainer moves the risk to you. Neither is better by default. The right structure is the one that rewards the agency for the outcome you actually care about, which for most [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) is profitable new customer growth.
 
         
         
@@ -35,7 +35,7 @@ The other reason costs vary is risk. An agency paid only on results carries more
 ## Example arithmetic: one brand, four fee structures
 
         The figures below are an illustration we made up to show how the models behave. They are not market rates and not our prices. Assume a brand spends $40,000 a month on ads and does $150,000 in revenue, of which $30,000 is above an agreed baseline.
-Notice what happens when spend doubles. The retainer stays flat, the percentage fee doubles, and the performance fee only grows if revenue above the baseline grows. That is why the percentage model needs a profit guardrail, such as a minimum [MER](https://www.brandscalinghacks.com/glossary/mer) the agency must hold before it raises budgets.
+Notice what happens when spend doubles. The retainer stays flat, the percentage fee doubles, and the performance fee only grows if revenue above the baseline grows. That is why the percentage model needs a profit guardrail, such as a minimum [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) the agency must hold before it raises budgets.
 
         
         Example structureFee at $40K spendFee if spend doubles to $80KRetainer of $5,000 a month$5,000$5,00010% of ad spend$4,000$8,00010% of revenue above baseline ($30,000)$3,000Depends on new revenue above baseline$2,500 base plus 5% of ad spend$4,500$6,500
@@ -50,7 +50,7 @@ Notice what happens when spend doubles. The retainer stays flat, the percentage 
 - Creative volume: an agency shipping 30 to 50 new ads a month needs strategists, editors and creators. Volume is the most expensive part of the work and usually the most valuable.
 - Number of channels: Meta alone is cheaper to run than Meta plus TikTok, [Google Shopping](https://www.brandscalinghacks.com/google-shopping-ads-agency) and Performance Max, because each channel needs its own testing and reporting.
 - CRO and store work: product page rebuilds, bundles, post-purchase upsells and speed work add design and development hours.
-- Tracking and data: setting up [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api), fixing attribution and building reporting is front-loaded work that often appears as an onboarding fee.
+- Tracking and data: setting up [Conversions API](https://www.brandscalinghacks.com/glossary/attribution), fixing attribution and building reporting is front-loaded work that often appears as an onboarding fee.
 
         
         
@@ -73,7 +73,7 @@ Notice what happens when spend doubles. The retainer stays flat, the percentage 
         
 ## How to judge value with contribution margin and MER
 
-        The right question is not whether a fee is high but whether the agency adds more [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) than it costs. Contribution margin here means revenue minus product cost, shipping, payment fees, ad spend and marketing costs.
+        The right question is not whether a fee is high but whether the agency adds more contribution margin than it costs. Contribution margin here means revenue minus product cost, shipping, payment fees, ad spend and marketing costs.
 Example only: before the agency, a brand does $120,000 a month on $40,000 of ad spend, an MER of 3.0. Its gross margin after product, shipping and fees is 60%, so contribution is $120,000 x 0.6 = $72,000, minus $40,000 spend, which leaves $32,000.
 Three months later it does $160,000 on $45,000 spend, an MER of about 3.56. Contribution is $160,000 x 0.6 = $96,000, minus $45,000 spend, a $5,000 fee and $3,000 of creative, which leaves $43,000. The agency costs $8,000 and adds $11,000 a month, so it pays for itself with room to spare.
 Run the same test on any quote. Use MER, total revenue divided by total marketing spend, rather than platform ROAS, because platform numbers can rise while the business stands still.
@@ -150,9 +150,9 @@ Agencies make most sense once you have product-market fit and enough budget to t
 - [Ad Creative Testing Framework for Meta Ads](https://www.brandscalinghacks.com/blog/meta-ads-creative-testing)
 
 ### Services
-- [Ecommerce advertising agency](https://www.brandscalinghacks.com/ecommerce-advertising)
-- [Ecommerce email marketing](https://www.brandscalinghacks.com/ecommerce-email-marketing)
-- [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
+- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
+- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
 
 ### Industries
 - [Marketing for pet brands](https://www.brandscalinghacks.com/for/pet-brands)

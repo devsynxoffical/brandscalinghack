@@ -17,9 +17,7 @@ Shopify is better for brands whose main goal is selling products, especially thr
         
         
         
-          
-## Shopify vs Squarespace pricing: what do the plans cost?
-
+          Shopify vs Squarespace pricing: what do the plans cost?
           Both companies charge less per month if you pay for a year upfront. These are the US dollar prices each pricing page showed on 1 December 2026.
 Squarespace advertised 14 days free and said paying annually saves up to 36%. Shopify advertised 3 days free, then $1 a month for 3 months on most plans. Shopify's Plus plan started at $2,300 a month and is aimed at larger brands, so it is left out of the table.
 
@@ -30,12 +28,10 @@ Squarespace advertised 14 days free and said paying annually saves up to 36%. Sh
           Source: Squarespace pricing page (checked 1 December 2026), Shopify pricing page (checked 1 December 2026)
 
         
-          
-## Which has lower transaction and payment fees?
-
+          Which has lower transaction and payment fees?
           Both charge card processing through their own payments service, and both add a fee in some cases.
 Squarespace's Basic plan carried a 2% online store transaction fee; Core, Plus and Advanced showed 0%. Squarespace Payments listed standard card rates of 2.9% + $0.30 on Basic and Core, 2.7% + $0.30 on Plus and 2.5% + $0.30 on Advanced, with premium cards such as American Express at 3.2% + $0.30. Squarespace's page also said you can accept payments with Stripe or PayPal.
-[Shopify Payments](https://www.brandscalinghacks.com/glossary/shopify-payments) listed online card rates from 2.9% + 30¢ on Basic, 2.7% on Grow, 2.5% on Advanced and 2.25% on Plus. If you use a payment provider other than Shopify Payments, Shopify adds a third-party transaction fee of 2% on Basic, 1% on Grow, 0.6% on Advanced and 0.2% on Plus.
+[Shopify Payments](https://www.brandscalinghacks.com/glossary/shopify-terms) listed online card rates from 2.9% + 30¢ on Basic, 2.7% on Grow, 2.5% on Advanced and 2.25% on Plus. If you use a payment provider other than Shopify Payments, Shopify adds a third-party transaction fee of 2% on Basic, 1% on Grow, 0.6% on Advanced and 0.2% on Plus.
 
           
           Fee (checked 1 December 2026)SquarespaceShopifyEntry plan transaction fee2% on BasicNone with Shopify PaymentsHigher plans transaction fee0% on Core and above1% to 0.2% only with third-party providersStandard online card rate, entry plan2.9% + $0.302.9% + 30¢Lowest standard online card rate shown2.5% + $0.30 (Advanced)2.25% + 30¢ (Plus)
@@ -44,10 +40,8 @@ Squarespace's Basic plan carried a 2% online store transaction fee; Core, Plus a
           Source: Squarespace pricing page (checked 1 December 2026), Shopify pricing page (checked 1 December 2026)
 
         
-          
-## Which is better for ecommerce features and apps?
-
-          Shopify has the deeper ecommerce toolkit. Its app store covers subscriptions, bundles, post-purchase upsells, reviews, loyalty, advanced discounts and many shipping and fulfillment tools. Its checkout includes [Shop Pay](https://www.brandscalinghacks.com/glossary/shop-pay), and the Meta, Google and TikTok channel apps connect product catalogs and tracking in one place.
+          Which is better for ecommerce features and apps?
+          Shopify has the deeper ecommerce toolkit. Its app store covers subscriptions, bundles, post-purchase upsells, reviews, loyalty, advanced discounts and many shipping and fulfillment tools. Its checkout includes Shop Pay, and the Meta, Google and TikTok channel apps connect product catalogs and tracking in one place.
 Squarespace includes product, inventory, tax and shipping tools, sells digital content and memberships, and has strong design templates. Its extension library is much smaller. That is fine for a small catalog, but it becomes a limit once you want to test offers, add a subscription or tune checkout for paid traffic.
 
           
@@ -56,9 +50,7 @@ Squarespace includes product, inventory, tax and shipping tools, sells digital c
           
           
         
-          
-## Which platform works better with paid ads?
-
+          Which platform works better with paid ads?
           For a brand spending every day on Meta or TikTok, the store's job is to load fast on mobile, convert the click and send clean purchase data back to the ad platform. Shopify makes the last part easier: its Meta and TikTok apps set up pixel and server-side events together, and most conversion and tracking tools are built for Shopify first.
 You can run ads to a Squarespace store, but expect more manual tracking work and fewer options for testing landing pages and offers. That is why most of the brands that come to us as a [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) or [ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency) are already on Shopify, or move there before they scale spend.
 
@@ -68,9 +60,7 @@ You can run ads to a Squarespace store, but expect more manual tracking work and
           
           
         
-          
-## How do you move from Squarespace to Shopify?
-
+          How do you move from Squarespace to Shopify?
           A move is worth it when you are about to scale ad spend or when missing ecommerce features are slowing you down. Plan it in this order.
 
           - 1. Export products from Squarespace and list every URL that gets traffic or links.
@@ -86,9 +76,7 @@ You can run ads to a Squarespace store, but expect more manual tracking work and
           
           
         
-          
-## Who should choose Squarespace, and who should choose Shopify?
-
+          Who should choose Squarespace, and who should choose Shopify?
           Choose Squarespace if your site is mostly content, services, bookings or a portfolio, you sell a small number of products, and design matters more than ecommerce depth. Its longer free trial and lower entry price make it easy to start.
 Choose Shopify if selling products is the main job of the site, you plan to grow through ads and email, or you expect to need subscriptions, bundles and conversion testing. A [Shopify agency](https://www.brandscalinghacks.com/shopify-agency) or [Shopify migration agency](https://www.brandscalinghacks.com/shopify-migration-agency) can help when you are ready to switch.
 
@@ -147,10 +135,10 @@ Book a free Brand Growth Audit. We review your site, catalog and ad plans and te
 ## Explore more
 
 ### Services
-- [TikTok Shop Agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 - [Google Shopping Ads](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 - [Ecommerce CRO Agency](https://www.brandscalinghacks.com/cro-agency)
-- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-agency)
+- [Affiliate Program Management](https://www.brandscalinghacks.com/dtc-affiliate-program-management)
 
 ### Free tools
 - [Break Even CPA Calculator](https://www.brandscalinghacks.com/tools/break-even-cpa-calculator)

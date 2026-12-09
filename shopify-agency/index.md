@@ -28,16 +28,16 @@ A DTC brand needs a Shopify agency when paid traffic is growing but revenue per 
 ## Frequently Asked Questions
 
 ### Is conversion work part of your Shopify service?
-Yes. On every Shopify build we audit mobile speed, product pages, offers and checkout, and add bundles and post-purchase upsells that lift [average order value](https://www.brandscalinghacks.com/glossary/aov), matched to the Meta and [TikTok ads](https://www.brandscalinghacks.com/tiktok-ads-agency) sending the traffic. Ongoing A/B testing and the full research process are covered on our DTC [ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency) page.
+Yes. On every Shopify build we audit mobile speed, product pages, offers and checkout, and add bundles and post-purchase upsells that lift [average order value](https://www.brandscalinghacks.com/glossary/ecommerce-kpis), matched to the Meta and [TikTok ads](https://www.brandscalinghacks.com/tiktok-ads-agency) sending the traffic. Ongoing A/B testing and the full research process are covered on our DTC [ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency) page.
 
 ### Can you help a marketplace-dependent brand grow its own DTC channel?
-Yes. Brands that rely on Amazon or other marketplaces usually move to owned-channel growth in three steps: a Shopify store built to convert paid traffic, Meta and TikTok ads that send new customers there, and [email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) retention so repeat orders come back to the store instead of the marketplace.
+Yes. Brands that rely on Amazon or other marketplaces usually move to owned-channel growth in three steps: a Shopify store built to convert paid traffic, Meta and TikTok ads that send new customers there, and [email and SMS](https://www.brandscalinghacks.com/klaviyo-agency) retention so repeat orders come back to the store instead of the marketplace.
 
 ### What is a Shopify agency?
 A Shopify agency designs, builds, and optimizes online stores on the Shopify platform. While traditional agencies focus only on visuals, Brand Scaling focuses on conversion rate optimization and unit economics, ensuring every landing page is engineered around the paid ads driving traffic.
 
 ### What is a Shopify Plus agency?
-A [Shopify Plus agency](https://www.brandscalinghacks.com/shopify-plus-agency) works with enterprise and high-volume merchants processing $1M+ annually, configuring checkout extensibility, custom B2B portals, advanced [Shopify Flow](https://www.brandscalinghacks.com/glossary/shopify-flow) automations, and international expansion stores.
+A [Shopify Plus agency](https://www.brandscalinghacks.com/shopify-plus-agency) works with enterprise and high-volume merchants processing $1M+ annually, configuring checkout extensibility, custom B2B portals, advanced [Shopify Flow](https://www.brandscalinghacks.com/glossary/shopify-terms) automations, and international expansion stores.
 
 ### How much is Shopify Plus per month?
 Shopify sets the Plus price, not the agency, and it changes over time: it is a monthly platform fee that depends on the contract term, with a variable fee for high-volume merchants. Check the current figure on Shopify's own Plus pricing page (shopify.com/plus/pricing) before you budget. Agency fees are separate.
@@ -118,12 +118,12 @@ Our diagnostic audit and rapid rebuild of core revenue pages (Homepage, Product 
       
 ## What a DTC Shopify agency does
 
-      A DTC Shopify agency builds and improves Shopify stores for brands that sell their own products direct to consumers, usually with paid social as the main traffic source. That is different from a general web design agency: the store is judged on conversion rate, [average order value](https://www.brandscalinghacks.com/glossary/aov) and revenue per session, not on how it looks in a portfolio.
+      A DTC Shopify agency builds and improves Shopify stores for brands that sell their own products direct to consumers, usually with paid social as the main traffic source. That is different from a general web design agency: the store is judged on conversion rate, [average order value](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) and revenue per session, not on how it looks in a portfolio.
 Our Shopify work covers three areas, all tied to the ads that send the traffic.
 
       - Store builds and redesigns: new Shopify stores and rebuilds of existing ones, with fast mobile pages and product pages written around the angles that win in your ads.
 - [Shopify CRO](https://www.brandscalinghacks.com/cro-agency): product page, offer, bundle and checkout tests, measured on revenue per session.
-- AOV and retention: bundles, post-purchase upsells and the [email and SMS flows](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) that follow the first order.
+- AOV and retention: bundles, post-purchase upsells and the [email and SMS flows](https://www.brandscalinghacks.com/klaviyo-agency) that follow the first order.
 
       
       
@@ -212,7 +212,7 @@ Most brands need both, in order. The rebuild fixes the obvious problems quickly.
       
       
       
-      - [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+      - [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-agency)
 
     
 ## Guides from the Brand Scaling playbook
@@ -227,7 +227,7 @@ Most brands need both, in order. The rebuild fixes the obvious problems quickly.
 - [TikTok Shop Agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 - [Google Shopping Ads](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 - [Ecommerce CRO Agency](https://www.brandscalinghacks.com/cro-agency)
-- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-agency)
 - [Affiliate Program Management](https://www.brandscalinghacks.com/dtc-affiliate-program-management)
 
 ### Industries we scale

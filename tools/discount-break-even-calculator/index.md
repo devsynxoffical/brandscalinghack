@@ -7,7 +7,7 @@ Summary: Free discount break even calculator for ecommerce sales. See your margi
 
         By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-13
 
-        This discount break even calculator shows what a sale really costs you before you launch it. Enter your price, product cost, shipping, payment fee and the discount you plan to run, and it returns your [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) before and after the discount, the [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) for both, and how many more orders the sale has to produce just to stand still.
+        This discount break even calculator shows what a sale really costs you before you launch it. Enter your price, product cost, shipping, payment fee and the discount you plan to run, and it returns your [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) before and after the discount, the [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) for both, and how many more orders the sale has to produce just to stand still.
 It is built for [Black Friday](https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook), Cyber Monday and any promotion where the discount is decided in a meeting and the margin is checked afterwards. A 25% sitewide offer sounds modest until you see that it can remove more than 40% of the profit in each order. Run the numbers first, then choose a discount depth your margin can survive.
 
         
@@ -20,14 +20,12 @@ Divide your contribution margin per order before the discount by the margin afte
 Inputs: Selling price per order ($), Product cost (COGS) per order ($), Shipping and fulfilment per order ($), Payment processing fee (%), Discount (%). The calculator runs in your browser; nothing is stored.
 
         
-          
-## How to use the discount break-even calculator
-
+          How to use the discount break-even calculator
           Use per-order figures based on your normal, full-price average order. The calculator applies the discount to that price and keeps your costs the same, because a discount lowers what the customer pays, not what the product costs you.
 
-          - Selling price per order: your usual [average order value](https://www.brandscalinghacks.com/glossary/aov) before any sale discount.
+          - Selling price per order: your usual average order value before any sale discount.
 - Product cost (COGS) per order: the landed cost of the goods in a typical order, including supplier price, inbound freight and duties.
-- Shipping and fulfilment per order: outbound postage, packaging, pick and pack and any [3PL](https://www.brandscalinghacks.com/glossary/3pl) fees you pay on each order.
+- Shipping and fulfilment per order: outbound postage, packaging, pick and pack and any [3PL](https://www.brandscalinghacks.com/glossary/shopify-terms) fees you pay on each order.
 - Payment fee %: the percentage your payment provider takes. It is charged on the discounted price, so it falls slightly during a sale.
 - Discount %: the depth of the offer, for example 20 for 20% off sitewide.
 
@@ -36,9 +34,7 @@ Inputs: Selling price per order ($), Product cost (COGS) per order ($), Shipping
           
           
         
-          
-## The formulas with a worked example
-
+          The formulas with a worked example
           The calculator compares one order at full price with the same order at the sale price.
 Contribution margin before discount = price - COGS - shipping - (price x fee %)
 Discounted price = price x (1 - discount %)
@@ -53,9 +49,7 @@ Example (illustrative numbers, not client data): an $80 order with $24 COGS, $9 
           
           
         
-          
-## How many extra orders each discount needs
-
+          How many extra orders each discount needs
           The deeper the discount, the faster the orders you need climb, because every point of discount comes straight out of margin. This table uses the calculator's default store: an $80 order with $24 product cost, $9 shipping and a 3% payment fee, which leaves $44.60 of margin at full price and a 1.79x break-even ROAS. Run your own numbers above before you set a Black Friday or Cyber Monday offer.
 
           
@@ -64,9 +58,7 @@ Example (illustrative numbers, not client data): an $80 order with $24 COGS, $9 
           
           
         
-          
-## How to read the result and what to do next
-
+          How to read the result and what to do next
           The sales multiplier is the number to argue about in planning. Ask whether the sale can realistically lift order volume by that much. A 1.35 multiplier is often achievable during BFCM when demand is high and ad auctions reward strong offers. A 3.29 multiplier means the offer needs more than three times the orders just to match full-price profit, which rarely happens.
 The break-even ROAS after the discount becomes your new floor for every campaign running the offer. If your Meta account usually lands around 2.2x, a 15% offer keeps you above break-even while a 25% offer pushes you under it. Set your sale bidding and cost caps from the after-discount number, not your usual target. If the margin after the discount is zero or negative, the offer loses money before a single ad dollar is spent.
 
@@ -80,10 +72,8 @@ The break-even ROAS after the discount becomes your new floor for every campaign
           
           
         
-          
-## Common discount planning mistakes
-
-          Most margin damage during sales comes from a few predictable errors. Each one makes the discount look cheaper than it is. For a deeper look at the margin maths, read our contribution margin guide at /glossary/contribution-margin.
+          Common discount planning mistakes
+          Most margin damage during sales comes from a few predictable errors. Each one makes the discount look cheaper than it is. For a deeper look at the margin maths, read our contribution margin guide at /glossary/ecommerce-kpis.
 
           - Treating 25% off as a 25% cut in profit. Because costs stay fixed, the profit cut is much larger.
 - Keeping normal ROAS targets during the sale, so campaigns that look healthy are actually below the new break-even.
@@ -127,7 +117,7 @@ Often, because a bundle raises order value while the extra items cost you their 
 - [Break-Even ROAS Calculator](https://www.brandscalinghacks.com/tools/break-even-roas-calculator)
 - [BFCM Ads 2026: Black Friday Meta Playbook](https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook)
 - [BFCM Ads Management for Ecommerce Brands](https://www.brandscalinghacks.com/bfcm-ads-management)
-- [Contribution margin: CM](https://www.brandscalinghacks.com/glossary/contribution-margin)
+- [Ecommerce KPIs: The Metrics That Decide Whether a DTC Brand Makes Money](https://www.brandscalinghacks.com/glossary/ecommerce-kpis)
 
         
 ## Planning a sale and worried about margin?
@@ -158,8 +148,8 @@ Book a Brand Growth Audit. Gaurav reviews your offer, unit economics and ad acco
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
-- [Ecommerce advertising agency](https://www.brandscalinghacks.com/ecommerce-advertising)
-- [Ecommerce email marketing](https://www.brandscalinghacks.com/ecommerce-email-marketing)
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
+- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
 
 ### Guides
 - [Meta Ads Learning Phase: How to Exit It](https://www.brandscalinghacks.com/blog/meta-ads-learning-phase)

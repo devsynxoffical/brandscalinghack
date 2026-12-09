@@ -60,7 +60,9 @@ We fixed what actually drives growth:
 - [DTC Ecommerce Case Study: $43,970 in 1 Day at 4.36x ROAS on $10,077 Ad Spend](https://www.brandscalinghacks.com/cases/dtc-case-study-43970-in-one-day)
 - [DTC Ecommerce Case Study: $53,387 in 1 Day at 4.12x ROAS on $12,943 Ad Spend](https://www.brandscalinghacks.com/cases/dtc-case-study-53387-in-one-day)
 
-        [All Dropshipping & DTC Stores case studies](https://www.brandscalinghacks.com/case-studies/dropshipping-dtc) | [All case studies](https://www.brandscalinghacks.com/case-studies) | [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Ecommerce growth agency](https://www.brandscalinghacks.com/growth) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
+        [All Dropshipping & DTC Stores case studies](https://www.brandscalinghacks.com/case-studies/dropshipping-dtc) | [All case studies](https://www.brandscalinghacks.com/case-studies) | [Ecommerce growth agency](https://www.brandscalinghacks.com/growth) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
+
+        Services behind this result: [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency) | [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

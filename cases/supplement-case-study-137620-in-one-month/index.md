@@ -31,7 +31,9 @@ Record-Breaking Month: Generating $137,620.25 in Revenue with a ROAS of 3.89 for
 - [Dropshipping Case Study: $2.3M at 11.6x ROAS](https://www.brandscalinghacks.com/cases/dtc-case-study-2-3m-sales-at-11-6x-roas)
 - [Skincare Case Study: $1.6M in One Year](https://www.brandscalinghacks.com/cases/skincare-case-study-1-6m-in-one-year)
 
-        [All Supplements & Nutrition case studies](https://www.brandscalinghacks.com/case-studies/supplements-nutrition) | [All case studies](https://www.brandscalinghacks.com/case-studies) | [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Ecommerce growth agency](https://www.brandscalinghacks.com/growth) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
+        [All Supplements & Nutrition case studies](https://www.brandscalinghacks.com/case-studies/supplements-nutrition) | [All case studies](https://www.brandscalinghacks.com/case-studies) | [Ecommerce growth agency](https://www.brandscalinghacks.com/growth) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
+
+        Services behind this result: [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency) | [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

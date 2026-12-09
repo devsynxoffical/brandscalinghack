@@ -16,9 +16,7 @@ Start with break-even ROAS, because it tells you the lowest return your ads can 
         
         
         
-          
-## All calculators
-
+          All calculators
           
           
           
@@ -46,9 +44,7 @@ Start with break-even ROAS, because it tells you the lowest return your ads can 
 
           
         
-          
-## Which calculator answers your question?
-
+          Which calculator answers your question?
           Many searches name a calculation by a different name than the tool that does it. Use this table to find the right one; the full list with links follows below.
 
           
@@ -63,7 +59,7 @@ Start with break-even ROAS, because it tells you the lowest return your ads can 
 ## Frequently asked questions
 
 ### How do I convert ROAS to ACoS?
-Divide 1 by ROAS. A ROAS of 4x is an ACoS of 25%, and a ROAS of 2.5x is an ACoS of 40%. To check whether either is profitable, compare ACoS with your [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) before ads, which is your break-even ACoS. The ROAS to ACoS calculator does all three at once.
+Divide 1 by ROAS. A ROAS of 4x is an ACoS of 25%, and a ROAS of 2.5x is an ACoS of 40%. To check whether either is profitable, compare ACoS with your [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) before ads, which is your break-even ACoS. The ROAS to ACoS calculator does all three at once.
 
 ### Are these ecommerce calculators free?
 Yes. Every calculator on this page is free, runs in your browser and does not ask for an email. Nothing you type is stored or sent anywhere. They are built from the same formulas we use when we audit an ad account, and each page explains the maths so you can rebuild it in a spreadsheet.
@@ -72,7 +68,7 @@ Yes. Every calculator on this page is free, runs in your browser and does not as
 Use the [break-even ROAS calculator](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) first, then the Meta ads budget calculator. Break-even ROAS tells you the floor your campaigns must stay above, and the budget calculator turns a revenue goal into the daily spend, target CPA and weekly purchases you need. Together they show whether a scaling plan is realistic.
 
 ### What is the difference between ROAS and MER?
-ROAS measures revenue attributed to one channel or campaign divided by that channel's ad spend. [MER](https://www.brandscalinghacks.com/glossary/mer) divides total store revenue by total marketing spend across every channel, so it does not depend on attribution. We manage campaigns on ROAS and judge the business on MER, because platform attribution often over or under counts.
+ROAS measures revenue attributed to one channel or campaign divided by that channel's ad spend. MER divides total store revenue by total marketing spend across every channel, so it does not depend on attribution. We manage campaigns on ROAS and judge the business on MER, because platform attribution often over or under counts.
 
 ### How accurate are the results?
 The maths is exact, but the result is only as good as the inputs. Use real numbers from Shopify and your ad accounts for the last 30 to 90 days, include shipping, fees and returns in your costs, and re-run the calculators whenever prices, margins or your channel mix change.
@@ -98,9 +94,8 @@ Book a Brand Growth Audit and we will build your break-even ROAS, CAC and budget
 - [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 - [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
 - [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
-- [Ecommerce advertising agency](https://www.brandscalinghacks.com/ecommerce-advertising)
-- [Ecommerce email marketing](https://www.brandscalinghacks.com/ecommerce-email-marketing)
-- [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
 - [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
 
 ---

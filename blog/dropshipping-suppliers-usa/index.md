@@ -40,10 +40,10 @@ The trade-off is cost. US suppliers usually charge more per unit than overseas f
         
         
 ### Zendrop US 3PL
-Zendrop describes itself as a supplier, [3PL](https://www.brandscalinghacks.com/glossary/3pl) warehouse and tech platform for people who want to dropship or sell their inventory. Its US 3PL page says it offers same-day or next-day fulfillment for orders from its own warehouses, uses carriers such as USPS and UPS, and does not charge extra fees for storage or receiving. Its pricing page lists "US Products" among its features and a Free plan with limited access. Our Zendrop review covers it in more depth.
+Zendrop describes itself as a supplier, [3PL](https://www.brandscalinghacks.com/glossary/shopify-terms) warehouse and tech platform for people who want to dropship or sell their inventory. Its US 3PL page says it offers same-day or next-day fulfillment for orders from its own warehouses, uses carriers such as USPS and UPS, and does not charge extra fees for storage or receiving. Its pricing page lists "US Products" among its features and a Free plan with limited access. Our Zendrop review covers it in more depth.
 
 ### Shopify Collective
-[Shopify Collective](https://www.brandscalinghacks.com/glossary/shopify-collective) lets a Shopify store sell products from other Shopify brands without holding inventory. Shopify's page says orders route to the supplier at checkout, the supplier ships direct to the customer, and the retailer pays the supplier only for products sold once they have shipped. Shopify says Collective is free to use with any Shopify plan for eligible stores. Eligibility includes an active plan, a store in a supported country and currency, and [Shopify Payments](https://www.brandscalinghacks.com/glossary/shopify-payments) activated.
+Shopify Collective lets a Shopify store sell products from other Shopify brands without holding inventory. Shopify's page says orders route to the supplier at checkout, the supplier ships direct to the customer, and the retailer pays the supplier only for products sold once they have shipped. Shopify says Collective is free to use with any Shopify plan for eligible stores. Eligibility includes an active plan, a store in a supported country and currency, and Shopify Payments activated.
 
 ### Print on demand through Shopify apps
 Shopify's print on demand page says you can connect a print on demand supplier to your store and orders are shipped directly to customers with no inventory required. Many print on demand apps print in the US, but locations vary by product, so check where each item is produced before you promise a delivery time.
@@ -125,7 +125,7 @@ A US supplier owns the product and sells it to you per order. A US 3PL is a ware
 - [Best Dropshipping Suppliers](https://www.brandscalinghacks.com/blog/best-dropshipping-suppliers): A wider look at supplier options beyond the US.
 - [Zendrop Review](https://www.brandscalinghacks.com/compare/zendrop-review): A supplier platform with a US 3PL, reviewed from its own site.
 - [AutoDS Pricing](https://www.brandscalinghacks.com/compare/autods-pricing): What the AutoDS automation tool costs, as published.
-- [What Is a 3PL?](https://www.brandscalinghacks.com/glossary/3pl): How third-party logistics works and when to use one.
+- [What Is a 3PL?](https://www.brandscalinghacks.com/glossary/shopify-terms): How third-party logistics works and when to use one.
 
       [Browse all ecommerce playbooks](https://www.brandscalinghacks.com/blog) | [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Explore 150+ verified case studies](https://www.brandscalinghacks.com/case-studies) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
 
@@ -138,9 +138,9 @@ A US supplier owns the product and sells it to you per order. A US 3PL is a ware
 - [How to Start a Candle Business](https://www.brandscalinghacks.com/blog/how-to-start-a-candle-business)
 
 ### Services
-- [Ecommerce advertising agency](https://www.brandscalinghacks.com/ecommerce-advertising)
-- [Ecommerce email marketing](https://www.brandscalinghacks.com/ecommerce-email-marketing)
-- [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
 
 ### Industries
 - [Marketing for consumer electronics](https://www.brandscalinghacks.com/for/electronics)

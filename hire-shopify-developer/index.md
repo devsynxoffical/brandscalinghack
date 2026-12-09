@@ -17,9 +17,7 @@ Hire a Shopify developer when your store needs changes your theme settings and a
         
         
         
-          
-## What our Shopify developers build
-
+          What our Shopify developers build
           Development work for DTC stores that sell through paid ads.
 
           
@@ -38,7 +36,7 @@ Bundle builders, quantity breaks and post-purchase offers that raise order value
 Removing or deferring heavy apps and scripts, image work and theme fixes on the pages with the most paid traffic.
 
 ### Apps and integrations
-[Klaviyo](https://www.brandscalinghacks.com/klaviyo-email-sms-agency), reviews, subscriptions, tracking and the Meta and TikTok sales channels set up and checked against real orders.
+[Klaviyo](https://www.brandscalinghacks.com/klaviyo-agency), reviews, subscriptions, tracking and the Meta and TikTok sales channels set up and checked against real orders.
 
 ### Migrations
 Moves to Shopify or [Shopify Plus](https://www.brandscalinghacks.com/shopify-plus-agency) with a redirect map and tracking rebuilt before launch.
@@ -46,9 +44,7 @@ Moves to Shopify or [Shopify Plus](https://www.brandscalinghacks.com/shopify-plu
           
           
         
-          
-## How hiring a Shopify developer through us works
-
+          How hiring a Shopify developer through us works
           Every project follows the same steps.
 
           - 1. [Brand Growth Audit](https://www.brandscalinghacks.com/book): store speed, product pages, checkout, tracking and the ads that feed the store.
@@ -62,9 +58,7 @@ Moves to Shopify or [Shopify Plus](https://www.brandscalinghacks.com/shopify-plu
           
           
         
-          
-## Freelance Shopify developer vs agency developer
-
+          Freelance Shopify developer vs agency developer
           Both can write good Shopify code. The difference is what sits around the code.
 
           
@@ -73,9 +67,7 @@ Moves to Shopify or [Shopify Plus](https://www.brandscalinghacks.com/shopify-plu
           
           
         
-          
-## What should you ask before you hire a Shopify developer?
-
+          What should you ask before you hire a Shopify developer?
           These questions separate developers who build pages from those who build sales.
 
           - Can you show stores you worked on, and what changed in conversion rate after?
@@ -89,9 +81,7 @@ Moves to Shopify or [Shopify Plus](https://www.brandscalinghacks.com/shopify-plu
           
           
         
-          
-## How much does it cost to hire a Shopify developer?
-
+          How much does it cost to hire a Shopify developer?
           Development work is quoted as a project once the scope is clear, after the free Brand Growth Audit. A single landing page and a full migration are very different amounts of work, so we do not publish fixed prices. Ongoing conversion work for brands that also run ads with us is part of a monthly fee. One clinical skincare store we work with reached a 5.25% store conversion rate in a $61,000 month.
 
           
@@ -157,24 +147,24 @@ Book a free Brand Growth Audit. We review your store and ads and scope the devel
 - [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
 
 ### Industries we scale
+- [Marketing for fitness brands](https://www.brandscalinghacks.com/for/fitness)
+- [Marketing for jewelry brands](https://www.brandscalinghacks.com/for/jewelry)
+- [Marketing for dropshipping stores](https://www.brandscalinghacks.com/for/dropshipping)
 - [Marketing for health and wellness](https://www.brandscalinghacks.com/for/health-wellness)
-- [Marketing for luxury and premium](https://www.brandscalinghacks.com/for/luxury)
-- [Marketing for pet brands](https://www.brandscalinghacks.com/for/pet-brands)
-- [Marketing for home goods](https://www.brandscalinghacks.com/for/home-goods)
 
 ### Markets we serve
+- [Ecommerce marketing in Austin](https://www.brandscalinghacks.com/locations/austin)
 - [Ecommerce marketing in Dallas](https://www.brandscalinghacks.com/locations/dallas)
 - [Ecommerce marketing in London and the UK](https://www.brandscalinghacks.com/locations/london)
 - [Ecommerce marketing in Toronto and Canada](https://www.brandscalinghacks.com/locations/toronto)
-- [Ecommerce marketing in Sydney and Australia](https://www.brandscalinghacks.com/locations/sydney)
 
 ### Free tools
+- [MER Calculator](https://www.brandscalinghacks.com/tools/mer-calculator)
 - [CAC Calculator](https://www.brandscalinghacks.com/tools/cac-calculator)
-- [LTV Calculator](https://www.brandscalinghacks.com/tools/ltv-calculator)
 
 ### Compare and research
+- [Shopify Free Trial: Length, Pricing, Setup](https://www.brandscalinghacks.com/shopify-free-trial)
 - [Shopify Alternatives for DTC Brands](https://www.brandscalinghacks.com/compare/shopify-alternatives)
-- [Shopify vs Etsy: Fees, Control and Growth](https://www.brandscalinghacks.com/compare/shopify-vs-etsy)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

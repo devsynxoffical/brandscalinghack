@@ -61,7 +61,7 @@ Always judge against your own break-even numbers, not against another brand's RO
         You cannot skip learning, but you can stop wasting the first month. This is the order we work in for new clients, with tracking, offers and landing pages fixed in the first 14 days and weekly creative testing from the first month.
 
         - 1. Work out your break-even CPA and [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) before you spend.
-- 2. Install the Meta pixel and [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) and check purchases against Shopify orders.
+- 2. Install the Meta pixel and [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) and check purchases against Shopify orders.
 - 3. Launch a small number of broad campaigns, so each ad set can gather purchases.
 - 4. Test several genuinely different creatives per week, not small edits of one ad.
 - 5. Fix the product page the ads send traffic to: speed, proof and a clear offer.
@@ -114,9 +114,9 @@ An experienced Meta ads agency for ecommerce can avoid common setup mistakes, fi
 - [eBay Dropshipping: Rules, Risks and Setup](https://www.brandscalinghacks.com/blog/ebay-dropshipping)
 
 ### Services
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
+- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
 - [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
-- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
-- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 
 ### Industries
 - [Marketing for dropshipping stores](https://www.brandscalinghacks.com/for/dropshipping)

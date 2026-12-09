@@ -25,7 +25,7 @@ ROAS measures revenue per dollar of ad spend. It says nothing about what that re
         
 ## Break-even ROAS by margin
 
-        [Break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) is 1 divided by your [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) before ad spend. Contribution margin here means what is left from each sale after product cost, shipping, packaging, payment fees and discounts. At break-even, ad spend uses up all of it.
+        [Break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) is 1 divided by your [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) before ad spend. Contribution margin here means what is left from each sale after product cost, shipping, packaging, payment fees and discounts. At break-even, ad spend uses up all of it.
 The table below is calculated, not surveyed. The last column shows the ROAS needed to keep 15% of revenue as profit after ads, which is 1 divided by (margin minus 0.15).
 
         
@@ -51,7 +51,7 @@ That does not mean you should run at 1.11x. Repeat revenue arrives later, so you
 
         [Retargeting campaigns](https://www.brandscalinghacks.com/blog/retargeting-for-dtc-brands) almost always report a higher ROAS than prospecting, because they reach people who already visited your store or added to cart. Many of those people would have bought anyway, so the ad gets credit for sales it did not fully create.
 Prospecting campaigns find new buyers, so their ROAS looks lower while doing more of the real growth work. If you judge both against one target, you will move budget toward retargeting, the reported ROAS will rise and new customer growth will quietly stall.
-Set separate expectations. Hold prospecting to a target based on new-customer economics, keep retargeting budgets small and capped, and judge the whole account on blended results. With broad [Advantage+ campaigns](https://www.brandscalinghacks.com/glossary/advantage-plus) mixing both audiences, check the new versus existing customer split in your reporting.
+Set separate expectations. Hold prospecting to a target based on new-customer economics, keep retargeting budgets small and capped, and judge the whole account on blended results. With broad [Advantage+ campaigns](https://www.brandscalinghacks.com/glossary/meta-ads-metrics) mixing both audiences, check the new versus existing customer split in your reporting.
 
         
         
@@ -60,8 +60,8 @@ Set separate expectations. Hold prospecting to a target based on new-customer ec
         
 ## Platform ROAS vs blended ROAS
 
-        Each ad platform reports the sales it believes it caused, using its own [attribution window](https://www.brandscalinghacks.com/glossary/attribution-window). When a shopper sees a Meta ad, then searches on Google and buys, both platforms may claim the same order. Platform ROAS added together often overstates the truth.
-Example arithmetic only: Meta reports $120,000 in revenue and Google reports $50,000, a combined $170,000 on $40,000 of total spend, or 4.25x. Shopify shows $140,000 in actual revenue. [Blended ROAS](https://www.brandscalinghacks.com/glossary/blended-roas), also called [MER](https://www.brandscalinghacks.com/glossary/mer), is $140,000 divided by $40,000, or 3.5x.
+        Each ad platform reports the sales it believes it caused, using its own [attribution window](https://www.brandscalinghacks.com/glossary/attribution). When a shopper sees a Meta ad, then searches on Google and buys, both platforms may claim the same order. Platform ROAS added together often overstates the truth.
+Example arithmetic only: Meta reports $120,000 in revenue and Google reports $50,000, a combined $170,000 on $40,000 of total spend, or 4.25x. Shopify shows $140,000 in actual revenue. Blended ROAS, also called MER, is $140,000 divided by $40,000, or 3.5x.
 Use platform ROAS to compare campaigns and ads inside one platform. Use blended ROAS to decide whether the business is making money and whether to raise total budget. When the two drift apart, trust the one that matches your bank account.
 
         
@@ -132,7 +132,7 @@ Meta, Google and other platforms each claim sales using their own attribution wi
 - [What Is ROAS?](https://www.brandscalinghacks.com/blog/what-is-roas): The formula, ROAS vs ROI and the basics behind this guide.
 - [Ecommerce ROAS Benchmarks](https://www.brandscalinghacks.com/benchmarks/ecommerce-roas): ROAS figures from our published case studies by niche.
 - [Break-Even ROAS Calculator](https://www.brandscalinghacks.com/tools/break-even-roas-calculator): Enter your margins to find your own break-even line.
-- [Blended ROAS](https://www.brandscalinghacks.com/glossary/blended-roas): Why total revenue over total spend is the number to trust.
+- [Blended ROAS](https://www.brandscalinghacks.com/glossary/attribution): Why total revenue over total spend is the number to trust.
 
       [Browse all ecommerce playbooks](https://www.brandscalinghacks.com/blog) | [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Explore 150+ verified case studies](https://www.brandscalinghacks.com/case-studies) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
 
@@ -145,9 +145,9 @@ Meta, Google and other platforms each claim sales using their own attribution wi
 - [Q4 Ad Strategy for Ecommerce Brands](https://www.brandscalinghacks.com/blog/q4-ecommerce-ads-strategy)
 
 ### Services
-- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
-- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 - [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
+- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 
 ### Industries
 - [Marketing for baby products](https://www.brandscalinghacks.com/for/baby-products)

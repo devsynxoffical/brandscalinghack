@@ -17,9 +17,7 @@ For most DTC brands, Meta is the better first channel because its conversion opt
         
         
         
-          
-## Meta vs TikTok for ecommerce at a glance
-
+          Meta vs TikTok for ecommerce at a glance
           This is a general comparison based on how the platforms work, not a statistic about either. Your results will depend on your product, offer and creative.
 
           
@@ -28,9 +26,7 @@ For most DTC brands, Meta is the better first channel because its conversion opt
           
           
         
-          
-## Audience and buying intent
-
+          Audience and buying intent
           Meta reaches almost every adult demographic and has years of purchase data behind its delivery system. When you optimize for purchases, it is very good at finding people who buy. That is why it remains the default acquisition engine for most Shopify brands.
 TikTok users are there to be entertained. That does not mean they do not buy, but the ad has to earn attention as content first. Products that are visual, demonstrable, giftable or a little surprising tend to do well. Products that need a lot of explanation, or are bought mainly by older customers, often find Meta easier.
 Neither platform captures existing demand the way search does. Both create demand, which is why creative quality matters so much on both.
@@ -41,9 +37,7 @@ Neither platform captures existing demand the way search does. Both create deman
           
           
         
-          
-## Creative style: what works on each
-
+          Creative style: what works on each
           On Meta, a mix of formats keeps performance stable: [UGC](https://www.brandscalinghacks.com/viral-creatives) testimonials, founder videos, problem and solution demos, static images with a sharp claim and catalog ads for [retargeting](https://www.brandscalinghacks.com/blog/retargeting-for-dtc-brands). Polished and native styles can both work.
 On TikTok, ads that look like ads tend to be skipped. Creator-led, sound-on vertical video with a hook in the first second performs best, and Spark Ads let you boost organic creator posts so the ad keeps the creator's handle and social proof.
 The practical difference is volume. TikTok creative tends to fatigue faster, so you need more new hooks per month. A structured system helps: we use a 45+ cell hook and angle matrix (5 angles x 3 hook styles x 3 formats) to keep both platforms supplied without guessing.
@@ -57,11 +51,9 @@ The practical difference is volume. TikTok creative tends to fatigue faster, so 
           
           
         
-          
-## Tracking and attribution
-
-          Meta's pixel combined with the [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) gives strong signal for optimization, and its attribution reporting is well understood. TikTok's pixel and Events API work on the same idea, but many brands find TikTok undercounts or overcounts depending on setup and view-through settings.
-Because TikTok often drives people who later search or come back directly, judge it on blended results as well as in-platform numbers. Watch total revenue against total ad spend ([MER](https://www.brandscalinghacks.com/glossary/mer)) when you add or pause TikTok budget, and compare new customer counts in Shopify.
+          Tracking and attribution
+          Meta's pixel combined with the [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) gives strong signal for optimization, and its attribution reporting is well understood. TikTok's pixel and Events API work on the same idea, but many brands find TikTok undercounts or overcounts depending on setup and view-through settings.
+Because TikTok often drives people who later search or come back directly, judge it on blended results as well as in-platform numbers. Watch total revenue against total ad spend ([MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis)) when you add or pause TikTok budget, and compare new customer counts in Shopify.
 
           
           
@@ -69,9 +61,7 @@ Because TikTok often drives people who later search or come back directly, judge
           
           
         
-          
-## Where TikTok Shop fits
-
+          Where TikTok Shop fits
           TikTok Shop lets people buy without leaving the app, and pairs with creator affiliates who earn commission on sales from their videos. For products with an impulse price point and strong demo value, this can remove friction that a website click adds.
 It also adds work: product listings, fulfilment standards, sample shipping to creators and affiliate management. Treat it as a separate channel with its own plan rather than a switch you flip. Our TikTok Shop work covers setup and creator affiliates; see the TikTok Shop agency page for how we approach it.
 
@@ -81,9 +71,7 @@ It also adds work: product listings, fulfilment standards, sample shipping to cr
           
           
         
-          
-## When to start each and how to split budget
-
+          When to start each and how to split budget
           For most brands we recommend this order: build a profitable Meta account first, with clean tracking, a working offer and a few proven creative angles. Once Meta is stable and you have a creative system producing new ads weekly, add TikTok as a test.
 A simple starting split is to keep the large majority of spend on the proven channel and ring-fence a fixed test budget for TikTok, for example 10% to 20% of total spend, for a set period. This is a planning rule of thumb, not a benchmark. Move more budget to TikTok only when blended MER holds or improves as TikTok spend rises.
 
@@ -96,9 +84,7 @@ A simple starting split is to keep the large majority of spend on the proven cha
           
           
         
-          
-## Common mistakes when running Meta and TikTok together
-
+          Common mistakes when running Meta and TikTok together
           Most problems we see when brands add TikTok come from treating it as a copy of Meta. The platforms reward different creative and need different patience, so the setup has to change too.
 The other frequent issue is judging TikTok too early or by the wrong number. A channel that looks weak in its own dashboard can still lift branded search and direct traffic, while a channel that looks strong in-platform may simply be claiming sales Meta would have made anyway. Decide your success measure before you launch, write it down and stick to it for the full test window.
 
@@ -166,10 +152,10 @@ Our Brand Growth Audit reviews your Meta account, creative and unit economics an
 ## Explore more
 
 ### Services
-- [TikTok Shop Agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 - [Google Shopping Ads](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 - [Ecommerce CRO Agency](https://www.brandscalinghacks.com/cro-agency)
-- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-agency)
+- [Affiliate Program Management](https://www.brandscalinghacks.com/dtc-affiliate-program-management)
 
 ### Free tools
 - [Break Even CPA Calculator](https://www.brandscalinghacks.com/tools/break-even-cpa-calculator)

@@ -6,7 +6,7 @@ Summary: Ecommerce marketing agency by industry: how we run Meta, TikTok and Sho
 [Home](https://www.brandscalinghacks.com/) / Industries we scale
 
         
-        Brand Scaling works as an [ecommerce marketing agency](https://www.brandscalinghacks.com/) by industry: we run accounts across 30+ niches, and the way we run Meta ads, TikTok, creative and the Shopify store changes with the category. These industry pages explain what is different for each one: the angles that sell, the compliance traps, the unit economics and the proof we can show.
+        Brand Scaling works as an [ecommerce marketing agency](https://www.brandscalinghacks.com/services) by industry: we run accounts across 30+ niches, and the way we run Meta ads, TikTok, creative and the Shopify store changes with the category. These industry pages explain what is different for each one: the angles that sell, the compliance traps, the unit economics and the proof we can show.
 Where we have published [case studies](https://www.brandscalinghacks.com/case-studies) for a niche, the page links to them. Where we do not, the page says so and uses agency-wide numbers instead, so you always know what is a verified result and what is our process.
 
         
@@ -16,9 +16,7 @@ Yes. The channels stay similar, but the angles, proof, compliance rules, margins
         
         
         
-          
-## Industries
-
+          Industries
           
           
           

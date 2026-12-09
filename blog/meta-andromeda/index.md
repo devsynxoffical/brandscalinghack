@@ -15,7 +15,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
 ## What is Meta Andromeda?
 
         Every time someone opens Instagram or Facebook, Meta has a few milliseconds to choose one ad from tens of millions of eligible ads. It cannot score all of them with its heaviest models, so the job is split in two: a retrieval step that quickly finds a few thousand plausible candidates for that specific person, and a ranking step that scores those candidates precisely and runs the auction.
-Andromeda is the new retrieval step. Meta announced it in the engineering post Meta Andromeda: Supercharging Advantage+ automation with the next-gen personalized ads retrieval engine on 2 December 2024. The key change is that retrieval itself became a large, personalised AI model running on Meta's own accelerator hardware, instead of a lighter heuristic filter. Meta reported higher ad quality and recall, and tied the system directly to [Advantage+ campaign](https://www.brandscalinghacks.com/glossary/advantage-plus) automation.
+Andromeda is the new retrieval step. Meta announced it in the engineering post Meta Andromeda: Supercharging Advantage+ automation with the next-gen personalized ads retrieval engine on 2 December 2024. The key change is that retrieval itself became a large, personalised AI model running on Meta's own accelerator hardware, instead of a lighter heuristic filter. Meta reported higher ad quality and recall, and tied the system directly to [Advantage+ campaign](https://www.brandscalinghacks.com/glossary/meta-ads-metrics) automation.
 In plain words: the first cut used to be rough and mostly driven by your targeting settings. Now the first cut is a model that already understands the person well, and it picks the ads whose creative is most likely to interest that person. Your creative is doing the targeting.
 
         
@@ -72,9 +72,9 @@ Before and after. Before: 12 ad sets, 3 creatives each, interest targeting per a
 2. Split concepts from iterations. Each week, two thirds new concepts (new hook, angle, format or person), one third iterations of last week's winners.
 3. Test inside one campaign. Launch new concepts in a single testing campaign with broad targeting so Meta compares them against each other on equal footing, then move winners into the scale campaign.
 4. Match the landing page to the ad. The hook on the video must continue above the fold on the page; a dedicated landing page per angle lifts conversion rate and tells the ranking models the click was a good one.
-5. Fix signal quality first. [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) with event match quality of 8 or higher, deduplicated with the pixel, so purchases feed the models rather than add to cart noise.
+5. Fix signal quality first. [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) with event match quality of 8 or higher, deduplicated with the pixel, so purchases feed the models rather than add to cart noise.
 6. Give it patience windows. Judge a concept after 3 to 5 days or 2 to 3 times target CPA in spend, whichever comes first; do not edit live ad sets daily.
-7. Read results on [MER](https://www.brandscalinghacks.com/glossary/mer), not platform ROAS. Blended marketing efficiency ratio and new customer CAC catch the double counting that broad campaigns and retargeting produce in platform reports.
+7. Read results on [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis), not platform ROAS. Blended marketing efficiency ratio and new customer CAC catch the double counting that broad campaigns and retargeting produce in platform reports.
 8. Refresh on a calendar. Put the Monday swipe file review and the Tuesday brief in the calendar; accounts that refresh by schedule rather than by panic have the flattest CPA curves.
 
         
@@ -95,7 +95,7 @@ Before you add creative volume, know your [break even ROAS](https://www.brandsca
 ## Is Meta Andromeda live? What it means in 2026
 
         Yes. Meta stated in its December 2024 engineering post that Andromeda powers ads retrieval for Advantage+ automation, and performance patterns across our partner accounts changed in the way the post predicts: consolidated, creatively diverse accounts scale; fragmented, duplicate heavy accounts stall. Every advertiser is affected; there is no setting to turn it on or off.
-What we can say with confidence as of 30 October 2026: creative diversity is the primary scaling lever, broad consolidated structures outperform segmented ones for most DTC brands, and cost controls remain useful for margin protection. What we avoid claiming: specific thresholds Meta has not published (an exact number of creatives, a precise similarity cut off). When Meta publishes more detail we update this page and change the date above.
+What we can say with confidence as of 30 October 2026: creative diversity is the primary scaling lever, broad consolidated structures outperform segmented ones for most [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands), and cost controls remain useful for margin protection. What we avoid claiming: specific thresholds Meta has not published (an exact number of creatives, a precise similarity cut off). When Meta publishes more detail we update this page and change the date above.
 If your account was built in 2022 and has not been restructured since, the fastest check is a [Brand Growth Audit](https://www.brandscalinghacks.com/book): we map your current structure against the Andromeda layout in the table above and show the creative gaps in your matrix before any spend changes.
 
         
@@ -152,9 +152,9 @@ Andromeda is the retrieval stage that shortlists candidate ads for a person. GEM
 - [Ecommerce Marketing Agency Cost Explained](https://www.brandscalinghacks.com/blog/how-much-does-a-dtc-agency-cost)
 
 ### Services
-- [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
 - [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
 - [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
+- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
 
 ### Industries
 - [Marketing for jewelry brands](https://www.brandscalinghacks.com/for/jewelry)

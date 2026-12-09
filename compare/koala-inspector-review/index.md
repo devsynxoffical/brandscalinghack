@@ -17,9 +17,7 @@ Koala Inspector is a Chrome extension that shows a Shopify store's best sellers,
         
         
         
-          
-## What does Koala Inspector show you?
-
+          What does Koala Inspector show you?
           Koala Apps describes Koala Inspector as a free Chrome extension for Shopify competitive research. It says the extension is used by 250,000+ merchants. On any Shopify store, it lists these features:
 
           - Best-seller identification: a store's top products ranked by estimated sales volume.
@@ -36,9 +34,7 @@ Koala Inspector is a Chrome extension that shows a Shopify store's best sellers,
           Source: Koala Apps: homepage, features and FAQ
 
         
-          
-## How much does Koala Inspector cost?
-
+          How much does Koala Inspector cost?
           Koala Inspector has a free plan and one paid plan, plus optional token packs. These are the prices on Koala's pricing page on 1 December 2026. That day the page also ran a [Black Friday](https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook) offer, valid until 2 December, of $11 a month for the first 3 months of Premium, then $22 a month. We list the regular price below.
 
           
@@ -51,9 +47,7 @@ Koala's pricing FAQ says Premium is month-to-month and can be cancelled at any t
           Source: Koala Inspector: Pricing page and pricing FAQ
 
         
-          
-## How do Koala Inspector tokens work?
-
+          How do Koala Inspector tokens work?
           Tokens are how Koala meters the deeper features. Its pricing FAQ says these features are always free, with no tokens needed: shop structure, app detection, theme detection, product browsing, best sellers, favorites and inspection history. The token-gated actions, as listed on 1 December 2026, cost:
 
           
@@ -71,9 +65,7 @@ A quick way to see whether Free is enough.
           Source: Koala Inspector pricing FAQ: What are tokens? Which features are free?
 
         
-          
-## Who is Koala Inspector for?
-
+          Who is Koala Inspector for?
           Koala Inspector suits anyone who browses competitor Shopify stores and wants quick answers: dropshippers looking for products, new store owners choosing a theme and apps, and marketers sizing up a category. The free plan alone covers best sellers, themes and apps, which is enough for many people.
 It is also useful for established brands in a narrower way. Seeing which reviews, upsell or subscription apps a competitor uses can inform your own store tests. Turning those ideas into conversion gains is the work of a [Shopify agency](https://www.brandscalinghacks.com/shopify-agency) or [ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency), with tests run on your own traffic.
 
@@ -83,9 +75,7 @@ It is also useful for established brands in a narrower way. Seeing which reviews
           
           
         
-          
-## What are Koala Inspector's limits, and what are the alternatives?
-
+          What are Koala Inspector's limits, and what are the alternatives?
           Koala's own site says it covers only the Shopify ecosystem. That is a strength for Shopify research and a limit if you also study Amazon or [TikTok Shop](https://www.brandscalinghacks.com/tiktok-shop-agency) sellers. Best sellers are ranked by estimated sales volume, so they are estimates, not store data. And the deeper features, traffic and ads, use tokens, so heavy research on the free plan runs out quickly.
 The table compares Koala with two other research tools on facts each published on 1 December 2026.
 
@@ -96,10 +86,8 @@ The table compares Koala with two other research tools on facts each published o
           Source: ShopHunter: homepage, Ecomhunt: Pricing page
 
         
-          
-## How does Koala Inspector fit a DTC ad workflow?
-
-          Koala is a research input, not a [growth engine](https://www.brandscalinghacks.com/growth). Use it to see what competitors sell and run, then test your own angle with ads. Once a product is live, judge it by your own numbers: [blended ROAS](https://www.brandscalinghacks.com/glossary/blended-roas), [MER](https://www.brandscalinghacks.com/glossary/mer) and [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin). The stores you inspect can show you what works for them, but your margin, creative and offer decide whether it works for you.
+          How does Koala Inspector fit a DTC ad workflow?
+          Koala is a research input, not a [growth engine](https://www.brandscalinghacks.com/growth). Use it to see what competitors sell and run, then test your own angle with ads. Once a product is live, judge it by your own numbers: [blended ROAS](https://www.brandscalinghacks.com/glossary/attribution), [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) and contribution margin. The stores you inspect can show you what works for them, but your margin, creative and offer decide whether it works for you.
 
           
           
@@ -152,7 +140,7 @@ It depends on the job. For revenue estimates and store tracking with hourly upda
 - [How to Find Winning Products in 2026](https://www.brandscalinghacks.com/blog/how-to-find-winning-products)
 - [ShopHunter Review: Shopify Sales Tracking for Product Research](https://www.brandscalinghacks.com/compare/shophunter-review)
 - [Ecomhunt Review: Curated Winning Products, Plans and Limits](https://www.brandscalinghacks.com/compare/ecomhunt-review)
-- [Blended ROAS: Blended return on ad spend](https://www.brandscalinghacks.com/glossary/blended-roas)
+- [Ecommerce Attribution: Blended ROAS, Attribution Windows and the Conversions API](https://www.brandscalinghacks.com/glossary/attribution)
 - [MER Calculator](https://www.brandscalinghacks.com/tools/mer-calculator)
 - [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
 
@@ -164,10 +152,10 @@ Book a free Brand Growth Audit. We compare your store and ads with your category
 ## Explore more
 
 ### Services
-- [TikTok Shop Agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 - [Google Shopping Ads](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 - [Ecommerce CRO Agency](https://www.brandscalinghacks.com/cro-agency)
-- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-agency)
+- [Affiliate Program Management](https://www.brandscalinghacks.com/dtc-affiliate-program-management)
 
 ### Free tools
 - [Break Even CPA Calculator](https://www.brandscalinghacks.com/tools/break-even-cpa-calculator)

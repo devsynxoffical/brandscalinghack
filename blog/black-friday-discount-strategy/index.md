@@ -25,7 +25,7 @@ This guide covers the offer itself: the math, the alternatives and how the offer
         
 ## The contribution margin math behind a discount
 
-        [Contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) per order is what is left from an order after the costs that only exist because the order happened: the product, getting it to the customer and the payment fee. Ad cost is left out here on purpose, because the point is to find out how much you can afford to pay for each order. Five formulas cover everything you need.
+        [Contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) per order is what is left from an order after the costs that only exist because the order happened: the product, getting it to the customer and the payment fee. Ad cost is left out here on purpose, because the point is to find out how much you can afford to pay for each order. Five formulas cover everything you need.
 
         - Margin before discount = price minus COGS minus shipping minus (price times the payment fee rate).
 - Discounted price = price times (1 minus the discount rate).
@@ -77,13 +77,13 @@ Bundle two or three products that are often bought together at a price below buy
 A free item added to the order costs you its COGS, not its retail price. A sample size, accessory or slow-moving product can carry a high perceived value at a low real cost. Make the gift visible in the creative and on the product page, not just at checkout.
 
 ### Tiered spend thresholds
-Offers such as a smaller saving above one spend level and a bigger saving above a higher one push customers to add items. Set the tiers just above your current [average order value](https://www.brandscalinghacks.com/glossary/aov) so the discount is earned by a bigger basket.
+Offers such as a smaller saving above one spend level and a bigger saving above a higher one push customers to add items. Set the tiers just above your current average order value so the discount is earned by a bigger basket.
 
 ### Free shipping thresholds
 If shipping is a large cost line, a free shipping threshold set above your normal order value both removes a common checkout objection and lifts basket size. It can stack with a modest percentage offer.
 
 ### Early access for subscribers
-Give [email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) subscribers the offer a day or two before it goes public. It rewards the list, grows sign-ups in the weeks before and moves orders to your cheapest channel. One of our published results, $112,866 in 13 days on $28,391 of spend, came from a brand that launched early BFCM offers.
+Give [email and SMS](https://www.brandscalinghacks.com/klaviyo-agency) subscribers the offer a day or two before it goes public. It rewards the list, grows sign-ups in the weeks before and moves orders to your cheapest channel. One of our published results, $112,866 in 13 days on $28,391 of spend, came from a brand that launched early BFCM offers.
 
       
         
@@ -159,9 +159,9 @@ On the date you announced, usually the end of Cyber Monday, which is November 30
 - [Questions to Ask a Meta Ads Agency](https://www.brandscalinghacks.com/blog/questions-to-ask-meta-ads-agency)
 
 ### Services
-- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
-- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
-- [Ecommerce advertising agency](https://www.brandscalinghacks.com/ecommerce-advertising)
+- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
+- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
+- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
 
 ### Industries
 - [Marketing for luxury and premium](https://www.brandscalinghacks.com/for/luxury)

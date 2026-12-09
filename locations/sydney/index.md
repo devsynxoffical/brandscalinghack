@@ -6,7 +6,7 @@ Summary: Ecommerce marketing agency Sydney brands can run remotely with a New Yo
 [Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / Sydney and Australia
 
         
-        If you are comparing options for an [ecommerce marketing agency](https://www.brandscalinghacks.com/) Sydney founders can trust with their ad spend, start with the time zone, because it shapes everything else. Brand Scaling is based in New York and has no office or team in Sydney or anywhere in Australia. We serve Australian brands remotely, and the working model is built around a large time gap rather than pretending it is not there.
+        If you are comparing options for an [ecommerce marketing agency](https://www.brandscalinghacks.com/services) Sydney founders can trust with their ad spend, start with the time zone, because it shapes everything else. Brand Scaling is based in New York and has no office or team in Sydney or anywhere in Australia. We serve Australian brands remotely, and the working model is built around a large time gap rather than pretending it is not there.
 We have not published an Australian client result, so the figures here are agency-wide. The rest of this page explains how the work runs for a brand selling to Australians.
 
         
@@ -16,11 +16,9 @@ Brand Scaling works with Australian brands remotely from New York. Sydney is 14 
         
         
         
-          
-## Working across a 14 to 16 hour gap
-
+          Working across a 14 to 16 hour gap
           Depending on daylight saving in each city, Sydney sits 14 to 16 hours ahead of New York. Our working day happens during your night. That sounds like a drawback, but for ad management it can work in your favour: budgets, new creative and campaign changes are handled while your store is quiet, and you wake up to the results.
-The model has three parts. A written report covers spend, revenue, [MER](https://www.brandscalinghacks.com/glossary/mer), the creatives that won and lost, and what we changed and why, and it is in your inbox before your morning. Messages sent during your day are answered in our next working morning. A weekly live call is scheduled in the overlap: New York late afternoon is Sydney early morning, and New York early morning is Sydney late evening, so you choose whichever suits your team.
+The model has three parts. A written report covers spend, revenue, [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis), the creatives that won and lost, and what we changed and why, and it is in your inbox before your morning. Messages sent during your day are answered in our next working morning. A weekly live call is scheduled in the overlap: New York late afternoon is Sydney early morning, and New York early morning is Sydney late evening, so you choose whichever suits your team.
 
           - Written report waiting for you each Sydney morning
 - Weekly video call in your early morning or late evening
@@ -31,9 +29,7 @@ The model has three parts. A written report covers spend, revenue, [MER](https:/
           
           
         
-          
-## AUD prices, GST and the real margin
-
+          AUD prices, GST and the real margin
           Australian consumers expect the price they see to be the price they pay, so prices are shown in AUD with GST included. GST is 10 percent, which means one eleventh of a GST-inclusive price goes to tax. On a A$110 order, the business keeps A$100 before product, freight and ad costs.
 We set [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) on the ex-GST figure and choose price points that look natural in AUD. Overseas brands selling low-value goods into Australia may also need to register for and collect GST at checkout, which is worth confirming with an accountant before scaling spend.
 
@@ -43,9 +39,7 @@ We set [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas
           
           
         
-          
-## Reversed seasons and the EOFY sale
-
+          Reversed seasons and the EOFY sale
           The Southern Hemisphere calendar changes the Q4 playbook. [Black Friday](https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook) and Cyber Monday arrive in late spring, just before summer, so the stock that sells is swimwear, outdoor gear, light clothing and travel products, not the winter coats a US brand is pushing. For brands that sell in both hemispheres, we build separate creative and offers for Australia rather than reusing the US BFCM campaign.
 Australia also has a second major sales window. The financial year ends on 30 June, and end-of-financial-year sales run through June, in the middle of winter. That gives Australian brands a mid-year peak with its own planning cycle, and we treat it as seriously as BFCM: offer planning in April, creative production in May and scaled spend through June. Boxing Day adds a third push after Christmas, during the summer holidays.
 
@@ -55,10 +49,8 @@ Australia also has a second major sales window. The financial year ends on 30 Ju
           
           
         
-          
-## Privacy, email consent and delivery
-
-          The Australian Privacy Act and its privacy principles govern how many businesses handle personal information, and the Spam Act requires consent for commercial [email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency). For a DTC brand that means clear consent on Klaviyo sign-up forms and an unsubscribe option in every message. On tracking we set up the [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) so ad platforms receive reliable purchase data.
+          Privacy, email consent and delivery
+          The Australian Privacy Act and its privacy principles govern how many businesses handle personal information, and the Spam Act requires consent for commercial [email and SMS](https://www.brandscalinghacks.com/klaviyo-agency). For a DTC brand that means clear consent on Klaviyo sign-up forms and an unsubscribe option in every message. On tracking we set up the [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) so ad platforms receive reliable purchase data.
 Distance is the other constant. Australia is large, and delivery times between capital cities and regional areas vary, so the delivery promise in your ads needs to be honest for the whole country. Overseas brands shipping internationally face long transit times, and we look at local fulfilment before scaling Australian spend.
 
           
@@ -67,9 +59,7 @@ Distance is the other constant. Australia is large, and delivery times between c
           
           
         
-          
-## Audit, phases and pricing
-
+          Audit, phases and pricing
           Every engagement starts with a [Brand Growth Audit](https://www.brandscalinghacks.com/book) with Gaurav, scheduled in your early morning or late evening. The four phases then run as normal: Foundation, Test, Optimize and Scale over the first 90 days and beyond. Pricing is quoted after the audit, as a retainer, a percentage of ad spend, a performance fee or a mix.
 
           
@@ -146,9 +136,9 @@ Meet Gaurav on a video call in your early morning or late evening. We review you
 - [Marketing for apparel and fashion](https://www.brandscalinghacks.com/for/apparel-fashion)
 
 ### Services
-- [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency)
 - [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer)
 - [Shopify Web Design](https://www.brandscalinghacks.com/shopify-web-design)
+- [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
 
 ### Guides
 - [Choosing a Google Ads Agency for DTC Brands](https://www.brandscalinghacks.com/blog/choose-google-ads-agency-dtc)

@@ -17,9 +17,7 @@ They do different jobs. Facebook and Instagram ads create demand by showing prod
         
         
         
-          
-## Facebook ads vs Google ads at a glance
-
+          Facebook ads vs Google ads at a glance
           A general comparison of how the platforms behave for a typical Shopify brand. It is not a statistic about either channel.
 
           
@@ -28,9 +26,7 @@ They do different jobs. Facebook and Instagram ads create demand by showing prod
           
           
         
-          
-## Demand creation vs demand capture
-
+          Demand creation vs demand capture
           Meta is a discovery platform. It finds likely buyers from behaviour and purchase signals and shows them an ad they did not ask for. If the creative and offer are strong, Meta can scale a brand that nobody is searching for yet. That is why most DTC growth stories start on Meta.
 Google works the other way. Someone searches for a product, a problem or your brand name, and Google shows ads that match. Intent is high, so conversion rates on branded and product searches are often strong, but volume is capped by how many people search. If nobody has heard of your product, there is little search demand to capture.
 The two feed each other. Meta ads make people curious, many of them later search your brand or product name, and Google catches that search. Cut Meta and branded search often falls a few weeks later.
@@ -41,9 +37,7 @@ The two feed each other. Meta ads make people curious, many of them later search
           
           
         
-          
-## Google Shopping and Performance Max for online stores
-
+          Google Shopping and Performance Max for online stores
           For ecommerce, the core Google formats are Shopping ads, which show product images, prices and your store name, and Performance Max, which uses your product feed and assets across Search, Shopping, YouTube, Display and Gmail in one campaign.
 
           - Your product feed is the foundation: accurate titles, clean images, correct prices and stock status matter more than clever bids.
@@ -57,9 +51,7 @@ The two feed each other. Meta ads make people curious, many of them later search
           
           
         
-          
-## Creative: where the work goes
-
+          Creative: where the work goes
           On Meta, creative is the main lever. The algorithm handles targeting; your job is to give it enough new angles, hooks and formats to find buyers. That is why we produce 30 to 50+ new ad creatives and angles a month for partner brands.
 On Google, the feed does most of the work in Shopping, and copy matters more than visuals in Search. Performance Max needs images, headlines and video, but the volume required is far lower than on Meta. The skill shifts from creative production to feed management, keyword control and bid strategy.
 That difference matters when you staff the channels. A great Meta buyer is not automatically a great Google Shopping manager, and the reverse is also true.
@@ -70,11 +62,9 @@ That difference matters when you staff the channels. A great Meta buyer is not a
           
           
         
-          
-## Attribution overlap: why the numbers add up to more than 100%
-
-          Each platform reports conversions using its own rules. A customer might see a Meta ad on Monday, search your brand on Thursday and click a Shopping ad before buying. Meta counts that sale under its [attribution window](https://www.brandscalinghacks.com/glossary/attribution-window). Google counts it too. Add the two dashboards together and you have more revenue than Shopify recorded.
-That is why the most reliable check is blended: total store revenue divided by total ad spend across all channels ([MER](https://www.brandscalinghacks.com/glossary/mer)), and new customers acquired against total spend. Use platform ROAS to optimize inside each platform, and blended numbers to decide how much to give each one.
+          Attribution overlap: why the numbers add up to more than 100%
+          Each platform reports conversions using its own rules. A customer might see a Meta ad on Monday, search your brand on Thursday and click a Shopping ad before buying. Meta counts that sale under its [attribution window](https://www.brandscalinghacks.com/glossary/attribution). Google counts it too. Add the two dashboards together and you have more revenue than Shopify recorded.
+That is why the most reliable check is blended: total store revenue divided by total ad spend across all channels ([MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis)), and new customers acquired against total spend. Use platform ROAS to optimize inside each platform, and blended numbers to decide how much to give each one.
 
           
           
@@ -82,10 +72,8 @@ That is why the most reliable check is blended: total store revenue divided by t
           
           
         
-          
-## How to budget for both
-
-          A practical approach for most DTC brands is to treat Meta as the growth budget and Google as the capture budget. Fund branded search and core Shopping campaigns so you do not lose high-intent buyers to competitors, then put most incremental spend where new demand is created.
+          How to budget for both
+          A practical approach for most [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) is to treat Meta as the growth budget and Google as the capture budget. Fund branded search and core Shopping campaigns so you do not lose high-intent buyers to competitors, then put most incremental spend where new demand is created.
 
           - Start Google with branded search and Shopping on your best sellers.
 - Keep the majority of growth spend on Meta while it scales profitably.
@@ -98,9 +86,7 @@ That is why the most reliable check is blended: total store revenue divided by t
           
           
         
-          
-## Which to prioritise for your product
-
+          Which to prioritise for your product
           The right balance depends heavily on whether people already search for what you sell. A quick way to check is to look at search suggestions and Google Shopping results for your product type. If you see plenty of competing listings, there is demand to capture. If you see almost nothing, you will have to create that demand first, and that is a job for Meta.
 
           - New or unusual products that solve a problem people do not search for: lead with Meta.
@@ -155,8 +141,7 @@ Often, yes. Meta ads make people aware of your brand, and some of them later sea
 - [Google Shopping Ads Agency for DTC Brands Running Paid Social](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 - [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
 - [Meta Ads vs TikTok Ads for Ecommerce: Where Should Your Budget Go?](https://www.brandscalinghacks.com/compare/meta-ads-vs-tiktok-ads)
-- [Attribution window: Conversion window](https://www.brandscalinghacks.com/glossary/attribution-window)
-- [Blended ROAS: Blended return on ad spend](https://www.brandscalinghacks.com/glossary/blended-roas)
+- [Ecommerce Attribution: Blended ROAS, Attribution Windows and the Conversions API](https://www.brandscalinghacks.com/glossary/attribution)
 - [MER Calculator](https://www.brandscalinghacks.com/tools/mer-calculator)
 
         
@@ -167,10 +152,10 @@ In a Brand Growth Audit we look at your Meta and Google accounts together, check
 ## Explore more
 
 ### Services
-- [TikTok Shop Agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 - [Google Shopping Ads](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 - [Ecommerce CRO Agency](https://www.brandscalinghacks.com/cro-agency)
-- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-agency)
+- [Affiliate Program Management](https://www.brandscalinghacks.com/dtc-affiliate-program-management)
 
 ### Free tools
 - [Break Even CPA Calculator](https://www.brandscalinghacks.com/tools/break-even-cpa-calculator)

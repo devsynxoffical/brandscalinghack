@@ -7,7 +7,7 @@ Summary: Free CTR calculator. Enter impressions and clicks to get click-through 
 
         By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-01
 
-        This CTR calculator turns impressions and clicks into [click-through rate](https://www.brandscalinghacks.com/glossary/ctr). Add your ad spend and it also returns CPC and CPM, the two costs that sit on either side of CTR.
+        This CTR calculator turns impressions and clicks into [click-through rate](https://www.brandscalinghacks.com/glossary/meta-ads-metrics). Add your ad spend and it also returns CPC and CPM, the two costs that sit on either side of CTR.
 CTR shows how well an ad stops the right people and makes them click. On its own it does not tell you whether the ad sells: a curiosity hook can win clicks from people who never buy. Use CTR to compare creative, and judge ads on cost per purchase.
 
         
@@ -20,9 +20,7 @@ CTR, or click-through rate, is clicks divided by impressions, multiplied by 100.
 Inputs: Impressions, Clicks, Ad spend (optional) ($). The calculator runs in your browser; nothing is stored.
 
         
-          
-## What is the CTR formula?
-
+          What is the CTR formula?
           CTR = clicks / impressions x 100
 CPC = ad spend / clicks
 CPM = ad spend / impressions x 1,000
@@ -34,9 +32,7 @@ CPC = CPM / (CTR x 1,000)
           
           
         
-          
-## Worked example: 50,000 impressions
-
+          Worked example: 50,000 impressions
           An ad is shown 50,000 times and gets 750 clicks. CTR is 750 / 50,000 = 1.5%. The ad spent $600, so CPC is $600 / 750 = $0.80, and CPM is $600 / 50,000 x 1,000 = $12.00.
 If a new creative lifted CTR to 2.0% at the same CPM, the same $600 would buy 1,000 clicks and CPC would fall to $0.60. That is why creative is usually the fastest way to lower click costs on Meta and TikTok.
 
@@ -46,9 +42,7 @@ If a new creative lifted CTR to 2.0% at the same CPM, the same $600 would buy 1,
           
           
         
-          
-## What is a good CTR for ecommerce ads?
-
+          What is a good CTR for ecommerce ads?
           It depends on the platform, the placement, the audience and how the platform counts a click, so compare against your own account rather than a published average. Look at CTR by ad within the same campaign: the ads with clearly higher CTR at a similar CPM usually show you which hooks and angles to make more of. Then check that those ads also convert, because CTR without purchases is wasted spend.
 
           
@@ -57,9 +51,7 @@ If a new creative lifted CTR to 2.0% at the same CPM, the same $600 would buy 1,
           
           
         
-          
-## How to improve CTR
-
+          How to improve CTR
           Most CTR gains come from the first seconds of the ad.
 
           - 1. Test new hooks: the first line of text and the first two seconds of video.
@@ -73,9 +65,7 @@ If a new creative lifted CTR to 2.0% at the same CPM, the same $600 would buy 1,
           
           
         
-          
-## CTR vs conversion rate: which matters more?
-
+          CTR vs conversion rate: which matters more?
           CTR measures the ad; conversion rate measures the page and the offer. An ad with a high CTR and a low conversion rate is often promising something the product page does not deliver. Track both, and judge the pair on cost per purchase against your break-even CPA.
 
           
@@ -102,14 +92,14 @@ At the same CPM, CPC equals CPM divided by CTR times 1,000. So doubling CTR halv
 CTR is clicks divided by impressions, so it measures how well the ad earns a click. Conversion rate is orders divided by sessions or clicks, so it measures how well the product page and offer turn visitors into buyers. Both feed cost per purchase, so track them together.
 
 ### Why is my CTR dropping?
-The usual reason is [creative fatigue](https://www.brandscalinghacks.com/glossary/creative-fatigue): the same people have seen the ad several times and stop clicking. Rising frequency alongside falling CTR is the sign. Other causes include broader or colder audiences, seasonal competition and changes to placements. Fresh hooks and angles are the main fix.
+The usual reason is creative fatigue: the same people have seen the ad several times and stop clicking. Rising frequency alongside falling CTR is the sign. Other causes include broader or colder audiences, seasonal competition and changes to placements. Fresh hooks and angles are the main fix.
 
         
 ## Related
 - [Free Ecommerce Calculators for DTC Brands](https://www.brandscalinghacks.com/tools)
 - [CPC Calculator](https://www.brandscalinghacks.com/tools/cpc-calculator)
 - [Ecommerce Conversion Rate Calculator](https://www.brandscalinghacks.com/tools/conversion-rate-calculator)
-- [Creative fatigue: Ad fatigue](https://www.brandscalinghacks.com/glossary/creative-fatigue)
+- [Meta Ads Metrics and Terms for Ecommerce Brands](https://www.brandscalinghacks.com/glossary/meta-ads-metrics)
 - [Performance Creative Agency for Ecommerce Ad Accounts](https://www.brandscalinghacks.com/creative-strategy-agency)
 - [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
 
@@ -142,8 +132,8 @@ Book a free Brand Growth Audit. We work through your margins, fees and ad number
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
-- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
-- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
+- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
 
 ### Guides
 - [Pinterest Ads for Ecommerce Brands](https://www.brandscalinghacks.com/blog/pinterest-ads)

@@ -47,7 +47,7 @@ Creatives Scripts Ideas:
 ## Guides behind this result
 - [How to Scale UGC Production](https://www.brandscalinghacks.com/blog/scale-ugc-production)
 - [What Is ROAS? Formula and Benchmarks](https://www.brandscalinghacks.com/blog/what-is-roas)
-- [Meta Ads Library: $376K Case Study](https://www.brandscalinghacks.com/blog/meta-ads-library)
+- [DTC Brands: What They Are and How They Grow](https://www.brandscalinghacks.com/blog/dtc-brands)
 
         
 ## Related Skincare & Beauty Case Studies
@@ -56,7 +56,9 @@ Creatives Scripts Ideas:
 - [Skincare Case Study: €118K in One Month](https://www.brandscalinghacks.com/cases/118k-first-month-scaling-uk-skincare-brand)
 - [Skincare Case Study: $115,416 in 20 Days at 4.39x ROAS on $26,271 Ad Spend](https://www.brandscalinghacks.com/cases/skincare-case-study-115416-in-20-days)
 
-        [All Skincare & Beauty case studies](https://www.brandscalinghacks.com/case-studies/skincare-beauty) | [All case studies](https://www.brandscalinghacks.com/case-studies) | [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Ecommerce growth agency](https://www.brandscalinghacks.com/growth) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
+        [All Skincare & Beauty case studies](https://www.brandscalinghacks.com/case-studies/skincare-beauty) | [All case studies](https://www.brandscalinghacks.com/case-studies) | [Ecommerce growth agency](https://www.brandscalinghacks.com/growth) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
+
+        Services behind this result: [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency) | [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

@@ -20,9 +20,7 @@ Etsy charges a $0.20 listing fee per listing and a 6.5% transaction fee on the t
 Inputs: Item price ($), Shipping charged to the buyer ($), Item cost (materials and labor) ($), Your shipping cost ($), Listing fee ($), Transaction fee (%), Payment processing fee (US default) (%), Payment processing fixed fee ($), Offsite Ads fee, if the sale came from one (%). The calculator runs in your browser; nothing is stored.
 
         
-          
-## What fees does Etsy charge sellers?
-
+          What fees does Etsy charge sellers?
           These are the main fees listed in Etsy's help center, checked on 1 December 2026.
 
           
@@ -32,9 +30,7 @@ Inputs: Item price ($), Shipping charged to the buyer ($), Item cost (materials 
           Source: Etsy Help: Etsy Fee Basics, Etsy Help: What are the Fees and Taxes for Selling on Etsy?, Etsy Help: Payment processing fees
 
         
-          
-## How are Etsy fees calculated?
-
+          How are Etsy fees calculated?
           Order total = item price + shipping charged
 Transaction fee = order total x 6.5%
 Processing fee = order total x 3% + $0.25 (US; other countries differ)
@@ -47,9 +43,7 @@ Profit = order total - all fees - item cost - your shipping cost
           
           
         
-          
-## Worked example: a $40 item with $5 shipping
-
+          Worked example: a $40 item with $5 shipping
           The order total is $45. The transaction fee is 6.5% of $45, which is $2.93, and the listing fee is $0.20, so Etsy's fixed fees total $3.13 before processing. US payment processing adds 3% of $45 plus $0.25, which is $1.60, so total Etsy fees are $4.73. With $12 of item cost and $5 of shipping cost, profit is $23.28, a 51.7% margin on the order total.
 If the sale came through Offsite Ads at 15%, a further $6.75 would come off, cutting profit to $16.53.
 
@@ -59,9 +53,7 @@ If the sale came through Offsite Ads at 15%, a further $6.75 would come off, cut
           
           
         
-          
-## How to keep more of each Etsy sale
-
+          How to keep more of each Etsy sale
           You cannot avoid the core fees, but you can price and plan around them.
 
           - 1. Price with all fees included, not just the item cost.
@@ -75,10 +67,8 @@ If the sale came through Offsite Ads at 15%, a further $6.75 would come off, cut
           
           
         
-          
-## Etsy fees vs running your own Shopify store
-
-          Etsy brings buyers who are already browsing, and charges per listing and per sale for that access. A Shopify store charges a monthly plan and payment fees but no marketplace transaction fee, and the customer data is yours. The trade-off is that you must bring every visitor yourself, usually with paid ads, which is where most DTC brands spend their marketing money.
+          Etsy fees vs running your own Shopify store
+          Etsy brings buyers who are already browsing, and charges per listing and per sale for that access. A Shopify store charges a monthly plan and payment fees but no marketplace transaction fee, and the customer data is yours. The trade-off is that you must bring every visitor yourself, usually with paid ads, which is where most [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) spend their marketing money.
 
           
           
@@ -144,8 +134,8 @@ Book a free Brand Growth Audit. We work through your margins, fees and ad number
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
-- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
-- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
+- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 
 ### Guides
 - [How to Start an Online Boutique](https://www.brandscalinghacks.com/blog/how-to-start-an-online-boutique)

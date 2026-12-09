@@ -16,9 +16,7 @@ Scale a dropshipping store by proving one product first, then putting budget beh
         
         
         
-          
-## Product testing: finding a winner worth scaling
-
+          Product testing: finding a winner worth scaling
           Most dropshipping stores do not fail on ads, they fail on product. A winning product solves a clear problem, can be shown working in a few seconds of video, has a price that supports a healthy margin after ad costs, and is not already sold on every other store at half the price.
 We test products in short, structured rounds: a few creatives per product, a small fixed budget and a clear kill rule based on cost per purchase and margin. Products that pass get more angles and budget. Products that fail get cut quickly so spend moves to the next test.
 
@@ -32,9 +30,7 @@ We test products in short, structured rounds: a few creatives per product, a sma
           
           
         
-          
-## How do you build a dropshipping store that can scale?
-
+          How do you build a dropshipping store that can scale?
           General stores can find a winner, but they struggle to scale it. Buyers trust a store that looks like it specialises in their problem, and Meta's delivery tends to reward a consistent product story. Once a product proves itself, we usually move it to a niched store or rebuild the existing one around it: one category, a clear brand name, product photography that matches, and pages that answer real questions.
 Niching also opens up AOV. A store built around one problem can sell the natural add-ons, which turns a single-product store into something with repeat customers and bundle offers.
 
@@ -44,9 +40,7 @@ Niching also opens up AOV. A store built around one problem can sell the natural
           
           
         
-          
-## Winning angles and creative for dropshipping
-
+          Winning angles and creative for dropshipping
           Creative is the main targeting lever in broad campaigns, so a [dropshipping store](https://www.brandscalinghacks.com/case-studies/dropshipping-dtc)'s results track its creative volume closely. We ship 30 to 50+ new creatives a month from a 45+ cell hook and angle matrix, and we research competitors through the [Meta Ads Library](https://www.brandscalinghacks.com/blog/meta-ads-library) to see which angles are already proven in the market.
 
           - Problem-solution demo filmed on a phone, with the problem shown first
@@ -60,9 +54,7 @@ Niching also opens up AOV. A store built around one problem can sell the natural
           
           
         
-          
-## Broad campaigns, offers and funnel
-
+          Broad campaigns, offers and funnel
           Our scaling structure for dropshipping is simple on purpose: a small number of broad campaigns, often Advantage+, with creative doing the targeting, and budget raised in steady 20 to 30% steps. A simple funnel (ad to product page to checkout, with a post-purchase upsell) usually beats a complicated one.
 Offers lean on bundles and quantity breaks rather than deep discounts, and we watch margin closely, because a store can grow revenue while losing money. One store scaled to $185,936 in 21 days at a 56% profit margin; another hit $148K in a single day on the way to a $294K month at 37% net margin. A Q4 run-up delivered $449,221 in 49 days for a newer client.
 
@@ -72,10 +64,8 @@ Offers lean on bundles and quantity breaks rather than deep discounts, and we wa
           
           
         
-          
-## Channel mix for dropshipping stores
-
-          Meta carries the large majority of spend for most stores we run. TikTok is a strong second channel for products with a visual demo, and [TikTok Shop](https://www.brandscalinghacks.com/tiktok-shop-agency) can work for impulse price points. [Google Shopping](https://www.brandscalinghacks.com/google-shopping-ads-agency) becomes useful once a niched store has branded searches and a clean feed. [Email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) are often missing entirely in dropshipping, and adding abandoned cart, post-purchase and win-back flows is one of the fastest ways to lift blended margin.
+          Channel mix for dropshipping stores
+          Meta carries the large majority of spend for most stores we run. TikTok is a strong second channel for products with a visual demo, and [TikTok Shop](https://www.brandscalinghacks.com/tiktok-shop-agency) can work for impulse price points. [Google Shopping](https://www.brandscalinghacks.com/google-shopping-ads-agency) becomes useful once a niched store has branded searches and a clean feed. [Email and SMS](https://www.brandscalinghacks.com/klaviyo-agency) are often missing entirely in dropshipping, and adding abandoned cart, post-purchase and win-back flows is one of the fastest ways to lift blended margin.
 
           
           
@@ -83,9 +73,7 @@ Offers lean on bundles and quantity breaks rather than deep discounts, and we wa
           
           
         
-          
-## Fix fulfilment before you add budget
-
+          Fix fulfilment before you add budget
           Scaling ads on top of weak fulfilment creates chargebacks, refunds and bad reviews that slow the account down later. Before the Scale phase we check the parts of the business that ads cannot fix.
 
           - Shipping times stated honestly on the product page and in order emails
@@ -98,9 +86,7 @@ Offers lean on bundles and quantity breaks rather than deep discounts, and we wa
           
           
         
-          
-## How our dropshipping ads agency works with stores
-
+          How our dropshipping ads agency works with stores
           We start with a [Brand Growth Audit](https://www.brandscalinghacks.com/book) with Gaurav: product, margin, supplier and shipping times, ad account and creative. Then we run the four phases: Foundation (days 1 to 14) for tracking, offer and store; Test (days 15 to 45) for products and angles; Optimize (days 45 to 90) for conversion rate, AOV and ROAS; and Scale (90+) with budget steps, cost caps and 40+ assets a month. Pricing is quoted after the audit; common models are a retainer, a percentage of spend, a performance fee or a mix. Most stores we take on already spend at least $10K to $20K a month on ads.
 
           
@@ -142,7 +128,7 @@ It depends on your margin after product cost, shipping and fees. Our published d
 Enough to find a winner, but not so many that each gets too little budget to judge. We prefer testing a few products properly, each with several creatives and a clear kill rule, over testing dozens with one ad each. A product that fails with three strong angles is rarely saved by a fourth.
 
 ### Should a dropshipping store use broad targeting or interests?
-Broad targeting, in most cases. Meta's delivery system finds buyers based on the creative and conversion data, so interest stacks usually add cost without improving results. We run consolidated broad or [Advantage+ campaigns](https://www.brandscalinghacks.com/glossary/advantage-plus) and let creative do the targeting work, which is how most of our published dropshipping accounts scaled.
+Broad targeting, in most cases. Meta's delivery system finds buyers based on the creative and conversion data, so interest stacks usually add cost without improving results. We run consolidated broad or [Advantage+ campaigns](https://www.brandscalinghacks.com/glossary/meta-ads-metrics) and let creative do the targeting work, which is how most of our published dropshipping accounts scaled.
 
 ### How do you scale a dropshipping store without losing margin?
 Raise budgets in steady 20 to 30% steps, use cost caps once there is enough data, keep creative fresh so frequency does not climb, and lift AOV with bundles and post-purchase upsells. We report profit, not just revenue, because a store can show strong ROAS and still lose money after returns, fees and shipping.

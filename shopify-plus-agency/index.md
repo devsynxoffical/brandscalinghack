@@ -7,7 +7,7 @@ Summary: Shopify Plus agency for DTC brands that need growth, not just a build: 
 
         By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-30
 
-        Brand Scaling is a Shopify Plus agency for DTC brands that already sell at volume and want profitable growth. We are a growth agency, not a theme development studio: we run Meta, TikTok and Google ads, produce the ad creative, and improve the store, including the parts of checkout that Shopify Plus lets you customize. For heavy custom app work or a platform migration, we work alongside your developer.
+        Brand Scaling is a Shopify Plus agency for [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) that already sell at volume and want profitable growth. We are a growth agency, not a theme development studio: we run Meta, TikTok and Google ads, produce the ad creative, and improve the store, including the parts of checkout that Shopify Plus lets you customize. For heavy custom app work or a platform migration, we work alongside your developer.
 Our partners typically do $20K to $2M+ a month in revenue and spend at least $10,000 to $20,000 a month on ads. The fee is quoted after a free [Brand Growth Audit](https://www.brandscalinghacks.com/book), and the first 14 days go to tracking, the offer and the landing pages before budgets grow.
 
         
@@ -17,9 +17,7 @@ A Shopify Plus agency helps high-volume brands get more from Shopify's enterpris
         
         
         
-          
-## Key facts
-
+          Key facts
           The essentials in one table. Updated 29 November 2026 by Gaurav Kapoor, founder of Brand Scaling. Agency: Brand Scaling, 27 W 24th Street, Suite 702, New York, NY 10010; pricing is a monthly fee quoted after the free audit, plus your own ad spend.
 
           
@@ -28,9 +26,7 @@ A Shopify Plus agency helps high-volume brands get more from Shopify's enterpris
           
           
         
-          
-## When a brand needs a Shopify Plus agency
-
+          When a brand needs a Shopify Plus agency
           Shopify Plus is Shopify's plan for high-volume merchants. Moving to Plus does not grow revenue by itself; it gives more control over checkout, automation and selling in more markets. The brands that get value from a Plus agency are the ones whose growth is limited by conversion and acquisition, not by the platform.
 
           
@@ -39,16 +35,14 @@ A Shopify Plus agency helps high-volume brands get more from Shopify's enterpris
           
           
         
-          
-## What we run for Shopify Plus brands
-
+          What we run for Shopify Plus brands
           The same growth system we run for every partner, adjusted for the scale and the extra control Plus gives:
 
           
           
           
 ### Paid acquisition at scale
-Meta as the main engine on broad and [Advantage+ campaigns](https://www.brandscalinghacks.com/glossary/advantage-plus), TikTok for creator-led discovery and [Google Shopping](https://www.brandscalinghacks.com/google-shopping-ads-agency) for search demand. Budgets rise about 20% at a time while blended [MER](https://www.brandscalinghacks.com/glossary/mer) and new-customer CAC hold.
+Meta as the main engine on broad and [Advantage+ campaigns](https://www.brandscalinghacks.com/glossary/meta-ads-metrics), TikTok for creator-led discovery and [Google Shopping](https://www.brandscalinghacks.com/google-shopping-ads-agency) for search demand. Budgets rise about 20% at a time while blended [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) and new-customer CAC hold.
 
 ### Creative volume
 30 to 50+ new ad creatives a month, briefed from a 45+ cell hook and angle matrix, so the account never depends on a few tired ads.
@@ -57,14 +51,12 @@ Meta as the main engine on broad and [Advantage+ campaigns](https://www.brandsca
 Plus lets brands customize checkout. We use that for trust signals, offers and upsells that lift order value, and test each change on revenue per session.
 
 ### Retention
-[Klaviyo email](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) and SMS flows built on Shopify data, so the second order does not depend on more ad spend.
+[Klaviyo email](https://www.brandscalinghacks.com/klaviyo-agency) and SMS flows built on Shopify data, so the second order does not depend on more ad spend.
 
           
           
         
-          
-## Published results
-
+          Published results
           These results come from client ad accounts and stores and are published as [case studies](https://www.brandscalinghacks.com/case-studies). They are not specific to Shopify Plus, and we say so.
 
           - $2.3M in sales at 11.6x ROAS on $200K of Meta spend in a full year for a DTC brand.
@@ -76,9 +68,7 @@ Plus lets brands customize checkout. We use that for trust signals, offers and u
           
           
         
-          
-## How Shopify Plus agency pricing works
-
+          How Shopify Plus agency pricing works
           Shopify charges for the Plus plan itself; that is separate from any agency. Our fee is a monthly amount quoted after the free Brand Growth Audit, sometimes combined with a share of ad spend, and your ad spend is paid directly to the platforms. Partners typically spend at least $10,000 to $20,000 a month on ads.
 
           
@@ -87,15 +77,13 @@ Plus lets brands customize checkout. We use that for trust signals, offers and u
           
           
         
-          
-## Shopify Plus migration: moving without losing sales
-
+          Shopify Plus migration: moving without losing sales
           A move to Shopify Plus, from standard Shopify or from another platform such as WooCommerce, is a development project with a marketing risk: rankings, ad tracking and email flows can break on launch day. We plan the migration around the revenue it has to protect.
 
           - 1. Audit: products, customers, order history, apps, integrations and every URL that gets search or ad traffic.
 - 2. Redirect map: each old URL sent to its new Shopify URL with a 301 redirect, so search rankings carry over.
 - 3. Build and data import on a staging store, with checkout, discounts and taxes tested.
-- 4. Tracking rebuilt before launch: Meta pixel and [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api), Google tags and Klaviyo events.
+- 4. Tracking rebuilt before launch: Meta pixel and [Conversions API](https://www.brandscalinghacks.com/glossary/attribution), Google tags and Klaviyo events.
 - 5. Launch at a quiet trading time, then check orders, redirects and tracking against the old store for the first weeks.
 
           
@@ -103,9 +91,7 @@ Plus lets brands customize checkout. We use that for trust signals, offers and u
           
           
         
-          
-## Shopify Plus fees vs agency fees
-
+          Shopify Plus fees vs agency fees
           There are two separate costs. Shopify charges the Plus platform fee, which depends on the contract term and includes a variable fee for high-volume merchants; check the current amount on Shopify's own Plus pricing page, because it changes. The agency fee covers the work: for us, a monthly fee quoted after the free Brand Growth Audit, with migration or build work quoted as a project. Your ad spend is paid directly to Meta, TikTok and Google.
 
           
@@ -115,14 +101,12 @@ Plus lets brands customize checkout. We use that for trust signals, offers and u
           Source: Shopify Plus pricing
 
         
-          
-## How to choose a Shopify Plus agency
-
+          How to choose a Shopify Plus agency
           Decide first whether you need a build or growth. For growth, ask for case studies with ad spend shown, who makes the creative, how profit is reported and what happens in the first 30 days.
 
           - Verified results from real ad accounts, with spend visible
 - In-house creative production and a weekly testing cadence
-- Reporting on MER, new-customer CAC and [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin), not only ROAS
+- Reporting on MER, new-customer CAC and contribution margin, not only ROAS
 - A clear split of work with your developer for custom builds
 
           
@@ -179,12 +163,12 @@ Book a free audit with Gaurav. We review your ad account, creative, Shopify Plus
 ## Explore more
 
 ### Related services
-- [Ecommerce Advertising](https://www.brandscalinghacks.com/ecommerce-advertising)
-- [Email Marketing](https://www.brandscalinghacks.com/ecommerce-email-marketing)
+- [Ecommerce PPC](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 - [Shopify Migration](https://www.brandscalinghacks.com/shopify-migration-agency)
 - [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency)
 - [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer)
 - [Shopify Web Design](https://www.brandscalinghacks.com/shopify-web-design)
+- [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
 
 ### Industries we scale
 - [Marketing for fitness brands](https://www.brandscalinghacks.com/for/fitness)

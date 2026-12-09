@@ -163,9 +163,9 @@ It is a separate commission for orders from ads that use a creator's video, incl
 - [DTC Growth Agency vs Meta Ads Agency](https://www.brandscalinghacks.com/blog/dtc-growth-agency-vs-meta-ads-agency)
 
 ### Services
-- [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
-- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
-- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
+- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
+- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 
 ### Industries
 - [Marketing for subscription boxes](https://www.brandscalinghacks.com/for/subscription-boxes)

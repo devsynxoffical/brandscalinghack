@@ -7,7 +7,7 @@ Summary: Free ecommerce conversion rate calculator. Enter sessions, orders and A
 
         By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-11
 
-        This ecommerce conversion rate calculator shows how well your store turns visits into orders, and what a small improvement is worth in revenue. Enter sessions, orders and [average order value](https://www.brandscalinghacks.com/glossary/aov). It returns your conversion rate, your revenue per session and the extra monthly revenue you would earn if conversion rate rose by 0.5 percentage points.
+        This ecommerce conversion rate calculator shows how well your store turns visits into orders, and what a small improvement is worth in revenue. Enter sessions, orders and [average order value](https://www.brandscalinghacks.com/glossary/ecommerce-kpis). It returns your conversion rate, your revenue per session and the extra monthly revenue you would earn if conversion rate rose by 0.5 percentage points.
 Conversion rate is the multiplier behind every channel. When more visitors buy, every ad dollar, email and creator post earns more. Seeing the value of half a point in real dollars makes it easier to decide whether to spend the next month on new ads or on the store.
 
         
@@ -20,9 +20,7 @@ Divide orders by sessions for the same period and multiply by 100. A store with 
 Inputs: Sessions, Orders, Average order value ($). The calculator runs in your browser; nothing is stored.
 
         
-          
-## How to use the conversion rate calculator
-
+          How to use the conversion rate calculator
           Use a full month of data so weekday and weekend patterns even out. Pull all three figures from the same source, ideally Shopify analytics, for the same dates.
 
           - Sessions: total visits to your store in the period. Shopify counts sessions rather than unique visitors.
@@ -34,9 +32,7 @@ Inputs: Sessions, Orders, Average order value ($). The calculator runs in your b
           
           
         
-          
-## The conversion rate formula with a worked example
-
+          The conversion rate formula with a worked example
           Conversion rate = orders / sessions
 Revenue per session = conversion rate x AOV
 Ecommerce revenue formula: revenue = sessions x conversion rate x AOV
@@ -50,9 +46,7 @@ That is 300 extra orders without spending another dollar on ads. Over a year, th
           
           
         
-          
-## Checkout conversion rate: how to calculate it
-
+          Checkout conversion rate: how to calculate it
           Checkout conversion rate measures only the last step: of the shoppers who started checkout, how many finished an order. Use the same calculator with checkout sessions in place of all sessions.
 Checkout conversion rate = orders / sessions that reached checkout
 Example: 1,200 sessions reached checkout and 780 orders were placed, which gives 780 / 1,200 = 65%. The other 35% left at the payment, shipping or account step. Shopify's conversion rate breakdown shows how many sessions reached checkout, so you can track this figure month by month.
@@ -64,11 +58,9 @@ A low checkout rate points at shipping costs shown too late, forced account crea
           
           
         
-          
-## How to read the result
-
+          How to read the result
           Compare your conversion rate with your own history, not a number from a forum. Conversion rate depends heavily on price point, traffic source and device mix. A store selling $300 products to cold TikTok traffic will convert differently from one selling $25 refills to email subscribers.
-Revenue per session is often the better single measure, because it captures both conversion rate and AOV. If a change raises conversion rate but cuts AOV, revenue per session tells you whether you actually came out ahead. Our glossary entry at /glossary/conversion-rate explains how to segment the number by traffic source and device.
+Revenue per session is often the better single measure, because it captures both conversion rate and AOV. If a change raises conversion rate but cuts AOV, revenue per session tells you whether you actually came out ahead. Our glossary entry at /glossary/ecommerce-kpis explains how to segment the number by traffic source and device.
 
           
           
@@ -76,9 +68,7 @@ Revenue per session is often the better single measure, because it captures both
           
           
         
-          
-## What to do next
-
+          What to do next
           Start where most sessions land. For ad-driven stores that is usually the product page: clear benefits above the fold, real reviews, fast mobile load times and a simple path to checkout.
 
           - See how conversion rate changes your ad returns with the [ROAS calculator](https://www.brandscalinghacks.com/roas-calculator) at /roas-calculator.
@@ -90,9 +80,7 @@ Revenue per session is often the better single measure, because it captures both
           
           
         
-          
-## Common mistakes
-
+          Common mistakes
           Conversion rate is easy to calculate and easy to misread. Small changes in how sessions are counted, or a shift in where traffic comes from, can move the number without any change to the store itself. Before you redesign a product page or blame the checkout, rule out the measurement problems below. They are the most common reasons founders draw the wrong conclusion from a conversion rate that has suddenly risen or fallen.
 
           - Mixing data sources, such as sessions from Google Analytics and orders from Shopify, which use different counting methods.
@@ -136,7 +124,7 @@ Online conversion rates vary widely by category, price, traffic source and devic
         
 ## Related
 - [Free Ecommerce Calculators for DTC Brands](https://www.brandscalinghacks.com/tools)
-- [Conversion rate: Ecommerce conversion rate](https://www.brandscalinghacks.com/glossary/conversion-rate)
+- [Ecommerce KPIs: The Metrics That Decide Whether a DTC Brand Makes Money](https://www.brandscalinghacks.com/glossary/ecommerce-kpis)
 - [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
 - [Ecommerce CRO Agency for Shopify Stores Running Paid Ads](https://www.brandscalinghacks.com/cro-agency)
 - [Shopify CRO Tips: A 10-Point Checklist](https://www.brandscalinghacks.com/blog/shopify-conversion-rate-optimization)
@@ -170,8 +158,8 @@ Book a Brand Growth Audit. We review your product pages, checkout and ads togeth
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
-- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
 - [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 
 ### Guides
 - [Choosing a Google Ads Agency for DTC Brands](https://www.brandscalinghacks.com/blog/choose-google-ads-agency-dtc)

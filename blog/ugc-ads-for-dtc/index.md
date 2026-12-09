@@ -14,7 +14,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
         
 ## What are UGC ads?
 
-        [UGC ads](https://www.brandscalinghacks.com/viral-creatives) for DTC brands are ads made from videos that look like they were filmed by a normal person on a phone, because they were. The person on camera might be a real customer, a paid creator or the founder. What makes it UGC is the style: direct to camera, natural light, real homes and bathrooms, honest language, no studio polish.
+        [UGC ads](https://www.brandscalinghacks.com/viral-creatives) for [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) are ads made from videos that look like they were filmed by a normal person on a phone, because they were. The person on camera might be a real customer, a paid creator or the founder. What makes it UGC is the style: direct to camera, natural light, real homes and bathrooms, honest language, no studio polish.
 UGC works in paid social because it fits the feed. People scroll past anything that looks like a TV ad, but they stop for someone who looks like a friend explaining why they switched products. It also lets you test many messages cheaply, since one creator can film several angles in a single session.
 This guide covers what to make: the formats, hooks and script structure that sell, and the rules to stay within. If you already know what works and need to make more of it each month, read our guide on [scaling UGC production](https://www.brandscalinghacks.com/blog/scale-ugc-production), which covers creator sourcing, briefs, batch editing and weekly systems.
 
@@ -143,7 +143,7 @@ For most DTC brands on Meta and TikTok, UGC is the better starting point because
 ## Go deeper
 - [How to Scale UGC Production](https://www.brandscalinghacks.com/blog/scale-ugc-production): The system for making 30 to 50 UGC ads a month once you know what works.
 - [Direct-Response Creatives & UGC](https://www.brandscalinghacks.com/viral-creatives): Hooks and UGC ads from our creative engine.
-- [What Is UGC?](https://www.brandscalinghacks.com/glossary/ugc): A short definition of user-generated content in advertising.
+- [What Is UGC?](https://www.brandscalinghacks.com/glossary/meta-ads-metrics): A short definition of user-generated content in advertising.
 - [Creative Strategy Agency](https://www.brandscalinghacks.com/creative-strategy-agency): Angles, briefs and testing plans for paid social creative.
 
       [Browse all ecommerce playbooks](https://www.brandscalinghacks.com/blog) | [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Explore 150+ verified case studies](https://www.brandscalinghacks.com/case-studies) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
@@ -157,9 +157,9 @@ For most DTC brands on Meta and TikTok, UGC is the better starting point because
 - [Choosing a Google Ads Agency for DTC Brands](https://www.brandscalinghacks.com/blog/choose-google-ads-agency-dtc)
 
 ### Services
-- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
-- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
-- [Ecommerce advertising agency](https://www.brandscalinghacks.com/ecommerce-advertising)
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
+- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
+- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
 
 ### Industries
 - [Marketing for apparel and fashion](https://www.brandscalinghacks.com/for/apparel-fashion)

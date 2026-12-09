@@ -77,7 +77,7 @@ Questions to ask any supplier before you commit:
 - 5. Add branded packaging or inserts with a supplier who can do it at the warehouse that holds your stock.
 - 6. Raise your price to cover the extra cost, then test that new price against conversion rate.
 - 7. Start collecting emails and send a simple welcome and post-purchase flow, so buyers become repeat customers.
-- 8. Once sales are steady, ask your supplier about private label and moving stock to a US warehouse or your own [3PL](https://www.brandscalinghacks.com/glossary/3pl).
+- 8. Once sales are steady, ask your supplier about private label and moving stock to a US warehouse or your own [3PL](https://www.brandscalinghacks.com/glossary/shopify-terms).
 
         
         
@@ -146,9 +146,9 @@ When a product sells steadily and you can forecast demand, holding inventory or 
 - [How to Start an Ecommerce Business](https://www.brandscalinghacks.com/blog/how-to-start-an-ecommerce-business)
 
 ### Services
+- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 - [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
 - [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
-- [Ecommerce advertising agency](https://www.brandscalinghacks.com/ecommerce-advertising)
 
 ### Industries
 - [Marketing for outdoor brands](https://www.brandscalinghacks.com/for/outdoor)

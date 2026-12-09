@@ -36,7 +36,7 @@ Advantage+ depends on how Meta finds people for each ad. Our guide to [Meta Andr
 
         Get the foundations right before launching. Advantage+ amplifies whatever signal you give it, including bad data.
 
-        - Confirm tracking: pixel and [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) both sending Purchase events, deduplicated, with good event match quality.
+        - Confirm tracking: pixel and [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) both sending Purchase events, deduplicated, with good event match quality.
 - Connect your product catalog if you plan to use catalog or dynamic ads.
 - Define existing customers by uploading or syncing customer lists, and add your website and engagement audiences where the setting allows.
 - Choose the sales objective and the Advantage+ option, with purchase as the conversion event.
@@ -52,7 +52,7 @@ Advantage+ depends on how Meta finds people for each ad. Our guide to [Meta Andr
 
         Left alone, an automated campaign often finds the easiest conversions: people who already know and buy from you. That inflates ROAS while bringing in few new customers.
 To manage this, Meta has offered a way to tell it who your existing customers are and to limit the share of budget spent on them, often called the existing customer budget cap. Depending on your account and the current version, it may appear as a percentage cap, as customer segment settings, or as reporting that splits results by new and existing customers. Set it up as soon as it is available in your account.
-A practical starting point for a prospecting-focused campaign is a low cap on existing customers, then adjusting based on blended results. If [email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) already handle repeat purchases well, there is less reason to pay Meta for them.
+A practical starting point for a prospecting-focused campaign is a low cap on existing customers, then adjusting based on blended results. If [email and SMS](https://www.brandscalinghacks.com/klaviyo-agency) already handle repeat purchases well, there is less reason to pay Meta for them.
 
         
         
@@ -93,7 +93,7 @@ Write several primary texts and headlines that match the angles in your videos, 
 ## Reporting on Advantage+ campaigns
 
         Advantage+ reporting shows fewer levers, so read it carefully. Look at results by creative to see which ads are carrying spend, and use the breakdowns for new versus existing customers where they are available. A high ROAS driven mostly by existing customers is not growth.
-Judge the campaign against your blended numbers, not only Ads Manager. Compare new customer revenue, blended CAC and [MER](https://www.brandscalinghacks.com/glossary/mer) before and after launch. Platform-reported ROAS includes conversions that would have happened anyway, and automated campaigns can be especially good at claiming them. If blended results hold or improve as Advantage+ spend grows, it is working.
+Judge the campaign against your blended numbers, not only Ads Manager. Compare new customer revenue, blended CAC and [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) before and after launch. Platform-reported ROAS includes conversions that would have happened anyway, and automated campaigns can be especially good at claiming them. If blended results hold or improve as Advantage+ spend grows, it is working.
 
         - Weekly: spend and cost per purchase by creative, frequency, new versus existing customer split.
 - Monthly: blended CAC, MER and new customer revenue against the previous month.
@@ -106,7 +106,7 @@ Judge the campaign against your blended numbers, not only Ads Manager. Compare n
         
 ## Common Advantage+ mistakes
 
-        Most underperforming [Advantage+ campaigns](https://www.brandscalinghacks.com/glossary/advantage-plus) fail for the same few reasons. Almost all of them come back to the same idea: the campaign can only optimise with the signals, creative and time you give it. When results drop, check those three inputs before you blame the algorithm or rebuild the account.
+        Most underperforming [Advantage+ campaigns](https://www.brandscalinghacks.com/glossary/meta-ads-metrics) fail for the same few reasons. Almost all of them come back to the same idea: the campaign can only optimise with the signals, creative and time you give it. When results drop, check those three inputs before you blame the algorithm or rebuild the account.
 
         - Launching with weak or missing Conversions API data.
 - Not defining existing customers, so budget goes to repeat buyers.
@@ -144,7 +144,7 @@ The usual causes are creative fatigue, too few new ads, rising seasonal costs, b
 ## Go deeper
 - [How to scale Meta ads for an 8-figure DTC brand](https://www.brandscalinghacks.com/blog/how-to-scale-facebook-ads): Consolidate, step budgets and feed creative so spend grows without CPA blowing up.
 - [Meta Andromeda Explained](https://www.brandscalinghacks.com/blog/meta-andromeda): The ad retrieval system that makes creative variety matter inside Advantage+.
-- [What Is Advantage+?](https://www.brandscalinghacks.com/glossary/advantage-plus): A short definition of Meta's automated campaign options.
+- [What Is Advantage+?](https://www.brandscalinghacks.com/glossary/meta-ads-metrics): A short definition of Meta's automated campaign options.
 - [Meta Ads Agency for Ecommerce](https://www.brandscalinghacks.com/meta-ads-agency): Have your Advantage+ and manual campaigns built and managed.
 - [Facebook Ads for Shopify](https://www.brandscalinghacks.com/blog/facebook-ads-for-shopify): Pixel, Conversions API and catalog setup to finish first.
 
@@ -159,9 +159,9 @@ The usual causes are creative fatigue, too few new ads, rising seasonal costs, b
 - [Black Friday Discount Strategy for DTC](https://www.brandscalinghacks.com/blog/black-friday-discount-strategy)
 
 ### Services
-- [Ecommerce advertising agency](https://www.brandscalinghacks.com/ecommerce-advertising)
-- [Ecommerce email marketing](https://www.brandscalinghacks.com/ecommerce-email-marketing)
-- [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
+- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
+- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 
 ### Industries
 - [Marketing for fitness brands](https://www.brandscalinghacks.com/for/fitness)

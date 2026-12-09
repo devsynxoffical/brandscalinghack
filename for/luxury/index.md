@@ -6,7 +6,7 @@ Summary: Luxury brand performance marketing for high-AOV DTC brands: brand-safe 
 [Home](https://www.brandscalinghacks.com/) / [Industries](https://www.brandscalinghacks.com/for) / Luxury and Premium
 
         
-        Brand Scaling offers luxury brand performance marketing for premium and high-AOV DTC brands that want measurable growth from Meta, Google and email without making the brand look like a flash sale. We bring the same testing discipline we use across our accounts, adapted to products people think about for weeks before they buy.
+        Brand Scaling offers luxury brand performance marketing for premium and high-AOV [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) that want measurable growth from Meta, Google and email without making the brand look like a flash sale. We bring the same testing discipline we use across our accounts, adapted to products people think about for weeks before they buy.
 We have not published [case studies](https://www.brandscalinghacks.com/case-studies) for luxury brands, so we will not claim results we cannot show. What we can point to is the agency-wide record: 12+ years in ecommerce, $50M+ in Meta ad spend managed and 150+ verified case studies across 30+ niches. The method on this page is built from that experience and from how high-AOV buying actually works.
 
         
@@ -16,9 +16,7 @@ Yes. Luxury brand performance marketing uses brand-safe creative, avoids discoun
         
         
         
-          
-## How luxury buyers decide
-
+          How luxury buyers decide
           A buyer spending several hundred or several thousand dollars rarely buys on the first ad. They see the brand, visit the site, read about materials or craftsmanship, look at it again on a phone at night, maybe ask a partner, and come back days or weeks later. Performance marketing for luxury has to respect that path instead of fighting it.
 That changes three things. Creative has to earn attention without shouting. Offers cannot rely on discounts. And measurement has to look at longer windows and blended revenue, because a seven-day view of a 30-day decision will undervalue every ad that started it.
 It also changes who we work with. Luxury performance marketing fits brands with a product that justifies its price on camera, a site that feels as considered as the product, and enough margin per order to fund longer [retargeting](https://www.brandscalinghacks.com/blog/retargeting-for-dtc-brands). Brands still building their positioning usually get more from fixing the site and story first, which the audit will make clear.
@@ -29,9 +27,7 @@ It also changes who we work with. Luxury performance marketing fits brands with 
           
           
         
-          
-## Winning angles and brand-safe creative
-
+          Winning angles and brand-safe creative
           Brand-safe does not mean slow or unmeasured. We still test systematically with a hook and angle matrix and 30 to 50+ new assets a month, but the hooks are quieter and the production standards higher. Every concept is reviewed against your brand guidelines before it runs.
 
           - Craft: how the product is made, by whom and from what, filmed with care
@@ -45,9 +41,7 @@ It also changes who we work with. Luxury performance marketing fits brands with 
           
           
         
-          
-## High-AOV funnels and longer consideration
-
+          High-AOV funnels and longer consideration
           Instead of discounts, luxury offers reduce risk and add value: complimentary engraving, white-glove delivery, extended returns, private appointments or early access to new collections. The funnel is designed to bring people back several times before they buy.
 
           
@@ -65,9 +59,7 @@ We run retargeting over longer windows than a typical DTC account, often 30 to 9
           
           
         
-          
-## Channel mix for luxury brands
-
+          Channel mix for luxury brands
           Meta and Instagram build awareness and retarget visitors with visual storytelling. Google Search and Shopping capture high-intent buyers who already know what they want, including branded search that grows as awareness grows. TikTok is selective for luxury: useful for some categories and audiences, wrong for others. Email is where luxury brands make much of their money, through collection launches, care content, private previews and long post-purchase relationships.
 
           
@@ -76,9 +68,7 @@ We run retargeting over longer windows than a typical DTC account, often 30 to 9
           
           
         
-          
-## Mistakes we see in high-AOV ad accounts
-
+          Mistakes we see in high-AOV ad accounts
           Premium brands that try performance marketing often stop too early, not because the channel does not work, but because they judged it with the wrong rules. These are the patterns we fix most often in accounts selling high-priced products.
 
           - Judging creative on 1-day or 7-day attribution when buyers take a month
@@ -92,14 +82,12 @@ We run retargeting over longer windows than a typical DTC account, often 30 to 9
           
           
         
-          
-## How we work with luxury brands
-
+          How we work with luxury brands
           We start with a [Brand Growth Audit](https://www.brandscalinghacks.com/book) with Gaurav covering the ad account, brand guidelines, creative, site experience and unit economics, including what a customer is worth over several purchases. Then we run four phases with luxury-specific changes.
 
-          - Foundation (days 1 to 14): [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) tracking, longer attribution views, brand review process, product page detail
+          - Foundation (days 1 to 14): [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) tracking, longer attribution views, brand review process, product page detail
 - Test (days 15 to 45): brand-approved creative tested weekly, judged on longer windows
-- Optimize (days 45 to 90): conversion rate, consultation requests, AOV, blended [MER](https://www.brandscalinghacks.com/glossary/mer)
+- Optimize (days 45 to 90): conversion rate, consultation requests, AOV, blended [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis)
 - Scale (90+): measured budget steps of 20 to 30%, new markets and Google Search expansion
 
           
@@ -107,9 +95,7 @@ We run retargeting over longer windows than a typical DTC account, often 30 to 9
           
           
         
-          
-## Pricing for luxury performance marketing
-
+          Pricing for luxury performance marketing
           We quote after the audit. The usual agency models are a monthly retainer, a percentage of ad spend, a performance fee or a mix. For luxury brands a retainer-led model is often simpler, because long consideration makes it harder to tie a performance fee to individual campaigns. Most brands we work with spend at least $10K to $20K a month on paid ads.
 
           

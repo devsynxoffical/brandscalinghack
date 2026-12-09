@@ -8,7 +8,7 @@ Summary: Northbeam review: what the attribution tool measures, its plans and sta
         By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-01
 
         Brand Scaling has not tested Northbeam first-hand for this review; it is based on Northbeam's own website and public documentation as of 1 December 2026.
-Northbeam sells one thing: a second opinion on where your revenue comes from. Instead of trusting what Meta, Google or TikTok each report about themselves, it builds its own set of performance numbers across every channel. This page covers what the tool does, the plans and starting prices Northbeam publishes, who it fits, its limits, and how it sits next to simpler measures like blended [MER](https://www.brandscalinghacks.com/glossary/mer) and [blended ROAS](https://www.brandscalinghacks.com/glossary/blended-roas). Prices and plans were checked on 1 December 2026 and can change, so confirm them on Northbeam's pricing page before you buy.
+Northbeam sells one thing: a second opinion on where your revenue comes from. Instead of trusting what Meta, Google or TikTok each report about themselves, it builds its own set of performance numbers across every channel. This page covers what the tool does, the plans and starting prices Northbeam publishes, who it fits, its limits, and how it sits next to simpler measures like blended [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) and [blended ROAS](https://www.brandscalinghacks.com/glossary/attribution). Prices and plans were checked on 1 December 2026 and can change, so confirm them on Northbeam's pricing page before you buy.
 
         
 ## What is Northbeam and is it worth it?
@@ -17,15 +17,13 @@ Northbeam is a marketing measurement platform for ecommerce brands that combines
         
         
         
-          
-## What does Northbeam do?
-
+          What does Northbeam do?
           Northbeam describes itself as a marketing analytics platform with three measurement methods: multi-touch attribution (MTA), media mix modeling (sold as MMM+) and incrementality testing. In plain terms, it collects first-party data from your store and ad platforms, then estimates how much revenue each channel, campaign and ad helped produce.
 Its website lists these main features, checked on 1 December 2026:
 
           - Multi-touch attribution: dashboards that show all channels, campaigns and ads in one view, across several attribution windows.
 - Media Mix Modeling+ (MMM+): forecasts and budget scenarios, including media that is hard to measure by click, such as retail revenue.
-- Northbeam Apex: sends Northbeam performance data back to ad platform algorithms. Northbeam says it goes deeper than a [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) (CAPI) setup.
+- Northbeam Apex: sends Northbeam performance data back to ad platform algorithms. Northbeam says it goes deeper than a Conversions API (CAPI) setup.
 - Clicks + Deterministic Views (C+DV): attributes revenue to ads people viewed but did not click.
 - Creative Analytics and Product Analytics: which ad assets and which products perform best in ads.
 - Metrics Explorer and Profit Benchmarks: correlation analysis for halo effects and profitability views.
@@ -37,9 +35,7 @@ Its website lists these main features, checked on 1 December 2026:
           Source: Northbeam: homepage and feature overview
 
         
-          
-## How much does Northbeam cost?
-
+          How much does Northbeam cost?
           Northbeam prices by plan and by data volume. Its pricing FAQ says Starter and Professional are listed at starting rates, Growth and Enterprise are custom-priced, and your actual monthly price depends on the volume of data in your business, measured in pageviews. This is what the pricing page showed on 1 December 2026.
 
           
@@ -52,11 +48,9 @@ Northbeam's FAQ says Starter is month-to-month, usage-based pricing for Shopify 
           Source: Northbeam: Plans and pricing, including pricing FAQ
 
         
-          
-## Why does Northbeam show different numbers from Meta Ads Manager?
-
+          Why does Northbeam show different numbers from Meta Ads Manager?
           Northbeam says this is by design. It builds a new set of performance data that is omnichannel and viewed across multiple attribution windows, so results will not line up with Meta Ads Manager or other platform dashboards.
-That difference is the point of the tool, and also the main adjustment for a team. Each ad platform counts conversions inside its own [attribution window](https://www.brandscalinghacks.com/glossary/attribution-window) and tends to credit itself. A third-party model spreads credit across touchpoints instead. Neither is the absolute truth. Your bank account is. That is why we pair any attribution tool with a top-down check: total Shopify revenue divided by total ad spend, which is your MER, or blended ROAS. If Northbeam says a channel is winning but MER falls as you scale it, believe the MER and dig into the model.
+That difference is the point of the tool, and also the main adjustment for a team. Each ad platform counts conversions inside its own attribution window and tends to credit itself. A third-party model spreads credit across touchpoints instead. Neither is the absolute truth. Your bank account is. That is why we pair any attribution tool with a top-down check: total Shopify revenue divided by total ad spend, which is your MER, or blended ROAS. If Northbeam says a channel is winning but MER falls as you scale it, believe the MER and dig into the model.
 
           
           
@@ -65,9 +59,7 @@ That difference is the point of the tool, and also the main adjustment for a tea
           Source: Northbeam pricing FAQ: Will my ad performance look different in Northbeam?
 
         
-          
-## Northbeam vs blended MER and Conversions API: which do you need first?
-
+          Northbeam vs blended MER and Conversions API: which do you need first?
           Most brands reading about Northbeam are really asking how to trust their ad numbers. There are three layers, and they build on each other.
 The first layer is clean platform tracking: the Meta pixel plus the Conversions API, so purchase events reach Meta even when browsers block cookies. The second is a blended view: MER and blended ROAS from your store revenue and total spend, checked weekly. The third is a modeled view, like Northbeam, that splits credit by channel, campaign and creative.
 
@@ -85,9 +77,7 @@ Work through these in order before booking a demo.
           
           
         
-          
-## Who is Northbeam for, and who should skip it?
-
+          Who is Northbeam for, and who should skip it?
           Northbeam's own FAQ says it fits businesses running experiment-based growth marketing across multiple ad channels. Its plan tiers start at brands spending up to $1.5M a year on ads and run past $500K a month. That tells you the intended buyer: a brand with real budget on Meta plus Google, TikTok, AppLovin or others, and a team that makes budget calls every day.
 It is a weaker fit for a new [dropshipping store](https://www.brandscalinghacks.com/for/dropshipping), a brand on one channel, or a team that will not change decisions based on the data. If you are still testing products, see our dropshipping page and the guide on how to find winning products. At that stage, clean tracking and blended ROAS answer the questions that matter.
 
@@ -97,9 +87,7 @@ It is a weaker fit for a new [dropshipping store](https://www.brandscalinghacks.
           
           
         
-          
-## What are the limits of Northbeam?
-
+          What are the limits of Northbeam?
           The limits below come from how Northbeam describes its own product, not from a test account.
 
           - Cost: the lowest published starting rate is $1,500 a month, and the final price scales with pageviews.
@@ -113,9 +101,7 @@ It is a weaker fit for a new [dropshipping store](https://www.brandscalinghacks.
           
           
         
-          
-## How does Northbeam fit a DTC ad workflow?
-
+          How does Northbeam fit a DTC ad workflow?
           In a healthy setup, each layer has one job. The ad platforms use pixel and Conversions API data to find buyers. The attribution tool helps decide where the next dollar goes between channels and creatives. MER and new-customer CAC tell the founder whether the whole system is profitable.
 As a [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) and [DTC marketing agency](https://www.brandscalinghacks.com/), we report every account on Shopify revenue and blended MER first, then use platform or third-party attribution to choose between campaigns and creatives. If you are weighing a tool like Northbeam, a free [Brand Growth Audit](https://www.brandscalinghacks.com/book) is a good place to check whether your tracking and spend level justify it yet.
 
@@ -161,16 +147,14 @@ Northbeam's FAQ says Starter is month-to-month, usage-based pricing for Shopify 
 Multi-touch attribution follows customer touchpoints, such as clicks and, with C+DV, verified views, and splits revenue across them. MMM+ is media mix modeling: it looks at spend and revenue over time to estimate what each channel contributes, including retail and other sales that clicks cannot track. Northbeam sells MMM+ as an option on Enterprise.
 
 ### What should I track before buying an attribution tool?
-Track MER, which is total revenue divided by total ad spend, plus new-customer CAC and [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) every week. Confirm your Meta pixel and Conversions API events match Shopify orders. Once those are stable, an attribution tool helps you split budget between channels and creatives instead of guessing whether the whole system works.
+Track MER, which is total revenue divided by total ad spend, plus new-customer CAC and contribution margin every week. Confirm your Meta pixel and Conversions API events match Shopify orders. Once those are stable, an attribution tool helps you split budget between channels and creatives instead of guessing whether the whole system works.
 
         
 ## Related
 - [Dropshipping Guides and Tool Reviews](https://www.brandscalinghacks.com/dropshipping)
-- [MER: Marketing Efficiency Ratio](https://www.brandscalinghacks.com/glossary/mer)
-- [Conversions API: CAPI](https://www.brandscalinghacks.com/glossary/conversions-api)
-- [Blended ROAS: Blended return on ad spend](https://www.brandscalinghacks.com/glossary/blended-roas)
+- [Ecommerce KPIs: The Metrics That Decide Whether a DTC Brand Makes Money](https://www.brandscalinghacks.com/glossary/ecommerce-kpis)
+- [Ecommerce Attribution: Blended ROAS, Attribution Windows and the Conversions API](https://www.brandscalinghacks.com/glossary/attribution)
 - [MER Calculator](https://www.brandscalinghacks.com/tools/mer-calculator)
-- [Attribution window: Conversion window](https://www.brandscalinghacks.com/glossary/attribution-window)
 - [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
 - [Dropshipping Store Ads: Scale a Dropshipping Store That Sells](https://www.brandscalinghacks.com/for/dropshipping)
 
@@ -182,10 +166,10 @@ Book a free Brand Growth Audit. We check your pixel, Conversions API and blended
 ## Explore more
 
 ### Services
-- [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
 - [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
 - [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
 - [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
+- [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
 
 ### Free tools
 - [Facebook Ads Budget Calculator](https://www.brandscalinghacks.com/tools/meta-ads-budget-calculator)

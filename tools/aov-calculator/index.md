@@ -7,7 +7,7 @@ Summary: Free average order value calculator for Shopify stores. Get your AOV fr
 
         By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-05
 
-        This [average order value](https://www.brandscalinghacks.com/glossary/aov) calculator gives you your current AOV and shows what a bundle offer could add. Enter total revenue and number of orders to get AOV. Then add the share of orders you expect to take a bundle and the extra revenue each bundle order brings, and the calculator returns your new AOV and the revenue lift as a percentage.
+        This [average order value](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) calculator gives you your current AOV and shows what a bundle offer could add. Enter total revenue and number of orders to get AOV. Then add the share of orders you expect to take a bundle and the extra revenue each bundle order brings, and the calculator returns your new AOV and the revenue lift as a percentage.
 AOV is one of the few levers that improves every channel at once. When the average basket grows, each ad dollar brings back more revenue, your [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) falls and you can afford to bid for customers your competitors cannot.
 
         
@@ -20,9 +20,7 @@ Divide total revenue by the number of orders in the same period. A store with $1
 Inputs: Total revenue ($), Number of orders, Orders that take a bundle (%), Extra revenue per bundle order ($). The calculator runs in your browser; nothing is stored.
 
         
-          
-## How to use the AOV calculator
-
+          How to use the AOV calculator
           
           - Total revenue: net sales for the period from your Shopify analytics, after discounts and ideally after refunds.
 - Number of orders: total orders for the same period. Exclude test and cancelled orders.
@@ -34,9 +32,7 @@ Inputs: Total revenue ($), Number of orders, Orders that take a bundle (%), Extr
           
           
         
-          
-## The AOV formula with a worked example
-
+          The AOV formula with a worked example
           AOV = total revenue / number of orders
 New AOV with bundles = AOV + (bundle share % x extra revenue per bundle order)
 Revenue lift % = (new AOV / AOV) - 1
@@ -49,11 +45,9 @@ On the same 3,000 orders, that is $15,000 of extra monthly revenue with no extra
           
           
         
-          
-## How to read the result
-
+          How to read the result
           Treat the bundle output as a scenario, not a forecast. Take rates depend on how the bundle is presented, how relevant the add-on is and how big the discount feels. Run the calculator with a cautious take rate and an optimistic one to see the range.
-Remember that AOV is an average. A handful of wholesale-sized orders can lift it without changing typical customer behaviour, so check the median order value in Shopify too. Read more about what moves AOV in our glossary entry at /glossary/aov.
+Remember that AOV is an average. A handful of wholesale-sized orders can lift it without changing typical customer behaviour, so check the median order value in Shopify too. Read more about what moves AOV in our glossary entry at /glossary/ecommerce-kpis.
 
           
           
@@ -61,9 +55,7 @@ Remember that AOV is an average. A handful of wholesale-sized orders can lift it
           
           
         
-          
-## What to do next
-
+          What to do next
           The most reliable AOV levers are product bundles, quantity breaks, free shipping thresholds set slightly above current AOV, and post-purchase upsells that appear after payment so they cannot hurt conversion rate.
 
           - See how a higher AOV lowers your floor in the break-even [ROAS calculator](https://www.brandscalinghacks.com/roas-calculator) at /tools/break-even-roas-calculator.
@@ -75,9 +67,7 @@ Remember that AOV is an average. A handful of wholesale-sized orders can lift it
           
           
         
-          
-## Common mistakes
-
+          Common mistakes
           AOV looks like a simple division, but the inputs hide choices that change the answer. The way you treat discounts, refunds and unusually large orders all move the result. Decide how you will handle each one, then keep that method fixed so month-on-month comparisons mean something. These are the mistakes that most often make AOV, or a planned bundle, look more valuable than it turns out to be once it reaches real customers.
 
           - Using gross sales before discounts, which makes AOV look higher than what customers actually pay.
@@ -118,7 +108,7 @@ AOV measures how much customers spend per order. Revenue per session measures ho
         
 ## Related
 - [Free Ecommerce Calculators for DTC Brands](https://www.brandscalinghacks.com/tools)
-- [AOV: Average Order Value](https://www.brandscalinghacks.com/glossary/aov)
+- [Ecommerce KPIs: The Metrics That Decide Whether a DTC Brand Makes Money](https://www.brandscalinghacks.com/glossary/ecommerce-kpis)
 - [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
 - [Ecommerce CRO Agency for Shopify Stores Running Paid Ads](https://www.brandscalinghacks.com/cro-agency)
 - [Ecommerce Conversion Rate Calculator](https://www.brandscalinghacks.com/tools/conversion-rate-calculator)
@@ -152,8 +142,8 @@ Book a Brand Growth Audit. We review your offer, product pages and checkout and 
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
-- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
 - [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
+- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 
 ### Guides
 - [Q4 Ad Strategy for Ecommerce Brands](https://www.brandscalinghacks.com/blog/q4-ecommerce-ads-strategy)

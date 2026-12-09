@@ -25,8 +25,8 @@ Q4 is where DTC brands make their move. $307,950 in Revenue for this fitness bra
         
 ## Guides behind this result
 - [BFCM 2026 Meta Ads Playbook](https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook)
+- [DTC Brands: What They Are and How They Grow](https://www.brandscalinghacks.com/blog/dtc-brands)
 - [Meta Ads Library: $376K Case Study](https://www.brandscalinghacks.com/blog/meta-ads-library)
-- [Facebook Ads for Shopify: The 2026 Setup](https://www.brandscalinghacks.com/blog/facebook-ads-for-shopify)
 
         
 ## Related Fitness & Health Case Studies
@@ -35,7 +35,9 @@ Q4 is where DTC brands make their move. $307,950 in Revenue for this fitness bra
 - [Fitness Case Study: $19,977 in 1 Day at 3.77x ROAS on $5,294 Ad Spend](https://www.brandscalinghacks.com/cases/fitness-case-study-19977-in-one-day)
 - [Fitness Case Study: $19,167 in 1 Day at 3.61x ROAS on $5,310 Ad Spend](https://www.brandscalinghacks.com/cases/fitness-case-study-19167-in-one-day)
 
-        [All Fitness & Health case studies](https://www.brandscalinghacks.com/case-studies/fitness-health) | [All case studies](https://www.brandscalinghacks.com/case-studies) | [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Ecommerce growth agency](https://www.brandscalinghacks.com/growth) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
+        [All Fitness & Health case studies](https://www.brandscalinghacks.com/case-studies/fitness-health) | [All case studies](https://www.brandscalinghacks.com/case-studies) | [Ecommerce growth agency](https://www.brandscalinghacks.com/growth) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
+
+        Services behind this result: [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency) | [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

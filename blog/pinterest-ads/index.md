@@ -63,7 +63,7 @@ So the useful question is not "what does Pinterest charge" but "what can I affor
 
         - 1. Create a Pinterest business account and an advertiser account.
 - 2. Claim your website. Pinterest requires this, plus the tag, before you add a retail catalog.
-- 3. Install the Pinterest tag, through the Shopify app or another integration partner. Pinterest says it can take up to 24 hours to show in Ads Manager. Pinterest also offers its [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) alongside the tag.
+- 3. Install the Pinterest tag, through the Shopify app or another integration partner. Pinterest says it can take up to 24 hours to show in Ads Manager. Pinterest also offers its [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) alongside the tag.
 - 4. Check your site meets Pinterest's merchant guidelines: easy-to-find contact details, a shipping policy and a refund policy.
 - 5. Add your catalog. Pinterest accepts a hosted feed (read daily) or a manual upload, in TSV, CSV, XML or Google Sheets, with required fields such as id, title, description, link, image_link, price and availability.
 - 6. Group products into product groups by margin or category.
@@ -76,7 +76,7 @@ So the useful question is not "what does Pinterest charge" but "what can I affor
         
 ## Pinterest ads vs Meta ads: which should you run?
 
-        For most DTC brands, Meta is the main paid channel and Pinterest is a second one. Meta's audience is larger and its delivery system finds buyers fast, which suits testing many creatives at once. Pinterest is slower to build but reaches people earlier in their planning, often with less competition for the same buyer.
+        For most [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands), Meta is the main paid channel and Pinterest is a second one. Meta's audience is larger and its delivery system finds buyers fast, which suits testing many creatives at once. Pinterest is slower to build but reaches people earlier in their planning, often with less competition for the same buyer.
 The two work well together. Use Meta to find which angles and products sell, then bring the winning products and visuals to Pinterest as shopping ads. If you are still struggling to make Meta profitable, fix that first with a [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) or your own testing, because Pinterest will rarely rescue a weak offer.
 
         
@@ -125,10 +125,10 @@ Performance+ is the option where Pinterest manages bidding for you. Its help cen
 
       
 ## Go deeper
-- [Ecommerce Advertising](https://www.brandscalinghacks.com/ecommerce-advertising): Paid media across Meta, Google, TikTok and more.
+- [Ecommerce Advertising](https://www.brandscalinghacks.com/ecommerce-ppc-agency): Paid media across Meta, Google, TikTok and more.
 - [Meta Ads Agency for Ecommerce](https://www.brandscalinghacks.com/meta-ads-agency): The channel most brands compare Pinterest against.
 - [CPC Calculator](https://www.brandscalinghacks.com/tools/cpc-calculator): Work out cost per click from spend and clicks.
-- [What Is CPM?](https://www.brandscalinghacks.com/glossary/cpm): How cost per thousand impressions works.
+- [What Is CPM?](https://www.brandscalinghacks.com/glossary/meta-ads-metrics): How cost per thousand impressions works.
 - [Retargeting for DTC Brands](https://www.brandscalinghacks.com/blog/retargeting-for-dtc-brands): How to bring back visitors who did not buy.
 
       [Browse all ecommerce playbooks](https://www.brandscalinghacks.com/blog) | [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Explore 150+ verified case studies](https://www.brandscalinghacks.com/case-studies) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
@@ -142,9 +142,9 @@ Performance+ is the option where Pinterest manages bidding for you. Its help cen
 - [Free Shopify Themes: All 24 Compared](https://www.brandscalinghacks.com/blog/free-shopify-themes)
 
 ### Services
-- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 - [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 - [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
+- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
 
 ### Industries
 - [Marketing for health and wellness](https://www.brandscalinghacks.com/for/health-wellness)

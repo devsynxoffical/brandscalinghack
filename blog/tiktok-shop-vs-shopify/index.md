@@ -14,7 +14,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
         
 ## TikTok Shop vs Shopify: the short answer
 
-        If you can only pick one, pick Shopify when you want to own the brand, the customer list and the margin, and pick [TikTok Shop](https://www.brandscalinghacks.com/tiktok-shop-agency) when your product sells on impulse from short videos and you need demand more than control. For most DTC brands that already have a store, the better question is not which one but how to run TikTok Shop as a channel without hurting the store.
+        If you can only pick one, pick Shopify when you want to own the brand, the customer list and the margin, and pick [TikTok Shop](https://www.brandscalinghacks.com/tiktok-shop-agency) when your product sells on impulse from short videos and you need demand more than control. For most [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) that already have a store, the better question is not which one but how to run TikTok Shop as a channel without hurting the store.
 The two do different jobs. Shopify is infrastructure: a store, a checkout and a back office that you control. TikTok Shop is a marketplace with its own audience, its own checkout and its own rules. Comparing them is closer to comparing your own website with Amazon than comparing two website builders.
 
         
@@ -64,15 +64,15 @@ The bigger cost difference is usually not the platform fee itself. On TikTok Sho
         Cost typeTikTok ShopShopifyPlatform fee per saleReferral fee as a percentage of the order, by category and region. Check TikTok's seller fee page.No sales commission when you use Shopify Payments. An extra transaction fee applies if you use a third-party payment provider.SubscriptionCheck your region's seller terms.Monthly plan fee that depends on the plan you choose.Payment processingCheck whether it is included in the referral fee or charged separately in your region.Card processing rate per order, set by your plan and region.Creator and affiliate commissionSet by you per product, paid on sales creators drive.Only if you run your own affiliate or influencer program.PromotionsSeller-funded discounts and campaign participation.Discounts you choose to run.TrafficOptional ads such as GMV Max and Spark Ads.You pay for or earn all traffic: ads, SEO, email, social.Apps and toolsSeller Center tools are included.Many brands pay monthly for apps on top of the plan.
         
 ### Compare margin per order, not fee rates
-To compare the two fairly, work out [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) per order on each channel. For TikTok Shop, subtract product cost, shipping, the referral fee, creator commission and any discount. For Shopify, subtract product cost, shipping, processing and the ad cost it takes to win the order. Our [break-even ROAS calculator](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) helps with the Shopify side, and our TikTok Shop strategy guide has a worked example of TikTok Shop margin with assumed rates.
+To compare the two fairly, work out [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) per order on each channel. For TikTok Shop, subtract product cost, shipping, the referral fee, creator commission and any discount. For Shopify, subtract product cost, shipping, processing and the ad cost it takes to win the order. Our [break-even ROAS calculator](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) helps with the Shopify side, and our TikTok Shop strategy guide has a worked example of TikTok Shop margin with assumed rates.
 
       
         
 ## Who owns the customer data
 
         On Shopify you own the customer relationship, while on TikTok Shop the buyer is TikTok's customer first. For a DTC brand that plans to grow through repeat purchases, this is often the deciding factor.
-A Shopify order gives you the customer's email, and if they opt in, their phone number for SMS. You can add them to post-purchase flows, ask for reviews, offer a subscription and bring them back with a timed second-purchase offer. That repeat revenue costs very little in ads, which is where much of a DTC brand's [lifetime value](https://www.brandscalinghacks.com/glossary/ltv) comes from.
-A TikTok Shop order gives you what you need to ship it, but TikTok limits how you can contact or market to that buyer off the platform. Check TikTok's current seller data policy for the details in your region. You can still build a relationship inside TikTok through your account, LIVE streams and follow-up products in your shop, but you cannot simply move every buyer into your [email and SMS flows](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) the way you would from Shopify.
+A Shopify order gives you the customer's email, and if they opt in, their phone number for SMS. You can add them to post-purchase flows, ask for reviews, offer a subscription and bring them back with a timed second-purchase offer. That repeat revenue costs very little in ads, which is where much of a DTC brand's lifetime value comes from.
+A TikTok Shop order gives you what you need to ship it, but TikTok limits how you can contact or market to that buyer off the platform. Check TikTok's current seller data policy for the details in your region. You can still build a relationship inside TikTok through your account, LIVE streams and follow-up products in your shop, but you cannot simply move every buyer into your [email and SMS flows](https://www.brandscalinghacks.com/klaviyo-agency) the way you would from Shopify.
 
         
         
@@ -93,7 +93,7 @@ On Shopify, you can run an [affiliate program](https://www.brandscalinghacks.com
 ## Fulfilment and shipping
 
         TikTok Shop sets strict shipping and service rules that affect your shop's standing, while Shopify lets you set your own shipping promises. You need to be ready for TikTok's rules before you turn the channel on.
-On TikTok Shop, you can usually ship orders yourself or through your [3PL](https://www.brandscalinghacks.com/glossary/3pl), and in some markets you can use Fulfilled by TikTok. Either way, TikTok tracks metrics such as late dispatch, cancellations and returns, and poor performance can lead to warnings or limits on the shop. Viral moments also create sudden spikes in orders, so stock and fulfilment capacity matter more than on a steady paid traffic channel.
+On TikTok Shop, you can usually ship orders yourself or through your [3PL](https://www.brandscalinghacks.com/glossary/shopify-terms), and in some markets you can use Fulfilled by TikTok. Either way, TikTok tracks metrics such as late dispatch, cancellations and returns, and poor performance can lead to warnings or limits on the shop. Viral moments also create sudden spikes in orders, so stock and fulfilment capacity matter more than on a steady paid traffic channel.
 On Shopify, you choose your shipping times, carriers and return policy. Customers still expect speed, and slow shipping hurts reviews and repeat purchases, but there is no platform scoring your account. If you already ship well from Shopify, the main TikTok Shop work is meeting its dispatch deadlines and keeping inventory in sync so you do not oversell.
 
         
@@ -165,9 +165,9 @@ It depends on what you count. Shopify charges a plan fee and processing but you 
 - [TikTok Shop Affiliate Commission Rate Guide](https://www.brandscalinghacks.com/blog/tiktok-shop-affiliate-commission)
 
 ### Services
-- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
-- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
-- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
+- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
 
 ### Industries
 - [Marketing for food and beverage](https://www.brandscalinghacks.com/for/food-beverage)

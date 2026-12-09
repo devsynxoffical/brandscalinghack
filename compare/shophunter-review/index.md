@@ -17,9 +17,7 @@ ShopHunter is a product research tool that estimates sales, revenue and ad activ
         
         
         
-          
-## What does ShopHunter do?
-
+          What does ShopHunter do?
           ShopHunter describes itself as an easy-to-use product exploration tool that gives sales, revenue and ad insights for any Shopify store. Its homepage, checked on 1 December 2026, groups features into three areas.
 
           
@@ -29,9 +27,7 @@ ShopHunter is a product research tool that estimates sales, revenue and ad activ
           Source: ShopHunter: homepage, features and FAQ
 
         
-          
-## How does ShopHunter estimate a store's sales?
-
+          How does ShopHunter estimate a store's sales?
           According to its FAQ, ShopHunter analyzes Shopify stores using public data signals. When you enter a store URL, it uses traffic patterns, ad counts and conversion behavior to estimate how much the store makes each day, and it highlights which products drive the most sales.
 That word "estimate" matters. ShopHunter does not have access to another store's Shopify admin. Its figures are a model, useful for comparing stores and spotting direction, less useful as exact revenue. Treat a store showing strong estimated sales as a lead to investigate, not proof.
 
@@ -42,9 +38,7 @@ That word "estimate" matters. ShopHunter does not have access to another store's
           Source: ShopHunter FAQ: How does Shophunter work?
 
         
-          
-## How do you use ShopHunter to validate a product?
-
+          How do you use ShopHunter to validate a product?
           ShopHunter's own FAQ suggests layering several signals before you spend on ads. We have written its advice as a process, with the thresholds ShopHunter itself suggests.
 
           - 1. Sales concentration: look for a product making up 50% or more of a store's estimated revenue.
@@ -59,9 +53,7 @@ That word "estimate" matters. ShopHunter does not have access to another store's
           Source: ShopHunter FAQ: How can I validate a product's performance before running ads?
 
         
-          
-## How much does ShopHunter cost?
-
+          How much does ShopHunter cost?
           We could not read ShopHunter's prices on 1 December 2026. The marketing site links to sign-up and a free demo, and its plans sit on the app subdomain, which did not load for us. The homepage does mention a Pro tier with an ads feature, and its FAQ says cancelling is fully self-service with no need to contact support.
 Because we will not quote a number we have not read, check ShopHunter's sign-up page for current plan prices, what each tier includes, and whether a trial is offered.
 
@@ -72,11 +64,9 @@ Because we will not quote a number we have not read, check ShopHunter's sign-up 
           Source: ShopHunter FAQ: Can I use Shophunter without a subscription?
 
         
-          
-## Who is ShopHunter for?
-
+          Who is ShopHunter for?
           ShopHunter suits Shopify dropshippers and small brands that research products by studying other stores. It fits a workflow where you spot a product on TikTok or in a Facebook ad, then check the store behind it. A testimonial on its site describes exactly that.
-It suits established brands less. If you already have a product that sells, competitor revenue estimates matter less than your own data: conversion rate, [average order value](https://www.brandscalinghacks.com/glossary/aov), new-customer CAC and [MER](https://www.brandscalinghacks.com/glossary/mer). At that stage your growth comes from creative testing and the store, which is the work of a [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) or [ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency), not a research tool.
+It suits established brands less. If you already have a product that sells, competitor revenue estimates matter less than your own data: conversion rate, [average order value](https://www.brandscalinghacks.com/glossary/ecommerce-kpis), new-customer CAC and MER. At that stage your growth comes from creative testing and the store, which is the work of a [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) or [ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency), not a research tool.
 
           
           
@@ -84,9 +74,7 @@ It suits established brands less. If you already have a product that sells, comp
           
           
         
-          
-## What are ShopHunter's limits, and what are the alternatives?
-
+          What are ShopHunter's limits, and what are the alternatives?
           ShopHunter's main limit is the one every store-tracking tool shares: revenue figures are estimates built from public signals. It is also focused on Shopify stores, so it will not tell you much about Amazon or [TikTok Shop](https://www.brandscalinghacks.com/tiktok-shop-agency) sellers. And with prices not visible on its marketing site, you cannot compare cost before signing up.
 Here is how it compares with two other research tools, using only what each published on 1 December 2026.
 
@@ -97,10 +85,8 @@ Here is how it compares with two other research tools, using only what each publ
           Source: Koala Inspector: Pricing page, Ecomhunt: Pricing page
 
         
-          
-## How does ShopHunter fit into a DTC ad workflow?
-
-          Use a research tool at the start, then let your own numbers take over. ShopHunter can shortlist products and show which competitors are pushing ads right now. Once you launch, decisions should move to your own [blended ROAS](https://www.brandscalinghacks.com/glossary/blended-roas), MER and [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin). If a product works, the edge comes from better creative, a stronger offer and a store that converts, not from a tool everyone else can also use.
+          How does ShopHunter fit into a DTC ad workflow?
+          Use a research tool at the start, then let your own numbers take over. ShopHunter can shortlist products and show which competitors are pushing ads right now. Once you launch, decisions should move to your own [blended ROAS](https://www.brandscalinghacks.com/glossary/attribution), MER and contribution margin. If a product works, the edge comes from better creative, a stronger offer and a store that converts, not from a tool everyone else can also use.
 
           
           
@@ -151,7 +137,7 @@ Usually not as a daily tool. Once a brand has products that sell, its own data o
 - [Koala Inspector Review: The Shopify Spy Extension Explained](https://www.brandscalinghacks.com/compare/koala-inspector-review)
 - [Ecomhunt Review: Curated Winning Products, Plans and Limits](https://www.brandscalinghacks.com/compare/ecomhunt-review)
 - [MER Calculator](https://www.brandscalinghacks.com/tools/mer-calculator)
-- [Blended ROAS: Blended return on ad spend](https://www.brandscalinghacks.com/glossary/blended-roas)
+- [Ecommerce Attribution: Blended ROAS, Attribution Windows and the Conversions API](https://www.brandscalinghacks.com/glossary/attribution)
 - [AutoDS Pricing: Plans, Add-ons and What You Actually Pay](https://www.brandscalinghacks.com/compare/autods-pricing)
 
         
@@ -162,10 +148,10 @@ Book a free Brand Growth Audit. We review your product, ads and store and show y
 ## Explore more
 
 ### Services
-- [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
 - [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
 - [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
 - [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
+- [Direct-response creatives and UGC](https://www.brandscalinghacks.com/viral-creatives)
 
 ### Free tools
 - [Ecommerce Conversion Rate Calculator](https://www.brandscalinghacks.com/tools/conversion-rate-calculator)

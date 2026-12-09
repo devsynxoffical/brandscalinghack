@@ -16,7 +16,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
 
         The Meta ads learning phase is the stretch of time after an ad set launches, or after a significant edit, when Meta's delivery system is still testing who to show your ads to. You will see "Learning" in the Delivery column of Ads Manager while it happens.
 During this period Meta spends part of your budget exploring different people, placements and times of day, and uses the results to predict who is most likely to take the action you optimize for, such as a purchase. Until it has enough results, delivery is less stable and cost per result is usually higher and more volatile.
-Learning happens at the ad set level. Each ad set learns on its own, even when several sit inside the same campaign. That detail matters for DTC brands, because the most common reason an account never leaves learning is a budget split across too many ad sets for any one of them to collect enough data.
+Learning happens at the ad set level. Each ad set learns on its own, even when several sit inside the same campaign. That detail matters for [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands), because the most common reason an account never leaves learning is a budget split across too many ad sets for any one of them to collect enough data.
 
         
         
@@ -116,7 +116,7 @@ If your budget cannot buy 50 purchases a week, optimize for an event that happen
 Every significant edit restarts the clock. Decide what you will change before launch, then leave the ad set alone for at least three to five days unless it is clearly losing money. Judge results on the full week, not on the first day, when learning makes costs noisy.
 
 ### Fix tracking first
-If purchases are not reaching Meta reliably, the ad set learns from fewer events than you actually sold. Check that the Meta pixel and the [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) are both sending purchase events and that event match quality is healthy before you blame the budget.
+If purchases are not reaching Meta reliably, the ad set learns from fewer events than you actually sold. Check that the Meta pixel and the [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) are both sending purchase events and that event match quality is healthy before you blame the budget.
 
       
         
@@ -193,9 +193,9 @@ It can be useful for one clear step up, because the original ad set keeps its le
 - [TikTok GMV Max Guide: ROI Target and Setup](https://www.brandscalinghacks.com/blog/tiktok-gmv-max)
 
 ### Services
-- [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
-- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
-- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
+- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
+- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
+- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
 
 ### Industries
 - [Marketing for home goods](https://www.brandscalinghacks.com/for/home-goods)

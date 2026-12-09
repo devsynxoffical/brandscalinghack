@@ -148,7 +148,7 @@ Every week if you can. TikTok creative tires quickly, and the account needs new 
 - [How to Start an Online Boutique](https://www.brandscalinghacks.com/blog/how-to-start-an-online-boutique)
 
 ### Services
-- [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
 - [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
 - [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
 

@@ -14,8 +14,8 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
         
 ## How to scale Meta ads for an 8-figure DTC brand
 
-        To scale Meta ads for an 8-figure DTC brand, keep the account to a few broad or [Advantage+ campaigns](https://www.brandscalinghacks.com/glossary/advantage-plus), raise budgets in steps of about 20% while blended [MER](https://www.brandscalinghacks.com/glossary/mer) and new-customer CAC hold, and put most of the work into creative volume. At that spend the limit is new winning ads and margin, not targeting, so every step is judged on [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) in Shopify rather than platform ROAS alone.
-At this size Meta already has enough purchase data to find buyers. What stops scale is [creative fatigue](https://www.brandscalinghacks.com/glossary/creative-fatigue), offers that cannot absorb higher CPMs, and too many small campaigns splitting the budget. This is the structure behind one DTC client's $376,256 in Meta purchase value from 2,508 purchases between 1 and 25 October 2026.
+        To scale Meta ads for an 8-figure DTC brand, keep the account to a few broad or [Advantage+ campaigns](https://www.brandscalinghacks.com/glossary/meta-ads-metrics), raise budgets in steps of about 20% while blended [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) and new-customer CAC hold, and put most of the work into creative volume. At that spend the limit is new winning ads and margin, not targeting, so every step is judged on contribution margin in Shopify rather than platform ROAS alone.
+At this size Meta already has enough purchase data to find buyers. What stops scale is creative fatigue, offers that cannot absorb higher CPMs, and too many small campaigns splitting the budget. This is the structure behind one DTC client's $376,256 in Meta purchase value from 2,508 purchases between 1 and 25 October 2026.
 
         - Consolidate: one broad or Advantage+ sales campaign for scale, one cost-capped campaign that protects margin, and catalog [retargeting](https://www.brandscalinghacks.com/blog/retargeting-for-dtc-brands) kept to a small share of spend.
 - Feed creative every week: new angles, hooks and formats tested in a separate campaign, with winners moved into the scale campaign.
@@ -35,7 +35,7 @@ Check these conditions before you add budget. If two or more are missing, fix th
         - CPA has held at or below target for at least a week, not just for a lucky day or two.
 - The campaign has exited the learning phase and delivery is stable.
 - You know your break-even CPA and ROAS from real contribution margin.
-- [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) is sending purchase events and match quality is healthy.
+- [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) is sending purchase events and match quality is healthy.
 - You have inventory and fulfilment capacity for a higher order volume.
 - At least three or four ads are carrying spend, not one hero ad.
 
@@ -180,9 +180,9 @@ Duplicating can help when you want to test a different bid strategy or budget, b
 - [Shopify CRO Tips: A 10-Point Checklist](https://www.brandscalinghacks.com/blog/shopify-conversion-rate-optimization)
 
 ### Services
-- [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
-- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
 - [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
+- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
+- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 
 ### Industries
 - [Marketing for home goods](https://www.brandscalinghacks.com/for/home-goods)

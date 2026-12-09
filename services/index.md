@@ -1,7 +1,7 @@
-# Ecommerce Marketing Services for DTC Brands
+# Ecommerce Marketing Agency Services for DTC Brands
 
 URL: https://www.brandscalinghacks.com/services
-Summary: Ecommerce marketing services for DTC brands: Meta ads, TikTok ads, Shopify CRO, direct-response creative and retention, run as one growth system.
+Summary: Ecommerce marketing agency for DTC brands: Meta ads, TikTok ads, Shopify CRO, direct-response creative and retention, run as one growth system.
 
 Brand Scaling runs paid acquisition, creative, the Shopify store and retention as one growth system: $50M+ in ad spend managed across 30+ niches.
 
@@ -51,7 +51,7 @@ Work out your break-even ROAS and profit per order before you scale ad spend.
 - Monthly profit model
 
         
-## All 40 ecommerce marketing services
+## All 39 ecommerce marketing services
 
         
 ### Meta (Facebook and Instagram)
@@ -77,7 +77,7 @@ Work out your break-even ROAS and profit per order before you scale ad spend.
 ### Google
 - [Google Shopping ads](https://www.brandscalinghacks.com/google-shopping-ads-agency): Merchant Center feeds and Shopping campaigns set from real margins.
 - [Performance Max campaigns](https://www.brandscalinghacks.com/google-shopping-ads-agency): PMax with brand and non-brand split so it does not cannibalise search.
-- [Ecommerce advertising and PPC](https://www.brandscalinghacks.com/ecommerce-advertising): Meta, TikTok and Google run as one plan, with budgets set from break-even ROAS.
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency): Meta, TikTok and Google run as one plan, with budgets set from break-even ROAS.
 
 ### Shopify store and conversion
 - [Shopify marketing](https://www.brandscalinghacks.com/shopify-marketing-agency): Ads, creative, email and conversion work for Shopify stores, measured on profit.
@@ -102,9 +102,8 @@ Work out your break-even ROAS and profit per order before you scale ad spend.
 ### Partnerships and retention
 - [Influencer marketing and whitelisting](https://www.brandscalinghacks.com/influencer-marketing-agency): Creator seeding, paid partnerships and whitelisted ads with usage rights.
 - [Affiliate program management](https://www.brandscalinghacks.com/dtc-affiliate-program-management): Commissions, tracking, payouts and fraud checks for DTC affiliates.
-- [Ecommerce email marketing](https://www.brandscalinghacks.com/ecommerce-email-marketing): Welcome, abandoned cart, post-purchase and win-back flows, plus deliverability.
-- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency): Klaviyo set-up, flows, campaigns and segmentation for Shopify brands.
-- [SMS marketing](https://www.brandscalinghacks.com/klaviyo-email-sms-agency): Consent-safe SMS campaigns and flows that lift repeat purchase.
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency): Ecommerce email marketing in Klaviyo: flows, campaigns, list growth and deliverability.
+- [SMS marketing](https://www.brandscalinghacks.com/klaviyo-agency): Consent-safe SMS campaigns and flows that lift repeat purchase.
 - [Retention marketing](https://www.brandscalinghacks.com/retention-marketing-agency): Cohorts, subscriptions, loyalty and win-back to raise LTV.
 
 ### Growth programs
@@ -118,7 +117,7 @@ Work out your break-even ROAS and profit per order before you scale ad spend.
         - [TikTok Shop Agency](https://www.brandscalinghacks.com/tiktok-shop-agency): TikTok Shop agency for DTC brands in the USA. Creator outreach, 30 to 50+ new creatives a month, GMV Max and Spark Ads managed for profit.
 - [Google Shopping Ads](https://www.brandscalinghacks.com/google-shopping-ads-agency): Google Shopping ads agency for DTC brands: Merchant Center feeds, Performance Max, brand vs non-brand split and target ROAS set from your real margins.
 - [Ecommerce CRO Agency](https://www.brandscalinghacks.com/cro-agency): Ecommerce CRO agency for Shopify brands: research-led tests on product pages, offers and checkout. One clinical skincare store reached 5.25% conversion.
-- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency): Klaviyo agency for DTC brands: email and SMS flows, campaigns, segmentation and deliverability built to lift LTV so your paid ads can afford a higher CAC.
+- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-agency): Klaviyo agency and ecommerce email marketing agency for DTC brands: flows, campaigns, list growth and deliverability that lift LTV and blended ROAS.
 - [Affiliate Program Management](https://www.brandscalinghacks.com/dtc-affiliate-program-management): DTC affiliate program management, done for you: creator recruiting, commissions, tracking, payouts, fraud checks and partnership ads on the best content.
 - [Influencer Marketing](https://www.brandscalinghacks.com/influencer-marketing-agency): Ecommerce influencer marketing agency for DTC brands: creator seeding, paid partnerships, whitelisted ads and usage rights, measured on new-customer CAC.
 - [Creative Strategy](https://www.brandscalinghacks.com/creative-strategy-agency): Ecommerce creative strategy for DTC ad accounts: angle research, a 45+ hook and angle matrix, briefs, weekly testing and iteration on winning ads.
@@ -127,9 +126,8 @@ Work out your break-even ROAS and profit per order before you scale ad spend.
 - [BFCM Ads Management](https://www.brandscalinghacks.com/bfcm-ads-management): Done-for-you BFCM ads management: Q4 planning, a creative bank, early access, peak campaign structure, cost controls and a December follow-on plan.
 - [ROAS Improvement](https://www.brandscalinghacks.com/roas-improvement-agency): Ecommerce ROAS improvement agency for DTC brands: we find why ROAS is falling, set a break-even target from margin, then fix tracking, creative and offer.
 - [Shopify Plus](https://www.brandscalinghacks.com/shopify-plus-agency): Shopify Plus agency for DTC brands that need growth, not just a build: Meta and TikTok ads, creative and Plus checkout CRO. Book a free Brand Growth Audit.
-- [Shopify Marketing](https://www.brandscalinghacks.com/shopify-marketing-agency): Shopify marketing agency for stores doing $20K to $2M+ a month. Ads, creative, CRO and email, with published results like $146,184 in 27 days.
-- [Ecommerce Advertising](https://www.brandscalinghacks.com/ecommerce-advertising): Ecommerce advertising for DTC brands: Meta, TikTok and Google Shopping ads run by one ecommerce ads agency, with budgets set from your break-even ROAS.
-- [Email Marketing](https://www.brandscalinghacks.com/ecommerce-email-marketing): Ecommerce email marketing for DTC brands: the Klaviyo flows that matter, campaigns, list growth, segmentation and deliverability, tied to your ad spend.
+- [Shopify Marketing](https://www.brandscalinghacks.com/shopify-marketing-agency): Shopify marketing agency for stores doing $20K to $2M+ a month. Meta, TikTok and Google Shopping, store fixes and email, with published spend and ROAS.
+- [Ecommerce PPC](https://www.brandscalinghacks.com/ecommerce-ppc-agency): Ecommerce PPC agency for DTC brands: Google Shopping, Performance Max, Meta and TikTok ads run as one plan, with bids set from your break-even ROAS.
 - [Shopify Migration](https://www.brandscalinghacks.com/shopify-migration-agency): Shopify migration agency for DTC brands: move from WooCommerce and other platforms with URLs, redirects, data and ad tracking kept intact.
 - [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency): Amazon marketing agency for DTC brands: Amazon PPC, listings and creative planned with your Shopify store and Meta ads, measured on profit, not ACoS alone.
 - [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer): Hire a Shopify developer who builds for paid traffic: theme work, landing pages, speed, apps and migrations, planned with the ads that send your visitors.
@@ -198,7 +196,7 @@ Work out your break-even ROAS and profit per order before you scale ad spend.
 ## Who our DTC performance marketing services are for
 
       Our DTC performance marketing services are built for brands that already sell. Most partners do somewhere between $20K and $2M+ a month in revenue, have product-market fit, and spend at least $10K to $20K a month on paid ads or are ready to. We work with brands in the US, the UK, Canada and Australia, mostly on Shopify.
-Below that level the problem is usually finding a product or an offer that sells, and an agency retainer is rarely the best use of the money. Above it, the problem shifts to keeping efficiency as spend grows: more creative, a store that converts colder traffic, and retention that lifts [lifetime value](https://www.brandscalinghacks.com/glossary/ltv) so the ad account can pay more for each new customer. That second problem is the one these services are designed for.
+Below that level the problem is usually finding a product or an offer that sells, and an agency retainer is rarely the best use of the money. Above it, the problem shifts to keeping efficiency as spend grows: more creative, a store that converts colder traffic, and retention that lifts [lifetime value](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) so the ad account can pay more for each new customer. That second problem is the one these services are designed for.
 
       
       Where the brand isWhat usually comes first$20K to $100K a month, one main channelTracking and Conversions API, offer and product page, a steady creative pipeline on Meta$100K to $500K a month, efficiency slipping as spend risesCreative volume on the hook and angle matrix, CRO, AOV through bundles and post-purchase upsells$500K+ a month, channel concentration riskTikTok and Google added to Meta, retention flows, new markets, blended MER reporting
@@ -214,7 +212,7 @@ These are not separate products bolted on. They use the same team, the same crea
       - [TikTok Shop](https://www.brandscalinghacks.com/tiktok-shop-agency) management: listings, creator affiliates, samples and [GMV Max](https://www.brandscalinghacks.com/blog/tiktok-gmv-max).
 - [Google Shopping](https://www.brandscalinghacks.com/google-shopping-ads-agency) and Performance Max: feed, campaign structure and search intent capture.
 - [Conversion rate optimisation](https://www.brandscalinghacks.com/cro-agency): a testing program for product pages, offers and checkout.
-- [Klaviyo email](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) and SMS: welcome, abandoned cart, post-purchase and win-back flows.
+- [Klaviyo email](https://www.brandscalinghacks.com/klaviyo-agency) and SMS: welcome, abandoned cart, post-purchase and win-back flows.
 - Retention marketing: repeat purchase rate and lifetime value as a planned program.
 - Creative strategy: research, angles and briefs for brands that produce in-house.
 - Meta ads audit: a one-off review of structure, tracking, creative and margins.
@@ -226,7 +224,7 @@ These are not separate products bolted on. They use the same team, the same crea
       - [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 - [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 - [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
-- [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-agency)
 - [Retention marketing agency](https://www.brandscalinghacks.com/retention-marketing-agency)
 - [Creative strategy agency](https://www.brandscalinghacks.com/creative-strategy-agency)
 - [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)

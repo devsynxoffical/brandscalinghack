@@ -25,7 +25,7 @@ This guide breaks margin into three levels, walks through each cost line, works 
         
 ## Gross vs contribution vs net margin
 
-        The three margins answer different questions. Gross margin tells you whether the product is priced well against what it costs to make. [Contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) tells you how much each order leaves to pay for marketing and overhead. Net margin per order tells you what you actually keep once marketing, returns and discounts are paid.
+        The three margins answer different questions. Gross margin tells you whether the product is priced well against what it costs to make. [Contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) tells you how much each order leaves to pay for marketing and overhead. Net margin per order tells you what you actually keep once marketing, returns and discounts are paid.
 
         - Fixed overhead such as salaries, software and rent sits below all three. It is paid from the total net profit of all orders, not from any single one.
 - Some teams call the figure after ad cost "contribution margin after marketing". The label matters less than using the same definition every week.
@@ -57,7 +57,7 @@ This guide breaks margin into three levels, walks through each cost line, works 
         Line (example)Per orderRunning totalPrice$70.00$70.00COGSminus $21.00$49.00 (gross margin 70.0%)Shipping and fulfilmentminus $8.00$41.00Payment fee (3% of $70)minus $2.10$38.90 contribution before adsAd cost per order (CPA)minus $25.00$13.90Returns (6% of $70)minus $4.20$9.70 net profit per orderNet margin$9.70 divided by $7013.9%
         
 ### What the example shows
-A 70 percent gross margin looks healthy, yet the order keeps only $9.70, a 13.9 percent net margin. Ad cost is by far the largest line after COGS. That is typical of paid-acquisition DTC brands and is why the ad cost per order deserves as much attention as product cost.
+A 70 percent gross margin looks healthy, yet the order keeps only $9.70, a 13.9 percent net margin. Ad cost is by far the largest line after COGS. That is typical of paid-acquisition [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) and is why the ad cost per order deserves as much attention as product cost.
 
       
         
@@ -92,7 +92,7 @@ In the example, $8 of shipping is 11.4 percent of a $70 order. On a $100 order w
 CRO lowers ad cost per order without touching the budget. If the same traffic converts better, every order costs less to acquire. Faster pages, clearer product pages and a simpler checkout are usually where the gains are.
 
 ### Build retention
-A repeat order through email or SMS carries almost no ad cost, so its net margin is close to its contribution margin. [Klaviyo flows](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) for replenishment, cross-sell and win-back raise lifetime margin even when first-order margin is thin.
+A repeat order through email or SMS carries almost no ad cost, so its net margin is close to its contribution margin. [Klaviyo flows](https://www.brandscalinghacks.com/klaviyo-agency) for replenishment, cross-sell and win-back raise lifetime margin even when first-order margin is thin.
 
       
         
@@ -109,7 +109,7 @@ What these share is that margin was tracked during the scale, not checked afterw
         
 ## Track margin weekly, not yearly
 
-        Build a simple weekly sheet with revenue, orders, COGS, shipping, fees, ad spend, refunds and discounts. Work out contribution margin per order and net profit per order each week, alongside [blended ROAS](https://www.brandscalinghacks.com/glossary/blended-roas) or [MER](https://www.brandscalinghacks.com/glossary/mer). When net profit per order falls, the sheet shows you which line moved.
+        Build a simple weekly sheet with revenue, orders, COGS, shipping, fees, ad spend, refunds and discounts. Work out contribution margin per order and net profit per order each week, alongside [blended ROAS](https://www.brandscalinghacks.com/glossary/attribution) or MER. When net profit per order falls, the sheet shows you which line moved.
 Review it per product as well as per store, because a bestseller with thin margins can hide behind a healthy store average. Recheck COGS and shipping whenever a supplier or carrier changes prices, and recheck ad cost per order whenever you raise budget. Our profit margin calculator gives you the per-order figures, and the contribution margin glossary entry explains the definition in more detail.
 
         
@@ -142,7 +142,7 @@ It depends on which cost line is largest. For most paid-acquisition DTC brands, 
 ## Go deeper
 - [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency): Product page, offer and checkout testing built for paid traffic.
 - [Profit Margin Calculator](https://www.brandscalinghacks.com/tools/profit-margin-calculator): Enter price and costs to see gross, contribution and net margin per order.
-- [What Is Contribution Margin?](https://www.brandscalinghacks.com/glossary/contribution-margin): The margin that tells you what each order can afford to spend on ads.
+- [What Is Contribution Margin?](https://www.brandscalinghacks.com/glossary/ecommerce-kpis): The margin that tells you what each order can afford to spend on ads.
 - [Break-Even ROAS Calculator](https://www.brandscalinghacks.com/tools/break-even-roas-calculator): Turn your margin into the ROAS your ads need to make money.
 - [$185,936 in 21 Days at 56% Margin](https://www.brandscalinghacks.com/cases/dropshipping-case-study-185936-in-21-days): A store scaled while keeping profit margin in view.
 
@@ -157,9 +157,9 @@ It depends on which cost line is largest. For most paid-acquisition DTC brands, 
 - [Meta Ad Account Restricted? How to Fix It](https://www.brandscalinghacks.com/blog/meta-ad-account-restricted)
 
 ### Services
-- [Ecommerce advertising agency](https://www.brandscalinghacks.com/ecommerce-advertising)
-- [Ecommerce email marketing](https://www.brandscalinghacks.com/ecommerce-email-marketing)
-- [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
+- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
+- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 
 ### Industries
 - [Marketing for pet brands](https://www.brandscalinghacks.com/for/pet-brands)

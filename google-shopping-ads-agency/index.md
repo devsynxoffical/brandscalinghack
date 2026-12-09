@@ -7,7 +7,7 @@ Summary: Google Shopping ads agency for DTC brands: Merchant Center feeds, Perfo
 
         By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-30
 
-        Brand Scaling runs Google as a Google Shopping ads agency for DTC brands whose growth is led by Meta and TikTok. Paid social creates demand. People see an ad, then search for the product or the brand on Google and buy. Shopping and Performance Max are where much of that demand gets captured, and where a lot of budget quietly goes to waste when the feed is weak or branded searches are mixed in with real prospecting.
+        Brand Scaling runs Google as a Google Shopping ads agency for [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) whose growth is led by Meta and TikTok. Paid social creates demand. People see an ad, then search for the product or the brand on Google and buy. Shopping and Performance Max are where much of that demand gets captured, and where a lot of budget quietly goes to waste when the feed is weak or branded searches are mixed in with real prospecting.
 Our job on Google is narrow and practical: a clean product feed, a campaign structure that tells you what is new revenue and what is not, and a return target that comes from your margin rather than from a default setting.
 
         
@@ -17,9 +17,7 @@ A Google Shopping ads agency builds and maintains your Merchant Center product f
         
         
         
-          
-## Start with the Merchant Center feed
-
+          Start with the Merchant Center feed
           Shopping ads are built from your product feed, not from ad copy. Google reads your titles, descriptions, images, prices, product types and custom labels to decide which searches your products appear for. A feed pushed straight from Shopify with default titles usually leaves a lot on the table.
 We fix the feed before we touch bids.
 
@@ -35,9 +33,7 @@ We fix the feed before we touch bids.
           
           
         
-          
-## Brand vs non-brand: the split that changes everything
-
+          Brand vs non-brand: the split that changes everything
           If someone searches your brand name, they already know you, often because of a Meta or TikTok ad. Shopping and Performance Max will happily serve on those searches and report a very high ROAS. That number is real revenue but it is not new demand, and it can hide the fact that non-branded campaigns are losing money.
 We separate the two. Branded search gets a modest budget to protect your name from competitors and resellers. Non-branded Shopping and Performance Max, the searches for the product category, get judged on their own ROAS and on new-customer acquisition. Where the account allows, we use brand exclusions on Performance Max and negative keywords on Standard Shopping so the reporting stays honest.
 This matters for budget decisions across channels. If Google takes credit for sales Meta created, you might cut the Meta spend that was feeding it.
@@ -48,9 +44,7 @@ This matters for budget decisions across channels. If Google takes credit for sa
           
           
         
-          
-## Performance Max and Standard Shopping
-
+          Performance Max and Standard Shopping
           Performance Max runs across Shopping, Search, YouTube, Display, Discover and Gmail from one campaign. It can scale well with a strong feed and good conversion data, but it gives less control and less visibility. Standard Shopping gives you search term data and tighter control over what you bid on.
 For most DTC brands we run a mix: Performance Max segmented by margin tier or product group using custom labels, plus Standard Shopping for hero products or categories where we want search-term control. Asset groups get real creative, often cut from the same [UGC](https://www.brandscalinghacks.com/viral-creatives) and product videos that work on Meta, rather than auto-generated assets.
 
@@ -60,10 +54,8 @@ For most DTC brands we run a mix: Performance Max segmented by margin tier or pr
           
           
         
-          
-## Setting target ROAS from your margins
-
-          Target ROAS should come from [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin), not a round number. The [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) on a product is 1 divided by its contribution margin percentage. As a worked example: a product with 50% margin after product cost, shipping and fees breaks even at 2.0x, while one at 35% margin needs about 2.86x just to break even.
+          Setting target ROAS from your margins
+          Target ROAS should come from [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis), not a round number. The [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) on a product is 1 divided by its contribution margin percentage. As a worked example: a product with 50% margin after product cost, shipping and fees breaks even at 2.0x, while one at 35% margin needs about 2.86x just to break even.
 We set targets per margin tier so high-margin products can bid more aggressively and low-margin ones are held to a stricter return. Because branded traffic is split out, these targets apply to real prospecting, which is where the profit question actually sits. You can work out your own number with our break-even [ROAS calculator](https://www.brandscalinghacks.com/roas-calculator) at /tools/break-even-roas-calculator.
 
           
@@ -72,11 +64,9 @@ We set targets per margin tier so high-margin products can bid more aggressively
           
           
         
-          
-## How Google works alongside Meta and TikTok
-
+          How Google works alongside Meta and TikTok
           Most of our partners spend the majority of their paid budget on Meta, and Google acts as the capture layer. We read the two together. When a new Meta angle starts scaling, branded and category searches often rise, and Shopping should be ready for it with stock, feed and budget.
-We report blended [MER](https://www.brandscalinghacks.com/glossary/mer) and new-customer CAC across all channels weekly, so you can see whether Google spend is adding customers or mostly collecting ones you already paid for elsewhere. If you are deciding how to split budget, our comparison at /compare/meta-ads-vs-google-ads covers the trade-offs.
+We report blended MER and new-customer CAC across all channels weekly, so you can see whether Google spend is adding customers or mostly collecting ones you already paid for elsewhere. If you are deciding how to split budget, our comparison at /compare/meta-ads-vs-google-ads covers the trade-offs.
 
           
           
@@ -84,9 +74,7 @@ We report blended [MER](https://www.brandscalinghacks.com/glossary/mer) and new-
           
           
         
-          
-## Common problems we find in DTC Google accounts
-
+          Common problems we find in DTC Google accounts
           Most Google accounts we audit for paid social brands have the same handful of issues. None of them need a bigger budget to fix, and several can be cleared in the first two weeks.
 
           - Branded and non-branded searches in one campaign, so the reported ROAS looks healthy while prospecting loses money.
@@ -102,9 +90,7 @@ We report blended [MER](https://www.brandscalinghacks.com/glossary/mer) and new-
           
           
         
-          
-## Pricing and what to expect
-
+          Pricing and what to expect
           Google Shopping agencies usually charge a monthly retainer, a percentage of ad spend, a performance fee, or a mix. Feed work is sometimes billed as a separate setup project. We quote after a [Brand Growth Audit](https://www.brandscalinghacks.com/book) with Gaurav, which covers your ad accounts, feed, store and unit economics.
 We have not published Google Shopping [case studies](https://www.brandscalinghacks.com/case-studies), so we will not promise you a Google ROAS. What we will show you in the audit is where your current Google spend is going, how much of it is branded, and what the feed changes and structure would be.
 
@@ -114,9 +100,7 @@ We have not published Google Shopping [case studies](https://www.brandscalinghac
           
           
         
-          
-## Who is a Google Shopping ads agency for?
-
+          Who is a Google Shopping ads agency for?
           It fits DTC brands that already create demand on Meta or TikTok and want to capture the searches those ads produce: people looking for the brand, the product type or a solution to the problem it solves. It suits stores with a clean product catalogue in Shopify and margins that can carry a target ROAS set per product group. Brands with very few products or little search demand for what they sell usually get more from paid social first.
 
           
@@ -125,9 +109,7 @@ We have not published Google Shopping [case studies](https://www.brandscalinghac
           
           
         
-          
-## How does a Google Shopping engagement work?
-
+          How does a Google Shopping engagement work?
           The work follows the same order for every account, because each step depends on the one before.
 
           - 1. Feed audit: titles, product types, attributes, images and disapprovals in Merchant Center.
@@ -142,9 +124,7 @@ We have not published Google Shopping [case studies](https://www.brandscalinghac
           
           
         
-          
-## Google Shopping agency vs managing it in-house
-
+          Google Shopping agency vs managing it in-house
           Both can work. The question is who has the time and experience to keep the feed and the structure right as the catalogue changes.
 
           
@@ -199,11 +179,11 @@ It depends on how much search demand exists for your products and how good the f
 
         
 ## Related
-- [Ecommerce Advertising Agency That Scales Profitably](https://www.brandscalinghacks.com/ecommerce-advertising)
+- [Ecommerce PPC Agency for DTC Brands](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 - [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
 - [Facebook Ads vs Google Ads for Ecommerce: How They Work Together](https://www.brandscalinghacks.com/compare/meta-ads-vs-google-ads)
 - [Break-Even ROAS Calculator](https://www.brandscalinghacks.com/tools/break-even-roas-calculator)
-- [Blended ROAS: Blended return on ad spend](https://www.brandscalinghacks.com/glossary/blended-roas)
+- [Ecommerce Attribution: Blended ROAS, Attribution Windows and the Conversions API](https://www.brandscalinghacks.com/glossary/attribution)
 - [All ecommerce marketing services](https://www.brandscalinghacks.com/services)
 - [Break Even CPA Calculator](https://www.brandscalinghacks.com/tools/break-even-cpa-calculator)
 
@@ -215,7 +195,7 @@ Book a Brand Growth Audit. We will review your feed, split your branded and non-
 ## Explore more
 
 ### Related services
-- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-agency)
 - [Affiliate Program Management](https://www.brandscalinghacks.com/dtc-affiliate-program-management)
 - [Influencer Marketing](https://www.brandscalinghacks.com/influencer-marketing-agency)
 - [Creative Strategy](https://www.brandscalinghacks.com/creative-strategy-agency)

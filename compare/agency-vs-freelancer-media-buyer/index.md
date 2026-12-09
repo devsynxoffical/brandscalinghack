@@ -17,9 +17,7 @@ Hire a freelance media buyer when your creative, store and tracking already work
         
         
         
-          
-## Agency vs freelancer: side by side
-
+          Agency vs freelancer: side by side
           What you typically get from each.
 
           
@@ -28,9 +26,7 @@ Hire a freelance media buyer when your creative, store and tracking already work
           
           
         
-          
-## When is a freelance media buyer the right choice?
-
+          When is a freelance media buyer the right choice?
           A freelancer fits when the rest of the machine already works. You have a steady flow of new creative, a store that converts paid traffic, clean tracking, and one main channel. What you need is someone experienced to structure campaigns, manage budgets and bids, and read the numbers every day. It is also a sensible first hire when ad spend is still modest and a full agency scope would be more than the account needs.
 
           
@@ -39,9 +35,7 @@ Hire a freelance media buyer when your creative, store and tracking already work
           
           
         
-          
-## When is an agency the right choice?
-
+          When is an agency the right choice?
           An agency fits when the bottleneck is not only media buying. Common signs: ads fatigue faster than you can make new ones, costs rise every time you raise budget, the store converts paid traffic poorly, tracking is unreliable, or you want to add TikTok or Google without hiring more people. One team that can change the ads, the landing page and the email flow in the same week usually fixes those faster than several freelancers coordinated by the founder.
 
           
@@ -50,9 +44,7 @@ Hire a freelance media buyer when your creative, store and tracking already work
           
           
         
-          
-## How to decide in five steps
-
+          How to decide in five steps
           Work through these before you take sales calls.
 
           - 1. Write down your monthly ad spend and how much of it is on one channel.
@@ -66,15 +58,13 @@ Hire a freelance media buyer when your creative, store and tracking already work
           
           
         
-          
-## What should you ask either one before hiring?
-
+          What should you ask either one before hiring?
           Ask the same questions of a freelancer and an agency, and compare the answers.
 
           - Can you show results from brands at my revenue level, with ad spend visible?
 - Who makes the creative, and how many new ads will we test each month?
 - Will the ad accounts, pixel and data stay in my business's name?
-- Which numbers will you report: platform ROAS only, or Shopify revenue, blended [MER](https://www.brandscalinghacks.com/glossary/mer) and new-customer CAC?
+- Which numbers will you report: platform ROAS only, or Shopify revenue, blended [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) and new-customer CAC?
 - What happens in the first 30 days?
 
           
@@ -131,10 +121,10 @@ Book a free Brand Growth Audit. We review your account, creative and store and t
 ## Explore more
 
 ### Services
-- [ROAS Improvement](https://www.brandscalinghacks.com/roas-improvement-agency)
 - [Shopify Plus](https://www.brandscalinghacks.com/shopify-plus-agency)
 - [Shopify Marketing](https://www.brandscalinghacks.com/shopify-marketing-agency)
-- [Ecommerce Advertising](https://www.brandscalinghacks.com/ecommerce-advertising)
+- [Ecommerce PPC](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
+- [Shopify Migration](https://www.brandscalinghacks.com/shopify-migration-agency)
 
 ### Free tools
 - [MER Calculator](https://www.brandscalinghacks.com/tools/mer-calculator)

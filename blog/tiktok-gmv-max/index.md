@@ -56,7 +56,7 @@ Our free calculator does this for you: enter your price, costs, referral fee and
         - Start at break-even or a little above it. Below break-even you are buying revenue at a loss, unless you have a clear plan to earn it back through repeat orders.
 - Compare it with TikTok's recommendation. TikTok suggests a starting ROI based on your history, calculated as historical non-LIVE GMV divided by historical ad cost. If that number is well below your break-even, the product needs better margins, a higher price or better content before more spend.
 - Allow for organic orders. Reported GMV Max ROI includes organic orders for the same products, so the true paid return is lower than the dashboard shows. A target a little above break-even gives you a safety margin.
-- Use [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin), not gross margin: fees, shipping, returns and commission all come out before ads.
+- Use [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis), not gross margin: fees, shipping, returns and commission all come out before ads.
 
         
         
@@ -153,9 +153,9 @@ Yes. TikTok's help center says orders for the selected products during a Product
 - [What Is DTC Marketing? A Practical Guide](https://www.brandscalinghacks.com/blog/what-is-dtc-marketing)
 
 ### Services
-- [Ecommerce advertising agency](https://www.brandscalinghacks.com/ecommerce-advertising)
-- [Ecommerce email marketing](https://www.brandscalinghacks.com/ecommerce-email-marketing)
-- [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
+- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
+- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
 
 ### Industries
 - [Marketing for consumer electronics](https://www.brandscalinghacks.com/for/electronics)

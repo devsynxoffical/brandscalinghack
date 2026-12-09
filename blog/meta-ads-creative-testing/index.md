@@ -149,9 +149,9 @@ Use it carefully. Early ROAS swings wildly with just a few purchases. Judge test
 - [How to Lower CAC: 7 Levers for DTC Brands](https://www.brandscalinghacks.com/blog/how-to-lower-cac)
 
 ### Services
-- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
-- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
-- [Ecommerce advertising agency](https://www.brandscalinghacks.com/ecommerce-advertising)
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
+- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
 
 ### Industries
 - [Marketing for outdoor brands](https://www.brandscalinghacks.com/for/outdoor)

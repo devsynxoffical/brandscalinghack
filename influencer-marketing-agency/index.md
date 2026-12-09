@@ -7,7 +7,7 @@ Summary: Ecommerce influencer marketing agency for DTC brands: creator seeding, 
 
         By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-05
 
-        Brand Scaling works as an ecommerce influencer marketing agency for DTC brands that want creator content to pay for itself. We run product seeding, paid creator deals and whitelisted partnership ads as one program, and we measure it the same way we measure Meta and TikTok media buying: by new-customer CAC and [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin).
+        Brand Scaling works as an ecommerce influencer marketing agency for [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) that want creator content to pay for itself. We run product seeding, paid creator deals and whitelisted partnership ads as one program, and we measure it the same way we measure Meta and TikTok media buying: by new-customer CAC and [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis).
 Most influencer programs fail for a simple reason. A creator posts once, the post gets views, nobody can tell whether it sold anything, and the content is never used again. Our approach treats each creator as a source of ad creative and social proof, with the organic post as the first test rather than the whole deal.
 
         
@@ -17,9 +17,7 @@ An ecommerce influencer marketing agency finds, briefs and pays creators to feat
         
         
         
-          
-## What an influencer program with us includes
-
+          What an influencer program with us includes
           The work covers four connected pieces. Each one feeds the next, so a creator who performs organically can move into paid amplification without renegotiating from scratch.
 
           - Product seeding: sending product to a wide list of relevant creators with no posting obligation, to find who genuinely likes it and who converts.
@@ -32,9 +30,7 @@ An ecommerce influencer marketing agency finds, briefs and pays creators to feat
           
           
         
-          
-## Influencer marketing vs affiliates vs UGC
-
+          Influencer marketing vs affiliates vs UGC
           These three get confused, and the confusion leads to the wrong budget in the wrong place. Influencer marketing pays for a creator's audience and credibility. An [affiliate program](https://www.brandscalinghacks.com/blog/dtc-affiliate-program) pays a commission on tracked sales and suits creators who want an ongoing income from your product, which is a separate service we cover on our DTC [affiliate program management](https://www.brandscalinghacks.com/dtc-affiliate-program-management) page. [UGC production](https://www.brandscalinghacks.com/blog/scale-ugc-production) pays creators for content only, filmed to a script for your own ad account, with no expectation that they post it. Our guide to scaling [UGC](https://www.brandscalinghacks.com/viral-creatives) production explains how that pipeline works.
 In practice the three overlap. A seeded creator can become an affiliate, and a paid influencer post often becomes your best UGC-style ad once it is whitelisted. We plan them together so the same creator is not paid three times for the same video.
 
@@ -44,9 +40,7 @@ In practice the three overlap. A seeded creator can become an affiliate, and a p
           
           
         
-          
-## How we run a creator program
-
+          How we run a creator program
           The process follows the same discipline as our paid media work: small tests first, scale only what the numbers support.
 
           
@@ -67,11 +61,9 @@ The posts that show buying intent are run as partnership ads, with your spend be
           
           
         
-          
-## Measuring creators on new-customer CAC
-
+          Measuring creators on new-customer CAC
           Views and engagement rate are easy to report and hard to bank. We set every creator up with a unique code and link, and once their content runs as an ad it is tracked inside the ad account like any other creative. The question for each creator is simple: what did it cost to acquire a new customer through their content, and is that below the CAC your margin allows?
-To answer it, total cost includes the fee, product, shipping and the ad spend behind whitelisted posts. We compare that against the break-even CAC from your unit economics and against blended [MER](https://www.brandscalinghacks.com/glossary/mer), because creator content also lifts branded search and direct traffic that discount codes never capture. Creators who clear the bar get repeat deals and longer usage rights. Creators who do not are thanked and dropped.
+To answer it, total cost includes the fee, product, shipping and the ad spend behind whitelisted posts. We compare that against the break-even CAC from your unit economics and against blended MER, because creator content also lifts branded search and direct traffic that discount codes never capture. Creators who clear the bar get repeat deals and longer usage rights. Creators who do not are thanked and dropped.
 
           - Unique discount code and tracked link per creator
 - Whitelisted posts reported as their own ads, on cost per purchase
@@ -83,9 +75,7 @@ To answer it, total cost includes the fee, product, shipping and the ad spend be
           
           
         
-          
-## Usage rights, contracts and pricing models
-
+          Usage rights, contracts and pricing models
           Usage rights decide how much value you get from a creator deal. Without them, a video that converts brilliantly as an organic post cannot legally run in your ads. We agree the term (for example 30, 90 or 180 days), the channels, whether whitelisting access is included and whether you can edit the footage into new cuts, before any product ships.
 Creator fees are usually flat per deliverable, a flat fee plus commission, or product only for seeding. Agency fees for running the program are typically a monthly retainer, sometimes combined with a share of the amplification budget. We quote after the [Brand Growth Audit](https://www.brandscalinghacks.com/book), once we know your category, margin and how many creators the program needs.
 
@@ -95,9 +85,7 @@ Creator fees are usually flat per deliverable, a flat fee plus commission, or pr
           
           
         
-          
-## Who this is for
-
+          Who this is for
           Influencer programs work best for brands with product-market fit, a product that films well and enough margin to pay creators and still acquire customers profitably. Our typical partners do about $20K to $2M+ a month and already run paid social, so creator content has an ad account ready to amplify it.
 We do not publish influencer program results, so we will not promise any. What we can show is the creative and media buying system behind it: 30 to 50+ new creatives a month across our client accounts, $50M+ in Meta ad spend managed, and the published [case studies](https://www.brandscalinghacks.com/case-studies) where creator-style video ads did the selling.
 

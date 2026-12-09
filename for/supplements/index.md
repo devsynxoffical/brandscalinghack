@@ -16,9 +16,7 @@ A supplement brand marketing agency should run compliant paid ads, build subscri
         
         
         
-          
-## Compliance first: what supplement ads can and cannot say
-
+          Compliance first: what supplement ads can and cannot say
           Every supplement account we take on starts with a claims review, because one rejected ad is an inconvenience and a pattern of them can restrict the whole ad account. Meta and TikTok both limit health claims, and in the US supplement marketing is also subject to FTC rules on substantiation. We are not your lawyers, but we write creative so it stays well inside the lines.
 The practical rule is simple: talk about how the product fits into someone's routine and what it is designed to support, never about treating, curing or preventing a disease.
 
@@ -33,9 +31,7 @@ The practical rule is simple: talk about how the product fits into someone's rou
           
           
         
-          
-## Winning angles and creative for supplement brands
-
+          Winning angles and creative for supplement brands
           Supplement buyers are sceptical and well researched. The creative that works explains a mechanism plainly, shows a real person's routine and earns trust before it asks for the sale. We brief 30 to 50+ new creatives a month from a 45+ cell hook and angle matrix so we can find which angle carries your product, rather than guessing.
 
           - Mechanism: what the key ingredient does in one plain sentence, with no medical claim
@@ -49,10 +45,8 @@ The practical rule is simple: talk about how the product fits into someone's rou
           
           
         
-          
-## Offers and funnel: built around the subscription
-
-          Supplement economics change once you count the reorder. A first order that only breaks even is profitable if a meaningful share of customers subscribe and stay. That is why we set the target ROAS from your [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) and retention, not from a generic benchmark.
+          Offers and funnel: built around the subscription
+          Supplement economics change once you count the reorder. A first order that only breaks even is profitable if a meaningful share of customers subscribe and stay. That is why we set the target ROAS from your [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) and retention, not from a generic benchmark.
 Most supplement funnels we build offer a one-time purchase and a subscribe-and-save option side by side, with multi-month bundles for buyers who want a better price without a subscription.
 
           
@@ -62,14 +56,12 @@ Most supplement funnels we build offer a one-time purchase and a subscribe-and-s
 - Subscribe-and-save versus a 3-month bundle on the same product page
 - Advertorial or comparison page for cold traffic before the product page
 - Post-purchase upsell for a complementary formula
-- [Klaviyo flows](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) timed to when a 30-day supply runs low, plus skip and pause options to cut churn
+- [Klaviyo flows](https://www.brandscalinghacks.com/klaviyo-agency) timed to when a 30-day supply runs low, plus skip and pause options to cut churn
 
           
           
         
-          
-## Channel mix for supplement brands
-
+          Channel mix for supplement brands
           Meta remains the main acquisition channel for most supplement brands because broad campaigns with strong mechanism creative reach buyers at scale. TikTok works for younger audiences and creator-led routines, although its health policies are strict, so every script is checked. Google Search and Shopping capture people searching for a specific ingredient. Email and SMS do the most important job of all: keeping subscribers.
 One supplement brand we work with did $52,000 in 17 days at 4.51x ROAS on $11,586 spend with 369 orders, which shows what clean mechanism creative can do before you even add the reorder revenue.
 
@@ -79,12 +71,10 @@ One supplement brand we work with did $52,000 in 17 days at 4.51x ROAS on $11,58
           
           
         
-          
-## How we work with supplement brands
-
+          How we work with supplement brands
           We start with a [Brand Growth Audit](https://www.brandscalinghacks.com/book) with Gaurav covering the ad account, claims, creative, store and unit economics, including how much you can pay for a subscriber. Then the four phases run in order.
 
-          - Foundation (days 1 to 14): [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) tracking, claims review, offer structure and product page
+          - Foundation (days 1 to 14): [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) tracking, claims review, offer structure and product page
 - Test (days 15 to 45): weekly creative from the hook and angle matrix, compliant scripts only
 - Optimize (days 45 to 90): conversion rate, subscription take rate, AOV and ROAS
 - Scale (90+): budget steps of 20 to 30%, cost caps, 40+ assets a month, TikTok and new markets
@@ -94,15 +84,13 @@ One supplement brand we work with did $52,000 in 17 days at 4.51x ROAS on $11,58
           
           
         
-          
-## What we report on for supplement brands
-
+          What we report on for supplement brands
           A supplement account judged only on in-platform ROAS will be managed badly, because the best customers often look expensive on day one. Our reporting puts acquisition and retention side by side so budget decisions reflect the full value of a subscriber.
 
-          - First-order ROAS and [customer acquisition cost](https://www.brandscalinghacks.com/glossary/cac) by campaign and angle
+          - First-order ROAS and customer acquisition cost by campaign and angle
 - Subscription take rate on new orders
 - 30 and 60 day retention and churn reasons from cancellation flows
-- Blended [MER](https://www.brandscalinghacks.com/glossary/mer) across Meta, TikTok, Google and email
+- Blended MER across Meta, TikTok, Google and email
 - Contribution margin per order after product, shipping and fees
 
           
@@ -110,9 +98,7 @@ One supplement brand we work with did $52,000 in 17 days at 4.51x ROAS on $11,58
           
           
         
-          
-## Pricing for supplement marketing
-
+          Pricing for supplement marketing
           We quote after the audit. Common agency models are a monthly retainer, a percentage of ad spend, a performance fee, or a combination. For supplements we look closely at whether a performance component makes sense, since subscription revenue arrives over months and both sides need to agree how it is counted. Most partner brands spend at least $10K to $20K a month on ads when they start.
 
           
@@ -147,7 +133,7 @@ One supplement brand we work with did $52,000 in 17 days at 4.51x ROAS on $11,58
 Yes. Meta allows supplement advertising, but it restricts health claims, before-and-after body imagery and content that implies something is wrong with the viewer. Ads also cannot promote unsafe or prohibited ingredients. We review every script and landing page against these rules before launch, which keeps creative approved and protects the ad account from repeated rejections.
 
 ### What ROAS is good for a supplement brand?
-Our published supplement accounts run between 3.89x and 4.51x ROAS on first orders. But the right number depends on your margin and how long subscribers stay. If retention is strong, a lower first-order ROAS can still be very profitable. We calculate a target from your contribution margin and [lifetime value](https://www.brandscalinghacks.com/glossary/ltv) before we set any bid or budget.
+Our published supplement accounts run between 3.89x and 4.51x ROAS on first orders. But the right number depends on your margin and how long subscribers stay. If retention is strong, a lower first-order ROAS can still be very profitable. We calculate a target from your contribution margin and lifetime value before we set any bid or budget.
 
 ### Should we push subscriptions on the first order?
 Offer it, but test how hard to push it. Some supplement buyers want to try one bottle first, and forcing a subscription can hurt conversion rate and raise cancellations. We usually test subscribe-and-save next to a one-time purchase and a multi-month bundle, then measure conversion rate and 60-day retention before deciding which offer leads.

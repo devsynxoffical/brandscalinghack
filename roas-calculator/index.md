@@ -27,7 +27,7 @@ Enter your selling price, your full cost per unit and the cost per purchase you 
 There is no universal number. [A good ROAS](https://www.brandscalinghacks.com/blog/good-roas-for-ecommerce) is any figure reliably above your store's [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator). For most brands with 55% to 75% gross margins, an attributed ROAS of 3.0x to 4.5x represents healthy, sustainable scaling efficiency.
 
 ### What is the difference between ROAS and MER?
-ROAS measures top-line revenue attributed to a single ad platform or campaign. [MER](https://www.brandscalinghacks.com/glossary/mer) (Marketing Efficiency Ratio, or [blended ROAS](https://www.brandscalinghacks.com/glossary/blended-roas)) measures total business revenue divided by all marketing spend across Meta, Google, TikTok, and agencies combined.
+ROAS measures top-line revenue attributed to a single ad platform or campaign. [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) (Marketing Efficiency Ratio, or [blended ROAS](https://www.brandscalinghacks.com/glossary/attribution)) measures total business revenue divided by all marketing spend across Meta, Google, TikTok, and agencies combined.
 
 ### How do I lower my break-even ROAS?
 You can lower your break-even ROAS by improving product gross margins, negotiating lower manufacturing costs, or introducing high-AOV bundles and quantity breaks on your Shopify store.
@@ -36,13 +36,13 @@ You can lower your break-even ROAS by improving product gross margins, negotiati
 It is a real calculator: it uses your actual selling price, product cost, shipping and payment fees and target CAC to return break-even ROAS, profit per order and monthly net profit. The only estimates are the ones you type in, so use real numbers from your Shopify and ad account reports.
 
 ### What is the best profit optimization tool for DTC brands?
-Start with a margin model like this calculator before buying software. Paid profit analytics tools add live order-level data from Shopify and ad platforms, which is worth it above roughly $100K a month in revenue. Below that, a weekly break-even ROAS and [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) check covers most decisions.
+Start with a margin model like this calculator before buying software. Paid profit analytics tools add live order-level data from Shopify and ad platforms, which is worth it above roughly $100K a month in revenue. Below that, a weekly break-even ROAS and contribution margin check covers most decisions.
 
       
 ## The ROAS formula
 
       ROAS ([return on ad spend](https://www.brandscalinghacks.com/blog/what-is-roas)) = revenue from ads / ad spend
-[Break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) = 1 / [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) as a share of the selling price
+[Break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) = 1 / [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) as a share of the selling price
 Contribution margin per order = price - product cost - shipping - payment fees - returns allowance
 Example: a $60 product with $24 of total costs leaves $36, which is 60% of the price. Break-even ROAS is 1 / 0.60 = 1.67x. Below 1.67x each order loses money after ads; above it, each order makes a profit. The calculator above does this for you and also shows the ROAS needed for the cost per purchase you enter.
 
@@ -51,7 +51,7 @@ Example: a $60 product with $24 of total costs leaves $36, which is 60% of the p
       
       - [Break-even ROAS calculator](https://www.brandscalinghacks.com/tools/break-even-roas-calculator)
 - [What is ROAS?](https://www.brandscalinghacks.com/blog/what-is-roas)
-- [Ecommerce advertising agency](https://www.brandscalinghacks.com/ecommerce-advertising)
+- [Ecommerce advertising agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 
     
       
@@ -102,7 +102,7 @@ That is the difference between a dashboard number and a decision. A 3x ROAS can 
 
       The formula is the same on every channel: ROAS = revenue from ads / ad spend, and the ROAS you need is price / (price - cost per order). What changes is where you read the numbers and what goes into cost.
 
-      - Meta (Facebook and Instagram) ads: compare the result with the Purchase ROAS column in Ads Manager, and with blended [MER](https://www.brandscalinghacks.com/glossary/mer) from Shopify, because Meta can over-credit itself.
+      - Meta (Facebook and Instagram) ads: compare the result with the Purchase ROAS column in Ads Manager, and with blended MER from Shopify, because Meta can over-credit itself.
 - [TikTok ads](https://www.brandscalinghacks.com/tiktok-ads-agency): use the Complete Payment ROAS column, and check it against MER from Shopify, since in-app attribution often differs from what the store records.
 - [Dropshipping stores](https://www.brandscalinghacks.com/for/dropshipping): include supplier price, shipping to the customer and payment fees in product cost; long shipping times also raise refunds, so add an allowance for them.
 - Amazon: use the ACoS to ROAS table above.
@@ -162,12 +162,12 @@ That is the difference between a dashboard number and a decision. A 3x ROAS can 
 - [Stripe Fee Calculator](https://www.brandscalinghacks.com/tools/stripe-fee-calculator)
 
 ### Services
-- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
-- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
+- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
+- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
 
 ### Guides
+- [DTC Performance Marketing Agency Explained](https://www.brandscalinghacks.com/blog/performance-marketing-agency)
 - [Facebook Ad Library (Meta Ads Library): Find Winning Ads](https://www.brandscalinghacks.com/blog/meta-ads-library)
-- [Meta Andromeda Explained for Ecommerce Ads](https://www.brandscalinghacks.com/blog/meta-andromeda)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

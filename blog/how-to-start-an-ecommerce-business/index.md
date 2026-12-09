@@ -39,7 +39,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
         ModelHow it worksUpfront cashControl and marginMain riskDropshippingA supplier ships each order for youLowLow control, thinner marginSlow shipping and easy to copyPrint on demandA partner prints your design per orderLowSome control, thinner marginGeneric blanks and qualityPrivate labelA manufacturer makes a product under your brandMedium to highMore control, better marginMinimum orders and unsold stockWholesale or curated retailYou buy other brands' products to resellMediumCuration control, set by brand pricingCompeting on priceMake your ownYou create the product yourselfVariesFull controlTime and capacity limits
         
 ### Selling without holding stock
-If you want to test products without inventory, [Shopify Collective](https://www.brandscalinghacks.com/glossary/shopify-collective) is one option inside Shopify. Shopify says retailers can import products from Shopify brands, Collective routes orders to the supplier who ships them direct to the customer, and the retailer pays the supplier only for products sold once they have shipped (checked on 1 December 2026).
+If you want to test products without inventory, [Shopify Collective](https://www.brandscalinghacks.com/glossary/shopify-terms) is one option inside Shopify. Shopify says retailers can import products from Shopify brands, Collective routes orders to the supplier who ships them direct to the customer, and the retailer pays the supplier only for products sold once they have shipped (checked on 1 December 2026).
 
       
         

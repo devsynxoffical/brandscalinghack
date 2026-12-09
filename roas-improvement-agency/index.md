@@ -17,22 +17,20 @@ It finds out why your return on ad spend is low or falling, sets a target ROAS f
         
         
         
-          
-## Why ecommerce ROAS drops
-
+          Why ecommerce ROAS drops
           In the accounts we review, a falling ROAS almost always traces back to one or more of these six causes. The fix depends on which one it is, which is why the audit comes first.
 
           
           
           
 ### Tracking gaps
-If the pixel and [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) are not both sending deduplicated purchase events, Meta under-counts sales and optimises on bad data. ROAS looks worse than it is, and delivery gets worse because the algorithm learns from fewer purchases.
+If the pixel and [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) are not both sending deduplicated purchase events, Meta under-counts sales and optimises on bad data. ROAS looks worse than it is, and delivery gets worse because the algorithm learns from fewer purchases.
 
 ### Creative fatigue
 Winning ads wear out as frequency rises. Without a steady supply of new hooks and angles, cost per purchase climbs and ROAS falls even when nothing else changes.
 
 ### Offer and order value
-A low [average order value](https://www.brandscalinghacks.com/glossary/aov) caps how much you can pay for a customer. Bundles, quantity breaks and post-purchase upsells raise revenue per order, which lifts ROAS without touching the ads.
+A low [average order value](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) caps how much you can pay for a customer. Bundles, quantity breaks and post-purchase upsells raise revenue per order, which lifts ROAS without touching the ads.
 
 ### Landing page conversion
 Paid traffic cannot convert better than the page it lands on. Slow mobile pages, unclear product pages and an offer that does not match the ad all lower conversion rate, and ROAS falls with it.
@@ -46,10 +44,8 @@ Many brands chase a ROAS number copied from someone else. A brand with 60% margi
           
           
         
-          
-## Set the right target: break-even ROAS by margin
-
-          Break-even ROAS is 1 divided by your [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) after product cost, shipping, payment fees and returns. Below it, every order loses money; above it, ads are profitable. The table shows how much the right target moves with margin.
+          Set the right target: break-even ROAS by margin
+          Break-even ROAS is 1 divided by your contribution margin after product cost, shipping, payment fees and returns. Below it, every order loses money; above it, ads are profitable. The table shows how much the right target moves with margin.
 Use the break-even [ROAS calculator](https://www.brandscalinghacks.com/roas-calculator) to work out your own number before judging any campaign.
 
           
@@ -58,9 +54,7 @@ Use the break-even [ROAS calculator](https://www.brandscalinghacks.com/roas-calc
           
           
         
-          
-## What we fix first
-
+          What we fix first
           The order matters. Fixing creative before tracking means judging new ads on bad data; scaling before the offer is right means paying more for the same thin margin.
 
           - Tracking: pixel and Conversions API both sending deduplicated purchases, with Meta purchases checked against Shopify orders.
@@ -75,9 +69,7 @@ Use the break-even [ROAS calculator](https://www.brandscalinghacks.com/roas-calc
           
           
         
-          
-## What a realistic ROAS improvement looks like
-
+          What a realistic ROAS improvement looks like
           Across the 25 Brand Scaling [case studies](https://www.brandscalinghacks.com/case-studies) that publish a ROAS, the median is 3.97x and the middle half sits between 3.61x and 4.39x. Those are results from accounts that were already working, not a promise for every brand.
 The first 7 to 14 days cover the audit, tracking, offer and product page fixes. Most brands see measurable change in CPA, AOV and ROAS within 2 to 4 weeks of the first creative wave. Anyone who guarantees a ROAS figure before seeing your account and margins is guessing.
 
@@ -87,10 +79,8 @@ The first 7 to 14 days cover the audit, tracking, offer and product page fixes. 
           
           
         
-          
-## When a higher ROAS is the wrong goal
-
-          ROAS usually falls as spend rises, because each extra dollar reaches people less likely to buy. A brand at 6x on a small budget may make more total profit at 3x on three times the spend. That is why we judge growth on contribution margin and [MER](https://www.brandscalinghacks.com/glossary/mer) (total revenue divided by total marketing spend), and use platform ROAS to manage campaigns, not to judge the business.
+          When a higher ROAS is the wrong goal
+          ROAS usually falls as spend rises, because each extra dollar reaches people less likely to buy. A brand at 6x on a small budget may make more total profit at 3x on three times the spend. That is why we judge growth on contribution margin and MER (total revenue divided by total marketing spend), and use platform ROAS to manage campaigns, not to judge the business.
 If your ROAS is high but revenue is flat, the problem is usually scale, not efficiency, and the plan looks different: more creative volume, broader targeting and new channels.
 
           
@@ -158,11 +148,11 @@ Book a free Brand Growth Audit. We will calculate your break-even ROAS, review t
 
 ### Related services
 - [Shopify Marketing](https://www.brandscalinghacks.com/shopify-marketing-agency)
-- [Ecommerce Advertising](https://www.brandscalinghacks.com/ecommerce-advertising)
-- [Email Marketing](https://www.brandscalinghacks.com/ecommerce-email-marketing)
+- [Ecommerce PPC](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 - [Shopify Migration](https://www.brandscalinghacks.com/shopify-migration-agency)
 - [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency)
 - [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer)
+- [Shopify Web Design](https://www.brandscalinghacks.com/shopify-web-design)
 
 ### Industries we scale
 - [Marketing for skincare and beauty](https://www.brandscalinghacks.com/for/skincare-beauty)

@@ -6,8 +6,8 @@ Summary: Facebook ads and ecommerce agency for Miami DTC brands: Meta and Instag
 [Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / Miami
 
         
-        Brand Scaling is a Facebook ads and ecommerce agency for Miami DTC brands. We do not have a Miami office; we work with South Florida brands from New York, on the same Eastern time zone, so calls, approvals and Q4 budget changes happen in the same working day.
-Meta is usually the main channel: broad and [Advantage+ campaigns](https://www.brandscalinghacks.com/glossary/advantage-plus) fed by weekly creative tests, with tracking checked against Shopify orders. Partners typically do $20K to $2M+ a month and spend at least $10,000 to $20,000 a month on ads. The fee is quoted after a free [Brand Growth Audit](https://www.brandscalinghacks.com/book), and the first 14 days fix tracking, the offer and the landing pages.
+        Brand Scaling is a Facebook ads and ecommerce agency for Miami [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands). We do not have a Miami office; we work with South Florida brands from New York, on the same Eastern time zone, so calls, approvals and Q4 budget changes happen in the same working day.
+Meta is usually the main channel: broad and [Advantage+ campaigns](https://www.brandscalinghacks.com/glossary/meta-ads-metrics) fed by weekly creative tests, with tracking checked against Shopify orders. Partners typically do $20K to $2M+ a month and spend at least $10,000 to $20,000 a month on ads. The fee is quoted after a free [Brand Growth Audit](https://www.brandscalinghacks.com/book), and the first 14 days fix tracking, the offer and the landing pages.
 
         
 ## Who runs Facebook ads for Miami ecommerce brands?
@@ -16,9 +16,7 @@ Brand Scaling runs Facebook and Instagram ads for Miami DTC brands, remotely fro
         
         
         
-          
-## Miami market facts
-
+          Miami market facts
           The city of Miami sits inside a much larger county market. Public Census figures:
 
           - The city of Miami had an estimated 455,924 residents on July 1, 2023, up from 442,241 in the 2020 Census.
@@ -31,10 +29,8 @@ Brand Scaling runs Facebook and Instagram ads for Miami DTC brands, remotely fro
           Source: US Census Bureau QuickFacts, Miami city, Miami-Dade County
 
         
-          
-## How we run Facebook and Instagram ads
-
-          We keep the account simple: one main broad or Advantage+ sales campaign for scale, one cost-capped campaign that protects margin on expensive days, and a separate testing campaign where new hooks and angles prove themselves before they get budget. Budgets rise about 20% at a time while blended [MER](https://www.brandscalinghacks.com/glossary/mer) and new-customer CAC hold.
+          How we run Facebook and Instagram ads
+          We keep the account simple: one main broad or Advantage+ sales campaign for scale, one cost-capped campaign that protects margin on expensive days, and a separate testing campaign where new hooks and angles prove themselves before they get budget. Budgets rise about 20% at a time while blended [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) and new-customer CAC hold.
 The real lever is creative volume. Each product gets a 45+ cell hook and angle matrix, and 30 to 50+ new ads a month go into testing so the account never runs on tired ads.
 
           
@@ -43,25 +39,21 @@ The real lever is creative volume. Each product gets a 45+ cell hook and angle m
           
           
         
-          
-## Services for Miami ecommerce brands
-
+          Services for Miami ecommerce brands
           Beyond Meta, Miami partners usually add one or more of these:
 
           - [Shopify CRO](https://www.brandscalinghacks.com/cro-agency): product pages, offers and checkout built to convert paid traffic
 - [TikTok ads](https://www.brandscalinghacks.com/tiktok-ads-agency) and [TikTok Shop](https://www.brandscalinghacks.com/tiktok-shop-agency) for products that sell on camera
 - [Google Shopping](https://www.brandscalinghacks.com/google-shopping-ads-agency) for buyers already searching
-- [Klaviyo email](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) and SMS flows for repeat orders
+- [Klaviyo email](https://www.brandscalinghacks.com/klaviyo-agency) and SMS flows for repeat orders
 
           
           
           
           
         
-          
-## Tracking you can trust before budgets grow
-
-          Scaling Facebook ads on broken tracking means scaling the wrong ads. In the first two weeks we check that the Meta pixel and the [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) both send purchases, compare Meta's reported orders with Shopify's real orders, and set a [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) for every product from your actual margins.
+          Tracking you can trust before budgets grow
+          Scaling Facebook ads on broken tracking means scaling the wrong ads. In the first two weeks we check that the Meta pixel and the [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) both send purchases, compare Meta's reported orders with Shopify's real orders, and set a break-even ROAS for every product from your actual margins.
 From then on, weekly reports lead with blended MER and new-customer CAC from Shopify, with platform ROAS used to manage campaigns rather than to judge them. That keeps decisions honest when several channels claim the same sale.
 
           
@@ -70,9 +62,7 @@ From then on, weekly reports lead with blended MER and new-customer CAC from Sho
           
           
         
-          
-## Published results
-
+          Published results
           We have no Miami client case studies we can publish, so this proof is national. Each result links to the case study with the ad account screenshots.
 
           
@@ -81,9 +71,7 @@ From then on, weekly reports lead with blended MER and new-customer CAC from Sho
           
           
         
-          
-## What it costs
-
+          What it costs
           We quote after the free audit. Agencies usually charge a monthly retainer, a share of ad spend, a performance fee or a mix, and your ad spend is paid to Meta and the other platforms directly.
 
           
@@ -92,9 +80,7 @@ From then on, weekly reports lead with blended MER and new-customer CAC from Sho
           
           
         
-          
-## Areas we serve around Miami
-
+          Areas we serve around Miami
           Miami Beach, Brickell, Wynwood, Coral Gables, Doral, Hialeah, Aventura, Fort Lauderdale and Boca Raton, all served remotely on Eastern time.
 
           
@@ -173,7 +159,7 @@ Book a video audit with Gaurav on Eastern time. We review your ad account, creat
 ### Services
 - [Google Shopping Ads](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 - [Ecommerce CRO Agency](https://www.brandscalinghacks.com/cro-agency)
-- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-agency)
 
 ### Guides
 - [How to Scale a DTC Affiliate Program in 2026](https://www.brandscalinghacks.com/blog/dtc-affiliate-program)

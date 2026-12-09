@@ -6,7 +6,7 @@ Summary: Ecommerce marketing agency Melbourne brands can work with remotely from
 [Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / Melbourne and Victoria
 
         
-        If you want an [ecommerce marketing agency](https://www.brandscalinghacks.com/) Melbourne based, with people you can meet in the CBD, we are the wrong choice. Brand Scaling's only office is at 27 W 24th Street, Suite 702, New York. We have no office, staff or meetings in Melbourne or anywhere in Australia, and we have no published result from an Australian brand yet. We work with Melbourne brands remotely, in English.
+        If you want an [ecommerce marketing agency](https://www.brandscalinghacks.com/services) Melbourne based, with people you can meet in the CBD, we are the wrong choice. Brand Scaling's only office is at 27 W 24th Street, Suite 702, New York. We have no office, staff or meetings in Melbourne or anywhere in Australia, and we have no published result from an Australian brand yet. We work with Melbourne brands remotely, in English.
 This page covers what is specific to Melbourne and Victoria: the exact hour gap through 2027, the Victorian public holidays other states do not share, and delivery times from a Melbourne warehouse. National rules such as GST, the Spam Act and the June sales peak are on our [Australia page](https://www.brandscalinghacks.com/locations/australia). Tax points are general information, not legal or tax advice.
 
         
@@ -16,9 +16,7 @@ No. Brand Scaling is based in New York and has no Melbourne office, team or publ
         
         
         
-          
-## The Melbourne and New York gap, date by date
-
+          The Melbourne and New York gap, date by date
           The gap between Melbourne and New York is not fixed. Both cities use daylight saving, in opposite seasons and on different dates, so the gap moves between 14 and 16 hours.
 Victoria's daylight saving ends on Sunday 4 April 2027 and, by the first Sunday in October rule, starts again on 3 October 2027. New York's starts on the second Sunday in March, 14 March 2027, and ends on the first Sunday in November, 7 November 2027. Checked on 7 December 2026.
 The useful overlap is our late afternoon and your morning. We hold the weekly call there. The rest of our working day falls in your night, so changes to budgets and creative are made while your store is quiet, and the written report is in your inbox when you start work.
@@ -30,9 +28,7 @@ The useful overlap is our late afternoon and your morning. We hold the weekly ca
           Source: Business Victoria: Daylight saving, NIST: Daylight Saving Time rules
 
         
-          
-## Victorian public holidays that other states do not have
-
+          Victorian public holidays that other states do not have
           Victoria has public holidays the rest of Australia does not share, and two of them are tied to sport. The dates below are from Business Victoria and the Fair Work Ombudsman, checked on 7 December 2026.
 Melbourne Cup Day, Tuesday 2 November 2027, sits about three weeks before [Black Friday](https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook). Pre-BFCM testing is usually running by then, so we plan that week knowing Melbourne has a day off in the middle of it. Regional councils outside Melbourne can swap the day for a local one.
 The Friday before the AFL Grand Final is also a public holiday. Business Victoria says the 2027 date depends on the AFL schedule and has not been confirmed, so we do not print one here.
@@ -45,9 +41,7 @@ For each of these days we agree the offer and the last dispatch time in advance.
           Source: Business Victoria: Victorian public holidays 2027, Fair Work Ombudsman: 2027 public holidays
 
         
-          
-## No Victorian sales tax on top of GST
-
+          No Victorian sales tax on top of GST
           Founders who have sold in the US or Canada sometimes expect a state rate on top of the national one. Australia does not work that way for online retail. GST is a single national tax at 10 percent, and a Melbourne brand charges the same GST on an order to Perth as on an order to Fitzroy.
 So a Melbourne brand needs one AUD price list and one [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) for the whole country. The GST math, the rule on showing a total price and the thresholds for overseas sellers are on the Australia page.
 
@@ -58,9 +52,7 @@ So a Melbourne brand needs one AUD price list and one [break-even ROAS](https://
           Source: ATO: How Australian GST works
 
         
-          
-## Delivery from a Melbourne warehouse
-
+          Delivery from a Melbourne warehouse
           Where your stock sits decides what your ads can promise. Australia Post publishes its own estimates, which we checked on 7 December 2026. Parcel Post is listed at 2 to 4 business days within the same state and 3 to 6 business days interstate. Express Post is listed at 1 to 2 or more business days within the same state and 1 to 3 or more interstate. Its next business day network runs between capital cities, with exclusions such as Darwin, and for Perth only into the CBD.
 For a Melbourne brand, that means a customer in Victoria and a customer in Western Australia get very different experiences from the same ad. We handle it in three ways.
 
@@ -74,9 +66,7 @@ For a Melbourne brand, that means a customer in Victoria and a customer in Weste
           Source: Australia Post: Delivery speeds and coverage for business
 
         
-          
-## What our working day looks like on a Melbourne clock
-
+          What our working day looks like on a Melbourne clock
           It helps to see our hours in your time. In December, with the gap at 16 hours, a New York day of 9am to 5pm runs from 1am to 9am in Melbourne. You arrive at work as we finish. The report is already written, and the live call can happen in that last hour.
 From April to early October the gap is 14 hours. The same New York day runs from 11pm to 7am in Melbourne. We finish before most Melbourne teams start, so the weekly call moves to the end of our day, at 5pm or 6pm New York time, which is 7am or 8am for you.
 Your working day is our evening and night. Messages you send at 10am arrive after our office has closed, and they are answered first thing in our morning, which is the middle of your night. In practice a question asked on Tuesday in Melbourne has a written answer waiting on Wednesday morning. If you need a same-day answer during a sale, tell us before the sale starts, so we can plan cover for those hours.
@@ -87,9 +77,7 @@ Your working day is our evening and night. Messages you send at 10am arrive afte
           
           
         
-          
-## Starting from Melbourne
-
+          Starting from Melbourne
           The first step is a free [Brand Growth Audit](https://www.brandscalinghacks.com/book) with Gaurav Kapoor on video. It is booked for your morning, which is our late afternoon the day before. After that the work runs in four phases: Foundation in days 1 to 14, Test in days 15 to 45, Optimize in days 45 to 90 and Scale from day 90.
 One habit makes the time gap easy. Anything that needs your approval, such as new creative or an offer, is sent a full day ahead. Then a launch never waits on a reply that is asleep.
 We work with brands spending at least $10K to $20K a month on ads, or the AUD equivalent. Pricing is quoted after the audit. We have no published result from a Melbourne or Australian brand, so the proof below is agency-wide.
@@ -169,9 +157,9 @@ Meet Gaurav on a video call in the Melbourne morning. We review your ad account,
 - [Marketing for food and beverage](https://www.brandscalinghacks.com/for/food-beverage)
 
 ### Services
-- [Google Shopping Ads](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 - [Ecommerce CRO Agency](https://www.brandscalinghacks.com/cro-agency)
-- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-agency)
+- [Affiliate Program Management](https://www.brandscalinghacks.com/dtc-affiliate-program-management)
 
 ### Guides
 - [DTC Growth Agency vs Meta Ads Agency](https://www.brandscalinghacks.com/blog/dtc-growth-agency-vs-meta-ads-agency)

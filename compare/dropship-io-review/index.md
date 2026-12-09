@@ -17,9 +17,7 @@ Dropship.io is a suite of product research tools. It indexes products from Shopi
         
         
         
-          
-## What is Dropship.io and what does it do?
-
+          What is Dropship.io and what does it do?
           Dropship.io's FAQ, checked on 1 December 2026, describes it as a suite of product research tools that indexes millions of products from Shopify and [TikTok Shop](https://www.brandscalinghacks.com/tiktok-shop-agency), tracks ad spend across Facebook, and provides sales, revenue and advertiser data. Its tools menu lists:
 
           - Product Library and Shop Library: TikTok Shop products and shops with sales and revenue data.
@@ -34,9 +32,7 @@ Dropship.io is a suite of product research tools. It indexes products from Shopi
           
           
         
-          
-## How much does Dropship.io cost?
-
+          How much does Dropship.io cost?
           Dropship.io listed three plans on 1 December 2026, each with a free trial. Monthly billing was $39 for Basic, $59 for Standard and $99 for Premium. Yearly billing was $26, $34 and $49 a month, billed at $312, $408 and $588 a year. Check Dropship.io's pricing page for current prices.
 
           
@@ -49,9 +45,7 @@ The FAQ says you can start a free trial and cancel at any time from account sett
           Source: Dropship.io: Pricing and FAQ (checked 1 December 2026)
 
         
-          
-## Who is Dropship.io best for?
-
+          Who is Dropship.io best for?
           Dropship.io suits sellers who want to check both sides of a product before testing it: is it selling, and is anyone spending to advertise it? Having Shopify and TikTok Shop sales estimates next to Facebook ad spend data in one place saves switching between tools.
 It also suits TikTok Shop sellers, through the Shop, Product and Creator libraries, and anyone looking for creators to work with. Basic covers a solo seller's research. Standard removes the daily cap on competitor research. Premium suits sellers or agencies tracking many stores and advertisers at once.
 
@@ -61,9 +55,7 @@ It also suits TikTok Shop sellers, through the Shop, Product and Creator librari
           
           
         
-          
-## What are Dropship.io's limits?
-
+          What are Dropship.io's limits?
           Sales and revenue figures for other stores are estimates. Dropship.io calls them real-time insights, but no outside tool can see a store's actual orders, refunds or margins.
 The Advertiser Tracker describes its spend data as EU ad spend. Meta publishes more ad transparency data for ads shown in the EU, so spend figures may reflect only part of an advertiser's activity if most of their budget runs elsewhere, such as the US. Check what the spend number covers before you treat it as a total.
 Credits are split across many libraries, so heavy use of one tool does not draw on another's balance. That is fair, but it makes it harder to compare plans by a single number.
@@ -74,9 +66,7 @@ Credits are split across many libraries, so heavy use of one tool does not draw 
           
           
         
-          
-## How does Dropship.io fit a product research and Meta or TikTok ad testing workflow?
-
+          How does Dropship.io fit a product research and Meta or TikTok ad testing workflow?
           Dropship.io can cover most of the research stage. Your ad account still makes the final call.
 
           - 1. Use the Product Library or Sales Tracker to find products with rising estimated sales.
@@ -94,9 +84,7 @@ Many sellers who find a product through tools like this later turn it into a bra
           
           
         
-          
-## Dropship.io vs alternatives: how does it compare?
-
+          Dropship.io vs alternatives: how does it compare?
           The closest alternatives are PPSPY for Shopify store research and Minea or Pipiads for ad research. Prices are the lowest published monthly plan on each company's pricing page, checked on 1 December 2026.
 
           
@@ -159,10 +147,10 @@ Book a free Brand Growth Audit. We review your store, creative and ad account an
 ## Explore more
 
 ### Services
-- [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
 - [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
 - [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
 - [Direct-response creatives and UGC](https://www.brandscalinghacks.com/viral-creatives)
+- [TikTok Shop Agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 
 ### Free tools
 - [Discount Break Even Calculator](https://www.brandscalinghacks.com/tools/discount-break-even-calculator)

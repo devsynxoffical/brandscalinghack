@@ -7,7 +7,7 @@ Summary: Free ecommerce profit margin calculator. Enter price, COGS, shipping, f
 
         By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-09
 
-        This ecommerce profit margin calculator shows how much of each order you actually keep once every variable cost is paid. Gross margin is the number most founders quote, but it ignores shipping, payment fees, ad spend and returns. Enter six numbers and the calculator returns your gross margin, your [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) before ads, your expected return cost, and your net profit and net margin per order.
+        This ecommerce profit margin calculator shows how much of each order you actually keep once every variable cost is paid. Gross margin is the number most founders quote, but it ignores shipping, payment fees, ad spend and returns. Enter six numbers and the calculator returns your gross margin, your [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) before ads, your expected return cost, and your net profit and net margin per order.
 It is useful for Shopify brands that are growing revenue but not seeing the cash in the bank. Very often the gap sits between a healthy-looking gross margin and a thin net margin once acquisition and returns are counted.
 
         
@@ -20,14 +20,12 @@ Subtract product cost, shipping, payment fees, ad cost per order and expected re
 Inputs: Selling price per order ($), Product cost (COGS) per order ($), Shipping and fulfilment per order ($), Payment processing fee (%), Ad cost per order (CPA) ($), Return rate (%). The calculator runs in your browser; nothing is stored.
 
         
-          
-## How to use the profit margin calculator
-
+          How to use the profit margin calculator
           Use per-order averages from the last 30 to 90 days so one unusual week does not skew the result.
 
-          - Selling price per order: your [average order value](https://www.brandscalinghacks.com/glossary/aov) after discount codes.
+          - Selling price per order: your average order value after discount codes.
 - COGS per order: the landed cost of the goods, including supplier price, inbound freight and duties.
-- Shipping and fulfilment per order: outbound postage, packaging and pick and pack or [3PL](https://www.brandscalinghacks.com/glossary/3pl) fees.
+- Shipping and fulfilment per order: outbound postage, packaging and pick and pack or [3PL](https://www.brandscalinghacks.com/glossary/shopify-terms) fees.
 - Payment fee %: the percentage your payment provider charges on each order.
 - Ad cost per order (CPA): total paid ad spend divided by orders. Use blended figures if you can, not only platform-reported purchases.
 - Return rate %: the share of orders that are refunded.
@@ -37,9 +35,7 @@ Inputs: Selling price per order ($), Product cost (COGS) per order ($), Shipping
           
           
         
-          
-## The profit margin formulas with a worked example
-
+          The profit margin formulas with a worked example
           The calculator works from the top of the order down, removing one layer of cost at a time.
 Gross margin % = (price - COGS) / price
 Contribution margin before ads = price - COGS - shipping - (price x fee %)
@@ -55,9 +51,7 @@ Example (illustrative numbers, not client data): a $70 order with $21 COGS, $8 s
           
           
         
-          
-## How to read the result and what to do next
-
+          How to read the result and what to do next
           Look at where the biggest drop happens. In the example, a 70% gross margin falls to 13.9% net, and the $25 CPA is the largest single cost after the product itself. That tells you where effort pays back first.
 A negative net profit does not always mean stop. A first order can lose a little money if customers reorder reliably, but you need repeat purchase data to prove it. Note that net profit here is before fixed costs such as salaries, software and rent, so those still need to be covered from it.
 
@@ -70,10 +64,8 @@ A negative net profit does not always mean stop. A first order can lose a little
           
           
         
-          
-## Common profit margin mistakes
-
-          These errors make a store look more profitable than it is. For the reasoning behind each cost layer, see our contribution margin guide at /glossary/contribution-margin.
+          Common profit margin mistakes
+          These errors make a store look more profitable than it is. For the reasoning behind each cost layer, see our contribution margin guide at /glossary/ecommerce-kpis.
 
           - Quoting gross margin as profit margin. Gross margin leaves out shipping, fees, ads and returns.
 - Using platform-reported CPA, which can over-count conversions and understate the real ad cost per order.
@@ -114,7 +106,7 @@ Work on the largest cost first. Lower CPA with stronger creative and better conv
 ## Related
 - [Free Ecommerce Calculators for DTC Brands](https://www.brandscalinghacks.com/tools)
 - [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
-- [Contribution margin: CM](https://www.brandscalinghacks.com/glossary/contribution-margin)
+- [Ecommerce KPIs: The Metrics That Decide Whether a DTC Brand Makes Money](https://www.brandscalinghacks.com/glossary/ecommerce-kpis)
 - [CAC Calculator](https://www.brandscalinghacks.com/tools/cac-calculator)
 - [Ecommerce CRO Agency for Shopify Stores Running Paid Ads](https://www.brandscalinghacks.com/cro-agency)
 - [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
@@ -148,8 +140,8 @@ Book a Brand Growth Audit. Gaurav walks through your ad account, store and unit 
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
-- [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
-- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
+- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
+- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
 
 ### Guides
 - [Meta Ad Account Restricted? How to Fix It](https://www.brandscalinghacks.com/blog/meta-ad-account-restricted)

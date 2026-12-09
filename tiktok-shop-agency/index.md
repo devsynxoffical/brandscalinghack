@@ -7,7 +7,7 @@ Summary: TikTok Shop agency for DTC brands in the USA. Creator outreach, 30 to 5
 
         By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-30
 
-        Brand Scaling works as a TikTok Shop agency for DTC brands that already sell on Shopify and want a second checkout inside the TikTok app. That means building the shop, writing listings that convert from a short video, recruiting affiliate creators who post about your product, running LIVE sessions, and putting ad budget behind the videos that already sell.
+        Brand Scaling works as a TikTok Shop agency for [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) that already sell on Shopify and want a second checkout inside the TikTok app. That means building the shop, writing listings that convert from a short video, recruiting affiliate creators who post about your product, running LIVE sessions, and putting ad budget behind the videos that already sell.
 This page covers the shop itself. If you want TikTok in-feed ads that send traffic to your own website, that is a different job, covered on our [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency) page at /tiktok-ads-agency. Many brands end up running both, but the setup, the metrics and the weekly work are not the same, so it helps to decide which problem you are solving first.
 
         
@@ -17,9 +17,7 @@ A TikTok Shop agency sets up and grows your shop: product listings, affiliate cr
         
         
         
-          
-## Key facts
-
+          Key facts
           The essentials in one table. Updated 29 November 2026 by Gaurav Kapoor, founder of Brand Scaling. Agency: Brand Scaling, 27 W 24th Street, Suite 702, New York, NY 10010; pricing is a monthly fee quoted after the free audit, plus your own ad spend.
 
           
@@ -28,9 +26,7 @@ A TikTok Shop agency sets up and grows your shop: product listings, affiliate cr
           
           
         
-          
-## TikTok Shop vs TikTok ads: which one you actually need
-
+          TikTok Shop vs TikTok ads: which one you actually need
           TikTok ads send people to your website. TikTok Shop lets them buy inside the app. Products under about $60 with a clear visual demo usually do better in Shop. Higher-ticket products often still need ads to your site.
 That changes the economics. On TikTok Shop you are paying a platform referral fee, an affiliate commission on many orders, the cost of free samples, and sometimes ad spend on top. A product with thin margin can look busy and still lose money. Before we build anything, we model what each order costs you through each route so the shop is set up to make a profit, not just to post a big GMV number.
 
@@ -40,9 +36,7 @@ That changes the economics. On TikTok Shop you are paying a platform referral fe
           
           
         
-          
-## TikTok Shop scaling services: what is included
-
+          TikTok Shop scaling services: what is included
           We run the shop as an operating channel, not a one-off setup. Each part below feeds the next: listings make creator videos convert, creator videos give us ad material, and ad spend gives the best videos the reach they need.
 
           
@@ -63,9 +57,7 @@ Once affiliate videos are posting, we amplify the ones with real orders. [GMV Ma
           
           
         
-          
-## How we scale a TikTok Shop
-
+          How we scale a TikTok Shop
           Our process follows the same four phases we use across all channels, adapted to the shop.
 
           - Foundation, days 1 to 14: margin model per order route, shop and listings live, tracking between TikTok and Shopify inventory checked, first sample wave to creators.
@@ -78,9 +70,7 @@ Once affiliate videos are posting, we amplify the ones with real orders. [GMV Ma
           
           
         
-          
-## Who a TikTok Shop agency is right for
-
+          Who a TikTok Shop agency is right for
           TikTok Shop suits products that sell themselves on camera: skincare with a visible texture or before and after, beauty tools, fitness gear, supplements with a clear daily routine, gadgets and fashion items that look good in motion. It also suits brands with gross margins healthy enough to share a slice of each order with a creator.
 It is a weaker fit for high-ticket products that need long consideration, items that cannot ship quickly in the market you sell to, or brands whose margin is already tight on Shopify. In those cases we will say so in the audit and point the budget to the channel that pays back.
 Our typical partners already do about $20K to $2M+ a month in revenue with product-market fit. A new brand can open a TikTok Shop, but it rarely makes sense to make the shop the first channel before the offer is proven.
@@ -91,9 +81,7 @@ Our typical partners already do about $20K to $2M+ a month in revenue with produ
           
           
         
-          
-## TikTok Shop fees: what you pay before profit
-
+          TikTok Shop fees: what you pay before profit
           Before any agency fee, every TikTok Shop order carries platform and partner costs, and they decide whether a product can be profitable on the Shop at all. The rates change and differ by category and market, so check TikTok's own seller pages on the day you plan, and model them per order rather than as a monthly average.
 
           - Referral fee: a percentage of each sale, set by product category. TikTok Shop Seller University lists the current rates.
@@ -108,9 +96,7 @@ Our typical partners already do about $20K to $2M+ a month in revenue with produ
           Source: TikTok Shop referral fees by category, About open collaborations in Seller Center
 
         
-          
-## How TikTok Shop agency pricing works
-
+          How TikTok Shop agency pricing works
           Pricing is a monthly fee quoted after a free audit, plus your ad spend and creator commissions. Typical partners already do about $20K to $2M+ a month in revenue. Creator programs outside the Shop run through our [influencer marketing](https://www.brandscalinghacks.com/influencer-marketing-agency) team, and brands that want ads, creative and CRO together work with us as a [DTC marketing agency](https://www.brandscalinghacks.com/).
 We quote after a [Brand Growth Audit](https://www.brandscalinghacks.com/book), a 1-on-1 review with Gaurav of your margins, creative, current channels and store. You see the plan and the expected cost structure before any fee is agreed. We have not published TikTok Shop [case studies](https://www.brandscalinghacks.com/case-studies) yet, so we will not quote you shop-specific results. What we can show you is how the same creative system performs across our paid social accounts in our case studies.
 
@@ -180,7 +166,7 @@ Book a Brand Growth Audit. Gaurav will model your margin per shop order, review 
 
 ### Related services
 - [Ecommerce CRO Agency](https://www.brandscalinghacks.com/cro-agency)
-- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-agency)
 - [Affiliate Program Management](https://www.brandscalinghacks.com/dtc-affiliate-program-management)
 - [Influencer Marketing](https://www.brandscalinghacks.com/influencer-marketing-agency)
 - [Creative Strategy](https://www.brandscalinghacks.com/creative-strategy-agency)

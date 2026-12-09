@@ -44,7 +44,7 @@ A boutique is usually faster to start because you skip design, sampling and prod
 ## Where do online boutiques get their products?
 
         Sourcing decides your margin, your quality and how unique your store looks. Most boutiques use one main model and mix in others over time.
-Wholesale means buying stock from brands or wholesalers, often at trade shows or through online wholesale marketplaces. Dropshipping means a supplier ships each order for you, so you hold no stock. [Shopify Collective](https://www.brandscalinghacks.com/glossary/shopify-collective) is a supplier network inside Shopify: Shopify says retailers can import products from Shopify brands without holding inventory, orders are routed to the supplier who ships direct to the customer, and the retailer pays the supplier only for products sold once they have shipped (checked on 1 December 2026).
+Wholesale means buying stock from brands or wholesalers, often at trade shows or through online wholesale marketplaces. Dropshipping means a supplier ships each order for you, so you hold no stock. [Shopify Collective](https://www.brandscalinghacks.com/glossary/shopify-terms) is a supplier network inside Shopify: Shopify says retailers can import products from Shopify brands without holding inventory, orders are routed to the supplier who ships direct to the customer, and the retailer pays the supplier only for products sold once they have shipped (checked on 1 December 2026).
 
         
         Sourcing modelUpfront stockMarginControl over quality and shippingWholesaleYesUsually better than dropshippingHigh: you inspect and shipDropshippingNoUsually thinnerLow: the supplier shipsShopify CollectiveNo, per ShopifySet by supplier termsMedium: the supplier shipsOwn labelYes, with minimum ordersUsually the bestHigh
@@ -69,7 +69,7 @@ Organize collections the way your customer shops: by occasion, by new arrivals a
         Shopify planBilled monthlyBilled yearlyOnline card rate from (Shopify Payments)Basic$39 a month$29 a month2.9% + 30 centsGrow$105 a month$79 a month2.7% + 30 centsAdvanced$399 a month$299 a month2.5% + 30 centsPlusFrom $2,300 a monthNot listed2.25% + 30 cents
         
 ### Shopify plans as published
-The table above shows the plan prices and online card rates Shopify listed on 1 December 2026. Shopify says there are no setup fees and that third-party transaction fees apply if you use a payment provider other than [Shopify Payments](https://www.brandscalinghacks.com/glossary/shopify-payments). Check Shopify's pricing page for current prices and offers.
+The table above shows the plan prices and online card rates Shopify listed on 1 December 2026. Shopify says there are no setup fees and that third-party transaction fees apply if you use a payment provider other than Shopify Payments. Check Shopify's pricing page for current prices and offers.
 
       
         
@@ -141,9 +141,9 @@ A boutique curates products from other brands and suppliers, so its edge is tast
 - [Ecommerce Analytics: Metrics and Tools](https://www.brandscalinghacks.com/blog/ecommerce-analytics)
 
 ### Services
-- [Ecommerce advertising agency](https://www.brandscalinghacks.com/ecommerce-advertising)
-- [Ecommerce email marketing](https://www.brandscalinghacks.com/ecommerce-email-marketing)
-- [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
+- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
 
 ### Industries
 - [Marketing for fitness brands](https://www.brandscalinghacks.com/for/fitness)

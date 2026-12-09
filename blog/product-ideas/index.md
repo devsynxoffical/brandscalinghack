@@ -42,7 +42,7 @@ An idea that passes all five is worth testing. An idea that fails the margin que
 - 4. Browse ad libraries such as the [Meta Ad Library](https://www.brandscalinghacks.com/blog/meta-ads-library) to see which products brands keep paying to promote.
 - 5. Check communities and forums where your customer asks for recommendations.
 - 6. Look at your own hobbies and frustrations, where you know the problem better than most sellers.
-- 7. Browse supplier networks such as [Shopify Collective](https://www.brandscalinghacks.com/glossary/shopify-collective), which Shopify says lets retailers import products from Shopify brands without holding inventory (checked on 1 December 2026).
+- 7. Browse supplier networks such as [Shopify Collective](https://www.brandscalinghacks.com/glossary/shopify-terms), which Shopify says lets retailers import products from Shopify brands without holding inventory (checked on 1 December 2026).
 
         
         
@@ -130,9 +130,9 @@ A product idea is an untested guess. A winning product has been tested and shown
 - [Ecommerce Packaging Guide for DTC Brands](https://www.brandscalinghacks.com/blog/ecommerce-packaging)
 
 ### Services
-- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
 - [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
 - [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
+- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 
 ### Industries
 - [Marketing for dropshipping stores](https://www.brandscalinghacks.com/for/dropshipping)

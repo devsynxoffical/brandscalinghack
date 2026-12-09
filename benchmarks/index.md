@@ -16,9 +16,7 @@ Every number here comes from Brand Scaling's own published case studies, which s
         
         
         
-          
-## Benchmark reports
-
+          Benchmark reports
           
           
           
@@ -27,9 +25,7 @@ Every number here comes from Brand Scaling's own published case studies, which s
 
           
         
-          
-## Ecommerce ROAS benchmarks by niche
-
+          Ecommerce ROAS benchmarks by niche
           ROAS from Brand Scaling case studies that publish one, grouped by niche. Ranges show the lowest and highest published figure in each group; every number links back to a case in the case study library. Across all 25 cases the median is 3.97x and the middle half sits between 3.61x and 4.39x.
 
           
@@ -38,9 +34,7 @@ Every number here comes from Brand Scaling's own published case studies, which s
           
           
         
-          
-## What about average ROAS for UK ecommerce?
-
+          What about average ROAS for UK ecommerce?
           We have one published UK result, a [skincare brand](https://www.brandscalinghacks.com/case-studies/skincare-beauty) that reached EUR 118,000 in its first month, and that post does not state a ROAS, so we do not publish a UK average. UK brands price with 20 percent VAT included, so calculate ROAS and break-even on revenue excluding VAT, or the number will look about a fifth better than it is. How we work with UK brands is on the [London page](https://www.brandscalinghacks.com/locations/london).
 
           
@@ -49,9 +43,7 @@ Every number here comes from Brand Scaling's own published case studies, which s
           
           
         
-          
-## How the benchmarks are built
-
+          How the benchmarks are built
           We only use figures that appear in a published case study with a screenshot of the ad account or store. Where a case shows revenue and spend, we calculate ROAS from those two numbers. Cases without both numbers are left out rather than estimated.
 The sample is our own client work, so it reflects brands that chose to scale with an agency and accounts that went well enough to publish. Treat the numbers as what good looks like for brands like these, not as an industry average.
 
@@ -71,10 +63,10 @@ The sample is our own client work, so it reflects brands that chose to scale wit
 ## Frequently asked questions
 
 ### What is a good ROAS for an ecommerce brand?
-It depends on your margin. [A good ROAS](https://www.brandscalinghacks.com/blog/good-roas-for-ecommerce) is one comfortably above your [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator), which is 1 divided by your [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) before ads. In our published case studies the median is 3.97x, but a brand with 70% margins can be very profitable at 2x while a 30% margin brand loses money below 3.3x.
+It depends on your margin. [A good ROAS](https://www.brandscalinghacks.com/blog/good-roas-for-ecommerce) is one comfortably above your [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator), which is 1 divided by your [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) before ads. In our published case studies the median is 3.97x, but a brand with 70% margins can be very profitable at 2x while a 30% margin brand loses money below 3.3x.
 
 ### Why not use industry-wide benchmark reports?
-Many reports mix brands of every size, margin and attribution setup, and some cannot be checked at all. We prefer a smaller set of numbers we can prove with screenshots. When you compare yourself with any benchmark, compare against your own break-even ROAS and [MER](https://www.brandscalinghacks.com/glossary/mer) trend first.
+Many reports mix brands of every size, margin and attribution setup, and some cannot be checked at all. We prefer a smaller set of numbers we can prove with screenshots. When you compare yourself with any benchmark, compare against your own break-even ROAS and MER trend first.
 
 ### Will you publish CPM, conversion rate and CAC benchmarks?
 Yes, once we have enough accounts measured the same way to publish them honestly. Until then, use the free conversion rate, CAC and Meta ads budget calculators to work from your own data, which is more useful for decisions than any average.
@@ -84,7 +76,7 @@ Yes, once we have enough accounts measured the same way to publish them honestly
 - [150+ verified case studies](https://www.brandscalinghacks.com/case-studies)
 - [What Is ROAS? Formula, Meaning & Examples](https://www.brandscalinghacks.com/blog/what-is-roas)
 - [Break-Even ROAS Calculator](https://www.brandscalinghacks.com/tools/break-even-roas-calculator)
-- [Blended ROAS: Blended return on ad spend](https://www.brandscalinghacks.com/glossary/blended-roas)
+- [Ecommerce Attribution: Blended ROAS, Attribution Windows and the Conversions API](https://www.brandscalinghacks.com/glossary/attribution)
 
         
 ## See how your account compares

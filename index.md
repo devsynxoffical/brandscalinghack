@@ -1,7 +1,7 @@
 # The DTC Marketing Agency for Ecommerce Brands Ready to Scale
 
 URL: https://www.brandscalinghacks.com/
-Summary: DTC marketing agency for brands doing $20K to $2M+ a month. $50M+ in Meta spend managed, 150+ verified case studies, ads, creative and CRO in one team.
+Summary: Performance marketing agency for DTC ecommerce brands doing $20K to $2M+ a month. $50M+ in Meta spend managed, 150+ verified case studies, one team.
 
 Brand Scaling is a DTC marketing agency for ecommerce brands. We build the creative, run the ads, fix the tracking, and give you a growth system you can trust.
 
@@ -82,7 +82,7 @@ A DTC marketing agency grows direct-to-consumer brands that sell online through 
 ## Most Searched by DTC Founders
 
       
-        - Services: [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency), [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency), [ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency), [Klaviyo email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency), [Google Shopping ads](https://www.brandscalinghacks.com/google-shopping-ads-agency), [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit), [DTC affiliate program management](https://www.brandscalinghacks.com/dtc-affiliate-program-management).
+        - Services: [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency), [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency), [ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency), [Klaviyo email and SMS](https://www.brandscalinghacks.com/klaviyo-agency), [Google Shopping ads](https://www.brandscalinghacks.com/google-shopping-ads-agency), [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit), [DTC affiliate program management](https://www.brandscalinghacks.com/dtc-affiliate-program-management).
 
         - Industries and locations: [skincare marketing agency](https://www.brandscalinghacks.com/for/skincare-beauty), [supplement marketing agency](https://www.brandscalinghacks.com/for/supplements), [fashion ecommerce marketing](https://www.brandscalinghacks.com/for/apparel-fashion), [ecommerce agency in New York](https://www.brandscalinghacks.com/locations/new-york), [all locations we serve](https://www.brandscalinghacks.com/locations).
 
@@ -98,7 +98,9 @@ A DTC marketing agency grows direct-to-consumer brands that sell online through 
 - [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency)
 - [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 - [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
-- [Klaviyo email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
+- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 - [Google Shopping ads](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 - [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
 - [DTC affiliate program management](https://www.brandscalinghacks.com/dtc-affiliate-program-management)
@@ -119,19 +121,19 @@ A DTC marketing agency grows direct-to-consumer brands that sell online through 
 - [Meta ads vs TikTok ads](https://www.brandscalinghacks.com/compare/meta-ads-vs-tiktok-ads)
 
 ## Latest Ecommerce Scaling Playbooks
+- [DTC Brands: What They Are, How They Grow and What They Measure](https://www.brandscalinghacks.com/blog/dtc-brands): DTC brands sell straight to shoppers through their own store. See how they work, well-known examples, the numbers they run on and how the best ones scale.
 - [How to Sell on TikTok Shop: Setup to First Sales](https://www.brandscalinghacks.com/blog/tiktok-shop-strategy): How to sell on TikTok Shop: set up listings and pricing, recruit affiliate creators with samples, sell on LIVE and scale with Spark Ads and GMV Max.
 - [AliExpress Dropshipping: How It Works and How to Do It Well](https://www.brandscalinghacks.com/blog/aliexpress-dropshipping): AliExpress dropshipping explained: how orders flow, how to vet suppliers, which apps connect to Shopify and how to price for real margins.
 - [Is Dropshipping Legal? What US Store Owners Should Know](https://www.brandscalinghacks.com/blog/is-dropshipping-legal): Is dropshipping legal? Yes in general, but ads, shipping promises, products and platform rules create risk. A plain-English checklist for US stores.
 - [eBay Dropshipping: What eBay Allows and How to Do It Right](https://www.brandscalinghacks.com/blog/ebay-dropshipping): eBay dropshipping explained from eBay's own policy: what is allowed, what is banned, seller standards, fees and how to set up a compliant store.
-- [Best Dropshipping Suppliers: How to Choose the Right One](https://www.brandscalinghacks.com/blog/best-dropshipping-suppliers): The best dropshipping suppliers by type: marketplaces, platforms, US suppliers, agents and Shopify Collective, with facts from their own sites.
 
 ## Frequently Asked Questions
 
 ### What is DTC marketing?
-DTC marketing is how brands that sell directly to customers, usually through their own Shopify store, find and keep buyers without retailers in between. It combines paid social and search ads, creative, landing pages, conversion rate work and email or SMS, and it is measured on revenue, new-customer CAC and [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin).
+DTC marketing is how brands that sell directly to customers, usually through their own Shopify store, find and keep buyers without retailers in between. It combines paid social and search ads, creative, landing pages, conversion rate work and email or SMS, and it is measured on revenue, new-customer CAC and [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis).
 
 ### How do you scale DTC brands with retargeting?
-Keep [retargeting](https://www.brandscalinghacks.com/blog/retargeting-for-dtc-brands) small and let prospecting do the scaling. We run catalog retargeting for recent visitors and cart abandoners at about 10% to 15% of spend, exclude recent buyers, change the message to the offer and deadline, and judge it on blended [MER](https://www.brandscalinghacks.com/glossary/mer), because retargeting takes credit for many sales that would happen anyway.
+Keep [retargeting](https://www.brandscalinghacks.com/blog/retargeting-for-dtc-brands) small and let prospecting do the scaling. We run catalog retargeting for recent visitors and cart abandoners at about 10% to 15% of spend, exclude recent buyers, change the message to the offer and deadline, and judge it on blended MER, because retargeting takes credit for many sales that would happen anyway.
 
 ### What does a DTC marketing agency do?
 It plans and runs the paid ads, creative, landing pages and retention that grow a direct-to-consumer brand. A good DTC agency reports on profit metrics like MER and new-customer CAC, not just ROAS.
@@ -169,7 +171,7 @@ Yes. Published results include a UK [skincare brand](https://www.brandscalinghac
       
 ## What a DTC agency does for an ecommerce brand
 
-      A DTC agency works for brands that sell their own products direct to consumers, usually through a Shopify store. The job is to win new customers at a cost the margins can carry, and then bring them back. At Brand Scaling that means one team runs the paid ads, makes the creative, fixes the store pages the ads send traffic to, and builds the [email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) that turn first orders into repeat orders.
+      A DTC agency works for brands that sell their own products direct to consumers, usually through a Shopify store. The job is to win new customers at a cost the margins can carry, and then bring them back. At Brand Scaling that means one team runs the paid ads, makes the creative, fixes the store pages the ads send traffic to, and builds the [email and SMS](https://www.brandscalinghacks.com/klaviyo-agency) that turn first orders into repeat orders.
 
       
       
@@ -192,11 +194,11 @@ Yes. Published results include a UK [skincare brand](https://www.brandscalinghac
       A DTC growth agency is judged on what it grows, so the order of work matters more than the number of tactics.
 
       - 1. Unit economics: margin per order and [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator), set before any budget increase.
-- 2. Tracking: Meta pixel and [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) checked against real Shopify orders.
+- 2. Tracking: Meta pixel and [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) checked against real Shopify orders.
 - 3. Store and offer: the pages, bundles and checkout the paid traffic lands on.
 - 4. Creative: 30 to 50+ new ads a month, tested every week.
 - 5. Scale: budget raised in steps, then TikTok and Google added once creative output is steady.
-- 6. Retention: Klaviyo flows that raise repeat purchases and [lifetime value](https://www.brandscalinghacks.com/glossary/ltv).
+- 6. Retention: Klaviyo flows that raise repeat purchases and [lifetime value](https://www.brandscalinghacks.com/glossary/ecommerce-kpis).
 
       
       
@@ -205,7 +207,7 @@ Yes. Published results include a UK [skincare brand](https://www.brandscalinghac
       
 ## DTC performance agency: how results are measured
 
-      A DTC performance agency should be measured on numbers the brand can check itself. We report Shopify revenue, blended [MER](https://www.brandscalinghacks.com/glossary/mer) (total revenue divided by total marketing spend), new-customer CAC and [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) after ad spend. Platform ROAS is used to manage campaigns, not to judge the month, because each ad platform claims credit for some of the same sales.
+      A DTC performance agency should be measured on numbers the brand can check itself. We report Shopify revenue, blended MER (total revenue divided by total marketing spend), new-customer CAC and contribution margin after ad spend. Platform ROAS is used to manage campaigns, not to judge the month, because each ad platform claims credit for some of the same sales.
 
       
       

@@ -17,9 +17,7 @@ Minea is an adspy and product research tool built around a library of Meta ads, 
         
         
         
-          
-## What is Minea and what does it do?
-
+          What is Minea and what does it do?
           Minea's homepage, checked on 1 December 2026, describes a database of performing ads and shops. It claims 80M+ active ads and 120k+ daily ad and shop updates; these are Minea's own figures. The main features it lists:
 
           - Ad library: browse ads and filter by spend, activity and other criteria.
@@ -37,9 +35,7 @@ The plan cards on Minea's pricing page list "Meta ads listing". The same page sa
           
           
         
-          
-## How much does Minea cost?
-
+          How much does Minea cost?
           Minea's pricing page showed three plans on 1 December 2026, with monthly, quarterly and annual billing. Paying for a longer period lowers the monthly equivalent. Check Minea's pricing page for current prices before you subscribe.
 
           
@@ -52,9 +48,7 @@ Premium and Business list an unlimited brand tracker. Notifications are listed a
           Source: Minea: Pricing (checked 1 December 2026), Minea: Homepage and feature list (checked 1 December 2026)
 
         
-          
-## Who is Minea best for?
-
+          Who is Minea best for?
           Minea suits dropshippers and small DTC teams who research by looking at ads first. If you want to see the creative, the hook and the shop behind a product in one place, the ad library, transcripts and shop tracking are built for that.
 Starter covers occasional research. Premium makes more sense once you track competitors week to week, since the brand tracker and shop notifications start there. Business is for teams or agencies that would hit the monthly AI limits. Brands with a proven product line that only need creative inspiration may find the free [Meta Ad Library](https://www.brandscalinghacks.com/blog/meta-ads-library) covers much of the same ground.
 
@@ -64,9 +58,7 @@ Starter covers occasional research. Premium makes more sense once you track comp
           
           
         
-          
-## What are Minea's limits?
-
+          What are Minea's limits?
           First, network coverage. The plans list Meta ads, and other networks are described as coming soon on the pricing page. If TikTok is your main channel, an ad tool focused on TikTok may serve you better.
 Second, spend and revenue figures in any adspy tool are estimates. Seeing that an ad has been running for weeks is a useful signal; it does not show the advertiser's margin or [return on ad spend](https://www.brandscalinghacks.com/blog/what-is-roas).
 Third, the AI features are capped on Starter and Premium. Ten AI ad analyses a month on Starter is enough for spot checks, not for a team's daily research.
@@ -77,9 +69,7 @@ Third, the AI features are capped on Starter and Premium. Ten AI ad analyses a m
           
           
         
-          
-## How does Minea fit a product research and Meta or TikTok ad testing workflow?
-
+          How does Minea fit a product research and Meta or TikTok ad testing workflow?
           Minea is most useful at two points: finding products, and planning the creative you test them with. A practical loop:
 
           - 1. Filter the ad library for ads in your niche that have run for several weeks with steady activity.
@@ -97,9 +87,7 @@ Ad libraries make it tempting to clone a winning ad. Cloned ads usually perform 
           
           
         
-          
-## Minea vs alternatives: how does it compare?
-
+          Minea vs alternatives: how does it compare?
           Minea's closest competitors are other ad-first research tools. Prices are the lowest published monthly plan on each company's pricing page on 1 December 2026; all four offer cheaper rates for longer billing.
 
           
@@ -162,10 +150,10 @@ Book a free Brand Growth Audit. We review your offer, creative and ad account an
 ## Explore more
 
 ### Services
-- [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer)
 - [Shopify Web Design](https://www.brandscalinghacks.com/shopify-web-design)
 - [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
 - [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
+- [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
 
 ### Free tools
 - [MER Calculator](https://www.brandscalinghacks.com/tools/mer-calculator)

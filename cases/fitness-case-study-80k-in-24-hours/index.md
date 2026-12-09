@@ -32,7 +32,9 @@ Been a little quiet with posting lately...Doesn’t mean we’ve been quiet behi
 - [Fitness Case Study: $19,167 in 1 Day at 3.61x ROAS on $5,310 Ad Spend](https://www.brandscalinghacks.com/cases/fitness-case-study-19167-in-one-day)
 - [Fitness Case Study: $307,950 in 30 Days](https://www.brandscalinghacks.com/cases/307950-revenue-fitness-brand-2053-units-30-days)
 
-        [All Fitness & Health case studies](https://www.brandscalinghacks.com/case-studies/fitness-health) | [All case studies](https://www.brandscalinghacks.com/case-studies) | [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Ecommerce growth agency](https://www.brandscalinghacks.com/growth) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
+        [All Fitness & Health case studies](https://www.brandscalinghacks.com/case-studies/fitness-health) | [All case studies](https://www.brandscalinghacks.com/case-studies) | [Ecommerce growth agency](https://www.brandscalinghacks.com/growth) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
+
+        Services behind this result: [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency) | [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

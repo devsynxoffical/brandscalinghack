@@ -14,9 +14,9 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
         
 ## What does a performance marketing agency actually do?
 
-        Looking for a [DTC marketing agency](https://www.brandscalinghacks.com/) rather than a guide? See how Brand Scaling runs ads, creative, the store and email for DTC brands as one team. The rest of this guide explains what any performance marketing agency should do for you.
+        Looking for a [DTC marketing agency](https://www.brandscalinghacks.com/) rather than a guide? See how Brand Scaling runs ads, creative, the store and email for [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) as one team. The rest of this guide explains what any performance marketing agency should do for you.
 Unlike traditional branding agencies that focus on awareness campaigns, billboards, and social media aesthetic grids, a performance marketing agency is engineered around one singular objective: predictable, profitable customer acquisition.
-Every dollar invested into paid ad channels (Meta, TikTok, Google Search, and YouTube) is mapped directly to conversions, [customer acquisition cost](https://www.brandscalinghacks.com/glossary/cac) (CPA), and net [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin).
+Every dollar invested into paid ad channels (Meta, TikTok, Google Search, and YouTube) is mapped directly to conversions, [customer acquisition cost](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) (CPA), and net contribution margin.
 At Brand Scaling, managing over $50M in paid advertising across 150+ Shopify stores has proven that media buying alone no longer scales brands. Modern performance marketing is a tightly integrated triad:
 1. [Direct Response Creative](https://www.brandscalinghacks.com/viral-creatives) Engineering: Scripting, shooting, and editing 15 to 30 vertical video variations monthly.
 2. Algorithmic Media Buying: Deploying broad targeting Advantage+ architectures with strict bid controls.
@@ -44,7 +44,7 @@ It differs from performance marketing for lead generation or apps in three ways.
         - Creative: new hooks and angles every week, so spend moves to fresh winners instead of fatigued ads.
 - Account structure: fewer, broader campaigns with clear budget and bid rules, so the platform optimises on enough purchases.
 - Store and offer: product page, bundles and post-purchase upsells, so each click is worth more.
-- Measurement: [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) and blended [MER](https://www.brandscalinghacks.com/glossary/mer), so you can see whether a higher platform ROAS is real or only a shift in attribution.
+- Measurement: [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) and blended MER, so you can see whether a higher platform ROAS is real or only a shift in attribution.
 
         
         
@@ -79,7 +79,7 @@ Use five checks before you sign. They apply whether you are hiring for Meta, Tik
         High Converting Direct Response Video Creatives:
 In modern Meta and TikTok advertising, creative is your targeting. Winning agencies do not rely on generic stock video; they analyze second by second drop off rates and engineer distinct hooks (problem agitation, founder origin, side by side comparison, social proof UGC). Explore our 58+ Vertical Video Ad Winners to see this in practice.
 Full Funnel Shopify [Conversion Rate Optimization](https://www.brandscalinghacks.com/cro-agency) (CRO):
-Scaling ad spend without optimizing on page conversion is like pouring water into a leaky bucket. Performance agencies optimize product display pages (PDPs), introduce 1 click bundle upsells, and streamline mobile checkout flows to maximize [Average Order Value](https://www.brandscalinghacks.com/glossary/aov) (AOV).
+Scaling ad spend without optimizing on page conversion is like pouring water into a leaky bucket. Performance agencies optimize product display pages (PDPs), introduce 1 click bundle upsells, and streamline mobile checkout flows to maximize Average Order Value (AOV).
 Server Side Data Tracking & Conversions API (CAPI):
 With browser tracking restrictions, resilient server to server tracking via Meta Conversions API and first party pixels is mandatory to feed high fidelity purchase signals back to advertising algorithms.
 Mathematical Unit Economics & Profit Protection:
@@ -108,7 +108,7 @@ First Time vs. Returning Customer Split: Ensuring that paid acquisition fuels su
         When hiring a performance marketing agency, ask these critical vetting questions:
 1. Can I see live screen recordings of ad dashboards, not just screenshots? (Inspect our 150+ Verified Case Studies for real client dashboard recordings).
 2. Do you produce the video creative in house, or do I have to provide the videos?
-3. What is your strategy for creative fatigue once a winning ad stops performing?
+3. What is your strategy for [creative fatigue](https://www.brandscalinghacks.com/glossary/meta-ads-metrics) once a winning ad stops performing?
 4. How do you protect net profit margins when ad auction CPMs fluctuate?
 
         
@@ -151,7 +151,7 @@ So judge an agency on three things: who makes the ads and how many new ones laun
         
 ## What capabilities should a Google Ads agency have for DTC ecommerce?
 
-        If Google is part of the mix, the agency should be able to: run a clean Merchant Center feed with optimised titles and images; separate brand search from non-brand so brand traffic does not inflate results; run Performance Max with audience signals from your customer lists; set target ROAS from your margins rather than a default; and report Google alongside Meta on blended MER so the two channels are not both claiming the same sale. For most DTC brands Google captures demand that Meta and TikTok create, so the agency should plan them together.
+        If Google is part of the mix, the agency should be able to: run a clean Merchant Center feed with optimised titles and images; separate brand search from non-brand so brand traffic does not inflate results; run [Performance Max](https://www.brandscalinghacks.com/google-shopping-ads-agency) with audience signals from your customer lists; set target ROAS from your margins rather than a default; and report Google alongside Meta on blended MER so the two channels are not both claiming the same sale. For most DTC brands Google captures demand that Meta and TikTok create, so the agency should plan them together.
 
         
         
@@ -218,7 +218,7 @@ It plans around orders and margin instead of leads: creative testing every week,
 ### Services
 - [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
 - [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
-- [Ecommerce advertising agency](https://www.brandscalinghacks.com/ecommerce-advertising)
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 
 ### Industries
 - [Marketing for apparel and fashion](https://www.brandscalinghacks.com/for/apparel-fashion)

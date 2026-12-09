@@ -93,7 +93,7 @@ The same ad opened with "recommended by US dermatologists". People are skeptical
 One winning ad showed hands at day 1 and day 30 without ever saying "before and after". Meta restricts before and after claims for personal health and beauty products, and ads that use them often get flagged. Show the change; do not label it.
 
 ### Amazon reviews inside the creative
-Many DTC brands also sell on Amazon. One brand put a screenshot of a real Amazon review straight into the ad. Viewers who check Amazon find the same reviews, which removes the last doubt.
+Many [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) also sell on Amazon. One brand put a screenshot of a real Amazon review straight into the ad. Viewers who check Amazon find the same reviews, which removes the last doubt.
 
 ### Sell the routine, not the single product
 A carousel [retargeting](https://www.brandscalinghacks.com/blog/retargeting-for-dtc-brands) ad showed a full skincare routine: cleanser, vitamin C serum, retinol, soothing cream. Selling a routine lifts order value and works well with subscriptions. On our client's landing page we added "clinically recommended: 3 months for best results", so buyers choose the 3 month plan and stay long enough to see results.
@@ -149,7 +149,7 @@ Find a competitor ad with thousands of shares and positive comments. Open the pr
 ### The KPIs we track
 - Delivery: link clicks, CTR, CPC, CPM, landing page views, amount spent, frequency.
 - Funnel: view content, add to cart and cost per add to cart, initiate checkout, cost per purchase.
-- Revenue: purchase conversion value, ROAS, [average order value](https://www.brandscalinghacks.com/glossary/aov).
+- Revenue: purchase conversion value, ROAS, [average order value](https://www.brandscalinghacks.com/glossary/ecommerce-kpis).
 - Video: 25%, 50%, 75% and 95% watch rates.
 
 ### When to kill an ad set
@@ -174,7 +174,7 @@ Find a competitor ad with thousands of shares and positive comments. Open the pr
         
 ### When to pause or adjust the CBO
 - CPA rises above 2 times your target.
-- CTR drops by 1 point: a sign of [creative fatigue](https://www.brandscalinghacks.com/glossary/creative-fatigue).
+- CTR drops by 1 point: a sign of [creative fatigue](https://www.brandscalinghacks.com/glossary/meta-ads-metrics).
 - ROAS falls below your minimum.
 - Conversions drop on creatives that used to work: launch new iterations of the winning angle.
 
@@ -257,9 +257,9 @@ CBO (campaign budget optimization, now called Advantage campaign budget) sets on
 - [How to Scale UGC Production for DTC Brands](https://www.brandscalinghacks.com/blog/scale-ugc-production)
 
 ### Services
-- [Ecommerce advertising agency](https://www.brandscalinghacks.com/ecommerce-advertising)
-- [Ecommerce email marketing](https://www.brandscalinghacks.com/ecommerce-email-marketing)
-- [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
+- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
 
 ### Industries
 - [Marketing for fitness brands](https://www.brandscalinghacks.com/for/fitness)

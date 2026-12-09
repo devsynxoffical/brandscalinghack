@@ -154,9 +154,9 @@ It is a low-cost way to learn product research, store setup and paid ads, which 
 - [How to Start Dropshipping for Free](https://www.brandscalinghacks.com/blog/how-to-start-dropshipping-for-free)
 
 ### Services
+- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
+- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 - [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
-- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
-- [Ecommerce advertising agency](https://www.brandscalinghacks.com/ecommerce-advertising)
 
 ### Industries
 - [Marketing for luxury and premium](https://www.brandscalinghacks.com/for/luxury)

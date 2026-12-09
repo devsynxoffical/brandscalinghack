@@ -6,7 +6,7 @@ Summary: Ecommerce marketing agency Vancouver DTC brands can work with remotely 
 [Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / Vancouver and British Columbia
 
         
-        If you are searching for an [ecommerce marketing agency](https://www.brandscalinghacks.com/) Vancouver founders can work with in real time, here is the plain version. Brand Scaling has one office, at 27 W 24th Street, Suite 702, New York. We have no office, team or meetings in Vancouver or anywhere in British Columbia. We work remotely, and we have no published result from a Canadian client yet, so the proof on this page is agency-wide.
+        If you are searching for an [ecommerce marketing agency](https://www.brandscalinghacks.com/services) Vancouver founders can work with in real time, here is the plain version. Brand Scaling has one office, at 27 W 24th Street, Suite 702, New York. We have no office, team or meetings in Vancouver or anywhere in British Columbia. We work remotely, and we have no published result from a Canadian client yet, so the proof on this page is agency-wide.
 This page covers only what is specific to Vancouver and B.C.: the clock, the provincial tax, the provincial holidays and the provincial privacy law. The national rules, including CASL, cross-border shipping and Quebec French, are on our [Canada page](https://www.brandscalinghacks.com/locations/canada). Tax and privacy points are general information, not legal or tax advice.
 
         
@@ -16,9 +16,7 @@ Remotely, with most of the working day shared. Since British Columbia stopped ch
         
         
         
-          
-## Pacific time after the 2026 change: two hours in winter, three in summer
-
+          Pacific time after the 2026 change: two hours in winter, three in summer
           British Columbia moved its clocks forward for the last time on 8 March 2026 and now stays on year-round Pacific time, seven hours behind UTC. The province did not turn clocks back on 1 November 2026. New York still changes twice a year, so the gap is no longer fixed. Checked on 7 December 2026, Vancouver is two hours behind New York. From 14 March 2027, when New York moves to daylight time, the gap is three hours until November.
 Either way, most of your day overlaps with ours. A 9am Vancouver call is 11am in New York in winter and noon in summer. The part to plan for is your late afternoon, when New York has finished. We schedule creative approvals and budget decisions before 2pm Pacific so nothing waits overnight. A few communities in eastern B.C. keep mountain time, but Vancouver does not.
 
@@ -29,9 +27,7 @@ Either way, most of your day overlaps with ours. A 9am Vancouver call is 11am in
           Source: Government of British Columbia: B.C.'s new time zone (Pacific time), BC Gov News: B.C. adopts permanent daylight time, NIST: Daylight saving time rules in the United States
 
         
-          
-## B.C. charges two taxes, not one
-
+          B.C. charges two taxes, not one
           Ontario has a single 13 percent HST. British Columbia does not. An order delivered in B.C. carries the 5 percent federal GST plus a separate 7 percent provincial sales tax, 12 percent in total on most goods, checked on 7 December 2026. They are two taxes with two sets of rules, and what one taxes the other may not.
 That difference matters for some categories. The B.C. government lists children-sized clothing, bicycles, books and food for human consumption among the items exempt from PST. The exemption is provincial, so GST is a separate question. If you sell kidswear or bikes, your B.C. customer may pay less tax at checkout than the same customer in another province, and that can be worth saying in the ad.
 Sellers outside B.C. are not automatically out of scope. The province says a business located outside B.C. may still need to register to collect PST, and the tests are in its Bulletin PST 001. If your store is not based in B.C. but you advertise to B.C. buyers, read that bulletin with your accountant before scaling. We build break-even targets on revenue before both taxes.
@@ -47,9 +43,7 @@ Sellers outside B.C. are not automatically out of scope. The province says a bus
           Source: Government of British Columbia: B.C. provincial sales tax (PST), Government of British Columbia: PST exemptions, Government of British Columbia: Register to collect PST, Canada Revenue Agency: Charge and collect the GST/HST, which rate to charge
 
         
-          
-## B.C. statutory holidays and what they mean for launches
-
+          B.C. statutory holidays and what they mean for launches
           British Columbia has 11 statutory holidays under its employment standards rules. Two things stand out for campaign planning. B.C. Day, the first Monday of August, creates a summer long weekend. And Boxing Day is not a statutory holiday in B.C., and neither is Easter Monday, according to the provincial government. Boxing Day is still a major sale day for shoppers, so your team is likely to be working on 26 December while the offer is live.
 We plan launches around your team's days off, because approvals stall on a long weekend. Key 2027 dates are below.
 
@@ -60,11 +54,9 @@ We plan launches around your team's days off, because approvals stall on a long 
           Source: Government of British Columbia: Statutory holidays in B.C.
 
         
-          
-## B.C. has its own privacy law
-
+          B.C. has its own privacy law
           A Toronto brand deals with the federal privacy law, PIPEDA. A Vancouver brand has one more layer. British Columbia's Personal Information Protection Act, known as PIPA, has been deemed substantially similar to PIPEDA, and it applies to how organizations collect, use and disclose personal information inside the province. The federal law still covers information that crosses provincial or national borders, which is most ecommerce data. The Office of the Privacy Commissioner of Canada notes that which law applies has to be decided case by case.
-For the ad account, the practical work is the same: a clear privacy notice, a consent tool that works, and server-side events sent through the [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) so Meta receives reliable purchase data. [Email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) consent falls under the national anti-spam law, which we cover on the Canada page.
+For the ad account, the practical work is the same: a clear privacy notice, a consent tool that works, and server-side events sent through the [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) so Meta receives reliable purchase data. [Email and SMS](https://www.brandscalinghacks.com/klaviyo-agency) consent falls under the national anti-spam law, which we cover on the Canada page.
 
           
           
@@ -73,9 +65,7 @@ For the ad account, the practical work is the same: a clear privacy notice, a co
           Source: Office of the Privacy Commissioner of Canada: Provincial laws that may apply instead of PIPEDA
 
         
-          
-## Delivery promises from the west coast
-
+          Delivery promises from the west coast
           Vancouver sits on the Pacific coast, a long way from the Ontario and Quebec buyers who make up much of the Canadian market. If you ship from Vancouver, your delivery promise to Toronto or Montreal is not the same as your promise in the Lower Mainland. If you ship into B.C. from a warehouse in the east or in the US, the reverse applies.
 We do not guess at transit times. In the Foundation phase we ask for your real delivery data by region, then write the delivery promise in ads and on product pages to match it. Where B.C. buyers get faster delivery, we test local creative that says so. Duties and thresholds for US stock are on the Canada page.
 
@@ -85,10 +75,8 @@ We do not guess at transit times. In the Foundation phase we ask for your real d
           
           
         
-          
-## How a Vancouver engagement runs
-
-          It starts with a free [Brand Growth Audit](https://www.brandscalinghacks.com/book) with Gaurav over video, booked in your morning. Then four phases: Foundation in days 1 to 14, Test in days 15 to 45, Optimize in days 45 to 90, and Scale from day 90. A weekly live call sits in your morning, and a written report covers spend, revenue, [MER](https://www.brandscalinghacks.com/glossary/mer) and what we changed.
+          How a Vancouver engagement runs
+          It starts with a free [Brand Growth Audit](https://www.brandscalinghacks.com/book) with Gaurav over video, booked in your morning. Then four phases: Foundation in days 1 to 14, Test in days 15 to 45, Optimize in days 45 to 90, and Scale from day 90. A weekly live call sits in your morning, and a written report covers spend, revenue, [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) and what we changed.
 Pricing is quoted after the audit. We work with brands spending at least $10K to $20K a month on ads, or the CAD equivalent.
 
           
@@ -166,9 +154,9 @@ Meet Gaurav on a video call before lunch your time. We review your ad account, c
 - [Marketing for subscription boxes](https://www.brandscalinghacks.com/for/subscription-boxes)
 
 ### Services
-- [Meta Ads Audit](https://www.brandscalinghacks.com/meta-ads-audit)
 - [Retention Marketing](https://www.brandscalinghacks.com/retention-marketing-agency)
 - [BFCM Ads Management](https://www.brandscalinghacks.com/bfcm-ads-management)
+- [ROAS Improvement](https://www.brandscalinghacks.com/roas-improvement-agency)
 
 ### Guides
 - [eBay Dropshipping: Rules, Risks and Setup](https://www.brandscalinghacks.com/blog/ebay-dropshipping)

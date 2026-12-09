@@ -35,7 +35,7 @@ RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
 RewriteCond %{DOCUMENT_ROOT}/$1/index.md -f
 RewriteRule ^(.+?)/?$ /$1/index.md [L]
 
-# old URLs (175 redirects from vercel.json)
+# old URLs (201 redirects from vercel.json)
 RewriteRule ^book-a-call/?$ /book [R=301,L,NE]
 RewriteRule ^booking/?$ /book [R=301,L,NE]
 RewriteRule ^facebook-ads-agency/?$ /meta-ads-agency [R=301,L,NE]
@@ -211,6 +211,32 @@ RewriteRule ^cases/massive-alert-guys-it-9-11-pm-ve-already-crossed-53387-33/?$ 
 RewriteRule ^cases/after-8-months-optimizing-testing-refining-strategies-helped/?$ /cases/dtc-case-study-68510-in-one-day [R=301,L,NE]
 RewriteRule ^cases/q4-shaping-up-be-incredible-while-many-slow-down-weekend-ve-dbtl4h/?$ /cases/dropshipping-case-study-133420-in-7-days [R=301,L,NE]
 RewriteRule ^cases/massive-win-books-98k-23-days-c8rgka/?$ /cases/fashion-case-study-98k-in-23-days [R=301,L,NE]
+RewriteRule ^glossary/mer/?$ /glossary/ecommerce-kpis#mer [R=301,L,NE]
+RewriteRule ^glossary/cac/?$ /glossary/ecommerce-kpis#cac [R=301,L,NE]
+RewriteRule ^glossary/ltv/?$ /glossary/ecommerce-kpis#ltv [R=301,L,NE]
+RewriteRule ^glossary/aov/?$ /glossary/ecommerce-kpis#aov [R=301,L,NE]
+RewriteRule ^glossary/contribution-margin/?$ /glossary/ecommerce-kpis#contribution-margin [R=301,L,NE]
+RewriteRule ^glossary/conversion-rate/?$ /glossary/ecommerce-kpis#conversion-rate [R=301,L,NE]
+RewriteRule ^glossary/cpm/?$ /glossary/meta-ads-metrics#cpm [R=301,L,NE]
+RewriteRule ^glossary/cpc/?$ /glossary/meta-ads-metrics#cpc [R=301,L,NE]
+RewriteRule ^glossary/ctr/?$ /glossary/meta-ads-metrics#ctr [R=301,L,NE]
+RewriteRule ^glossary/advantage-plus/?$ /glossary/meta-ads-metrics#advantage-plus [R=301,L,NE]
+RewriteRule ^glossary/creative-fatigue/?$ /glossary/meta-ads-metrics#creative-fatigue [R=301,L,NE]
+RewriteRule ^glossary/ugc/?$ /glossary/meta-ads-metrics#ugc [R=301,L,NE]
+RewriteRule ^glossary/blended-roas/?$ /glossary/attribution#blended-roas [R=301,L,NE]
+RewriteRule ^glossary/attribution-window/?$ /glossary/attribution#attribution-window [R=301,L,NE]
+RewriteRule ^glossary/conversions-api/?$ /glossary/attribution#conversions-api [R=301,L,NE]
+RewriteRule ^glossary/shop-pay/?$ /glossary/shopify-terms#shop-pay [R=301,L,NE]
+RewriteRule ^glossary/shopify-payments/?$ /glossary/shopify-terms#shopify-payments [R=301,L,NE]
+RewriteRule ^glossary/shopify-flow/?$ /glossary/shopify-terms#shopify-flow [R=301,L,NE]
+RewriteRule ^glossary/shopify-collective/?$ /glossary/shopify-terms#shopify-collective [R=301,L,NE]
+RewriteRule ^glossary/shopify-capital/?$ /glossary/shopify-terms#shopify-capital [R=301,L,NE]
+RewriteRule ^glossary/bundle-pricing/?$ /glossary/shopify-terms#bundle-pricing [R=301,L,NE]
+RewriteRule ^glossary/3pl/?$ /glossary/shopify-terms#3pl [R=301,L,NE]
+RewriteRule ^glossary/cpg/?$ /glossary/shopify-terms#cpg [R=301,L,NE]
+RewriteRule ^klaviyo-email-sms-agency/?$ /klaviyo-agency [R=301,L,NE]
+RewriteRule ^ecommerce-email-marketing/?$ /klaviyo-agency [R=301,L,NE]
+RewriteRule ^ecommerce-advertising/?$ /ecommerce-ppc-agency [R=301,L,NE]
 
 # no trailing slash (as on Vercel)
 RewriteCond %{REQUEST_URI} ^/(.+)/$

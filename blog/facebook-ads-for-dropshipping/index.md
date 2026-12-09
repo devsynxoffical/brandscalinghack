@@ -26,9 +26,9 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
 
         Most failed dropshipping ad accounts lose money before the first ad runs, because the numbers could never work. Check three things first.
 The product has to solve a real problem or show a clear before and after on video. The margin has to leave room for ads: subtract product cost, shipping, payment fees and an allowance for refunds from your price, and divide 1 by what is left as a share of price. That is your [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator). A store with 40% left needs 2.5x just to break even; one with 25% left needs 4x.
-Tracking has to be right. Install the Meta pixel and the [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) through your Shopify app, check that purchases are deduplicated, and compare Meta-reported purchases with Shopify orders after the first days. Bad tracking makes good ads look bad.
+Tracking has to be right. Install the Meta pixel and the [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) through your Shopify app, check that purchases are deduplicated, and compare Meta-reported purchases with Shopify orders after the first days. Bad tracking makes good ads look bad.
 
-        - Break-even ROAS = 1 / ([contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) as a share of price).
+        - Break-even ROAS = 1 / ([contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) as a share of price).
 - Check shipping times and refund risk before you calculate the margin, not after.
 - Pixel plus Conversions API, deduplicated, checked against Shopify orders.
 - A product page that loads fast on mobile and matches what the ad promises.
@@ -141,7 +141,7 @@ Until it has spent roughly one to two times your break-even cost per purchase, u
 - [How to Find Winning Products](https://www.brandscalinghacks.com/blog/how-to-find-winning-products): The research and testing process that comes before the ads.
 - [Break-Even ROAS Calculator](https://www.brandscalinghacks.com/tools/break-even-roas-calculator): Work out the lowest ROAS your store can run at before you spend.
 - [Dropshipping Case Studies](https://www.brandscalinghacks.com/case-studies/dropshipping-dtc): Dashboard proof from the dropshipping stores quoted in this guide.
-- [Ecommerce Advertising Agency](https://www.brandscalinghacks.com/ecommerce-advertising): Have Meta, TikTok and Google run for your store as one plan.
+- [Ecommerce Advertising Agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency): Have Meta, TikTok and Google run for your store as one plan.
 - [Facebook Ad Library Guide](https://www.brandscalinghacks.com/blog/meta-ads-library): How to find long-running competitor ads to test.
 
       [Browse all ecommerce playbooks](https://www.brandscalinghacks.com/blog) | [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Explore 150+ verified case studies](https://www.brandscalinghacks.com/case-studies) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
@@ -155,9 +155,9 @@ Until it has spent roughly one to two times your break-even cost per purchase, u
 - [Meta Andromeda Creative Strategy](https://www.brandscalinghacks.com/blog/meta-andromeda-creative-strategy)
 
 ### Services
-- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
-- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
-- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
+- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
 
 ### Industries
 - [Marketing for skincare and beauty](https://www.brandscalinghacks.com/for/skincare-beauty)

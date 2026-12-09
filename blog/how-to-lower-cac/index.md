@@ -15,7 +15,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
 ## CAC basics: blended versus paid
 
         Before working out how to lower CAC, agree on which CAC you mean. Blended CAC divides all marketing spend by all new customers, including the ones who arrived through organic search, word of mouth or email. Paid CAC divides ad spend by the new customers the ads acquired. Blended CAC is the number that pays the bills; paid CAC is the one you can act on inside an ad account.
-Track both monthly, and always next to [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) per first order and LTV. A CAC of $60 is excellent for a brand whose customers spend $400 over a year and a problem for one whose customers buy once at $45. The aim is not the lowest possible CAC; it is a CAC that pays back within a timeframe your cash flow can handle.
+Track both monthly, and always next to [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) per first order and LTV. A CAC of $60 is excellent for a brand whose customers spend $400 over a year and a problem for one whose customers buy once at $45. The aim is not the lowest possible CAC; it is a CAC that pays back within a timeframe your cash flow can handle.
 
         
         
@@ -31,7 +31,7 @@ Track both monthly, and always next to [contribution margin](https://www.brandsc
         
 ### What the example shows
 Two modest improvements, a 12% cheaper click and half a point more conversion rate, cut CAC by about 27%, from $50.00 to $36.67, with the same budget.
-Now add margin. Say [average order value](https://www.brandscalinghacks.com/glossary/aov) is $70 and contribution margin after product cost, shipping and fees is 60%, so each first order contributes $42 before ads. At the baseline CAC of $50 the brand loses $8 on every first order. At $36.67 it makes $5.33. If a bundle lifts AOV to $84, contribution rises to $50.40 and the same CAC returns $13.73 per first order. Run your own numbers in the CAC calculator before you choose which lever to work on first.
+Now add margin. Say average order value is $70 and contribution margin after product cost, shipping and fees is 60%, so each first order contributes $42 before ads. At the baseline CAC of $50 the brand loses $8 on every first order. At $36.67 it makes $5.33. If a bundle lifts AOV to $84, contribution rises to $50.40 and the same CAC returns $13.73 per first order. Run your own numbers in the CAC calculator before you choose which lever to work on first.
 
       
         
@@ -41,7 +41,7 @@ Now add margin. Say [average order value](https://www.brandscalinghacks.com/glos
 Creative affects both halves of the CAC formula. A sharper hook lowers cost per click, and an ad that sets honest expectations about price, use and results sends visitors who convert at a higher rate once they land.
 The practical move is volume and variety. Test new angles, hooks and formats every week rather than small edits of one ad. For partner brands we produce 30 to 50+ new creatives a month, planned from a 5 angles x 3 hook styles x 3 formats matrix, because a steady supply of different ads is what keeps CPC from creeping up as audiences tire of the old ones.
 
-        - Judge new ads on cost per purchase, not only [click-through rate](https://www.brandscalinghacks.com/glossary/ctr).
+        - Judge new ads on cost per purchase, not only [click-through rate](https://www.brandscalinghacks.com/glossary/meta-ads-metrics).
 - Refresh before fatigue shows: rising frequency and CPC are the early signs.
 - Match the landing page to the ad promise so cheaper clicks still convert.
 
@@ -72,7 +72,7 @@ Start where paid traffic lands. Speed up mobile load times, put the main benefit
 ## Lever 4: tracking and signal quality
 
         Ad platforms optimise toward the conversions they can see. If your pixel misses purchases, double-counts them or reports them late, the algorithm learns from bad data and spends money on the wrong people.
-Set up the [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) alongside the pixel, deduplicate events with a shared event ID, send as much customer information as your privacy policy allows, and check event match quality in Events Manager. Clean signals do not show up as a line item, but they often lower CAC more than any single campaign change because every optimisation decision gets better.
+Set up the [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) alongside the pixel, deduplicate events with a shared event ID, send as much customer information as your privacy policy allows, and check event match quality in Events Manager. Clean signals do not show up as a line item, but they often lower CAC more than any single campaign change because every optimisation decision gets better.
 
         - Compare purchases in Events Manager with Shopify orders for the same days; a large gap means missing or duplicated events.
 - Make sure the purchase value includes the real order total, so value-based bidding has accurate data.
@@ -96,7 +96,7 @@ A simple structure works for most brands spending in the tens of thousands a mon
         
 ## Levers 6 and 7: retention, referral and channel mix
 
-        The cheapest customer is one you do not have to buy twice. Strong [email and SMS flows](https://www.brandscalinghacks.com/klaviyo-email-sms-agency), replenishment reminders and post-purchase cross-sells raise repeat purchase rate, which raises LTV and lets you accept a higher first-order CAC while blended CAC falls.
+        The cheapest customer is one you do not have to buy twice. Strong [email and SMS flows](https://www.brandscalinghacks.com/klaviyo-agency), replenishment reminders and post-purchase cross-sells raise repeat purchase rate, which raises LTV and lets you accept a higher first-order CAC while blended CAC falls.
 
         
         
@@ -105,7 +105,7 @@ A simple structure works for most brands spending in the tens of thousands a mon
 A simple give-and-get referral programme, sent after customers have had time to see results, brings in new customers at a known, fixed cost. Affiliate and creator programmes work the same way at larger scale.
 
 ### Channel mix
-Relying on one channel ties your CAC to its auction. Adding [Google Shopping](https://www.brandscalinghacks.com/google-shopping-ads-agency) and search captures people already looking for your product, TikTok can open a younger or different audience, and organic content lowers blended CAC over time. Add channels one at a time and judge each on blended CAC and [MER](https://www.brandscalinghacks.com/glossary/mer), not only platform-reported numbers.
+Relying on one channel ties your CAC to its auction. Adding [Google Shopping](https://www.brandscalinghacks.com/google-shopping-ads-agency) and search captures people already looking for your product, TikTok can open a younger or different audience, and organic content lowers blended CAC over time. Add channels one at a time and judge each on blended CAC and MER, not only platform-reported numbers.
 
       
       
@@ -130,7 +130,7 @@ Common causes are creative fatigue, seasonal auction costs such as Q4, tracking 
       
 ## Go deeper
 - [Free CAC Calculator](https://www.brandscalinghacks.com/tools/cac-calculator): Plug in your spend and new customers to see CAC and payback.
-- [What Is CAC?](https://www.brandscalinghacks.com/glossary/cac): Definition, formula and blended versus paid CAC.
+- [What Is CAC?](https://www.brandscalinghacks.com/glossary/ecommerce-kpis): Definition, formula and blended versus paid CAC.
 - [Ecommerce CRO Agency](https://www.brandscalinghacks.com/cro-agency): Raise conversion rate, the lever that lowers CAC on every channel.
 - [Meta Andromeda Explained](https://www.brandscalinghacks.com/blog/meta-andromeda): Why creative variety now drives acquisition cost on Meta.
 
@@ -145,9 +145,9 @@ Common causes are creative fatigue, seasonal auction costs such as Q4, tracking 
 - [How to Scale a DTC Brand: Stage by Stage](https://www.brandscalinghacks.com/blog/how-to-scale-a-dtc-brand)
 
 ### Services
-- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
-- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
-- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
+- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
 
 ### Industries
 - [Marketing for supplements and nutrition](https://www.brandscalinghacks.com/for/supplements)

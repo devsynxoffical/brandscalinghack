@@ -7,7 +7,7 @@ Summary: Amazon marketing agency for DTC brands: Amazon PPC, listings and creati
 
         By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-01
 
-        Many DTC brands sell on Amazon and on their own Shopify store, but run the two as separate businesses. The Amazon account fights for rank with discounts and ad spend, the Shopify store fights for new customers on Meta and TikTok, and nobody checks whether the same buyer is being paid for twice.
+        Many [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) sell on Amazon and on their own Shopify store, but run the two as separate businesses. The Amazon account fights for rank with discounts and ad spend, the Shopify store fights for new customers on Meta and TikTok, and nobody checks whether the same buyer is being paid for twice.
 As an Amazon marketing agency we plan Amazon with the rest of your growth: Amazon PPC and listings for the demand that already searches on Amazon, and paid social and your store for new demand. Every engagement starts with a free [Brand Growth Audit](https://www.brandscalinghacks.com/book) of your margins, fees and ad accounts. We have not published Amazon [case studies](https://www.brandscalinghacks.com/case-studies) yet, so we will not quote Amazon results; our published results come from Meta ads and Shopify stores.
 
         
@@ -17,9 +17,7 @@ An Amazon marketing agency runs Amazon PPC campaigns, improves product listings 
         
         
         
-          
-## What our Amazon marketing covers
-
+          What our Amazon marketing covers
           The work is planned around your margins and the products that matter most.
 
           
@@ -40,9 +38,7 @@ Pricing, promotions and ad budgets planned across both channels, so Amazon does 
           
           
         
-          
-## Who is an Amazon PPC agency for?
-
+          Who is an Amazon PPC agency for?
           It fits DTC brands that already sell on Amazon or plan to, with products people search for by name or type, and margins that can carry Amazon's referral and fulfilment fees plus advertising. It suits brands doing about $20K to $2M+ a month across channels. Brands that sell mostly impulse products that nobody searches for usually grow faster on Meta, TikTok and their own store first.
 
           
@@ -51,9 +47,7 @@ Pricing, promotions and ad budgets planned across both channels, so Amazon does 
           
           
         
-          
-## How an Amazon engagement works
-
+          How an Amazon engagement works
           The order is the same for every account.
 
           - 1. Brand Growth Audit: products, margins, Amazon fees, current campaigns and your other channels.
@@ -68,9 +62,7 @@ Pricing, promotions and ad budgets planned across both channels, so Amazon does 
           
           
         
-          
-## Amazon agency vs managing Amazon PPC in-house
-
+          Amazon agency vs managing Amazon PPC in-house
           Both can work; the difference is time and how Amazon fits with the rest of your marketing.
 
           
@@ -79,9 +71,7 @@ Pricing, promotions and ad budgets planned across both channels, so Amazon does 
           
           
         
-          
-## How much does an Amazon marketing agency cost?
-
+          How much does an Amazon marketing agency cost?
           Brand Scaling quotes a monthly fee after the free Brand Growth Audit, based on the number of products, campaigns and markets. Ad spend is paid directly to Amazon, and Amazon's own fees are separate. We do not publish fixed prices because a ten-product brand and a large catalogue need very different amounts of work. Use the [FBA calculator](https://www.brandscalinghacks.com/tools/fba-calculator) to see what each product can afford to spend on ads before you talk to any agency.
 
           
@@ -126,7 +116,7 @@ Book a free Brand Growth Audit. We review your products, margins, Amazon fees, c
 ## Related
 - [FBA Calculator](https://www.brandscalinghacks.com/tools/fba-calculator)
 - [ROAS to ACoS Calculator](https://www.brandscalinghacks.com/tools/roas-to-acos-calculator)
-- [Ecommerce Advertising Agency That Scales Profitably](https://www.brandscalinghacks.com/ecommerce-advertising)
+- [Ecommerce PPC Agency for DTC Brands](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 - [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
 - [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
 - [DTC marketing and ecommerce growth agency](https://www.brandscalinghacks.com/)
@@ -147,24 +137,24 @@ Book a free Brand Growth Audit. We map profit per product across both channels a
 - [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
 
 ### Industries we scale
+- [Marketing for skincare and beauty](https://www.brandscalinghacks.com/for/skincare-beauty)
+- [Marketing for supplements and nutrition](https://www.brandscalinghacks.com/for/supplements)
+- [Marketing for apparel and fashion](https://www.brandscalinghacks.com/for/apparel-fashion)
 - [Marketing for fitness brands](https://www.brandscalinghacks.com/for/fitness)
-- [Marketing for jewelry brands](https://www.brandscalinghacks.com/for/jewelry)
-- [Marketing for dropshipping stores](https://www.brandscalinghacks.com/for/dropshipping)
-- [Marketing for health and wellness](https://www.brandscalinghacks.com/for/health-wellness)
 
 ### Markets we serve
+- [Ecommerce marketing in Miami](https://www.brandscalinghacks.com/locations/miami)
 - [Ecommerce marketing in Austin](https://www.brandscalinghacks.com/locations/austin)
 - [Ecommerce marketing in Dallas](https://www.brandscalinghacks.com/locations/dallas)
 - [Ecommerce marketing in London and the UK](https://www.brandscalinghacks.com/locations/london)
-- [Ecommerce marketing in Toronto and Canada](https://www.brandscalinghacks.com/locations/toronto)
 
 ### Free tools
+- [Break-Even ROAS Calculator](https://www.brandscalinghacks.com/tools/break-even-roas-calculator)
 - [MER Calculator](https://www.brandscalinghacks.com/tools/mer-calculator)
-- [CAC Calculator](https://www.brandscalinghacks.com/tools/cac-calculator)
 
 ### Compare and research
+- [Ecomhunt Review: Pricing, Plans and Fit](https://www.brandscalinghacks.com/compare/ecomhunt-review)
 - [Shopify Free Trial: Length, Pricing, Setup](https://www.brandscalinghacks.com/shopify-free-trial)
-- [Shopify Alternatives for DTC Brands](https://www.brandscalinghacks.com/compare/shopify-alternatives)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

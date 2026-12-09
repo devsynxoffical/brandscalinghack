@@ -47,8 +47,8 @@ In those cases, fixing the ads alone usually moves the problem somewhere else. O
 
         - Is your mobile conversion rate stable and at least in line with your past results? If not, the store needs work, not only the ads.
 - Do you produce new ad creative every week? If not, creative is likely your bottleneck.
-- Does blended [MER](https://www.brandscalinghacks.com/glossary/mer) (Shopify revenue divided by all marketing spend) hold as you spend more? If not, look beyond Meta's dashboard.
-- Are your [Klaviyo flows](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) (welcome, abandoned cart, post-purchase, win-back) built and earning? If not, you are paying for every repeat sale.
+- Does blended [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) (Shopify revenue divided by all marketing spend) hold as you spend more? If not, look beyond Meta's dashboard.
+- Are your [Klaviyo flows](https://www.brandscalinghacks.com/klaviyo-agency) (welcome, abandoned cart, post-purchase, win-back) built and earning? If not, you are paying for every repeat sale.
 - Is more than one channel part of your plan for the next 6 months? If yes, a single-channel agency will leave gaps.
 
         
@@ -109,9 +109,9 @@ Shopify revenue, blended MER, new-customer CAC, contribution margin after ad spe
 - [AliExpress Dropshipping Guide for 2026](https://www.brandscalinghacks.com/blog/aliexpress-dropshipping)
 
 ### Services
-- [Ecommerce advertising agency](https://www.brandscalinghacks.com/ecommerce-advertising)
-- [Ecommerce email marketing](https://www.brandscalinghacks.com/ecommerce-email-marketing)
-- [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
+- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
+- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
 
 ### Industries
 - [Marketing for fitness brands](https://www.brandscalinghacks.com/for/fitness)

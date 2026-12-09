@@ -6,7 +6,7 @@ Summary: Ecommerce marketing agency London DTC brands can work with remotely fro
 [Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / London and the UK
 
         
-        If you are looking for an [ecommerce marketing agency](https://www.brandscalinghacks.com/) London founders can rely on for paid growth, here is the plain version: Brand Scaling is based in New York, at 27 W 24th Street, and we have no office or team in London. We work with UK brands remotely, and we have done it well enough to publish the result, a UK [skincare brand](https://www.brandscalinghacks.com/case-studies/skincare-beauty) that did €118,000 in its first month with us.
+        If you are looking for an [ecommerce marketing agency](https://www.brandscalinghacks.com/services) London founders can rely on for paid growth, here is the plain version: Brand Scaling is based in New York, at 27 W 24th Street, and we have no office or team in London. We work with UK brands remotely, and we have done it well enough to publish the result, a UK [skincare brand](https://www.brandscalinghacks.com/case-studies/skincare-beauty) that did €118,000 in its first month with us.
 This page covers what changes when the account sells to UK customers: how prices are shown, how consent affects tracking, what shoppers expect from delivery, and how the UK retail calendar differs from the American one.
 
         
@@ -16,9 +16,7 @@ Yes. Brand Scaling works with UK brands remotely from its New York office. Londo
         
         
         
-          
-## How the time difference actually works
-
+          How the time difference actually works
           London is usually five hours ahead of New York. That is the friendliest gap of any market we serve outside North America. Our morning is your early afternoon, which means a 9am New York call is a 2pm London call, and a creative review at 11am our time still finishes before your team leaves for the day.
 In practice that gives UK brands a weekly live call in the London afternoon, a written report before your working day ends, and messages answered during the overlap window. Budget changes and new launches can be checked by both teams on the same day rather than overnight.
 
@@ -28,9 +26,7 @@ In practice that gives UK brands a weekly live call in the London afternoon, a w
           
           
         
-          
-## GBP, VAT-inclusive prices and what they do to your margin
-
+          GBP, VAT-inclusive prices and what they do to your margin
           UK shoppers expect the price on the ad and the product page to include VAT, and the standard rate is 20 percent. That sounds obvious, but it changes the maths in a way American founders often miss. A £60 product is not £60 of revenue: one sixth of it is VAT, so the business keeps £50 before product cost, shipping and ad spend.
 We build [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) for UK accounts on the ex-VAT figure, because the purchase value sent to Meta usually includes VAT. If you are a US brand selling into the UK, the rules for low-value parcels mean VAT is usually collected at checkout rather than at the door, and pricing in GBP with VAT already included avoids the surprise fees that kill repeat orders.
 
@@ -44,11 +40,9 @@ We build [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-ro
           
           
         
-          
-## UK GDPR, PECR and the effect on tracking
-
+          UK GDPR, PECR and the effect on tracking
           Under UK GDPR and PECR, non-essential cookies such as advertising pixels need the visitor's consent before they fire. A proper consent banner means some visitors decline, and their browsing never reaches the Meta pixel or Google tags. Platforms therefore see fewer conversions than actually happened.
-This is why the Foundation phase for UK accounts focuses on the [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) and consent setup together. Server-side events sent with consent signals respected give the algorithm cleaner data than a browser pixel alone, and Google's consent mode lets modelled conversions fill part of the gap. We judge performance on blended numbers from Shopify, such as [MER](https://www.brandscalinghacks.com/glossary/mer), so a consent-driven drop in reported conversions is not mistaken for a drop in sales.
+This is why the Foundation phase for UK accounts focuses on the [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) and consent setup together. Server-side events sent with consent signals respected give the algorithm cleaner data than a browser pixel alone, and Google's consent mode lets modelled conversions fill part of the gap. We judge performance on blended numbers from Shopify, such as [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis), so a consent-driven drop in reported conversions is not mistaken for a drop in sales.
 
           
           
@@ -56,9 +50,7 @@ This is why the Foundation phase for UK accounts focuses on the [Conversions API
           
           
         
-          
-## Delivery expectations and the UK retail calendar
-
+          Delivery expectations and the UK retail calendar
           UK shoppers are used to fast, cheap domestic delivery through Royal Mail tracked services and courier networks, and next-day options are common. An ad that wins the click can still lose the sale if checkout shows a week of shipping from overseas. For UK brands we put the delivery promise into the creative and the product page, and for US brands entering the UK we look at whether stock should sit with a UK fulfilment partner first.
 The calendar matters too. [Black Friday](https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook) and Cyber Monday are firmly established in the UK, so BFCM planning starts in October as it does in the US. The difference is Boxing Day on 26 December, a major sales day that American calendars ignore. We plan a separate post-Christmas push with its own offers and creative rather than letting the account go quiet after Christmas.
 
@@ -68,9 +60,7 @@ The calendar matters too. [Black Friday](https://www.brandscalinghacks.com/blog/
           
           
         
-          
-## How a UK engagement runs
-
+          How a UK engagement runs
           Every engagement starts with a [Brand Growth Audit](https://www.brandscalinghacks.com/book) with Gaurav over video, covering your ad account, creative, store and unit economics in GBP. From there the four phases are the same as for any client: Foundation in days 1 to 14 (tracking, consent, offer and product page), Test in days 15 to 45, Optimize in days 45 to 90 and Scale from day 90.
 Pricing is quoted after the audit. Agencies usually charge a monthly retainer, a percentage of ad spend, a performance fee or a mix, and the right model depends on your spend and margin. Most brands we work with already spend at least $10K to $20K a month, or the GBP equivalent, on paid ads.
 
@@ -123,7 +113,7 @@ Yes. UK brands get a BFCM plan that starts in October, then a separate Boxing Da
 - [Shopify Agency in New York (NYC)](https://www.brandscalinghacks.com/locations/new-york)
 - [Ecommerce Marketing Agency Toronto: Growth for Canadian DTC Brands](https://www.brandscalinghacks.com/locations/toronto)
 - [Skincare Case Study: €118K in One Month](https://www.brandscalinghacks.com/cases/118k-first-month-scaling-uk-skincare-brand)
-- [Conversions API: CAPI](https://www.brandscalinghacks.com/glossary/conversions-api)
+- [Ecommerce Attribution: Blended ROAS, Attribution Windows and the Conversions API](https://www.brandscalinghacks.com/glossary/attribution)
 - [BFCM Ads Management for Ecommerce Brands](https://www.brandscalinghacks.com/bfcm-ads-management)
 
         

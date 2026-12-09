@@ -7,7 +7,7 @@ Summary: Done-for-you BFCM ads management: Q4 planning, a creative bank, early a
 
         By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-05
 
-        [BFCM ads](https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook) management is about doing the right work in the right order, months before the weekend itself. Brand Scaling runs Q4 and Black Friday Cyber Monday campaigns for DTC brands as a done-for-you service: we plan the offer and calendar, build the creative bank, run early access and peak week, control costs when CPMs rise, and carry the momentum into December.
+        [BFCM ads](https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook) management is about doing the right work in the right order, months before the weekend itself. Brand Scaling runs Q4 and Black Friday Cyber Monday campaigns for [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) as a done-for-you service: we plan the offer and calendar, build the creative bank, run early access and peak week, control costs when CPMs rise, and carry the momentum into December.
 If you want the playbook to run yourself, our BFCM Meta ads playbook covers dates, structure and budget by week, and the Q4 ecommerce ads strategy guide covers the wider season. This page is for founders who would rather hand the season to a team that has run it many times.
 
         
@@ -17,9 +17,7 @@ BFCM ads management is a done-for-you service that plans and runs your paid ads 
         
         
         
-          
-## What the service covers
-
+          What the service covers
           The engagement covers the full season, not just a few days of higher budgets. Each part is owned by us, with sign-off from you on offers and spend levels.
 
           - Q4 plan: offer, calendar, budget ceiling and break-even targets by phase
@@ -34,9 +32,7 @@ BFCM ads management is a done-for-you service that plans and runs your paid ads 
           
           
         
-          
-## Planning starts with the margin, not the discount
-
+          Planning starts with the margin, not the discount
           The most expensive BFCM mistake is choosing a discount first and working out the maths later. We start from your unit economics: what margin is left after the offer, what that does to [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator), and how much spend the business can carry at peak CPMs. A 30% discount on a 60% margin product changes the break-even ROAS sharply, and the ad plan has to be built around that new number.
 From there we choose the offer type that protects margin while still standing out, such as bundles, gifts with purchase, tiered spend thresholds or a straight discount where it makes sense. We also agree stock levels with you, because running out of hero products mid-weekend wastes the audience you paid to build.
 
@@ -46,9 +42,7 @@ From there we choose the offer type that protects margin while still standing ou
           
           
         
-          
-## Building the creative bank
-
+          Building the creative bank
           During BFCM there is no time to brief, film and edit from scratch. Every ad needed for the season is ready before November starts, with proven evergreen winners recut with offer overlays, new angles for gifting and urgency, and static versions for fast swaps.
 We build the bank using the same hook and angle matrix we use all year, so the BFCM ads still lean on angles that already convert for your customers. Across our client accounts we produce 30 to 50+ new creatives a month; in Q4 that output is pulled forward so the season starts with depth rather than a handful of ads.
 
@@ -58,15 +52,13 @@ We build the bank using the same hook and angle matrix we use all year, so the B
           
           
         
-          
-## Early access and peak week
-
+          Early access and peak week
           
           
           
           
 ### Early access
-In the weeks before Black Friday, we run campaigns that grow your [email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) list and invite customers to an early offer. Sales made before peak week cost less to acquire, and the people who join the list become the cheapest buyers once the main offer goes live. Several of our published Q4 results came from this pre-peak window.
+In the weeks before Black Friday, we run campaigns that grow your [email and SMS](https://www.brandscalinghacks.com/klaviyo-agency) list and invite customers to an early offer. Sales made before peak week cost less to acquire, and the people who join the list become the cheapest buyers once the main offer goes live. Several of our published Q4 results came from this pre-peak window.
 
 ### Peak structure
 During the weekend itself we keep structure simple: a small number of campaigns with enough budget to stay out of learning, the strongest creative from the bank, and [retargeting](https://www.brandscalinghacks.com/blog/retargeting-for-dtc-brands) sized to the audience you built in October and November. Budgets are paced by day, not set and left.
@@ -77,9 +69,7 @@ CPMs rise across the auction during BFCM. Cost caps or [bid caps](https://www.br
           
           
         
-          
-## The December follow-on
-
+          The December follow-on
           Revenue does not stop on Cyber Monday. December brings shipping cut-off urgency, last-minute gifting, gift cards and the chance to bring BFCM buyers back for a second order. We plan this before November so creative and offers are ready, and we use the new customer list from the weekend as the starting point for retention through email and SMS.
 
           
@@ -88,10 +78,8 @@ CPMs rise across the auction during BFCM. Cost caps or [bid caps](https://www.br
           
           
         
-          
-## Reporting and decisions during the season
-
-          Peak weeks move too fast for monthly reports. During BFCM you get a short daily update with spend, revenue, blended [MER](https://www.brandscalinghacks.com/glossary/mer), new-customer share and cost per purchase against the break-even target, plus the decisions we made that day and why. Platform-reported ROAS is read alongside Shopify revenue, because attribution gets noisier when every channel is running offers at once.
+          Reporting and decisions during the season
+          Peak weeks move too fast for monthly reports. During BFCM you get a short daily update with spend, revenue, blended [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis), new-customer share and cost per purchase against the break-even target, plus the decisions we made that day and why. Platform-reported ROAS is read alongside Shopify revenue, because attribution gets noisier when every channel is running offers at once.
 Decisions that change your risk, such as raising the budget ceiling, extending the offer or pulling a product that is running low on stock, come to you for approval first. Decisions inside the agreed plan, such as moving budget between campaigns, swapping fatigued ads from the bank or tightening a cost cap, we make on the spot. After the season you get a written review of what worked by offer, angle and phase, which becomes the starting point for next year.
 
           - Daily update with spend, revenue, MER and CPA against break-even
@@ -103,9 +91,7 @@ Decisions that change your risk, such as raising the budget ceiling, extending t
           
           
         
-          
-## Who this is for and how it is priced
-
+          Who this is for and how it is priced
           The service suits DTC brands with product-market fit, stock to support a spike in demand and a paid social budget of at least $10K to $20K a month going into Q4. Ideally we start by early autumn, because creative and early access need lead time. Later starts are possible but narrow what can be done.
 Agencies usually price seasonal management as a monthly retainer, a percentage of ad spend, a performance fee or a mix. Brand Scaling does not publish prices; we quote after the [Brand Growth Audit](https://www.brandscalinghacks.com/book), once we know your margin, offer and how much spend the plan will carry.
 
@@ -172,10 +158,10 @@ Book a Brand Growth Audit and we will review your margin, creative and account, 
 ### Related services
 - [Shopify Plus](https://www.brandscalinghacks.com/shopify-plus-agency)
 - [Shopify Marketing](https://www.brandscalinghacks.com/shopify-marketing-agency)
-- [Ecommerce Advertising](https://www.brandscalinghacks.com/ecommerce-advertising)
-- [Email Marketing](https://www.brandscalinghacks.com/ecommerce-email-marketing)
+- [Ecommerce PPC](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 - [Shopify Migration](https://www.brandscalinghacks.com/shopify-migration-agency)
 - [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency)
+- [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer)
 
 ### Industries we scale
 - [Marketing for outdoor brands](https://www.brandscalinghacks.com/for/outdoor)

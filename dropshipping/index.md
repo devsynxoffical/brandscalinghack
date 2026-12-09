@@ -16,9 +16,7 @@ Start with the product and the margin, not the store. Find a product that solves
         
         
         
-          
-## Dropshipping guides
-
+          Dropshipping guides
           
           
           
@@ -38,9 +36,7 @@ Start with the product and the margin, not the store. Find a product that solves
 
           
         
-          
-## Dropshipping tool reviews
-
+          Dropshipping tool reviews
           
           
           
@@ -59,9 +55,7 @@ Start with the product and the margin, not the store. Find a product that solves
 
           
         
-          
-## How do you start a dropshipping store, step by step?
-
+          How do you start a dropshipping store, step by step?
           Most failed stores skip the order below. Each step links to the guide that covers it.
 
           - 1. Decide the model: generic dropshipping, [branded dropshipping](https://www.brandscalinghacks.com/blog/branded-dropshipping) or a print on demand store.

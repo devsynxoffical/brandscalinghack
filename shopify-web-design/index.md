@@ -17,9 +17,7 @@ Good Shopify web design for a DTC brand sells to someone who just clicked an ad 
         
         
         
-          
-## What our Shopify web design covers
-
+          What our Shopify web design covers
           Design work focused on the pages that make money.
 
           - Product pages: first screen, proof, offer, reviews and answers to the objections that stop buyers.
@@ -33,9 +31,7 @@ Good Shopify web design for a DTC brand sells to someone who just clicked an ad 
           
           
         
-          
-## How a Shopify redesign works
-
+          How a Shopify redesign works
           A redesign should not reset a store that already sells. We change it in steps.
 
           - 1. Audit: analytics, heatmaps, session recordings and the ads that send traffic.
@@ -49,9 +45,7 @@ Good Shopify web design for a DTC brand sells to someone who just clicked an ad 
           
           
         
-          
-## Custom Shopify web design vs a ready-made theme
-
+          Custom Shopify web design vs a ready-made theme
           A ready-made theme is often the right start. Custom design pays when the store's revenue depends on converting paid traffic.
 
           
@@ -60,9 +54,7 @@ Good Shopify web design for a DTC brand sells to someone who just clicked an ad 
           
           
         
-          
-## Results from stores we work on
-
+          Results from stores we work on
           A clinical skincare store we work with reached a 5.25% store conversion rate in a $61,000 month. Design changes alone rarely explain a result like that: it comes from the page, the offer and the ads being planned together, which is how we work.
 
           
@@ -71,9 +63,7 @@ Good Shopify web design for a DTC brand sells to someone who just clicked an ad 
           
           
         
-          
-## How much does Shopify web design cost?
-
+          How much does Shopify web design cost?
           Design and build work is quoted as a project after the free [Brand Growth Audit](https://www.brandscalinghacks.com/book), once we know which pages need work. A product page redesign and a full store redesign are very different jobs, so we do not publish fixed prices. Brands that also run ads with us can fold ongoing design and conversion work into a monthly fee.
 
           
@@ -139,24 +129,24 @@ Book a free Brand Growth Audit. We review your store and ads and show which page
 - [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
 
 ### Industries we scale
+- [Marketing for health and wellness](https://www.brandscalinghacks.com/for/health-wellness)
+- [Marketing for luxury and premium](https://www.brandscalinghacks.com/for/luxury)
+- [Marketing for pet brands](https://www.brandscalinghacks.com/for/pet-brands)
 - [Marketing for home goods](https://www.brandscalinghacks.com/for/home-goods)
-- [Marketing for food and beverage](https://www.brandscalinghacks.com/for/food-beverage)
-- [Marketing for baby products](https://www.brandscalinghacks.com/for/baby-products)
-- [Marketing for outdoor brands](https://www.brandscalinghacks.com/for/outdoor)
 
 ### Markets we serve
+- [Ecommerce marketing in Dallas](https://www.brandscalinghacks.com/locations/dallas)
 - [Ecommerce marketing in London and the UK](https://www.brandscalinghacks.com/locations/london)
 - [Ecommerce marketing in Toronto and Canada](https://www.brandscalinghacks.com/locations/toronto)
 - [Ecommerce marketing in Sydney and Australia](https://www.brandscalinghacks.com/locations/sydney)
-- [Ecommerce marketing in United Kingdom](https://www.brandscalinghacks.com/locations/united-kingdom)
 
 ### Free tools
+- [CAC Calculator](https://www.brandscalinghacks.com/tools/cac-calculator)
 - [LTV Calculator](https://www.brandscalinghacks.com/tools/ltv-calculator)
-- [AOV Calculator](https://www.brandscalinghacks.com/tools/aov-calculator)
 
 ### Compare and research
+- [Shopify Alternatives for DTC Brands](https://www.brandscalinghacks.com/compare/shopify-alternatives)
 - [Shopify vs Etsy: Fees, Control and Growth](https://www.brandscalinghacks.com/compare/shopify-vs-etsy)
-- [Shopify vs Squarespace for Ecommerce](https://www.brandscalinghacks.com/compare/shopify-vs-squarespace)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

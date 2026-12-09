@@ -60,7 +60,7 @@ Search your category in the [Meta Ads Library](https://www.brandscalinghacks.com
 ## TikTok Shop affiliates
 
         If your product sells on impulse and demos well on video, [TikTok Shop](https://www.brandscalinghacks.com/tiktok-shop-agency) is the fastest way to scale affiliates today. Creators add your product to their showcase, post videos and lives with a shoppable link, and earn commission inside the app, so there is no link tracking to break.
-Set an open commission that any creator can join plus targeted collaborations with higher rates for creators you choose. Seed samples generously; most TikTok Shop affiliates will not post without trying the product. Then run the best affiliate videos as ads with [GMV Max](https://www.brandscalinghacks.com/blog/tiktok-gmv-max) or [Spark Ads](https://www.brandscalinghacks.com/tiktok-ads-agency). This is the core of the TikTok Shop scaling services we run for DTC brands.
+Set an open commission that any creator can join plus targeted collaborations with higher rates for creators you choose. Seed samples generously; most TikTok Shop affiliates will not post without trying the product. Then run the best affiliate videos as ads with [GMV Max](https://www.brandscalinghacks.com/blog/tiktok-gmv-max) or [Spark Ads](https://www.brandscalinghacks.com/tiktok-ads-agency). This is the core of the TikTok Shop scaling services we run for [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands).
 
         
         
@@ -106,7 +106,7 @@ The useful benchmark is your own [break-even ROAS](https://www.brandscalinghacks
         - Coupon sites take the credit: code-sharing and deal sites claim sales from shoppers who were already at checkout. Pay those partners a lower rate or exclude them.
 - Few active affiliates: a large share of sign-ups never post. Judge recruiting on active affiliates per month, not total sign-ups.
 - Content that does not sell: creators make lifestyle posts instead of product demos. Send a short brief with hooks and the main product benefit.
-- Attribution conflicts: the same order is claimed by an affiliate link, a Meta ad and an email. Decide which source gets paid and use blended [MER](https://www.brandscalinghacks.com/glossary/mer) for the overall picture.
+- Attribution conflicts: the same order is claimed by an affiliate link, a Meta ad and an email. Decide which source gets paid and use blended [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) for the overall picture.
 - Margin leaks: a high commission stacked on a large discount code can turn a sale into a loss. Model the full cost per order before you raise rates.
 - Slow payouts: late or confusing payments make the best creators stop posting. Pay on a fixed schedule after the refund window.
 
@@ -173,9 +173,9 @@ Yes. Paying for usage rights and running winning affiliate videos as Meta partne
 - [How to Sell on TikTok Shop: Setup to First Sales](https://www.brandscalinghacks.com/blog/tiktok-shop-strategy)
 
 ### Services
-- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 - [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 - [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
+- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
 
 ### Industries
 - [Marketing for health and wellness](https://www.brandscalinghacks.com/for/health-wellness)

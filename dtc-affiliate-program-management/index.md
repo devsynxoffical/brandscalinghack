@@ -17,9 +17,7 @@ DTC affiliate program management means an outside team runs your affiliate and c
         
         
         
-          
-## What we manage for you
-
+          What we manage for you
           The work splits into five areas. Each one is a weekly task, not a setup step, which is why most in-house programmes slip.
 
           
@@ -29,7 +27,7 @@ DTC affiliate program management means an outside team runs your affiliate and c
 We source creators, reviewers, niche publishers and existing customers who fit your product. Outreach is personal, with a clear offer and a sample where it makes sense. We also convert your best customers and reviewers into affiliates, since they already believe in the product.
 
 ### Commissions and offers
-Commission rates are set from your [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin), with tiers that reward partners who drive more sales. We decide when to use a flat fee for content, when to pay a percentage, and when a discount code for the audience works better than a higher commission for the creator.
+Commission rates are set from your [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis), with tiers that reward partners who drive more sales. We decide when to use a flat fee for content, when to pay a percentage, and when a discount code for the audience works better than a higher commission for the creator.
 
 ### Tracking and attribution
 We set up tracking links and unique codes through your affiliate platform and Shopify, check that orders attribute correctly, and agree attribution rules with you upfront so partners and paid channels are not both credited for the same sale without you knowing.
@@ -43,9 +41,7 @@ We watch for self-referrals, coupon sites posting partner codes, trademark biddi
           
           
         
-          
-## Turning affiliate content into paid ads
-
+          Turning affiliate content into paid ads
           The most useful thing an affiliate gives a DTC brand is often not the sale, it is the content. A creator video that already sells to their audience is proven creative. With the creator's permission, we run it as a Meta partnership ad from their handle or as a TikTok Spark Ad on their original post.
 This is where our affiliate service ties into everything else we do. Our paid team already ships 30 to 50+ new creatives a month for partner brands, and affiliate content feeds straight into that testing. Winners get budget, and the hooks that work get briefed back to other affiliates so the whole programme improves. If your affiliates mainly sell through [TikTok Shop](https://www.brandscalinghacks.com/tiktok-shop-agency), that side is covered on our TikTok Shop agency page at /tiktok-shop-agency.
 
@@ -55,9 +51,7 @@ This is where our affiliate service ties into everything else we do. Our paid te
           
           
         
-          
-## How the first 90 days run
-
+          How the first 90 days run
           
           - Days 1 to 14: margin model and commission structure, affiliate platform and tracking set up or audited, partner terms written, first recruitment list built.
 - Days 15 to 45: outreach and sample waves, onboarding kits with product facts, hooks and do and do not guidance, first content reviewed for ad use.
@@ -69,10 +63,8 @@ This is where our affiliate service ties into everything else we do. Our paid te
           
           
         
-          
-## Partner terms and platform set-up
-
-          A programme is only as manageable as its rules. Before recruiting anyone, we write partner terms that cover commission rates and tiers, the cookie or [attribution window](https://www.brandscalinghacks.com/glossary/attribution-window), what counts as a valid sale, how returns are handled, where codes may and may not be posted, whether bidding on your brand name is allowed, and how long you can use their content in ads.
+          Partner terms and platform set-up
+          A programme is only as manageable as its rules. Before recruiting anyone, we write partner terms that cover commission rates and tiers, the cookie or [attribution window](https://www.brandscalinghacks.com/glossary/attribution), what counts as a valid sale, how returns are handled, where codes may and may not be posted, whether bidding on your brand name is allowed, and how long you can use their content in ads.
 We work with the affiliate or creator platform you already have where it does the job, or help you choose one that connects cleanly to Shopify, issues unique links and codes, and handles payouts. The aim is that a new partner can be approved, onboarded and tracked in minutes, and that every order in the affiliate report can be matched to a real Shopify order. Clear terms also make the difficult conversations easier, since removing a partner who breaks them is simply applying what both sides agreed.
 
           
@@ -81,9 +73,7 @@ We work with the affiliate or creator platform you already have where it does th
           
           
         
-          
-## Who this is for
-
+          Who this is for
           Affiliate management fits brands with a product creators are happy to talk about and margin to share. Skincare, supplements, fitness, fashion and accessories are natural fits, along with any product with a clear before and after or a daily routine. Brands typically come to us doing about $20K to $2M+ a month and already running paid ads, so the content has somewhere to go.
 It is less suited to very low-margin products, where commissions eat the profit, or to brands without enough stock to support a spike from a creator post. If you are not sure which side you fall on, the audit will show whether the margin and stock position can carry a commission-based channel before you recruit a single partner.
 
@@ -93,9 +83,7 @@ It is less suited to very low-margin products, where commissions eat the profit,
           
           
         
-          
-## How affiliate management is priced
-
+          How affiliate management is priced
           Agencies that run affiliate programmes usually charge a monthly management retainer, a percentage of affiliate revenue, a performance fee, or a mix. Commissions, samples and affiliate platform subscriptions are paid by the brand on top, so compare quotes on total cost per order.
 We quote after a [Brand Growth Audit](https://www.brandscalinghacks.com/book) with Gaurav. We have not published affiliate programme [case studies](https://www.brandscalinghacks.com/case-studies), so we will not promise you a result for the channel itself. We can show you the paid social results that affiliate content feeds into across our case studies.
 
@@ -148,7 +136,7 @@ They overlap. Affiliate programmes pay mainly on commission and scale through ma
 - [Ecommerce Influencer Marketing Agency for DTC Brands](https://www.brandscalinghacks.com/influencer-marketing-agency)
 - [TikTok Shop Agency for DTC Brands That Want In-App Sales](https://www.brandscalinghacks.com/tiktok-shop-agency)
 - [Direct-response creatives and UGC](https://www.brandscalinghacks.com/viral-creatives)
-- [UGC: User-Generated Content](https://www.brandscalinghacks.com/glossary/ugc)
+- [Meta Ads Metrics and Terms for Ecommerce Brands](https://www.brandscalinghacks.com/glossary/meta-ads-metrics)
 - [All ecommerce marketing services](https://www.brandscalinghacks.com/services)
 
         

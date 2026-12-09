@@ -17,9 +17,7 @@ PPSPY is a Shopify spy and product research tool. It estimates competitor store 
         
         
         
-          
-## What is PPSPY and what does it do?
-
+          What is PPSPY and what does it do?
           PPSPY describes itself as an AI-assisted Shopify spy tool for finding winning products. Its homepage, checked on 1 December 2026, groups the product into a handful of research jobs.
 Sales tracking is the headline feature. PPSPY says its algorithm predicts order data to show a competitor's performance, with a 15-day sales report. The word "predicts" matters: these are modelled estimates, not the store's real Shopify orders.
 Around that, PPSPY offers store research (filter stores by revenue, region, language, installed apps, pixels and themes), product research (filter by monthly sales, revenue, price and category), a finder for one-product stores, theme design research, traffic research by source, an ad tracker and a Chrome extension.
@@ -35,9 +33,7 @@ Around that, PPSPY offers store research (filter stores by revenue, region, lang
           
           
         
-          
-## How much does PPSPY cost?
-
+          How much does PPSPY cost?
           PPSPY's pricing page (it lives at ppspy.com/rank) listed three paid plans when we checked on 1 December 2026. Every paid plan includes data export, creative downloads and the Chrome extension. The plans differ by how many stores or ads you can track and how many credits you get each month.
 The page also showed a fourth-quarter promotion of 50% off annual plans until 31 December, with monthly plans excluded. The annual figures below are the promotional prices shown that day. Prices change often, so confirm on PPSPY's pricing page before you buy.
 
@@ -54,9 +50,7 @@ The FAQ says you can register with an email for a trial with no card required. I
           Source: PPSPY: Pricing (checked 1 December 2026), PPSPY: Homepage and feature list (checked 1 December 2026)
 
         
-          
-## Who is PPSPY best for?
-
+          Who is PPSPY best for?
           PPSPY fits sellers whose research starts with Shopify stores rather than with ads. If you like to find a competitor store, see what it sells, how it is built and where its traffic comes from, the store, theme and traffic filters cover that well.
 It suits new and mid-stage dropshippers who want one place for [product ideas](https://www.brandscalinghacks.com/blog/product-ideas) and store teardowns, and agencies or freelancers who audit competitor stores for clients. It is a weaker fit for brands that already have a proven product and mainly need creative ideas, because ad-first tools put the ads at the centre of the workflow.
 
@@ -66,9 +60,7 @@ It suits new and mid-stage dropshippers who want one place for [product ideas](h
           
           
         
-          
-## What are PPSPY's limits?
-
+          What are PPSPY's limits?
           The main limit is the same for every Shopify spy tool: sales figures are estimates. PPSPY says plainly that it predicts order data. A store can look busy in the tracker and still lose money on every order once ad costs and refunds are counted, and you cannot see its margins or return rate.
 Credits are the second limit. Detail views cost 20 credits each, so a Standard plan's 10,000 monthly credits cover about 500 detail views if you used them on nothing else. No refunds is the third point to weigh, so use the trial before you pay.
 
@@ -78,9 +70,7 @@ Credits are the second limit. Detail views cost 20 credits each, so a Standard p
           
           
         
-          
-## How does PPSPY fit a product research and Meta or TikTok ad testing workflow?
-
+          How does PPSPY fit a product research and Meta or TikTok ad testing workflow?
           Treat PPSPY as the top of the funnel. It helps you build a shortlist. Your ad account decides what stays on it. A simple workflow looks like this.
 
           - 1. Use the store and product filters to list 10 to 20 candidate products in one niche.
@@ -98,9 +88,7 @@ Two stores can sell the same product with very different results because of the 
           
           
         
-          
-## PPSPY vs alternatives: how does it compare?
-
+          PPSPY vs alternatives: how does it compare?
           The closest alternatives split by where they start. PPSPY and Dropship.io start from stores and products. Pipiads and Minea start from ads. Prices below are the lowest published monthly plan on each company's own pricing page, checked on 1 December 2026; annual billing is cheaper on all four.
 
           
@@ -162,10 +150,10 @@ Book a free Brand Growth Audit. We review your product, store and ad account and
 ## Explore more
 
 ### Services
-- [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer)
 - [Shopify Web Design](https://www.brandscalinghacks.com/shopify-web-design)
 - [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
 - [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
+- [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
 
 ### Free tools
 - [MER Calculator](https://www.brandscalinghacks.com/tools/mer-calculator)

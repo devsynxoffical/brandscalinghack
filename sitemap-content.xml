@@ -7,96 +7,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.brandscalinghacks.com/glossary/mer</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.brandscalinghacks.com/glossary/cac</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.brandscalinghacks.com/glossary/ltv</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.brandscalinghacks.com/glossary/aov</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.brandscalinghacks.com/glossary/cpm</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.brandscalinghacks.com/glossary/cpc</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.brandscalinghacks.com/glossary/ctr</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.brandscalinghacks.com/glossary/conversion-rate</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.brandscalinghacks.com/glossary/advantage-plus</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.brandscalinghacks.com/glossary/conversions-api</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.brandscalinghacks.com/glossary/attribution-window</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.brandscalinghacks.com/glossary/creative-fatigue</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.brandscalinghacks.com/glossary/ugc</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.brandscalinghacks.com/glossary/contribution-margin</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.brandscalinghacks.com/glossary/blended-roas</loc>
-    <lastmod>2026-11-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://www.brandscalinghacks.com/compare/agency-vs-in-house-media-buyer</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -313,24 +223,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.brandscalinghacks.com/glossary/cpg</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.brandscalinghacks.com/glossary/3pl</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.brandscalinghacks.com/glossary/bundle-pricing</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://www.brandscalinghacks.com/compare/northbeam-review</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
@@ -391,32 +283,26 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.brandscalinghacks.com/glossary/shop-pay</loc>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://www.brandscalinghacks.com/glossary/ecommerce-kpis</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.brandscalinghacks.com/glossary/shopify-payments</loc>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://www.brandscalinghacks.com/glossary/meta-ads-metrics</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.brandscalinghacks.com/glossary/shopify-collective</loc>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://www.brandscalinghacks.com/glossary/attribution</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.brandscalinghacks.com/glossary/shopify-capital</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.brandscalinghacks.com/glossary/shopify-flow</loc>
-    <lastmod>2026-12-01</lastmod>
+    <loc>https://www.brandscalinghacks.com/glossary/shopify-terms</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -428,7 +314,7 @@
   </url>
   <url>
     <loc>https://www.brandscalinghacks.com/glossary</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -777,6 +663,12 @@
   <url>
     <loc>https://www.brandscalinghacks.com/blog/shopify-dropshipping-apps</loc>
     <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.brandscalinghacks.com/blog/dtc-brands</loc>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

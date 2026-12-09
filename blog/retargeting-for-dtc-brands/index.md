@@ -14,7 +14,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
         
 ## Why retargeting alone does not scale
 
-        Retargeting for DTC brands is the part of the ad account that always looks best. Cart abandoners and recent visitors already know the product, so the ROAS on those ad sets is usually several times higher than on prospecting. That is exactly why it misleads founders. The audience is small, it only refills when new people arrive, and a large share of those buyers were going to come back anyway.
+        Retargeting for [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) is the part of the ad account that always looks best. Cart abandoners and recent visitors already know the product, so the ROAS on those ad sets is usually several times higher than on prospecting. That is exactly why it misleads founders. The audience is small, it only refills when new people arrive, and a large share of those buyers were going to come back anyway.
 Think of retargeting as a harvest, not a planting. Prospecting campaigns, organic content, creators and word of mouth put people into the pool. Retargeting collects the ones who were close to buying. If you shift budget from prospecting into retargeting because the dashboard says it is more efficient, the pool shrinks, retargeting ROAS falls a few weeks later and total revenue goes flat.
 The brands we see scale treat retargeting as a support layer: a modest, capped share of spend, built to close objections, with most budget going to finding new customers. The rest of this guide covers how to build that layer and how to check whether it is actually adding orders.
 
@@ -29,7 +29,7 @@ The brands we see scale treat retargeting as a support layer: a modest, capped s
 
         - Exclude each deeper stage from the stage above it so one person is not hit by three ads at once.
 - Match the past purchaser window to how often people actually reorder, not to a round number.
-- Feed purchase and checkout events through the [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) so these audiences fill accurately.
+- Feed purchase and checkout events through the [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) so these audiences fill accurately.
 
         AudienceTypical windowIntent levelMain job of the adVideo viewers (50 percent or more)7 to 30 daysLowMove from interest to a site visitSocial engagers (Instagram and Facebook)30 to 60 daysLow to mediumShow the product working and the offerSite visitors and product viewers7 to 30 daysMediumAnswer the main objection and show proofAdd to cart3 to 14 daysHighRemove friction: shipping, returns, guaranteeInitiated checkout1 to 7 daysVery highShort reminder, often handled by email and SMS firstPast purchasers30 to 180 daysDepends on productCross-sell, replenishment or new launch
         
@@ -60,7 +60,7 @@ In practice we keep one small, tightly defined retargeting ad set or campaign fo
         
 ## Frequency and exclusions
 
-        Warm audiences are small, so frequency climbs quickly. High frequency on a cart abandoner audience for a few days is fine. High frequency on a 60-day engager audience for weeks means the same people are seeing the same ads long after they decided not to buy. Watch frequency together with [click-through rate](https://www.brandscalinghacks.com/glossary/ctr) and cost per purchase: when frequency rises and click-through falls, refresh the creative or shorten the window.
+        Warm audiences are small, so frequency climbs quickly. High frequency on a cart abandoner audience for a few days is fine. High frequency on a 60-day engager audience for weeks means the same people are seeing the same ads long after they decided not to buy. Watch frequency together with [click-through rate](https://www.brandscalinghacks.com/glossary/meta-ads-metrics) and cost per purchase: when frequency rises and click-through falls, refresh the creative or shorten the window.
 
         - Exclude recent purchasers from every acquisition and cart retargeting ad set, using a window that matches your delivery time plus a buffer.
 - Exclude people already inside an active email or SMS abandonment flow from paid cart retargeting for the first day or two, then test whether adding paid ads changes anything.
@@ -73,9 +73,9 @@ In practice we keep one small, tightly defined retargeting ad set or campaign fo
         
 ## Measuring incrementality with holdouts
 
-        Platform ROAS on retargeting is inflated by design. Ads Manager credits a purchase to an ad if the buyer clicked or viewed it within the [attribution window](https://www.brandscalinghacks.com/glossary/attribution-window), even if they had already decided to buy. Retargeting audiences are full of those people, so their reported ROAS includes orders you would have received anyway.
+        Platform ROAS on retargeting is inflated by design. Ads Manager credits a purchase to an ad if the buyer clicked or viewed it within the attribution window, even if they had already decided to buy. Retargeting audiences are full of those people, so their reported ROAS includes orders you would have received anyway.
 The honest check is a holdout. Split a warm audience at random, show ads to one group and withhold them from the other for a few weeks, then compare the purchase rate. The gap is the real lift. Meta offers conversion lift studies for accounts with enough volume, and smaller brands can run a simpler version by pausing retargeting in one period and comparing total store revenue and new customer orders against the prior period, keeping prospecting spend steady.
-Also track blended numbers. [MER](https://www.brandscalinghacks.com/glossary/mer), which is total revenue divided by total marketing spend, does not care which campaign claims the order. If cutting retargeting spend in half barely moves MER or total orders, most of that spend was not incremental. Our ecommerce [ROAS benchmark](https://www.brandscalinghacks.com/benchmarks/ecommerce-roas) page explains why platform ROAS and [blended ROAS](https://www.brandscalinghacks.com/glossary/blended-roas) often tell different stories.
+Also track blended numbers. [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis), which is total revenue divided by total marketing spend, does not care which campaign claims the order. If cutting retargeting spend in half barely moves MER or total orders, most of that spend was not incremental. Our ecommerce [ROAS benchmark](https://www.brandscalinghacks.com/benchmarks/ecommerce-roas) page explains why platform ROAS and blended ROAS often tell different stories.
 
         
         
@@ -96,7 +96,7 @@ The same rule applies on every platform. Treat warm spend as a cost of closing d
 ## Email and SMS: the cheapest retargeting
 
         The best retargeting most DTC brands have is not an ad. A browse abandonment email, a cart abandonment SMS and a checkout reminder reach the same high-intent shoppers as paid retargeting for a fraction of the cost, because you are not buying the impression. They also work when ad tracking misses the visit.
-So build the owned layer first. Capture emails and phone numbers early with a clear reason to sign up, make sure [Klaviyo](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) receives viewed product, added to cart and started checkout events from Shopify, and run the core abandonment flows before scaling paid retargeting. Then use paid retargeting to reach the people email cannot: visitors who never gave you an address, and engagers who never reached the site.
+So build the owned layer first. Capture emails and phone numbers early with a clear reason to sign up, make sure [Klaviyo](https://www.brandscalinghacks.com/klaviyo-agency) receives viewed product, added to cart and started checkout events from Shopify, and run the core abandonment flows before scaling paid retargeting. Then use paid retargeting to reach the people email cannot: visitors who never gave you an address, and engagers who never reached the site.
 When we audit accounts, an oversized retargeting budget sitting on top of weak email flows is one of the most common patterns. Fixing the flows and cutting the warm budget usually frees money for prospecting, which is the part that actually grows the brand. Our guide to ecommerce email flows covers the timing and message count for each flow.
 
         
@@ -128,7 +128,7 @@ Start with email and SMS, because you already own those channels and they cost f
 - [BFCM ads playbook for Meta](https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook): Dates, budget plan, last-minute checklist and Cyber Monday ads for 2026.
 - [Meta Advantage+ Guide](https://www.brandscalinghacks.com/blog/meta-advantage-plus-guide): How Advantage+ sales campaigns treat new and existing customers.
 - [Ecommerce Email Flows](https://www.brandscalinghacks.com/blog/ecommerce-email-flows): The Klaviyo flows that do your cheapest retargeting for you.
-- [What Is an Attribution Window?](https://www.brandscalinghacks.com/glossary/attribution-window): Why retargeting looks better in Ads Manager than it really is.
+- [What Is an Attribution Window?](https://www.brandscalinghacks.com/glossary/attribution): Why retargeting looks better in Ads Manager than it really is.
 - [Meta Ads Agency](https://www.brandscalinghacks.com/meta-ads-agency): Full-funnel Meta campaigns built for new customer growth.
 
       [Browse all ecommerce playbooks](https://www.brandscalinghacks.com/blog) | [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) | [Explore 150+ verified case studies](https://www.brandscalinghacks.com/case-studies) | [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
@@ -142,9 +142,9 @@ Start with email and SMS, because you already own those channels and they cost f
 - [Ecommerce Profit Margin per Order](https://www.brandscalinghacks.com/blog/ecommerce-profit-margin)
 
 ### Services
-- [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
-- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
-- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
+- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
+- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
+- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
 
 ### Industries
 - [Marketing for jewelry brands](https://www.brandscalinghacks.com/for/jewelry)

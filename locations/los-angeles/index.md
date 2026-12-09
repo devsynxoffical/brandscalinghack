@@ -6,7 +6,7 @@ Summary: Shopify and ecommerce agency for Los Angeles DTC brands: Meta and TikTo
 [Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / Los Angeles
 
         
-        Brand Scaling works as the Shopify and ecommerce agency for Los Angeles DTC brands that want paid growth without hiring a full in-house team. We are based in New York and work with LA brands remotely, so be clear on that from the start: there is no LA office. What you get is one team that runs Meta and [TikTok ads](https://www.brandscalinghacks.com/tiktok-ads-agency), produces the creative, and fixes the store so the traffic converts.
+        Brand Scaling works as the Shopify and ecommerce agency for Los Angeles [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) that want paid growth without hiring a full in-house team. We are based in New York and work with LA brands remotely, so be clear on that from the start: there is no LA office. What you get is one team that runs Meta and [TikTok ads](https://www.brandscalinghacks.com/tiktok-ads-agency), produces the creative, and fixes the store so the traffic converts.
 Partners typically do $20K to $2M+ a month and spend at least $10,000 to $20,000 a month on ads. The fee is quoted after a free [Brand Growth Audit](https://www.brandscalinghacks.com/book), and the first 14 days go to tracking, the offer and the landing pages before scaling starts.
 
         
@@ -16,9 +16,7 @@ Yes. Brand Scaling has no Los Angeles office; we serve LA brands remotely from N
         
         
         
-          
-## The Los Angeles market in numbers
-
+          The Los Angeles market in numbers
           Los Angeles is the second largest city in the US. These Census figures show the size of the local audience a Shopify brand can reach with paid social:
 
           - Los Angeles city had an estimated 3,878,704 residents on July 1, 2024.
@@ -31,9 +29,7 @@ Yes. Brand Scaling has no Los Angeles office; we serve LA brands remotely from N
           Source: US Census Bureau QuickFacts, Los Angeles city
 
         
-          
-## Creator-led ads for LA brands
-
+          Creator-led ads for LA brands
           Many LA founders already have creators, friends of the brand or a founder face that sells on camera. We turn that into a system: every product gets a hook and angle matrix of 45+ cells, creators film to briefs built from real customer language, and we test 30 to 50+ new ads a month so winners are ready before the current ones fatigue.
 The same footage then feeds TikTok Spark Ads, Meta ads and the product page, so one shoot pays three times.
 
@@ -43,25 +39,21 @@ The same footage then feeds TikTok Spark Ads, Meta ads and the product page, so 
           
           
         
-          
-## Services for Los Angeles DTC brands
-
+          Services for Los Angeles DTC brands
           Most LA partners use a mix of these, set up around the category and margin:
 
           - Meta and Instagram ads with weekly creative testing
 - TikTok ads, Spark Ads and [TikTok Shop](https://www.brandscalinghacks.com/tiktok-shop-agency) for beauty, fashion and wellness products
 - Shopify store work: product pages, bundles and checkout built for paid traffic
 - [Google Shopping](https://www.brandscalinghacks.com/google-shopping-ads-agency) for people already searching for the product
-- [Klaviyo email](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) and SMS flows that turn first orders into repeat buyers
+- [Klaviyo email](https://www.brandscalinghacks.com/klaviyo-agency) and SMS flows that turn first orders into repeat buyers
 
           
           
           
           
         
-          
-## Working across time zones
-
+          Working across time zones
           New York is three hours ahead of Los Angeles, so we schedule weekly calls in your morning and use the head start to have reports and new creative ready when your day begins. During Q4 we watch budgets through the evening Pacific time, when West Coast shoppers are most active.
 
           
@@ -70,9 +62,7 @@ The same footage then feeds TikTok Spark Ads, Meta ads and the product page, so 
           
           
         
-          
-## Proof from client ad accounts
-
+          Proof from client ad accounts
           We have no Los Angeles [case studies](https://www.brandscalinghacks.com/case-studies) we can publish, so these results are national. Each links to the full case study.
 
           
@@ -81,9 +71,7 @@ The same footage then feeds TikTok Spark Ads, Meta ads and the product page, so 
           
           
         
-          
-## Pricing for LA brands
-
+          Pricing for LA brands
           We quote after the free audit. The model is a monthly fee, sometimes combined with a share of ad spend or a performance fee, plus your own ad spend paid to the platforms. There is no extra charge for working remotely.
 
           
@@ -92,9 +80,7 @@ The same footage then feeds TikTok Spark Ads, Meta ads and the product page, so 
           
           
         
-          
-## Areas we serve around Los Angeles
-
+          Areas we serve around Los Angeles
           Santa Monica, Venice, Culver City, West Hollywood, Pasadena, Burbank, Glendale, Long Beach and Orange County. Every client is served the same way: remote, with scheduled calls and a shared dashboard.
 
           
@@ -135,7 +121,7 @@ We are a growth agency, not a theme development shop. We rebuild product pages, 
 Yes. We brief your creators or our network with a hook and angle matrix, then test the footage across Meta, TikTok and the product page.
 
 ### Do you run Facebook ads for Los Angeles brands?
-Yes. Meta is usually the main channel, run on broad and [Advantage+ campaigns](https://www.brandscalinghacks.com/glossary/advantage-plus) with weekly creative testing and [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) tracking.
+Yes. Meta is usually the main channel, run on broad and [Advantage+ campaigns](https://www.brandscalinghacks.com/glossary/meta-ads-metrics) with weekly creative testing and [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) tracking.
 
 ### How much does an ecommerce agency in Los Angeles cost?
 Most agencies charge a monthly retainer, a share of ad spend or a mix. We quote after the free audit, and partners typically spend at least $10,000 to $20,000 a month on ads.

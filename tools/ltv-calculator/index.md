@@ -7,7 +7,7 @@ Summary: Free customer LTV calculator for DTC brands. Enter AOV, margin, order f
 
         By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-05
 
-        This customer LTV calculator estimates how much a typical customer is worth over their relationship with your brand, and how quickly they pay back what you spent to acquire them. Enter [average order value](https://www.brandscalinghacks.com/glossary/aov), gross margin, orders per customer per year and expected lifespan. Add your CAC and it also returns the LTV:CAC ratio and the payback period in months.
+        This customer LTV calculator estimates how much a typical customer is worth over their relationship with your brand, and how quickly they pay back what you spent to acquire them. Enter [average order value](https://www.brandscalinghacks.com/glossary/ecommerce-kpis), gross margin, orders per customer per year and expected lifespan. Add your CAC and it also returns the LTV:CAC ratio and the payback period in months.
 LTV is what decides how much you can afford to spend on a first order. A brand that knows customers return three times can bid harder on acquisition than a competitor guessing, and still stay profitable.
 
         
@@ -20,9 +20,7 @@ Multiply average order value by orders per customer per year and by expected lif
 Inputs: Average order value ($), Gross margin (%), Orders per customer per year, Expected customer lifespan (years), CAC ($). The calculator runs in your browser; nothing is stored.
 
         
-          
-## How to use the LTV calculator
-
+          How to use the LTV calculator
           Base the inputs on real customer cohorts where you can. A customer group acquired at least 12 months ago gives a more honest view of repeat behaviour than last month's buyers.
 
           - Average order value: average revenue per order across all of a customer's orders, after discounts.
@@ -36,9 +34,7 @@ Inputs: Average order value ($), Gross margin (%), Orders per customer per year,
           
           
         
-          
-## The LTV formula with a worked example
-
+          The LTV formula with a worked example
           Revenue LTV = AOV x orders per year x years
 Gross-profit LTV = revenue LTV x gross margin %
 LTV:CAC = gross-profit LTV / CAC
@@ -52,11 +48,9 @@ For payback, monthly gross profit per customer is $70 x 0.60 x 2.5 / 12 = $8.75.
           
           
         
-          
-## How to read the result
-
+          How to read the result
           Use gross-profit LTV, not revenue LTV, when deciding what you can spend to acquire a customer. Revenue LTV looks impressive in a pitch deck but ignores the cost of the products you ship.
-LTV:CAC tells you how much value each acquisition dollar creates over time. Payback tells you how long your cash is tied up. Two brands can share the same ratio while one waits four months for payback and the other waits eighteen. The shorter the payback, the faster you can reinvest and scale. Our glossary entry at /glossary/ltv covers cohort-based LTV in more depth.
+LTV:CAC tells you how much value each acquisition dollar creates over time. Payback tells you how long your cash is tied up. Two brands can share the same ratio while one waits four months for payback and the other waits eighteen. The shorter the payback, the faster you can reinvest and scale. Our glossary entry at /glossary/ecommerce-kpis covers cohort-based LTV in more depth.
 
           
           
@@ -64,10 +58,8 @@ LTV:CAC tells you how much value each acquisition dollar creates over time. Payb
           
           
         
-          
-## What to do next
-
-          The quickest LTV gains usually come from retention, not acquisition. Post-purchase [email and SMS flows](https://www.brandscalinghacks.com/klaviyo-email-sms-agency), replenishment reminders and loyalty offers all raise orders per year without extra ad spend.
+          What to do next
+          The quickest LTV gains usually come from retention, not acquisition. Post-purchase [email and SMS flows](https://www.brandscalinghacks.com/klaviyo-agency), replenishment reminders and loyalty offers all raise orders per year without extra ad spend.
 
           - Get an accurate CAC first with the CAC calculator at /tools/cac-calculator.
 - Compare acquisition efficiency with the [ROAS calculator](https://www.brandscalinghacks.com/roas-calculator) at /roas-calculator.
@@ -78,9 +70,7 @@ LTV:CAC tells you how much value each acquisition dollar creates over time. Payb
           
           
         
-          
-## Common mistakes
-
+          Common mistakes
           LTV is a forecast, and forecasts drift toward optimism. The inputs that matter most, order frequency and lifespan, are also the hardest to measure for a young brand. Revisit the calculation every quarter as your cohorts age and replace assumptions with real repeat-purchase data. The mistakes below are the ones that most often turn a careful LTV estimate into a number that justifies overspending on acquisition before customers have proven they will come back.
 
           - Using revenue LTV against CAC, which overstates how much you can afford to spend.
@@ -121,9 +111,9 @@ Raise purchase frequency with replenishment reminders, post-purchase flows and s
         
 ## Related
 - [Free Ecommerce Calculators for DTC Brands](https://www.brandscalinghacks.com/tools)
-- [Email Marketing Agency for Ecommerce](https://www.brandscalinghacks.com/ecommerce-email-marketing)
+- [Klaviyo Agency for DTC Brands That Pay for Every New Customer](https://www.brandscalinghacks.com/klaviyo-agency)
 - [Ecommerce CRO Agency for Shopify Stores Running Paid Ads](https://www.brandscalinghacks.com/cro-agency)
-- [LTV: Customer Lifetime Value](https://www.brandscalinghacks.com/glossary/ltv)
+- [Ecommerce KPIs: The Metrics That Decide Whether a DTC Brand Makes Money](https://www.brandscalinghacks.com/glossary/ecommerce-kpis)
 - [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
 - [Ecommerce Retention Marketing Agency](https://www.brandscalinghacks.com/retention-marketing-agency)
 - [CAC Calculator](https://www.brandscalinghacks.com/tools/cac-calculator)
@@ -158,8 +148,8 @@ Book a Brand Growth Audit. We look at acquisition and retention together so your
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
-- [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
 - [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
+- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
 
 ### Guides
 - [Ad Creative Testing Framework for Meta Ads](https://www.brandscalinghacks.com/blog/meta-ads-creative-testing)

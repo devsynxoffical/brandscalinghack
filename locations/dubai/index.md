@@ -6,7 +6,7 @@ Summary: Ecommerce marketing agency Dubai brands can hire remotely from New York
 [Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / Dubai, United Arab Emirates
 
         
-        If you are searching for an [ecommerce marketing agency](https://www.brandscalinghacks.com/) Dubai brands can trust with ad spend, you should know where we are. Brand Scaling is in New York, at 27 W 24th Street, Suite 702. We have no office, no staff and no meetings in Dubai. We work in English, remotely, and we have no published result from a Dubai or UAE brand yet.
+        If you are searching for an [ecommerce marketing agency](https://www.brandscalinghacks.com/services) Dubai brands can trust with ad spend, you should know where we are. Brand Scaling is in New York, at 27 W 24th Street, Suite 702. We have no office, no staff and no meetings in Dubai. We work in English, remotely, and we have no published result from a Dubai or UAE brand yet.
 This page covers what is specific to Dubai: how a working week runs across the time gap, the city's own retail calendar, the mainland and free zone question, and delivery. National rules such as VAT and the data protection law are on our [UAE page](https://www.brandscalinghacks.com/locations/united-arab-emirates). Nothing here is legal or tax advice.
 
         
@@ -16,9 +16,7 @@ Remotely, and mostly in writing. Dubai is eight or nine hours ahead of New York,
         
         
         
-          
-## How a week runs between Dubai and New York
-
+          How a week runs between Dubai and New York
           Dubai is nine hours ahead of New York from early November to mid March, and eight hours ahead for the rest of the year, because New York changes its clocks and Dubai does not. A 9am call in New York is 6pm in Dubai in winter and 5pm in summer. That is the live window, and it is narrow.
 So we design the engagement around writing. You get one live call a week at the end of your day. Reports, creative for review and questions arrive overnight, ready when you start. Your replies during the Dubai day are waiting for us at 9am. Dubai government offices close at midday on Friday, and many private teams finish early too, so we keep Friday free of calls and deadlines.
 One advantage is real: budget checks and launches that we do in the New York afternoon happen while Dubai sleeps, so changes are live before your morning traffic.
@@ -31,9 +29,7 @@ The limit is just as real. If something breaks in your store at 10am in Dubai, i
           Source: timeanddate.com: time zone in Dubai, Government of Dubai Media Office: changes to the working week system
 
         
-          
-## Dubai Shopping Festival and the city retail calendar
-
+          Dubai Shopping Festival and the city retail calendar
           Dubai has a retail calendar of its own, run by Dubai Festivals and Retail Establishment (DFRE), part of the Dubai Department of Economy and Tourism. The headline event is Dubai Shopping Festival. Its 32nd edition runs for 45 days, from 4 December 2026 to 17 January 2027 (checked on 7 December 2026), so it is live as this page is published.
 For an online brand that changes December. In the US, demand drops after Cyber Monday and returns for a short post-Christmas sale. In Dubai, a citywide festival keeps shoppers in a buying mood through mid January. We would rather hold budget and fresh creative for that stretch than spend everything in late November. Your offers also compete with mall promotions and prize draws across the city, so a plain discount code is rarely enough. The offer, the delivery promise and the creative all need to give a reason to buy online this week.
 DFRE has also published its 2027 retail calendar, reported as 19 festivals and events. Reported dates include a new Electronics Festival in April 2027, Eid in Dubai from 13 to 23 May 2027 around Eid Al Adha, and Eid Al Etihad celebrations from 29 November to 3 December 2027. Dubai Summer Surprises fills the quiet summer months. Dates can change, so we confirm each one with the organiser before building a campaign around it.
@@ -50,9 +46,7 @@ DFRE has also published its 2027 retail calendar, reported as 19 festivals and e
           Source: WAM (Emirates News Agency): Dubai Shopping Festival to launch 32nd edition on 4 December, WAM (Emirates News Agency): Dubai unveils its 2027 Retail Calendar, Dubai Department of Economy and Tourism: Dubai Shopping Festival press release (organiser)
 
         
-          
-## Mainland or free zone: why we ask in the audit
-
+          Mainland or free zone: why we ask in the audit
           Dubai businesses are licensed in one of two ways. A mainland licence comes from the Dubai Department of Economy and Tourism. A free zone licence comes from the authority of that zone, under its own rules. Dubai CommerCity is a free zone built for ecommerce, and the UAE Government portal lists it among the ecommerce licence options.
 We are not a company formation adviser and this is general context only. We ask because the setup shapes the marketing plan. Published guidance from free zones says a free zone company generally cannot sell straight to mainland consumers without a distributor or a similar arrangement, while a mainland licence allows direct sales across the Emirates. That affects which buyers your ads can target profitably, where stock sits and how fast it arrives.
 Tell us in the audit how you are licensed and where you ship from. We build the geographic targeting and the delivery promise around that, and we leave licensing questions to your own advisers.
@@ -64,9 +58,7 @@ Tell us in the audit how you are licensed and where you ship from. We build the 
           Source: UAE Government portal: ecommerce licences and options, DMCC (Dubai free zone authority): how to start an ecommerce business in Dubai
 
         
-          
-## Delivery speed and shipping into Dubai
-
+          Delivery speed and shipping into Dubai
           Dubai shoppers are used to fast delivery. Local press and courier companies describe same-day delivery as a normal expectation in the city, with next-day common for the rest of the country. An ad can win the click and still lose the order if checkout shows a week of shipping.
 For a Dubai brand with local stock, we put the delivery promise in the creative and on the product page, and we check that it holds in peak weeks such as White Friday and Dubai Shopping Festival. The promise in the ad should be the one your carrier can keep on the busiest day, not the best day. Late orders show up later as refunds and weak repeat purchase, which is why we track repeat rate next to ROAS.
 For a US brand shipping in, one rule changed this year. Dubai Customs Notice 16/2026 exempts cross-border ecommerce goods valued at AED 1,000 or less from customs duty, from 3 August 2026 (checked on 7 December 2026). The earlier limit was AED 300. Tobacco, nicotine and alcohol products are excluded. The notice covers customs duty only, so confirm VAT and other charges with your carrier or customs broker before you promise a landed price.
@@ -78,10 +70,8 @@ For a US brand shipping in, one rule changed this year. Dubai Customs Notice 16/
           Source: Dubai Customs: Customs Notice 16/2026, Khaleej Times: Dubai Customs exempts goods worth up to Dh1,000 from import duty, Khaleej Times: same-day delivery is the new standard in UAE retail
 
         
-          
-## What we do for a Dubai brand, and what we do not
-
-          We run Meta, TikTok and Google ads, produce 30 to 50+ new ad creatives a month, and work on Shopify conversion rate and [Klaviyo](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) retention. Every engagement starts with a free [Brand Growth Audit](https://www.brandscalinghacks.com/book) with Gaurav over video, then follows four phases: Foundation in days 1 to 14, Test in days 15 to 45, Optimize in days 45 to 90 and Scale from day 90. Pricing is quoted after the audit, and most brands we work with spend at least $10K to $20K a month on ads.
+          What we do for a Dubai brand, and what we do not
+          We run Meta, TikTok and Google ads, produce 30 to 50+ new ad creatives a month, and work on Shopify conversion rate and [Klaviyo](https://www.brandscalinghacks.com/klaviyo-agency) retention. Every engagement starts with a free [Brand Growth Audit](https://www.brandscalinghacks.com/book) with Gaurav over video, then follows four phases: Foundation in days 1 to 14, Test in days 15 to 45, Optimize in days 45 to 90 and Scale from day 90. Pricing is quoted after the audit, and most brands we work with spend at least $10K to $20K a month on ads.
 What we do not do: meet in person in Dubai, write Arabic copy, or advise on licensing, tax or customs. Arabic creative needs a native writer or reviewer on your side.
 For VAT, AED pricing, the federal data protection law and the Ramadan and Eid calendar, see our UAE page. Those rules are national and we have not repeated them here.
 
@@ -160,9 +150,9 @@ Meet Gaurav on a video call at 5pm or 6pm Dubai time. We review your ad account,
 - [Marketing for luxury and premium](https://www.brandscalinghacks.com/for/luxury)
 
 ### Services
-- [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
-- [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
 - [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
+- [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
+- [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
 
 ### Guides
 - [Pinterest Ads for Ecommerce Brands](https://www.brandscalinghacks.com/blog/pinterest-ads)

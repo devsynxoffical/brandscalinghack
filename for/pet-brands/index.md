@@ -6,7 +6,7 @@ Summary: Pet brand marketing agency for DTC brands: emotional UGC, vet-trust cre
 [Home](https://www.brandscalinghacks.com/) / [Industries](https://www.brandscalinghacks.com/for) / Pet Brands
 
         
-        Pet parents buy with their hearts and justify with their heads. A pet brand marketing agency has to win both: the scroll-stopping moment of a dog going wild for a treat, and the label-reading moment where an owner checks ingredients, sourcing and whether a vet would approve. Brand Scaling is a [performance marketing agency](https://www.brandscalinghacks.com/blog/performance-marketing-agency) for Shopify brands across 30+ niches, and this page sets out how we approach growth for DTC pet food, treats, supplements and supplies.
+        Pet parents buy with their hearts and justify with their heads. A pet brand marketing agency has to win both: the scroll-stopping moment of a dog going wild for a treat, and the label-reading moment where an owner checks ingredients, sourcing and whether a vet would approve. Brand Scaling is a [performance marketing agency](https://www.brandscalinghacks.com/) for Shopify brands across 30+ niches, and this page sets out how we approach growth for DTC pet food, treats, supplements and supplies.
 We do not have a published pet case study yet, so we will not pretend otherwise. What follows is the working playbook we apply to consumable, repeat-purchase brands, with agency-wide proof and the closest real cases clearly labelled.
 
         
@@ -16,9 +16,7 @@ A pet brand marketing agency plans and runs paid acquisition and retention for p
         
         
         
-          
-## Winning angles and creative for pet brands
-
+          Winning angles and creative for pet brands
           Pet creative lives or dies on the animal. Footage of a real pet reacting to the product (the head tilt, the tail, the empty bowl) does more work than any graphic. The second pillar is owner worry: itchy skin, picky eating, anxiety during storms, joint stiffness in older dogs. The third is trust: who formulated it, what is in it, and why it is different from the bag at the supermarket.
 We build each concept into a matrix of angles, hook styles and formats so the account always has fresh variations to test. For pet brands the strongest starting angles are usually these:
 
@@ -34,12 +32,10 @@ We build each concept into a matrix of angles, hook styles and formats so the ac
           
           
         
-          
-## Offers and funnel for pet food, treats and supplements
-
+          Offers and funnel for pet food, treats and supplements
           Most pet consumables are bought on a cycle, so the funnel should be designed around the second and third order, not just the first. The first-order offer reduces risk (a starter size, a trial bag or a first box discount on subscribe and save) and the product page explains exactly how the subscription works, how to skip and how to cancel. Owners who feel trapped churn and leave reviews about it.
 On the product page we look for three things: a feeding or dosing guide by weight so the owner knows how long a bag lasts, real customer photos of pets, and an answer to the transition question (how to switch food without upsetting the stomach). Those details reduce support tickets and refunds as much as they lift conversion rate.
-After purchase, the [Klaviyo flows](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) carry the brand. A welcome series that covers transition tips, a replenishment reminder timed to the pet's size and the bag's serving count, a review request once the pet has tried it, and a winback for lapsed buyers. Pet owners love sharing photos, so a user-generated content request inside the post-purchase flow also feeds the ad account with new raw footage.
+After purchase, the [Klaviyo flows](https://www.brandscalinghacks.com/klaviyo-agency) carry the brand. A welcome series that covers transition tips, a replenishment reminder timed to the pet's size and the bag's serving count, a review request once the pet has tried it, and a winback for lapsed buyers. Pet owners love sharing photos, so a user-generated content request inside the post-purchase flow also feeds the ad account with new raw footage.
 
           
           
@@ -47,9 +43,7 @@ After purchase, the [Klaviyo flows](https://www.brandscalinghacks.com/klaviyo-em
           
           
         
-          
-## Channel mix for DTC pet brands
-
+          Channel mix for DTC pet brands
           Meta is usually the scaling engine because the creative is emotional and the audience is broad. TikTok works well for treats, toys and anything with a visual reaction, and creator content from pet accounts can be run as [Spark Ads](https://www.brandscalinghacks.com/tiktok-ads-agency). [Google Shopping](https://www.brandscalinghacks.com/google-shopping-ads-agency) and search catch owners who already know what they want, such as a specific formula or a grain-free option.
 
           
@@ -58,12 +52,10 @@ After purchase, the [Klaviyo flows](https://www.brandscalinghacks.com/klaviyo-em
           
           
         
-          
-## How we work with pet brands
-
+          How we work with pet brands
           Every engagement starts with a [Brand Growth Audit](https://www.brandscalinghacks.com/book) with Gaurav: a review of the ad account, creative, store and unit economics. If we work together, we run the same four phases we use across our client accounts, adapted to how a pet brand makes money.
 
-          - Foundation, days 1 to 14: tracking and [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api), subscription and one-time pricing, [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) per bag, and the product page details above.
+          - Foundation, days 1 to 14: tracking and [Conversions API](https://www.brandscalinghacks.com/glossary/attribution), subscription and one-time pricing, [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) per bag, and the product page details above.
 - Test, days 15 to 45: weekly creative drops built from the hook and angle matrix, with pet reaction, problem and relief and ingredient angles tested side by side.
 - Optimize, days 45 to 90: conversion rate, bundle and subscription AOV, and ROAS judged against the break-even point for first order plus expected repeat orders.
 - Scale, day 90 onwards: budget steps of 20 to 30 percent, cost caps where they hold efficiency, 40+ new assets a month, TikTok and new markets.
@@ -73,9 +65,7 @@ After purchase, the [Klaviyo flows](https://www.brandscalinghacks.com/klaviyo-em
           
           
         
-          
-## Pet brand economics and agency pricing
-
+          Pet brand economics and agency pricing
           Pet consumables can afford a thinner first order because owners rarely switch once a pet settles on a food. That only holds if you know your real repeat rate. As a worked example: if a first order earns $12 of contribution margin and a subscriber earns $18 on each later order, three reorders turn a break-even acquisition into a profitable customer. We set CAC targets from your numbers, not from a generic ROAS figure.
 Agency pricing is quoted after the audit. Common models are a monthly retainer, a percentage of ad spend, a performance fee or a mix. We usually fit pet brands doing roughly $20K to $2M+ a month with product-market fit and at least $10K to $20K a month in paid ads.
 
@@ -131,7 +121,7 @@ Not yet. We have 150+ published case studies across other niches, including repe
 - [Supplement Case Study: $137,620 in One Month](https://www.brandscalinghacks.com/cases/supplement-case-study-137620-in-one-month)
 - [Supplement Brand Meta Ads Case Studies](https://www.brandscalinghacks.com/case-studies/supplements-nutrition)
 - [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
-- [Klaviyo Agency for DTC Brands That Pay for Every New Customer](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Klaviyo Agency for DTC Brands That Pay for Every New Customer](https://www.brandscalinghacks.com/klaviyo-agency)
 - [Break-Even ROAS Calculator](https://www.brandscalinghacks.com/tools/break-even-roas-calculator)
 - [Food and Beverage Marketing Agency for DTC and CPG Brands](https://www.brandscalinghacks.com/for/food-beverage)
 - [Subscription Box Marketing That Pays Back](https://www.brandscalinghacks.com/for/subscription-boxes)
@@ -161,7 +151,7 @@ Book a Brand Growth Audit and we will review your ad account, creative, store an
 ### Services
 - [Shopify Plus](https://www.brandscalinghacks.com/shopify-plus-agency)
 - [Shopify Marketing](https://www.brandscalinghacks.com/shopify-marketing-agency)
-- [Ecommerce Advertising](https://www.brandscalinghacks.com/ecommerce-advertising)
+- [Ecommerce PPC](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 
 ### Guides
 - [UGC Ads for DTC: Formats, Hooks and Scripts](https://www.brandscalinghacks.com/blog/ugc-ads-for-dtc)

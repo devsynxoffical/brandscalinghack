@@ -7,7 +7,7 @@ Summary: Free break even ROAS calculator for ecommerce. Enter price, COGS, shipp
 
         By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-05
 
-        This break even [ROAS calculator](https://www.brandscalinghacks.com/roas-calculator) tells you the lowest [return on ad spend](https://www.brandscalinghacks.com/blog/what-is-roas) your store can accept before every order starts losing money. Enter four numbers from your Shopify admin and supplier invoices, and it returns your [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) per order, your margin as a percentage, the break-even ROAS and the break-even CPA.
+        This break even [ROAS calculator](https://www.brandscalinghacks.com/roas-calculator) tells you the lowest [return on ad spend](https://www.brandscalinghacks.com/blog/what-is-roas) your store can accept before every order starts losing money. Enter four numbers from your Shopify admin and supplier invoices, and it returns your [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) per order, your margin as a percentage, the break-even ROAS and the break-even CPA.
 Most founders judge Meta or TikTok results against a ROAS number someone else told them was good. That number means nothing until you know your own floor. A brand with cheap COGS can be profitable at 1.6x, while a brand with heavy shipping costs can lose money at 2.5x. Work out the floor first, then set targets above it.
 
         
@@ -20,14 +20,12 @@ Break-even ROAS is the return on ad spend at which an order covers its product c
 Inputs: Selling price per order ($), Product cost (COGS) per order ($), Shipping and fulfilment per order ($), Payment processing fee (%). The calculator runs in your browser; nothing is stored.
 
         
-          
-## How to use the break-even ROAS calculator
-
-          Use per-order figures, not monthly totals. If your average order contains more than one unit, use the [average order value](https://www.brandscalinghacks.com/glossary/aov) and the average landed cost of a typical basket.
+          How to use the break-even ROAS calculator
+          Use per-order figures, not monthly totals. If your average order contains more than one unit, use the average order value and the average landed cost of a typical basket.
 
           - Selling price per order: what the customer pays for the products, after discounts. Use your average order value net of discount codes if most orders use one.
 - Product cost (COGS) per order: the landed cost of the goods, including the supplier price, inbound freight and duties.
-- Shipping and fulfilment per order: outbound postage, pick and pack fees, packaging and any [3PL](https://www.brandscalinghacks.com/glossary/3pl) charges you pay on each order.
+- Shipping and fulfilment per order: outbound postage, pick and pack fees, packaging and any [3PL](https://www.brandscalinghacks.com/glossary/shopify-terms) charges you pay on each order.
 - Payment processing fee %: the percentage your payment provider takes from each order. Enter the percentage only; small fixed per-transaction fees can be added to the shipping line.
 
           
@@ -35,9 +33,7 @@ Inputs: Selling price per order ($), Product cost (COGS) per order ($), Shipping
           
           
         
-          
-## The break-even ROAS formula with a worked example
-
+          The break-even ROAS formula with a worked example
           The calculator first finds how much each order contributes before any ad spend, then works out how much revenue each ad dollar has to bring back to cover that margin exactly.
 Contribution margin per order = price - COGS - shipping - (price x fee %)
 Contribution margin % = contribution margin per order / price
@@ -51,11 +47,9 @@ Example: a [skincare brand](https://www.brandscalinghacks.com/case-studies/skinc
           
           
         
-          
-## How to read the result
-
+          How to read the result
           Your break-even ROAS is a floor, not a goal. Running exactly at that number means ads are paying for themselves but nothing is left for salaries, software, returns or profit. Most brands set a target ROAS comfortably above break-even for prospecting and accept something closer to break-even on campaigns that bring in new customers who are likely to reorder.
-The break-even CPA is often more useful day to day than the ROAS figure, because it maps directly to the cost per purchase column in Ads Manager. When a campaign's CPA sits under your break-even CPA, it is contributing profit on the first order. To understand where the margin itself comes from, read our guide to contribution margin at /glossary/contribution-margin.
+The break-even CPA is often more useful day to day than the ROAS figure, because it maps directly to the cost per purchase column in Ads Manager. When a campaign's CPA sits under your break-even CPA, it is contributing profit on the first order. To understand where the margin itself comes from, read our guide to contribution margin at /glossary/ecommerce-kpis.
 
           
           
@@ -63,9 +57,7 @@ The break-even CPA is often more useful day to day than the ROAS figure, because
           
           
         
-          
-## What to do next
-
+          What to do next
           If your break-even ROAS is above roughly 2.5x, the problem is usually the offer and unit economics rather than the ads. A higher price, a bundle that lifts order value, or cheaper fulfilment lowers the floor for every campaign you run.
 
           - Compare your actual Meta ROAS with the floor, using the standard ROAS calculator at /roas-calculator.
@@ -77,9 +69,7 @@ The break-even CPA is often more useful day to day than the ROAS figure, because
           
           
         
-          
-## Common mistakes
-
+          Common mistakes
           Break-even ROAS is only as accurate as the costs you feed it. The errors below all push the number in the same direction, making the floor look lower and campaigns look safer than they are.
 
           - Using the product price instead of the net order value after discount codes, which makes the floor look lower than it is.
@@ -120,9 +110,9 @@ Improve contribution margin. You can raise prices, increase order value with bun
         
 ## Related
 - [Free Ecommerce Calculators for DTC Brands](https://www.brandscalinghacks.com/tools)
-- [Ecommerce Advertising Agency That Scales Profitably](https://www.brandscalinghacks.com/ecommerce-advertising)
+- [Ecommerce PPC Agency for DTC Brands](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 - [TikTok Shop Break Even ROAS Calculator](https://www.brandscalinghacks.com/tools/tiktok-shop-break-even-roas-calculator)
-- [Contribution margin: CM](https://www.brandscalinghacks.com/glossary/contribution-margin)
+- [Ecommerce KPIs: The Metrics That Decide Whether a DTC Brand Makes Money](https://www.brandscalinghacks.com/glossary/ecommerce-kpis)
 - [Free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator)
 - [Ecommerce ROAS Improvement Agency for DTC Brands](https://www.brandscalinghacks.com/roas-improvement-agency)
 - [Meta Ads Audit for Ecommerce Brands](https://www.brandscalinghacks.com/meta-ads-audit)

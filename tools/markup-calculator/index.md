@@ -20,9 +20,7 @@ Markup is profit divided by cost. Subtract the cost from the selling price, divi
 Inputs: Cost per unit ($), Selling price per unit ($), Target markup (%). The calculator runs in your browser; nothing is stored.
 
         
-          
-## What is the markup formula?
-
+          What is the markup formula?
           Markup = (selling price - cost) / cost
 Gross margin = (selling price - cost) / selling price
 Selling price for a target markup = cost x (1 + markup)
@@ -35,9 +33,7 @@ Margin from markup = markup / (1 + markup)
           
           
         
-          
-## Markup vs margin: what is the difference?
-
+          Markup vs margin: what is the difference?
           Both use the same profit. Markup compares it with cost; margin compares it with price. Markup is always the larger number.
 
           
@@ -46,9 +42,7 @@ Margin from markup = markup / (1 + markup)
           
           
         
-          
-## Worked example: pricing a $20 product
-
+          Worked example: pricing a $20 product
           A brand pays $20 per unit, landed. At $50 it makes $30 of gross profit per unit. Markup is $30 / $20 = 150%. Margin is $30 / $50 = 60%.
 If the brand wants a 200% markup instead, the price is $20 x 3 = $60, and the margin becomes 66.7%. Gross margin is before shipping, payment fees, returns and ads, so the money left to spend on ads per order is smaller than these figures suggest. Run the result through the [break-even ROAS calculator](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) before you set an ad budget.
 
@@ -58,10 +52,8 @@ If the brand wants a 200% markup instead, the price is $20 x 3 = $60, and the ma
           
           
         
-          
-## What markup does an ecommerce product need?
-
-          Enough to pay for everything between the factory and the customer's door, and still leave profit. For a DTC brand that sells through paid ads, the order value has to cover product cost, shipping, payment fees, returns and the ad cost of winning the order. That is why many DTC brands aim well above a 100% markup, while marketplace sellers with no ad cost can work on less. Check your own number with the steps below rather than copying a rule of thumb.
+          What markup does an ecommerce product need?
+          Enough to pay for everything between the factory and the customer's door, and still leave profit. For a DTC brand that sells through paid ads, the order value has to cover product cost, shipping, payment fees, returns and the ad cost of winning the order. That is why many [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) aim well above a 100% markup, while marketplace sellers with no ad cost can work on less. Check your own number with the steps below rather than copying a rule of thumb.
 
           - 1. Start from landed cost: supplier price, freight, duties and packaging.
 - 2. Add shipping, payment fees and a returns allowance per order.
@@ -74,9 +66,7 @@ If the brand wants a 200% markup instead, the price is $20 x 3 = $60, and the ma
           
           
         
-          
-## How to improve your markup without losing sales
-
+          How to improve your markup without losing sales
           Raising the price is only one lever, and often not the best one.
 
           - Lower landed cost with supplier terms, larger orders or cheaper packaging.
@@ -107,7 +97,7 @@ There is no single good markup. It has to cover product cost, shipping, payment 
 Calculate markup on landed product cost, then check that the price also covers outbound shipping, payment fees and returns. If you offer free shipping, add your average shipping cost per order to the product cost before you calculate, otherwise the markup will look healthier than it really is.
 
 ### How does markup affect my ad budget?
-Markup sets your [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin), and contribution margin sets the most you can pay in ads per order. A higher markup raises your break-even CPA and lowers your break-even ROAS, which gives your ads more room to find customers. Use the break-even [ROAS calculator](https://www.brandscalinghacks.com/roas-calculator) once your price is set.
+Markup sets your [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis), and contribution margin sets the most you can pay in ads per order. A higher markup raises your break-even CPA and lowers your break-even ROAS, which gives your ads more room to find customers. Use the break-even [ROAS calculator](https://www.brandscalinghacks.com/roas-calculator) once your price is set.
 
         
 ## Related
@@ -115,8 +105,8 @@ Markup sets your [contribution margin](https://www.brandscalinghacks.com/glossar
 - [Break-Even ROAS Calculator](https://www.brandscalinghacks.com/tools/break-even-roas-calculator)
 - [Ecommerce Profit Margin Calculator](https://www.brandscalinghacks.com/tools/profit-margin-calculator)
 - [Break Even CPA Calculator](https://www.brandscalinghacks.com/tools/break-even-cpa-calculator)
-- [Bundle pricing: Product bundling](https://www.brandscalinghacks.com/glossary/bundle-pricing)
-- [Ecommerce Advertising Agency That Scales Profitably](https://www.brandscalinghacks.com/ecommerce-advertising)
+- [Shopify and Ecommerce Store Terms Explained](https://www.brandscalinghacks.com/glossary/shopify-terms)
+- [Ecommerce PPC Agency for DTC Brands](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 
         
 ## Need help setting prices your ads can afford?
@@ -147,8 +137,8 @@ Book a free Brand Growth Audit. We work through your margins, fees and ad number
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
-- [Ecommerce advertising agency](https://www.brandscalinghacks.com/ecommerce-advertising)
-- [Ecommerce email marketing](https://www.brandscalinghacks.com/ecommerce-email-marketing)
+- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
+- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
 
 ### Guides
 - [eBay Dropshipping: Rules, Risks and Setup](https://www.brandscalinghacks.com/blog/ebay-dropshipping)

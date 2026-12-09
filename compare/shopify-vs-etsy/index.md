@@ -17,9 +17,7 @@ Etsy is better for getting your first sales, because buyers already search there
         
         
         
-          
-## Shopify vs Etsy: what is the difference?
-
+          Shopify vs Etsy: what is the difference?
           The short version: Etsy rents you a spot in a busy market; Shopify gives you your own shop on your own street. Here is how that plays out.
 
           
@@ -28,12 +26,10 @@ Etsy is better for getting your first sales, because buyers already search there
           
           
         
-          
-## Etsy vs Shopify fees: what do you actually pay?
-
+          Etsy vs Shopify fees: what do you actually pay?
           Etsy charges mostly per listing and per sale. Shopify charges mostly per month. The figures below are what each company published when we checked on 1 December 2026.
 On Etsy, the fee articles listed a $0.20 listing fee per item (each listing expires after 4 months and the fee applies again on renewal), a 6.5% transaction fee on the total order amount including shipping and gift wrap, and payment processing fees that vary by country. For US sellers, processing was 3% + $0.25 USD. Etsy also listed a one-time set-up fee when opening a shop that varies by location, and Offsite Ads fees of 15% of the order total for sellers who made less than $10,000 on Etsy in the past 365 days, or 12% for those who made at least $10,000, capped at $100 per order.
-On Shopify, the Basic plan was $39 a month paid monthly or $29 a month paid yearly, with online card rates from 2.9% + 30¢ through [Shopify Payments](https://www.brandscalinghacks.com/glossary/shopify-payments). A 2% third-party transaction fee applies on Basic if you use another payment provider. Apps and a domain are extra.
+On Shopify, the Basic plan was $39 a month paid monthly or $29 a month paid yearly, with online card rates from 2.9% + 30¢ through [Shopify Payments](https://www.brandscalinghacks.com/glossary/shopify-terms). A 2% third-party transaction fee applies on Basic if you use another payment provider. Apps and a domain are extra.
 
           
           FeeEtsy (US seller)Shopify BasicMonthly planNone required$39 monthly or $29 a month paid yearlyListing fee$0.20 per listing, renews every 4 monthsNoneTransaction fee6.5% of order total incl. shippingNone with Shopify Payments; 2% with other providersPayment processing3% + $0.25From 2.9% + 30¢Advertising feeOffsite Ads: 15% or 12%, max $100 per orderYou pay ad platforms directlySet-up feeOne-time, varies by locationNo setup fees
@@ -42,12 +38,10 @@ On Shopify, the Basic plan was $39 a month paid monthly or $29 a month paid year
           Source: Etsy Help: What are the Fees and Taxes for Selling on Etsy? (checked 1 December 2026), Etsy Help: What are Payment Processing Fees for Selling on Etsy? (checked 1 December 2026), Shopify pricing page (checked 1 December 2026)
 
         
-          
-## When does Shopify become cheaper than Etsy?
-
+          When does Shopify become cheaper than Etsy?
           Because Etsy's fees grow with sales and Shopify's are mostly fixed, there is a point where Shopify costs less per order. You can find yours in a few minutes. Use our [Etsy fee calculator](https://www.brandscalinghacks.com/tools/etsy-fee-calculator) for the Etsy side.
 
-          - 1. Take your [average order value](https://www.brandscalinghacks.com/glossary/aov), including shipping.
+          - 1. Take your [average order value](https://www.brandscalinghacks.com/glossary/ecommerce-kpis), including shipping.
 - 2. Add Etsy's 6.5% transaction fee and 3% + $0.25 processing (US) to get the Etsy fee per order.
 - 3. Add listing and renewal fees spread across your monthly orders, and Offsite Ads fees on orders they drive.
 - 4. For Shopify, divide the monthly plan and app costs by your monthly orders, then add card processing per order.
@@ -59,11 +53,9 @@ On Shopify, the Basic plan was $39 a month paid monthly or $29 a month paid year
           
           
         
-          
-## Which gets you more sales: Shopify or Etsy?
-
+          Which gets you more sales: Shopify or Etsy?
           At the start, Etsy usually does, because shoppers already search there. A new Shopify store gets no traffic until you create it through ads, search, social media or email.
-Over time the picture changes. On Etsy you compete with similar listings on the same results page, and buyers often remember Etsy rather than your shop. On Shopify, every customer you win joins your email list and can be marketed to again, which is how repeat purchase and [lifetime value](https://www.brandscalinghacks.com/glossary/ltv) grow. Brands that scale with paid social usually do it on their own store, because a [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) or TikTok campaign needs a landing page, pixel and checkout you control.
+Over time the picture changes. On Etsy you compete with similar listings on the same results page, and buyers often remember Etsy rather than your shop. On Shopify, every customer you win joins your email list and can be marketed to again, which is how repeat purchase and lifetime value grow. Brands that scale with paid social usually do it on their own store, because a [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) or TikTok campaign needs a landing page, pixel and checkout you control.
 
           
           
@@ -71,9 +63,7 @@ Over time the picture changes. On Etsy you compete with similar listings on the 
           
           
         
-          
-## Can you sell on both Etsy and Shopify?
-
+          Can you sell on both Etsy and Shopify?
           Yes, and many sellers do. A common path is to prove demand on Etsy, then open a Shopify store for repeat buyers, bundles and larger orders. Shopify's app store has apps that sync products and inventory with Etsy so you do not oversell.
 Keep the two honest with each other. Check Etsy's rules on directing buyers off the platform before adding inserts or messages that mention your own site, and price each channel to cover its own fees.
 
@@ -83,9 +73,7 @@ Keep the two honest with each other. Check Etsy's rules on directing buyers off 
           
           
         
-          
-## Who should choose Etsy, and who should choose Shopify?
-
+          Who should choose Etsy, and who should choose Shopify?
           Choose Etsy if you make handmade, vintage or craft items, have no audience yet and want sales without running ads. It is the lower-risk way to test products.
 Choose Shopify if you want to build a brand, plan to run ads or influencer campaigns, need full control over pricing and customer data, or sell products outside Etsy's categories. A [Shopify agency](https://www.brandscalinghacks.com/shopify-agency) or [DTC marketing agency](https://www.brandscalinghacks.com/) can help with the store and the traffic once you get there.
 
@@ -119,7 +107,7 @@ At low sales volume, usually yes, because Etsy has no required monthly plan. As 
 When we checked Etsy's help center on 1 December 2026, it listed a $0.20 listing fee, a 6.5% transaction fee on the order total, payment processing of 3% + $0.25 for US sellers, and Offsite Ads fees of 15% or 12% capped at $100 per order. Fees vary by country; check Etsy's site.
 
 ### Do I own my customers on Etsy?
-Not in the way you do on your own store. Etsy controls the buyer relationship and has rules on how you can contact buyers. On Shopify, customers who opt in join your [email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) lists, and you can market to them directly. That difference is the main reason brands move to their own store.
+Not in the way you do on your own store. Etsy controls the buyer relationship and has rules on how you can contact buyers. On Shopify, customers who opt in join your [email and SMS](https://www.brandscalinghacks.com/klaviyo-agency) lists, and you can market to them directly. That difference is the main reason brands move to their own store.
 
 ### Can I move my Etsy shop to Shopify?
 Yes. You can export your Etsy listings and import them into Shopify, or use apps that copy products across. Reviews and order history do not move in the same way, so plan how you will build social proof on the new store. Many sellers keep the Etsy shop running during the move.
@@ -144,10 +132,10 @@ Book a free Brand Growth Audit. We look at your products, margins and audience a
 ## Explore more
 
 ### Services
-- [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
 - [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
 - [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
 - [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
+- [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
 
 ### Free tools
 - [AOV Calculator](https://www.brandscalinghacks.com/tools/aov-calculator)

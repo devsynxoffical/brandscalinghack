@@ -7,7 +7,7 @@ Summary: Free CPC calculator. Enter ad spend and clicks for cost per click, then
 
         By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-01
 
-        This CPC calculator works out cost per click and then follows the click through to the sale. Enter ad spend and clicks for CPC; add your conversion rate and [average order value](https://www.brandscalinghacks.com/glossary/aov) and it also returns orders, cost per purchase, ROAS and revenue per click.
+        This CPC calculator works out cost per click and then follows the click through to the sale. Enter ad spend and clicks for CPC; add your conversion rate and [average order value](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) and it also returns orders, cost per purchase, ROAS and revenue per click.
 A low CPC is not the goal on its own. A $0.50 click that never buys costs more than a $2 click that converts. The useful question is what you can afford to pay for a click, given your conversion rate and margin.
 
         
@@ -20,13 +20,11 @@ CPC, or cost per click, is ad spend divided by the number of clicks. $1,500 of s
 Inputs: Ad spend ($), Clicks, Conversion rate (%), Average order value ($). The calculator runs in your browser; nothing is stored.
 
         
-          
-## What is the CPC formula?
-
+          What is the CPC formula?
           CPC = ad spend / clicks
 Cost per purchase = CPC / conversion rate
 Revenue per click = average order value x conversion rate
-Break-even CPC = revenue per click x [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) before ads
+Break-even CPC = revenue per click x contribution margin before ads
 
           
           
@@ -34,9 +32,7 @@ Break-even CPC = revenue per click x [contribution margin](https://www.brandscal
           
           
         
-          
-## Worked example: $1,500 of spend
-
+          Worked example: $1,500 of spend
           A campaign spends $1,500 for 1,200 clicks, so CPC is $1.25. The store converts 2% of clicks at a $70 average order value. That is 24 orders, a cost per purchase of $62.50 and a ROAS of 1.12x. Revenue per click is $70 x 2% = $1.40.
 If the store keeps 40% of each order after product, shipping and fees, its break-even CPC is $1.40 x 40% = $0.56. At $1.25, every click loses money. The fix is either a lower CPC through better creative, a higher conversion rate, or a larger order value.
 
@@ -46,9 +42,7 @@ If the store keeps 40% of each order after product, shipping and fees, its break
           
           
         
-          
-## How much can you afford to pay per click?
-
+          How much can you afford to pay per click?
           Work it out from your own numbers.
 
           - 1. Find your contribution margin before ads per order.
@@ -62,10 +56,8 @@ If the store keeps 40% of each order after product, shipping and fees, its break
           
           
         
-          
-## CPC vs CPM: how ad platforms charge
-
-          Meta and TikTok mostly charge by impressions (CPM), so your CPC is a result of CPM and [click-through rate](https://www.brandscalinghacks.com/glossary/ctr), not a price you set. [Google Shopping](https://www.brandscalinghacks.com/google-shopping-ads-agency) and Search charge by click, and you influence CPC with bids and targets. On every platform, better creative or better product listings raise the share of people who click, which lowers what each click costs.
+          CPC vs CPM: how ad platforms charge
+          Meta and TikTok mostly charge by impressions (CPM), so your CPC is a result of CPM and [click-through rate](https://www.brandscalinghacks.com/glossary/meta-ads-metrics), not a price you set. [Google Shopping](https://www.brandscalinghacks.com/google-shopping-ads-agency) and Search charge by click, and you influence CPC with bids and targets. On every platform, better creative or better product listings raise the share of people who click, which lowers what each click costs.
 
           
           
@@ -73,9 +65,7 @@ If the store keeps 40% of each order after product, shipping and fees, its break
           
           
         
-          
-## How to lower CPC on Meta and TikTok
-
+          How to lower CPC on Meta and TikTok
           Raise click-through rate with stronger hooks and native creative, consolidate campaigns so each ad set gathers enough data, keep targeting broad enough for the system to find buyers, and refresh ads before they fatigue. Then make sure the page the click lands on converts, because a lower CPC only helps if the visitors buy.
 
           
@@ -142,8 +132,8 @@ Book a free Brand Growth Audit. We work through your margins, fees and ad number
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
-- [Ecommerce advertising agency](https://www.brandscalinghacks.com/ecommerce-advertising)
-- [Ecommerce email marketing](https://www.brandscalinghacks.com/ecommerce-email-marketing)
+- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
+- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
 
 ### Guides
 - [Ecommerce Packaging Guide for DTC Brands](https://www.brandscalinghacks.com/blog/ecommerce-packaging)

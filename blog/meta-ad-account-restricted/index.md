@@ -55,7 +55,7 @@ Meta does not commit to a fixed review time, and it varies by case. Some reviews
         
 ## Common causes for DTC brands
 
-        Most restrictions on DTC brands come from ad copy and claims, payment problems, unusual account behaviour or a poor buyer experience. Meta's systems are largely automated, so it is the pattern of signals that matters, not intent. These are the causes we see most often.
+        Most restrictions on [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) come from ad copy and claims, payment problems, unusual account behaviour or a poor buyer experience. Meta's systems are largely automated, so it is the pattern of signals that matters, not intent. These are the causes we see most often.
 
         - Health and before-and-after claims. Supplements, skincare and weight management ads that promise outcomes or show dramatic before-and-after images often break Meta's policies on health and personal health claims.
 - Personal attributes wording. Meta does not allow ads that assert or imply someone's personal attributes, such as a health condition or financial situation. "Struggling with acne?" or "Tired of your belly fat?" can be enough.
@@ -162,9 +162,9 @@ No. Opening new ad accounts, profiles or business portfolios to keep advertising
 - [How to Find Winning Products in 2026](https://www.brandscalinghacks.com/blog/how-to-find-winning-products)
 
 ### Services
-- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
-- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
-- [Ecommerce advertising agency](https://www.brandscalinghacks.com/ecommerce-advertising)
+- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
+- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
+- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 
 ### Industries
 - [Marketing for outdoor brands](https://www.brandscalinghacks.com/for/outdoor)

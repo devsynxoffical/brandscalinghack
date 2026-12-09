@@ -17,9 +17,7 @@ PageFly is a Shopify app for building landing, product, collection and home page
         
         
         
-          
-## What does PageFly do?
-
+          What does PageFly do?
           PageFly describes itself as an AI page builder and sales funnel builder for Shopify. According to its website and App Store listing, you can build home, product, collection, landing and custom pages and theme sections in three ways: from more than 320 page and section templates, in a drag-and-drop visual editor, or by describing the page to its AI builder, which PageFly calls FlyMate AI. Its listing says it also works in Claude, ChatGPT and Shopify Sidekick through MCP, so pages can be built and published by chat.
 On top of building, PageFly sells a set of conversion tools: A/B testing, heatmaps, a sales funnel report that shows where shoppers drop off, section performance data, an "AI Page Checkup" that scores a page and ranks what to fix, an AI translator, and a cart drawer that its listing marks as beta. PageFly says it is a Built for Shopify app, a badge Shopify gives apps that meet its standards for performance, design and integration.
 
@@ -30,9 +28,7 @@ On top of building, PageFly sells a set of conversion tools: A/B testing, heatma
           Source: PageFly website (checked 1 December 2026), PageFly listing on the Shopify App Store (checked 1 December 2026)
 
         
-          
-## How much does PageFly cost?
-
+          How much does PageFly cost?
           These are the plans on PageFly's pricing page on 1 December 2026. Builder and Optimize are "slider" plans: you choose how many published page or section slots you need, and the price and AI credits rise in $5 steps. Accelerate and Power can be billed yearly. PageFly offered a 30-day money-back guarantee on the first payment of any paid plan, once per store.
 The Shopify App Store listing showed a shorter set of plans (Free, Builder, Accelerate and an Enterprise tier at $299 a month) and said charges are billed in USD every 30 days. PageFly's own pricing page also listed enterprise tiers at $299, $499 and $999 a month for [Shopify Plus](https://www.brandscalinghacks.com/shopify-plus-agency) and multi-store brands. Check both pages before you choose, since plans change.
 
@@ -43,9 +39,7 @@ The Shopify App Store listing showed a shorter set of plans (Free, Builder, Acce
           Source: PageFly pricing page (checked 1 December 2026), PageFly listing on the Shopify App Store (checked 1 December 2026)
 
         
-          
-## Who is PageFly for?
-
+          Who is PageFly for?
           PageFly suits Shopify brands that need more page layouts than their theme allows and do not want to wait on a developer for each one. Typical cases are campaign landing pages for paid social, product pages with longer sales copy, seasonal sale pages and advertorial-style pages.
 It suits teams where a marketer, not a developer, builds pages. It is less necessary if your theme's own sections already cover your needs, or if you have a developer who builds custom theme sections that load as part of the theme.
 
@@ -59,9 +53,7 @@ It suits teams where a marketer, not a developer, builds pages. It is less neces
           
           
         
-          
-## What are the limits of PageFly?
-
+          What are the limits of PageFly?
           Every page builder adds a layer between you and the theme, and PageFly is no exception. These are the points we would weigh, based on PageFly's own documentation.
 First, removal. PageFly's FAQ says that when you uninstall, you can keep all data or remove it, and that removing PageFly data makes pages built with PageFly blank or non-functional. Pages you build depend on the app staying installed, so treat it as a long-term choice.
 Second, slots and credits. Lower plans cap how many pages or sections can be published at once and how many AI credits you get a month. When downgrading, PageFly says you must unpublish pages down to the new plan's slot limit.
@@ -74,9 +66,7 @@ Third, speed. PageFly says its pages use lazy loading and modular rendering to k
           Source: PageFly pricing page (checked 1 December 2026)
 
         
-          
-## What are the alternatives to PageFly?
-
+          What are the alternatives to PageFly?
           The main alternatives are other Shopify page builder apps, such as GemPages, Shogun and Replo, and Shopify's own theme editor with the sections your theme includes. We did not check these vendors' websites for this review, so we do not quote their prices; see each one's own pricing page.
 For A/B testing, you can also use a dedicated testing app alongside your theme rather than a page builder. PageFly's argument is that it replaces several apps with one; the trade-off is that your pages and your tests all depend on one vendor.
 
@@ -86,9 +76,7 @@ For A/B testing, you can also use a dedicated testing app alongside your theme r
           
           
         
-          
-## How does PageFly fit a paid ads landing page workflow?
-
+          How does PageFly fit a paid ads landing page workflow?
           For a brand running Meta or [TikTok ads](https://www.brandscalinghacks.com/tiktok-ads-agency), a page builder earns its cost when it shortens the time from a new ad angle to a matching landing page. A workable process looks like this.
 
           - 1. Pick the ad angle or hook that is getting clicks but converting below your product page.
@@ -159,10 +147,10 @@ Book a free Brand Growth Audit. We review your ads, landing pages and checkout a
 ## Explore more
 
 ### Services
-- [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
 - [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
 - [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
 - [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
+- [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
 
 ### Free tools
 - [LTV Calculator](https://www.brandscalinghacks.com/tools/ltv-calculator)

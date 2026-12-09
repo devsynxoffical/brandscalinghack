@@ -17,9 +17,7 @@ The main DTC agency alternatives are a freelance media buyer, an in-house team, 
         
         
         
-          
-## The six main alternatives compared
-
+          The six main alternatives compared
           These are categories, not specific companies. Quality varies widely inside each one, so use this as a map and then check references and results for any individual provider.
 
           
@@ -28,9 +26,7 @@ The main DTC agency alternatives are a freelance media buyer, an in-house team, 
           
           
         
-          
-## Freelancers and in-house teams
-
+          Freelancers and in-house teams
           
           
           
@@ -44,9 +40,7 @@ Building your own team gives you full focus and keeps knowledge inside the busin
           
           
         
-          
-## Specialist agencies and full-service growth agencies
-
+          Specialist agencies and full-service growth agencies
           
           
           
@@ -60,9 +54,7 @@ This is the category Brand Scaling sits in. One team handles paid media, [creati
           
           
         
-          
-## Creative studios and consultants
-
+          Creative studios and consultants
           
           
           
@@ -76,10 +68,8 @@ Consultants and coaching programs teach you or your team to run the work. They c
           
           
         
-          
-## When Brand Scaling is not the right fit
-
-          We work best with DTC brands that already have product-market fit, typically doing about $20K to $2M+ a month and spending at least $10K to $20K a month on paid ads. Outside that range, one of the alternatives above is often a better use of your money.
+          When Brand Scaling is not the right fit
+          We work best with [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) that already have product-market fit, typically doing about $20K to $2M+ a month and spending at least $10K to $20K a month on paid ads. Outside that range, one of the alternatives above is often a better use of your money.
 
           - You are pre-launch or have not yet made consistent sales: a consultant or freelancer is usually a better first step.
 - Your ad budget is very small: our fees would take too large a share of spend to pay back.
@@ -93,9 +83,7 @@ Consultants and coaching programs teach you or your team to run the work. They c
           
           
         
-          
-## How to choose between them
-
+          How to choose between them
           Start with the bottleneck, not the option. If your ads convert but you cannot produce new creative fast enough, the fix is creative. If traffic converts poorly, the fix is the store. If nothing is joined up, you probably need a team that owns the full plan.
 Whoever you consider, ask for published results in brands like yours, a clear process and timeline, who exactly will work on your account, and confirmation that you keep ownership of your ad accounts and data. Compare pricing models carefully: retainers, percentage of spend and performance fees shift risk in different ways.
 
@@ -158,10 +146,10 @@ Book a Brand Growth Audit. If we think a freelancer, studio or coach would serve
 ## Explore more
 
 ### Services
-- [ROAS Improvement](https://www.brandscalinghacks.com/roas-improvement-agency)
 - [Shopify Plus](https://www.brandscalinghacks.com/shopify-plus-agency)
 - [Shopify Marketing](https://www.brandscalinghacks.com/shopify-marketing-agency)
-- [Ecommerce Advertising](https://www.brandscalinghacks.com/ecommerce-advertising)
+- [Ecommerce PPC](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
+- [Shopify Migration](https://www.brandscalinghacks.com/shopify-migration-agency)
 
 ### Free tools
 - [MER Calculator](https://www.brandscalinghacks.com/tools/mer-calculator)

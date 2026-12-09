@@ -56,7 +56,7 @@ A Meta ads agency for ecommerce brings creative volume, tested account structure
 ## Frequently Asked Questions
 
 ### Can a Meta ads agency improve my ecommerce ROAS?
-Usually, if the account has room in creative, structure or tracking. The biggest ROAS improvements we see come from more and better creative, consolidating into fewer broad campaigns, fixing [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) tracking and raising order value with bundles. We start every engagement with an audit that shows where your ROAS is being lost.
+Usually, if the account has room in creative, structure or tracking. The biggest ROAS improvements we see come from more and better creative, consolidating into fewer broad campaigns, fixing [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) tracking and raising order value with bundles. We start every engagement with an audit that shows where your ROAS is being lost.
 
 ### What does a Meta ads agency do for an ecommerce brand?
 A Meta ads agency plans, builds and runs Facebook and Instagram campaigns that are measured on revenue, cost per acquisition and ROAS. Brand Scaling also produces the direct-response video creative, validates Conversions API tracking and ties the ads to the Shopify store, because media buying alone cannot fix a weak offer or a slow product page.
@@ -71,7 +71,7 @@ Most ecommerce Meta ads agencies charge a monthly retainer, a percentage of ad s
 An in-house buyer gives you one person and one skill set. An agency gives you media buying, creative production, CRO and tracking in one team, plus benchmarks from dozens of accounts in your niche. For brands under about $2M a month in revenue, an agency usually reaches profitable scale faster and costs less than hiring a full team.
 
 ### How do you scale DTC brands with retargeting after iOS 14?
-We keep [retargeting](https://www.brandscalinghacks.com/blog/retargeting-for-dtc-brands) small and let Advantage+ shopping campaigns and catalog ads do most of the work. Retargeting budgets run at roughly 10% to 15% of spend, use dynamic product ads for site visitors and cart abandoners, and are measured against blended [MER](https://www.brandscalinghacks.com/glossary/mer) rather than platform-reported ROAS, so the account does not double count the same customers.
+We keep [retargeting](https://www.brandscalinghacks.com/blog/retargeting-for-dtc-brands) small and let Advantage+ shopping campaigns and catalog ads do most of the work. Retargeting budgets run at roughly 10% to 15% of spend, use dynamic product ads for site visitors and cart abandoners, and are measured against blended [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) rather than platform-reported ROAS, so the account does not double count the same customers.
 
 ### How long until a new Meta ads account shows results?
 The first 7 to 14 days are foundation work: tracking, offer, product page and the first creative batch. Most accounts see a clear winning angle inside the first 30 days and reach a stable scaling budget by day 60 to 90, depending on margin and creative volume.
@@ -97,12 +97,12 @@ Shopify is the platform most of our clients use and the one our CRO team builds 
 
       A Meta ads agency for ecommerce plans, launches and scales Facebook and Instagram ads that sell products from your store. In practice the work is a weekly cycle, and the agency is only as good as the creative and the tracking behind it.
 
-      - Tracking: Meta pixel and [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) set up, deduplicated and checked against Shopify orders.
+      - Tracking: Meta pixel and [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) set up, deduplicated and checked against Shopify orders.
 - Economics: [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) and target cost per purchase set from your real margins.
 - Account structure: a small number of broad campaigns, with testing kept apart from scaling.
 - Creative: new hooks, angles and formats every week, and fatigued ads replaced before costs rise.
 - Bidding and budgets: lowest cost to learn, cost or [bid caps](https://www.brandscalinghacks.com/cases/why-your-facebook-ads-aren-scaling-fix-these-manual-bidding) to protect margin, budget raised in steps.
-- Reporting: Shopify revenue, blended [MER](https://www.brandscalinghacks.com/glossary/mer) and new-customer CAC, not Meta-reported ROAS alone.
+- Reporting: Shopify revenue, blended [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) and new-customer CAC, not Meta-reported ROAS alone.
 
       
       

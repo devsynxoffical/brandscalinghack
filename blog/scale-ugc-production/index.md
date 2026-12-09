@@ -15,7 +15,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
 ## Why UGC volume decides how far you scale
 
         On Meta and TikTok the creative now does most of the targeting. Since Meta's Andromeda retrieval update, near-duplicate ads compete for the same people, while genuinely different ads each open a new slice of the audience. That makes creative volume, and creative variety, the main ceiling on how far an account can scale.
-[UGC](https://www.brandscalinghacks.com/viral-creatives) is the format that scales best for most DTC brands: it is cheaper per asset than studio production, it looks native in the feed, and the same raw footage can be cut many ways. The brands that win are not the ones with the best single video; they are the ones that can produce a steady stream of new concepts every week.
+[UGC](https://www.brandscalinghacks.com/viral-creatives) is the format that scales best for most [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands): it is cheaper per asset than studio production, it looks native in the feed, and the same raw footage can be cut many ways. The brands that win are not the ones with the best single video; they are the ones that can produce a steady stream of new concepts every week.
 
         
         
@@ -151,9 +151,9 @@ Yes. Agree in writing how long and where you can run the content as paid ads, an
 - [What Is a Good ROAS for Ecommerce?](https://www.brandscalinghacks.com/blog/good-roas-for-ecommerce)
 
 ### Services
-- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
 - [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
-- [Ecommerce advertising agency](https://www.brandscalinghacks.com/ecommerce-advertising)
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
 
 ### Industries
 - [Marketing for luxury and premium](https://www.brandscalinghacks.com/for/luxury)

@@ -14,7 +14,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
         
 ## Why Q4 ads behave differently
 
-        Most DTC brands treat Q4 as one weekend. The brands that finish the year strongest treat it as a four-month plan, and a good q4 ad strategy starts in early October.
+        Most [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) treat Q4 as one weekend. The brands that finish the year strongest treat it as a four-month plan, and a good q4 ad strategy starts in early October.
 The reason is the auction. Meta, TikTok and Google sell ads in real-time auctions, and in Q4 almost every retailer raises budgets at the same time. More advertisers bidding for roughly the same number of people pushes CPMs up, starting gradually in October, climbing through November and peaking around [Black Friday](https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook) and Cyber Monday. Prices then ease in late December and usually fall sharply in early January when big advertisers pull back.
 Expensive attention is only half the picture. Shoppers are also more willing to buy, so conversion rates often rise alongside costs. The goal is not to avoid Q4 auctions but to arrive with tested creative, warm audiences and margins that can absorb higher costs.
 
@@ -36,7 +36,7 @@ Expensive attention is only half the picture. Shoppers are also more willing to 
 
         October is your last chance to learn at normal prices. Every winning ad you find now is one you can scale into November instead of testing at peak costs.
 Run a weekly creative cadence with genuinely different concepts: new angles, hooks and formats, not colour swaps. We brief from a 45+ cell hook and angle matrix (5 angles x 3 hook styles x 3 formats) and aim to have a bank of proven ads and fresh variations ready before mid November. Include gift-angle creative now so you know which version works before December.
-At the same time, build owned audiences. Run lead or signup ads for an early access list, add a pop-up offer for VIP access, and make sure your welcome flow is live. Subscribers you collect in October are customers you can reach in November without paying peak CPMs. Check tracking too: [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api), deduplication and event quality need to be clean before volume rises.
+At the same time, build owned audiences. Run lead or signup ads for an early access list, add a pop-up offer for VIP access, and make sure your welcome flow is live. Subscribers you collect in October are customers you can reach in November without paying peak CPMs. Check tracking too: [Conversions API](https://www.brandscalinghacks.com/glossary/attribution), deduplication and event quality need to be clean before volume rises.
 
         
         
@@ -46,7 +46,7 @@ At the same time, build owned audiences. Run lead or signup ads for an early acc
 ## November: the peak
 
         November is where most Q4 revenue lands. We have written a full day-by-day plan for this window in the BFCM Meta ads playbook, covering campaign structure, budgets by week, [retargeting](https://www.brandscalinghacks.com/blog/retargeting-for-dtc-brands) and a creative checklist, so this guide only covers how November fits into the wider quarter.
-Three principles carry over. First, open offers to your [email and SMS](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) lists early, before auctions peak, so you collect sales and purchase signals ahead of the crowd. Second, scale ads that already worked in October instead of launching untested concepts on the most expensive days. Third, protect margin with structured offers such as bundles, tiered spend-and-save and gifts with purchase rather than deep sitewide discounts.
+Three principles carry over. First, open offers to your [email and SMS](https://www.brandscalinghacks.com/klaviyo-agency) lists early, before auctions peak, so you collect sales and purchase signals ahead of the crowd. Second, scale ads that already worked in October instead of launching untested concepts on the most expensive days. Third, protect margin with structured offers such as bundles, tiered spend-and-save and gifts with purchase rather than deep sitewide discounts.
 Plan what happens on 1 December before the peak starts. Brands that go quiet after Cyber Monday lose the gifting weeks that follow.
 
         
@@ -72,7 +72,7 @@ Shipping cutoffs drive December urgency. Publish your last order date for delive
 
         January is often underrated. Large advertisers cut budgets after the holidays, so auctions calm down and new customers can be cheaper to acquire. People also have gift cards, cash and new-year goals, which suits fitness, supplements, skincare and self-improvement products in particular.
 Use January to prospect with your best evergreen creative and to bring Q4 buyers back. Holiday customers who bought once at a discount need a reason to come back at full price: post-purchase education, replenishment reminders and a cross-sell in your email flows. The second order is where most Q4 acquisitions turn profitable.
-January is also the month to review the quarter honestly. Compare blended CAC, [MER](https://www.brandscalinghacks.com/glossary/mer) and new customer counts for each window against your plan, note which creative carried the peak, and record which offers protected margin and which only moved volume. Keep the winning ads running into the new year rather than switching everything off with the decorations. Ads that worked in November often keep working once the discount is removed and the copy shifts from "sale" to the core problem the product solves. Those notes become the starting point for next year's Q4 plan.
+January is also the month to review the quarter honestly. Compare blended CAC, [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) and new customer counts for each window against your plan, note which creative carried the peak, and record which offers protected margin and which only moved volume. Keep the winning ads running into the new year rather than switching everything off with the decorations. Ads that worked in November often keep working once the discount is removed and the copy shifts from "sale" to the core problem the product solves. Those notes become the starting point for next year's Q4 plan.
 
         
         
@@ -141,9 +141,9 @@ Often yes. Many large advertisers pull back after the holidays, so auctions are 
 - [Retargeting for DTC Brands: 2026 Guide](https://www.brandscalinghacks.com/blog/retargeting-for-dtc-brands)
 
 ### Services
-- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
-- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
-- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
+- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
+- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
+- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
 
 ### Industries
 - [Marketing for skincare and beauty](https://www.brandscalinghacks.com/for/skincare-beauty)

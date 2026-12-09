@@ -20,9 +20,7 @@ Stripe's US pricing page, checked on 1 December 2026, lists 2.9% plus 30 cents f
 Inputs: Charge amount ($), Percentage fee (%), Fixed fee ($), International card surcharge (%), Currency conversion surcharge (%). The calculator runs in your browser; nothing is stored.
 
         
-          
-## What are Stripe's fees?
-
+          What are Stripe's fees?
           Standard US card pricing as listed on Stripe's pricing page on 1 December 2026.
 
           
@@ -32,9 +30,7 @@ Inputs: Charge amount ($), Percentage fee (%), Fixed fee ($), International card
           Source: Stripe: Pricing and fees
 
         
-          
-## How do you calculate Stripe fees?
-
+          How do you calculate Stripe fees?
           Fee = charge x (percentage + any surcharges) + fixed fee
 You receive = charge - fee
 Charge needed to receive a set amount = (amount + fixed fee) / (1 - percentage)
@@ -45,9 +41,7 @@ Charge needed to receive a set amount = (amount + fixed fee) / (1 - percentage)
           
           
         
-          
-## Worked example: a $100 charge
-
+          Worked example: a $100 charge
           At 2.9% plus $0.30, the fee on $100 is $2.90 + $0.30 = $3.20, and you receive $96.80. To receive the full $100, charge ($100 + $0.30) / (1 - 0.029) = $103.30.
 If the same customer pays with an international card, the rate becomes 4.4% plus $0.30: a fee of $4.70 on $100. If currency conversion is also needed, it becomes 5.4% plus $0.30, a fee of $5.70.
 
@@ -57,10 +51,8 @@ If the same customer pays with an international card, the rate becomes 4.4% plus
           
           
         
-          
-## Stripe fees vs Shopify Payments for an ecommerce store
-
-          Shopify stores usually take cards through [Shopify Payments](https://www.brandscalinghacks.com/glossary/shopify-payments), whose rates depend on the Shopify plan, while stores on other platforms often use Stripe directly. Compare the effective rate on your real order mix, including international cards, rather than the headline rate alone. Our Shopify Payments guide covers how Shopify's own processing works.
+          Stripe fees vs Shopify Payments for an ecommerce store
+          Shopify stores usually take cards through [Shopify Payments](https://www.brandscalinghacks.com/glossary/shopify-terms), whose rates depend on the Shopify plan, while stores on other platforms often use Stripe directly. Compare the effective rate on your real order mix, including international cards, rather than the headline rate alone. Our Shopify Payments guide covers how Shopify's own processing works.
 
           
           
@@ -68,15 +60,13 @@ If the same customer pays with an international card, the rate becomes 4.4% plus
           
           
         
-          
-## How to lower payment processing costs
-
+          How to lower payment processing costs
           Processing fees are a fixed share of every order, so small changes add up.
 
-          - 1. Raise [average order value](https://www.brandscalinghacks.com/glossary/aov) with bundles, so the fixed 30 cents is a smaller share of each order.
+          - 1. Raise [average order value](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) with bundles, so the fixed 30 cents is a smaller share of each order.
 - 2. Check how many of your orders use international cards or need currency conversion.
 - 3. Ask your provider about custom pricing once your volume is large.
-- 4. Include processing fees in your [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin) when you set prices and ad budgets.
+- 4. Include processing fees in your contribution margin when you set prices and ad budgets.
 
           
           
@@ -106,7 +96,7 @@ Yes. Payment processing is a cost on every order, like product and shipping cost
         
 ## Related
 - [Free Ecommerce Calculators for DTC Brands](https://www.brandscalinghacks.com/tools)
-- [Shopify Payments: Shopify built-in payment processor](https://www.brandscalinghacks.com/glossary/shopify-payments)
+- [Shopify and Ecommerce Store Terms Explained](https://www.brandscalinghacks.com/glossary/shopify-terms)
 - [Break-Even ROAS Calculator](https://www.brandscalinghacks.com/tools/break-even-roas-calculator)
 - [Ecommerce Profit Margin Calculator](https://www.brandscalinghacks.com/tools/profit-margin-calculator)
 - [Markup Calculator](https://www.brandscalinghacks.com/tools/markup-calculator)
@@ -141,12 +131,12 @@ Book a free Brand Growth Audit. We work through your margins, fees and ad number
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
-- [Klaviyo email and SMS agency](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
-- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
+- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
+- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 
 ### Guides
+- [DTC Brands: What They Are and How They Grow](https://www.brandscalinghacks.com/blog/dtc-brands)
 - [BFCM Ads 2026: Black Friday Meta Playbook](https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook)
-- [What Is ROAS? Formula, Meaning & Examples](https://www.brandscalinghacks.com/blog/what-is-roas)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

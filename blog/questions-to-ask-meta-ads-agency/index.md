@@ -76,7 +76,7 @@ Red flags: running your ads from an ad account the agency owns, asking for your 
 
         - 10. What is the main number you manage to, and how will you set the target from our margins?
 - 11. How do you handle the gap between what Meta reports and what Shopify shows?
-- 12. Will you check our pixel and [Conversions API](https://www.brandscalinghacks.com/glossary/conversions-api) setup, including event deduplication, before spending more?
+- 12. Will you check our pixel and [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) setup, including event deduplication, before spending more?
 - 13. What goes in a weekly report, and who walks us through it?
 
         
@@ -107,7 +107,7 @@ Red flags: pricing that changes once you ask for detail, long lock-ins with no p
 
         Meta ads agencies usually charge in one of three ways, or a mix of them: a percentage of ad spend, a flat monthly retainer, or a performance fee. Each model rewards the agency for something different, so the right one depends on your stage and what you want the agency to focus on. The table compares them without market prices, because rates vary widely by scope, spend and what is included.
 
-        - If you choose a performance model, agree in writing what data the fee is based on, such as Shopify revenue or [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin), and what the baseline is.
+        - If you choose a performance model, agree in writing what data the fee is based on, such as Shopify revenue or [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis), and what the baseline is.
 - Whatever the model, compare total cost, including creative, against the contribution margin the agency needs to add to pay for itself.
 - Ask how the fee changes as you scale, so you know what you will pay at double your current spend.
 
@@ -185,9 +185,9 @@ Most charge a percentage of ad spend, a flat monthly retainer, a performance fee
 - [Facebook Ads for Dropshipping: 2026 Guide](https://www.brandscalinghacks.com/blog/facebook-ads-for-dropshipping)
 
 ### Services
-- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
-- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
-- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
+- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
+- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
 
 ### Industries
 - [Marketing for baby products](https://www.brandscalinghacks.com/for/baby-products)

@@ -8,7 +8,7 @@ Summary: Ecommerce retention marketing for DTC brands: cohorts, post-purchase, s
         By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-05
 
         Ecommerce retention marketing decides how much a customer is worth after the first order, and that number quietly sets how hard you can push paid acquisition. Brand Scaling runs retention as part of the growth system, connected to the same unit economics we use to set ad targets, so a gain in repeat purchase rate becomes room to spend more on Meta and TikTok.
-Most DTC brands treat retention as a set of [Klaviyo flows](https://www.brandscalinghacks.com/klaviyo-email-sms-agency) that were built once and left alone. We treat it as a measurable program: cohorts first, then the moments in the customer journey where people drop off, then the offers and messages that bring them back.
+Most [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) treat retention as a set of [Klaviyo flows](https://www.brandscalinghacks.com/klaviyo-agency) that were built once and left alone. We treat it as a measurable program: cohorts first, then the moments in the customer journey where people drop off, then the offers and messages that bring them back.
 
         
 ## What is ecommerce retention marketing?
@@ -17,10 +17,8 @@ Ecommerce retention marketing is everything a brand does to turn first-time buye
         
         
         
-          
-## Why retention lets you afford a higher CAC
-
-          If you judge paid ads only on first-order profit, your allowable CAC is capped by one order's [contribution margin](https://www.brandscalinghacks.com/glossary/contribution-margin). Once you know that customers reliably come back, you can judge acquisition on a longer window and bid more for the same customer.
+          Why retention lets you afford a higher CAC
+          If you judge paid ads only on first-order profit, your allowable CAC is capped by one order's [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis). Once you know that customers reliably come back, you can judge acquisition on a longer window and bid more for the same customer.
 Here is a simple example. A store with a $60 AOV and 50% contribution margin earns $30 on the first order, so a CAC above $30 loses money on day one. If the average customer places a second order within six months at the same margin, contribution over that window rises to $60. The brand can now pay, say, $40 to acquire a customer and still earn a profit over six months, which opens up audiences and bids that were unprofitable before. Retention does not replace acquisition. It changes the maths acquisition is judged by.
 
           - First-order margin sets the floor for CAC
@@ -32,9 +30,7 @@ Here is a simple example. A store with a $60 AOV and 50% contribution margin ear
           
           
         
-          
-## Start with cohorts, not campaigns
-
+          Start with cohorts, not campaigns
           Before building anything, we group customers by the month of their first order and track what each group spends over time. Cohorts show how many customers come back, how fast, and whether recent buyers behave better or worse than older ones. Blended repeat rate hides all of this.
 Cohort analysis also shows which first products, offers and channels produce the best long-term customers. A discount-led acquisition campaign may bring in cheap first orders that never return, while a full-price bundle buyer from a different angle comes back three times. That insight goes straight back into the ad account, where we shift budget and creative toward the angles and offers that attract customers who reorder, and away from ones that only win cheap first orders.
 
@@ -44,9 +40,7 @@ Cohort analysis also shows which first products, offers and channels produce the
           
           
         
-          
-## The retention levers we work on
-
+          The retention levers we work on
           
           
           
@@ -66,9 +60,7 @@ Customers who have passed their expected repurchase window get a sequence that r
           
           
         
-          
-## Email and SMS as the delivery system
-
+          Email and SMS as the delivery system
           Most retention runs through email and SMS, which is why this work sits closely with our Klaviyo email and SMS service. The core flows are welcome, browse and cart abandonment, post-purchase, replenishment, win-back and sunset, plus campaigns for launches and seasonal moments. Each flow is mapped to a stage in the customer journey and measured on revenue per recipient and the repeat purchase rate of the people who receive it.
 SMS is used where speed matters, such as cart recovery and limited offers, and kept lighter than email so it does not drive opt-outs. List health matters too: suppressing unengaged contacts protects deliverability for everyone else.
 
@@ -78,14 +70,12 @@ SMS is used where speed matters, such as cart recovery and limited offers, and k
           
           
         
-          
-## How we measure retention
-
+          How we measure retention
           Retention is easy to over-credit, because many repeat customers would have come back anyway. We look at a small set of numbers and track them by cohort over time.
 
           - Repeat purchase rate at 30, 60, 90 and 180 days
 - Time between first and second order
-- [Customer lifetime value](https://www.brandscalinghacks.com/glossary/ltv) over a fixed window, calculated on contribution margin rather than revenue
+- Customer lifetime value over a fixed window, calculated on contribution margin rather than revenue
 - Share of total revenue from returning customers
 - Allowable CAC based on proven LTV, fed back to paid acquisition targets
 
@@ -94,9 +84,7 @@ SMS is used where speed matters, such as cart recovery and limited offers, and k
           
           
         
-          
-## Who it is for and pricing
-
+          Who it is for and pricing
           Retention work pays off fastest for brands with a product people can rebuy, a few thousand customers or more and paid acquisition already running. We do not publish retention or email results, so we will not promise a lift. What we bring is the link between retention and acquisition that most separate email agencies miss.
 It is also worth doing before a big acquisition push such as Q4. Every customer acquired at peak CPMs costs more, so the flows, offers and win-back timing that bring them back should be ready before the spend goes up, not built in January.
 Retention programs are usually priced as a monthly retainer, on their own or as part of a full growth engagement. We quote after the [Brand Growth Audit](https://www.brandscalinghacks.com/book), once we have looked at your cohorts and current flows.
@@ -133,7 +121,7 @@ Retention programs are usually priced as a monthly retainer, on their own or as 
 It depends heavily on the product. Consumables such as supplements and skincare should see far more repeat orders than furniture or one-off gifts. Rather than chase an outside benchmark, track your own cohorts at 30, 60, 90 and 180 days and work to improve each new cohort compared with the last.
 
 ### How do I calculate customer lifetime value?
-A simple version is [average order value](https://www.brandscalinghacks.com/glossary/aov) multiplied by the number of orders per customer over a set window, multiplied by contribution margin. Use a fixed window such as 6 or 12 months and real cohort data, not an assumption. Our LTV calculator does the maths and shows the CAC your LTV can support.
+A simple version is average order value multiplied by the number of orders per customer over a set window, multiplied by contribution margin. Use a fixed window such as 6 or 12 months and real cohort data, not an assumption. Our LTV calculator does the maths and shows the CAC your LTV can support.
 
 ### Is retention marketing the same as email marketing?
 No. Email and SMS are the main delivery channels, but retention also covers the post-purchase experience, subscriptions, loyalty, referral, packaging and how products and offers are chosen. A brand can have strong email flows and still lose customers if the product experience or second-order offer is weak.
@@ -149,12 +137,11 @@ Higher proven LTV raises the CAC you can afford, so you can bid more and reach a
 
         
 ## Related
-- [Klaviyo Agency for DTC Brands That Pay for Every New Customer](https://www.brandscalinghacks.com/klaviyo-email-sms-agency)
+- [Klaviyo Agency for DTC Brands That Pay for Every New Customer](https://www.brandscalinghacks.com/klaviyo-agency)
 - [LTV Calculator](https://www.brandscalinghacks.com/tools/ltv-calculator)
-- [LTV: Customer Lifetime Value](https://www.brandscalinghacks.com/glossary/ltv)
+- [Ecommerce KPIs: The Metrics That Decide Whether a DTC Brand Makes Money](https://www.brandscalinghacks.com/glossary/ecommerce-kpis)
 - [Ecommerce Email Flows: The Klaviyo Setup](https://www.brandscalinghacks.com/blog/ecommerce-email-flows)
 - [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
-- [CAC: Customer Acquisition Cost](https://www.brandscalinghacks.com/glossary/cac)
 
         
 ## Find out what your customers are really worth
@@ -167,9 +154,9 @@ Book a Brand Growth Audit and we will look at your cohorts, flows and unit econo
 - [ROAS Improvement](https://www.brandscalinghacks.com/roas-improvement-agency)
 - [Shopify Plus](https://www.brandscalinghacks.com/shopify-plus-agency)
 - [Shopify Marketing](https://www.brandscalinghacks.com/shopify-marketing-agency)
-- [Ecommerce Advertising](https://www.brandscalinghacks.com/ecommerce-advertising)
-- [Email Marketing](https://www.brandscalinghacks.com/ecommerce-email-marketing)
+- [Ecommerce PPC](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 - [Shopify Migration](https://www.brandscalinghacks.com/shopify-migration-agency)
+- [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency)
 
 ### Industries we scale
 - [Marketing for home goods](https://www.brandscalinghacks.com/for/home-goods)

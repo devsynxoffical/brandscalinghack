@@ -123,9 +123,9 @@ Enough that your break-even ROAS is realistic. If 40% of the price is left after
 - [How Long Do Facebook Ads Take to Work?](https://www.brandscalinghacks.com/blog/how-long-do-facebook-ads-take-to-work)
 
 ### Services
-- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
-- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
-- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
+- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
+- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
+- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
 
 ### Industries
 - [Marketing for supplements and nutrition](https://www.brandscalinghacks.com/for/supplements)
