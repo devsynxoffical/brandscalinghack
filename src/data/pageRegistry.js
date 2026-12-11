@@ -289,7 +289,7 @@ When a store has a proven product and wants to scale it with paid ads, our drops
   }
 ];
 
-const HUB_UPDATED = { '/benchmarks': '2026-11-09', '/tools': '2026-12-01', '/dropshipping': '2026-12-01', '/locations': '2026-12-07', '/services': '2026-12-09', '/glossary': '2026-12-09' };
+const HUB_UPDATED = { '/benchmarks': '2026-11-09', '/tools': '2026-12-01', '/dropshipping': '2026-12-01', '/locations': '2026-12-11', '/services': '2026-12-09', '/glossary': '2026-12-09' };
 
 // Cards for the /dropshipping hub: dropshipping guides (blog) and tool review pages
 const DROPSHIP_GUIDES = [
@@ -315,6 +315,17 @@ const hubWithChildren = (h) => {
     const items = [...DROPSHIP_GUIDES, ...tools];
     return { ...h, published: '2026-12-01', updated: HUB_UPDATED[h.path], children: items, sections: [{ id: 'guides', h2: 'Dropshipping guides', cards: DROPSHIP_GUIDES }, { id: 'tools', h2: 'Dropshipping tool reviews', cards: tools }, ...h.sections] };
   }
+  // The locations hub groups its pages by country: country page first, then states, then cities
+  if (h.childKind === 'location') {
+    const GROUPS = [['US', 'United States'], ['GB', 'United Kingdom'], ['CA', 'Canada'], ['AU', 'Australia'], ['DE', 'Germany'], ['AE', 'United Arab Emirates']];
+    const rank = (p) => (p.location?.state ? 1 : p.location?.city ? 2 : 0);
+    const sections = GROUPS.map(([code, name]) => ({
+      id: `market-${code.toLowerCase()}`,
+      h2: name,
+      cards: children.filter((c) => (c.location?.country || 'US') === code).sort((x, y) => rank(x) - rank(y)).map(card)
+    })).filter((sec) => sec.cards.length);
+    return { ...h, published: CONTENT_PUBLISHED, updated: HUB_UPDATED[h.path] || CONTENT_PUBLISHED, children: children.map(card), sections: [...sections, ...h.sections] };
+  }
   // extraLinksFirst: the hub leads with its extra link (on /tools, the main ROAS calculator,
   // so the hub stops competing with /roas-calculator for "roas calculator ecommerce")
   const items = h.extraLinksFirst ? [...(h.extraLinks || []), ...children.map(card)] : [...children.map(card), ...(h.extraLinks || [])];
@@ -328,7 +339,18 @@ const hubWithChildren = (h) => {
   };
 };
 
-export const CONTENT_PAGES = [...LEAF_PAGES, ...HUBS.map(hubWithChildren)];
+// Location hierarchy: a city page sits under its country page (or its US state page when one exists),
+// so breadcrumbs read Home / Locations / Country or State / City.
+const locationParent = (p) => {
+  const loc = p.location;
+  if (p.kind !== 'location' || !loc || !loc.city) return null;
+  const parent = loc.country === 'US'
+    ? LEAF_PAGES.find((x) => x.kind === 'location' && x.location?.state && x.location.state === loc.region)
+    : LEAF_PAGES.find((x) => x.kind === 'location' && x.location && !x.location.city && !x.location.state && x.location.country === loc.country);
+  return parent ? { path: parent.path, name: parent.eyebrow || parent.h1 } : null;
+};
+
+export const CONTENT_PAGES = [...LEAF_PAGES.map((p) => { const parent = locationParent(p); return parent ? { ...p, parent } : p; }), ...HUBS.map(hubWithChildren)];
 
 const MAP = new Map(CONTENT_PAGES.map((p) => [p.path, p]));
 export const contentPageByPath = (p) => MAP.get(p) || null;

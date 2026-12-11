@@ -763,7 +763,7 @@ function renderRoute(route) {
       description: escapeHtml(pg.metaDescription),
       h1: escapeHtml(pg.h1),
       content: `
-        <p><a href="/">Home</a>${hub ? ` / <a href="${hub.path}">${escapeHtml(hub.name)}</a>` : ''} / ${escapeHtml(pg.term ? pg.term.name : pg.eyebrow || pg.h1)}</p>
+        <p><a href="/">Home</a>${hub ? ` / <a href="${hub.path}">${escapeHtml(hub.name)}</a>` : ''}${pg.parent ? ` / <a href="${pg.parent.path}">${escapeHtml(pg.parent.name)}</a>` : ''} / ${escapeHtml(pg.term ? pg.term.name : pg.eyebrow || pg.h1)}</p>
         ${['comparison', 'benchmark', 'tool', 'glossary', 'service'].includes(pg.kind) && pg.updated ? `<p class="byline">By <a href="/about">Gaurav Kapoor</a>, Founder, Brand Scaling · Updated <time datetime="${pg.updated}">${pg.updated}</time></p>` : ''}
         ${paraHtml(pg.intro, ls)}
         ${pg.quickAnswer ? `<h2>${escapeHtml(pg.quickAnswer.question)}</h2><p class="quick-answer">${escapeHtml(pg.quickAnswer.answer)}</p>` : ''}

@@ -36,7 +36,7 @@ export function contentPageSchema(pageOrPath) {
         } : {})
       }
     }),
-    breadcrumb(hub ? [['Home', '/'], [hub.name, hub.path], [crumbName, path]] : [['Home', '/'], [crumbName, path]])
+    breadcrumb(hub ? [['Home', '/'], [hub.name, hub.path], ...(page.parent ? [[page.parent.name, page.parent.path]] : []), [crumbName, path]] : [['Home', '/'], [crumbName, path]])
   ];
 
   if (page.kind === 'location' && page.location) {
@@ -51,8 +51,10 @@ export function contentPageSchema(pageOrPath) {
       provider: { '@id': ORG_ID },
       areaServed: loc.city
         ? { '@type': 'City', name: loc.city, containedInPlace: { '@type': loc.country === 'US' ? 'State' : 'Country', name: loc.country === 'US' ? loc.region : (COUNTRY_NAMES[loc.country] || loc.region) } }
-        : { '@type': 'Country', name: COUNTRY_NAMES[loc.country] || loc.region },
-      audience: { '@type': 'BusinessAudience', audienceType: `DTC ecommerce brands in ${loc.city || COUNTRY_NAMES[loc.country] || loc.region}` },
+        : loc.state
+          ? { '@type': 'State', name: loc.state, containedInPlace: { '@type': 'Country', name: 'United States' } }
+          : { '@type': 'Country', name: COUNTRY_NAMES[loc.country] || loc.region },
+      audience: { '@type': 'BusinessAudience', audienceType: `DTC ecommerce brands in ${loc.city || loc.state || COUNTRY_NAMES[loc.country] || loc.region}` },
       url
     });
   }

@@ -80,6 +80,7 @@ export default function ContentPage({ path, onNavigate, onOpenBooking }) {
           <a href="/" onClick={go('/')} style={{ color: '#94a3b8', textDecoration: 'none' }}>Home</a>
           <span aria-hidden="true">/</span>
           {hub && (<><a href={hub.path} onClick={go(hub.path)} style={{ color: '#94a3b8', textDecoration: 'none' }}>{hub.name}</a><span aria-hidden="true">/</span></>)}
+          {page.parent && (<><a href={page.parent.path} onClick={go(page.parent.path)} style={{ color: '#94a3b8', textDecoration: 'none' }}>{page.parent.name}</a><span aria-hidden="true">/</span></>)}
           <span style={{ color: '#e2e8f0' }}>{page.term ? page.term.name : page.eyebrow || page.h1}</span>
         </nav>
 
