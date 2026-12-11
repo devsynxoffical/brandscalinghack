@@ -59,20 +59,15 @@ The gap also works in your favor. New York starts three hours before you do. Ove
 
 San Francisco is a combined city and county, so the same rate applies across the whole city. That is simpler than most of California, where the rate can change from one city to the next inside a single county.
 
-One change is on the way. In November 2026, Bay Area voters backed a Regional Transit Measure. News reports say it adds a 1% sales tax in San Francisco for 14 years, starting on 1 April 2027. We could not open CDTFA's own notice for that change today, so treat the date as reported, not confirmed, and check the CDTFA rate page before April.
-
 We do not file or calculate sales tax. That is a job for your accountant and your Shopify tax settings. We care about it for one reason: the price in an ad is the pre-tax price, and the total a San Francisco shopper sees at checkout is higher. Offers and free shipping thresholds should be planned with the full checkout total in mind.`,
         list: [
           'Combined rate in San Francisco: 8.625% (CDTFA table effective 1 October 2026)',
           'Statewide base rate inside that figure: 7.25%',
-          'District taxes inside that figure: 1.375%',
-          'Reported change: a further 1% from 1 April 2027, after the November 2026 Regional Transit Measure'
+          'District taxes inside that figure: 1.375%'
         ],
         sources: [
           CDTFA_RATES,
           CDTFA_INFO,
-          { href: 'https://www.kqed.org/elections/results/california/regional-measure-rtm', text: 'KQED: Regional Transit Measure results, November 2026' },
-          { href: 'https://www.paloaltoonline.com/transportation/2026/11/18/public-transit-sales-tax-poised-to-pass-preventing-regional-service-cuts/', text: 'Palo Alto Online: transit sales tax to begin 1 April 2027 (18 November 2026)' }
         ]
       },
       {
@@ -109,7 +104,7 @@ Pricing is quoted after a free Brand Growth Audit. In the audit we review your a
     faqs: [
       { question: 'Do you have an office in San Francisco?', answer: 'No. Our only office is at 27 W 24th Street, Suite 702, New York, NY 10010. We have no office, team or in-person meetings in San Francisco or anywhere in California. We work with San Francisco brands remotely, over video calls and shared dashboards, during the six hours our working days overlap.' },
       { question: 'What is the time difference between San Francisco and New York?', answer: 'New York is three hours ahead of San Francisco all year. Both cities change their clocks on the same dates, so the gap never shifts. A noon call in New York is 9am in San Francisco. With a 9am to 6pm day on each side, the shared window is 9am to 3pm Pacific time.' },
-      { question: 'What is the sales tax rate in San Francisco?', answer: 'The combined rate is 8.625%, from the CDTFA rate table effective 1 October 2026, checked on 11 December 2026. News reports say a voter-approved transit measure adds 1% from 1 April 2027. Confirm the current rate on the CDTFA website. This is general information, not tax advice.' },
+      { question: 'What is the sales tax rate in San Francisco?', answer: 'The combined rate is 8.625%, from the CDTFA rate table effective 1 October 2026, checked on 11 December 2026. Confirm the current rate on the CDTFA website. This is general information, not tax advice.' },
       { question: 'Have you worked with a San Francisco brand?', answer: 'We have no published result from San Francisco, so we do not claim one. Our published case studies are agency-wide. They include $2.3M in sales at 11.6x ROAS on $200K of Meta spend over a year, and $146,184 in 27 days at 3.64x ROAS for a skincare brand.' },
       { question: 'How much does it cost to work with you from San Francisco?', answer: 'Pricing is quoted after a free Brand Growth Audit, because the scope depends on your channels, creative needs and store. Being in San Francisco does not change the price. We work with brands spending at least $10K to $20K a month on ads, and ad spend is paid directly to the platforms.' }
     ],
@@ -137,7 +132,7 @@ Pricing is quoted after a free Brand Growth Audit. In the audit we review your a
     },
     intro: `Brand Scaling is an ecommerce marketing agency San Diego brands can hire, with one thing stated up front: we are not in San Diego. Our only office is at 27 W 24th Street, Suite 702, New York, NY 10010. We have no office, no staff and no meetings in San Diego or anywhere else in California. Every part of the work is remote.
 
-Two local facts shape how that works. The first is the sales tax a San Diego shopper pays at checkout, which differs from city to city inside San Diego County and is reported to be going up in 2027. The second is Pacific time, three hours behind New York. Both are set out below. Statewide rules are on our California page. Tax and privacy points are general information, not legal or tax advice.`,
+Two local facts shape how that works. The first is the sales tax a San Diego shopper pays at checkout, which differs from city to city inside San Diego County. The second is Pacific time, three hours behind New York. Both are set out below. Statewide rules are on our California page. Tax and privacy points are general information, not legal or tax advice.`,
     sections: [
       {
         id: 'san-diego-sales-tax',
@@ -146,22 +141,17 @@ Two local facts shape how that works. The first is the sales tax a San Diego sho
 
 "San Diego" on a shipping label does not always mean 7.75%. Other cities in San Diego County have added their own district taxes, and their combined rates are higher. CDTFA says rates should be looked up by street address, because tax boundaries do not follow ZIP codes.
 
-A change has been reported for 2027. In November 2026, San Diego County voters approved Measure B, a countywide half-cent sales tax. Local news reports say it starts in spring 2027. A half-cent on top of 7.75% would make the city rate 8.25%. CDTFA had not published that new rate in the table we checked, so treat it as reported, not confirmed.
-
 Why an ad agency raises this: the price in your ad is the pre-tax price. A shopper in San Diego sees a higher total at checkout than a shopper in a state with no sales tax. We do not set up or file tax. Your accountant and your Shopify tax settings do that. We plan offers, bundles and free shipping thresholds knowing the checkout total is higher than the ad price.`,
         table: {
           headers: ['Where the order ships', 'Combined rate', 'Status on 11 December 2026'],
           rows: [
             ['City of San Diego', '7.75%', 'In force, CDTFA table effective 1 October 2026'],
-            ['City of San Diego after Measure B', '8.25%', 'Reported for spring 2027, not yet in the CDTFA table we checked'],
             ['Other cities in San Diego County', 'Varies by city', 'Look up the street address with CDTFA']
           ]
         },
         sources: [
           CDTFA_RATES,
           CDTFA_INFO,
-          { href: 'https://www.10news.com/news/local-news/coalition-celebrates-passage-of-measure-b-half-cent-sales-tax-increase-approved-by-san-diego-county-voters', text: 'ABC 10News San Diego: Measure B half-cent sales tax approved by county voters' },
-          { href: 'https://www.kpbs.org/news/politics/2026/10/01/measure-b-san-diego-county-health-safety-act', text: 'KPBS: Measure B, San Diego County sales tax measure explained' }
         ]
       },
       {
@@ -211,7 +201,7 @@ After the audit you get a quote. If you go ahead, the work runs in four phases.`
     proof: PROOF,
     faqs: [
       { question: 'Do you have an office in San Diego?', answer: 'No. Brand Scaling has one office, at 27 W 24th Street, Suite 702, New York, NY 10010. We have no office, employees or in-person meetings in San Diego or elsewhere in California. San Diego brands work with us remotely, with a weekly video call and a shared dashboard inside the hours both cities are at work.' },
-      { question: 'What is the sales tax rate in San Diego?', answer: 'The combined rate in the City of San Diego is 7.75%, per the CDTFA table effective 1 October 2026, checked on 11 December 2026. County voters approved a half-cent increase, Measure B, reported to start in spring 2027. Other cities in the county have higher rates. This is general information, not tax advice.' },
+      { question: 'What is the sales tax rate in San Diego?', answer: 'The combined rate in the City of San Diego is 7.75%, per the CDTFA table effective 1 October 2026, checked on 11 December 2026. Other cities in the county have higher rates. This is general information, not tax advice.' },
       { question: 'When can we talk if you are in New York?', answer: 'Any time between 9am and 3pm Pacific, which is 12pm to 6pm in New York. The gap is three hours all year, because both cities change clocks on the same dates. Requests sent after 3pm Pacific are picked up the next New York morning, which is before 9am in San Diego.' },
       { question: 'Do you have case studies from San Diego brands?', answer: 'No. We have no published result from San Diego and we will not suggest one. Our case studies are agency-wide: $2.3M in sales at 11.6x ROAS on $200K of Meta spend over a full year, and $146,184 in 27 days at 3.64x ROAS for a skincare brand. Both are linked on this page.' },
       { question: 'What size of San Diego brand do you take on?', answer: 'DTC brands that already spend at least $10K to $20K a month on ads. That level gives enough data to test 30 to 50+ new creatives a month. Pricing is quoted after the free Brand Growth Audit, and the work then follows four phases from Foundation in the first 14 days to Scale from day 90.' }
