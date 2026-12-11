@@ -3,7 +3,7 @@
 URL: https://www.brandscalinghacks.com/locations/miami
 Summary: Facebook ads and ecommerce agency for Miami DTC brands: Meta and Instagram ads, creative testing and Shopify CRO on Eastern time. Book a free audit now.
 
-[Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / Miami
+[Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / [Florida](https://www.brandscalinghacks.com/locations/florida) / Miami
 
         
         Brand Scaling is a Facebook ads and ecommerce agency for Miami [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands). We do not have a Miami office; we work with South Florida brands from New York, on the same Eastern time zone, so calls, approvals and Q4 budget changes happen in the same working day.

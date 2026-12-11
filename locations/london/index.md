@@ -3,7 +3,7 @@
 URL: https://www.brandscalinghacks.com/locations/london
 Summary: Ecommerce marketing agency London DTC brands can work with remotely from New York: Meta, TikTok and Shopify growth built for UK VAT, GDPR and Boxing Day.
 
-[Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / London and the UK
+[Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / [United Kingdom](https://www.brandscalinghacks.com/locations/united-kingdom) / London and the UK
 
         
         If you are looking for an [ecommerce marketing agency](https://www.brandscalinghacks.com/services) London founders can rely on for paid growth, here is the plain version: Brand Scaling is based in New York, at 27 W 24th Street, and we have no office or team in London. We work with UK brands remotely, and we have done it well enough to publish the result, a UK [skincare brand](https://www.brandscalinghacks.com/case-studies/skincare-beauty) that did €118,000 in its first month with us.

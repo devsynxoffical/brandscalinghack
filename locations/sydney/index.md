@@ -3,7 +3,7 @@
 URL: https://www.brandscalinghacks.com/locations/sydney
 Summary: Ecommerce marketing agency Sydney brands can run remotely with a New York team: async reports, an early call slot, AUD pricing, GST and EOFY sale planning.
 
-[Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / Sydney and Australia
+[Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / [Australia](https://www.brandscalinghacks.com/locations/australia) / Sydney and Australia
 
         
         If you are comparing options for an [ecommerce marketing agency](https://www.brandscalinghacks.com/services) Sydney founders can trust with their ad spend, start with the time zone, because it shapes everything else. Brand Scaling is based in New York and has no office or team in Sydney or anywhere in Australia. We serve Australian brands remotely, and the working model is built around a large time gap rather than pretending it is not there.

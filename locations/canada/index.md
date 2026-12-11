@@ -144,8 +144,8 @@ Meet Gaurav on a video call. We review your ad account, creative, store and pre-
 - [Ecommerce marketing in Berlin](https://www.brandscalinghacks.com/locations/berlin)
 - [Ecommerce marketing in United Arab Emirates](https://www.brandscalinghacks.com/locations/united-arab-emirates)
 - [Ecommerce marketing in Dubai, United Arab Emirates](https://www.brandscalinghacks.com/locations/dubai)
-- [Ecommerce marketing in New York](https://www.brandscalinghacks.com/locations/new-york)
-- [Ecommerce marketing in Los Angeles](https://www.brandscalinghacks.com/locations/los-angeles)
+- [Ecommerce marketing in California](https://www.brandscalinghacks.com/locations/california)
+- [Ecommerce marketing in Texas](https://www.brandscalinghacks.com/locations/texas)
 
 ### Industries
 - [Marketing for home goods](https://www.brandscalinghacks.com/for/home-goods)

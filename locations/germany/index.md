@@ -143,10 +143,10 @@ Meet Gaurav on a video call in your afternoon. We review your ad account, creati
 ### Other markets we serve
 - [Ecommerce marketing in United Arab Emirates](https://www.brandscalinghacks.com/locations/united-arab-emirates)
 - [Ecommerce marketing in Dubai, United Arab Emirates](https://www.brandscalinghacks.com/locations/dubai)
-- [Ecommerce marketing in New York](https://www.brandscalinghacks.com/locations/new-york)
-- [Ecommerce marketing in Los Angeles](https://www.brandscalinghacks.com/locations/los-angeles)
-- [Ecommerce marketing in Miami](https://www.brandscalinghacks.com/locations/miami)
-- [Ecommerce marketing in Austin](https://www.brandscalinghacks.com/locations/austin)
+- [Ecommerce marketing in California](https://www.brandscalinghacks.com/locations/california)
+- [Ecommerce marketing in Texas](https://www.brandscalinghacks.com/locations/texas)
+- [Ecommerce marketing in Florida](https://www.brandscalinghacks.com/locations/florida)
+- [Ecommerce marketing in New York State](https://www.brandscalinghacks.com/locations/new-york-state)
 
 ### Industries
 - [Marketing for consumer electronics](https://www.brandscalinghacks.com/for/electronics)

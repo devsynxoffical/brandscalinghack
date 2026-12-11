@@ -179,8 +179,8 @@ Book a free audit with Gaurav. We review your ad account, creative, Shopify Plus
 ### Markets we serve
 - [Ecommerce marketing in United Arab Emirates](https://www.brandscalinghacks.com/locations/united-arab-emirates)
 - [Ecommerce marketing in Dubai, United Arab Emirates](https://www.brandscalinghacks.com/locations/dubai)
-- [Ecommerce marketing in New York](https://www.brandscalinghacks.com/locations/new-york)
-- [Ecommerce marketing in Los Angeles](https://www.brandscalinghacks.com/locations/los-angeles)
+- [Ecommerce marketing in California](https://www.brandscalinghacks.com/locations/california)
+- [Ecommerce marketing in Texas](https://www.brandscalinghacks.com/locations/texas)
 
 ### Free tools
 - [CTR Calculator](https://www.brandscalinghacks.com/tools/ctr-calculator)

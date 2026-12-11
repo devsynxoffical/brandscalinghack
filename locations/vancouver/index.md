@@ -3,7 +3,7 @@
 URL: https://www.brandscalinghacks.com/locations/vancouver
 Summary: Ecommerce marketing agency Vancouver DTC brands can work with remotely from New York: live calls on Pacific time, B.C. PST and GST, and B.C. holidays.
 
-[Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / Vancouver and British Columbia
+[Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / [Canada](https://www.brandscalinghacks.com/locations/canada) / Vancouver and British Columbia
 
         
         If you are searching for an [ecommerce marketing agency](https://www.brandscalinghacks.com/services) Vancouver founders can work with in real time, here is the plain version. Brand Scaling has one office, at 27 W 24th Street, Suite 702, New York. We have no office, team or meetings in Vancouver or anywhere in British Columbia. We work remotely, and we have no published result from a Canadian client yet, so the proof on this page is agency-wide.
@@ -143,9 +143,9 @@ Meet Gaurav on a video call before lunch your time. We review your ad account, c
 - [Ecommerce marketing in Berlin](https://www.brandscalinghacks.com/locations/berlin)
 - [Ecommerce marketing in United Arab Emirates](https://www.brandscalinghacks.com/locations/united-arab-emirates)
 - [Ecommerce marketing in Dubai, United Arab Emirates](https://www.brandscalinghacks.com/locations/dubai)
-- [Ecommerce marketing in New York](https://www.brandscalinghacks.com/locations/new-york)
-- [Ecommerce marketing in Los Angeles](https://www.brandscalinghacks.com/locations/los-angeles)
-- [Ecommerce marketing in Miami](https://www.brandscalinghacks.com/locations/miami)
+- [Ecommerce marketing in California](https://www.brandscalinghacks.com/locations/california)
+- [Ecommerce marketing in Texas](https://www.brandscalinghacks.com/locations/texas)
+- [Ecommerce marketing in Florida](https://www.brandscalinghacks.com/locations/florida)
 
 ### Industries
 - [Marketing for baby products](https://www.brandscalinghacks.com/for/baby-products)

@@ -194,10 +194,10 @@ Book a free Brand Growth Audit. We check the questions your customers ask, who g
 - [Marketing for skincare and beauty](https://www.brandscalinghacks.com/for/skincare-beauty)
 
 ### Markets we serve
-- [Ecommerce marketing in Toronto and Canada](https://www.brandscalinghacks.com/locations/toronto)
-- [Ecommerce marketing in Sydney and Australia](https://www.brandscalinghacks.com/locations/sydney)
-- [Ecommerce marketing in United Kingdom](https://www.brandscalinghacks.com/locations/united-kingdom)
-- [Ecommerce marketing in Manchester and the North West](https://www.brandscalinghacks.com/locations/manchester)
+- [Ecommerce marketing in San Diego](https://www.brandscalinghacks.com/locations/san-diego)
+- [Ecommerce marketing in Chicago](https://www.brandscalinghacks.com/locations/chicago)
+- [Ecommerce marketing in Seattle](https://www.brandscalinghacks.com/locations/seattle)
+- [Ecommerce marketing in Boston](https://www.brandscalinghacks.com/locations/boston)
 
 ### Free tools
 - [AOV Calculator](https://www.brandscalinghacks.com/tools/aov-calculator)

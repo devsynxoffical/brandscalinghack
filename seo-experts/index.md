@@ -193,10 +193,10 @@ Book a free Brand Growth Audit. We check crawling, indexing, collection pages an
 - [Marketing for outdoor brands](https://www.brandscalinghacks.com/for/outdoor)
 
 ### Markets we serve
-- [Ecommerce marketing in London and the UK](https://www.brandscalinghacks.com/locations/london)
-- [Ecommerce marketing in Toronto and Canada](https://www.brandscalinghacks.com/locations/toronto)
-- [Ecommerce marketing in Sydney and Australia](https://www.brandscalinghacks.com/locations/sydney)
-- [Ecommerce marketing in United Kingdom](https://www.brandscalinghacks.com/locations/united-kingdom)
+- [Ecommerce marketing in San Francisco](https://www.brandscalinghacks.com/locations/san-francisco)
+- [Ecommerce marketing in San Diego](https://www.brandscalinghacks.com/locations/san-diego)
+- [Ecommerce marketing in Chicago](https://www.brandscalinghacks.com/locations/chicago)
+- [Ecommerce marketing in Seattle](https://www.brandscalinghacks.com/locations/seattle)
 
 ### Free tools
 - [LTV Calculator](https://www.brandscalinghacks.com/tools/ltv-calculator)

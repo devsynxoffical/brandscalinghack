@@ -3,7 +3,7 @@
 URL: https://www.brandscalinghacks.com/locations/los-angeles
 Summary: Shopify and ecommerce agency for Los Angeles DTC brands: Meta and TikTok ads, creator content and Shopify CRO, run remotely. Book a free growth audit.
 
-[Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / Los Angeles
+[Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / [California](https://www.brandscalinghacks.com/locations/california) / Los Angeles
 
         
         Brand Scaling works as the Shopify and ecommerce agency for Los Angeles [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) that want paid growth without hiring a full in-house team. We are based in New York and work with LA brands remotely, so be clear on that from the start: there is no LA office. What you get is one team that runs Meta and [TikTok ads](https://www.brandscalinghacks.com/tiktok-ads-agency), produces the creative, and fixes the store so the traffic converts.

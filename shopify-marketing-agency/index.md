@@ -236,9 +236,9 @@ Book a free Brand Growth Audit. We review your ads, creative, store and margins,
 
 ### Markets we serve
 - [Ecommerce marketing in Dubai, United Arab Emirates](https://www.brandscalinghacks.com/locations/dubai)
-- [Ecommerce marketing in New York](https://www.brandscalinghacks.com/locations/new-york)
-- [Ecommerce marketing in Los Angeles](https://www.brandscalinghacks.com/locations/los-angeles)
-- [Ecommerce marketing in Miami](https://www.brandscalinghacks.com/locations/miami)
+- [Ecommerce marketing in California](https://www.brandscalinghacks.com/locations/california)
+- [Ecommerce marketing in Texas](https://www.brandscalinghacks.com/locations/texas)
+- [Ecommerce marketing in Florida](https://www.brandscalinghacks.com/locations/florida)
 
 ### Free tools
 - [CPC Calculator](https://www.brandscalinghacks.com/tools/cpc-calculator)

@@ -7,7 +7,7 @@ Summary: Ecommerce marketing agency locations: our New York office plus remote w
 
         
         These are the [ecommerce marketing agency](https://www.brandscalinghacks.com/services) locations we serve. Our only office is in New York, and every other market is run remotely from there, with reporting and calls scheduled around your time zone.
-Country pages cover the national rules, and city pages link back to them. Each page covers what actually changes for a DTC brand in that market: pricing with sales tax or VAT, consent rules that affect tracking, shipping expectations and the local sales calendar.
+Country pages cover the national rules, US state pages cover state sales tax and privacy rules, and city pages link back to them. Each page covers what actually changes for a DTC brand in that market: pricing with sales tax or VAT, consent rules that affect tracking, shipping expectations and the local sales calendar.
 
         
 ## Where is Brand Scaling based, and which markets do you serve?
@@ -16,29 +16,89 @@ Brand Scaling has one office, in New York at 27 W 24th Street, Suite 702. We run
         
         
         
-          Markets we serve
+          United States
           
           
           
           
-          - [Shopify Agency in New York (NYC)](https://www.brandscalinghacks.com/locations/new-york): Yes.
+          - [Ecommerce Marketing Agency California: Paid Growth for DTC Brands in the State](https://www.brandscalinghacks.com/locations/california): Yes.
+- [Ecommerce Marketing Agency Texas: Paid Growth for DTC Brands in the State](https://www.brandscalinghacks.com/locations/texas): Yes.
+- [Ecommerce Marketing Agency Florida: Paid Growth for DTC Brands in the State](https://www.brandscalinghacks.com/locations/florida): Yes.
+- [Ecommerce Marketing Agency New York State: Paid Growth for DTC Brands](https://www.brandscalinghacks.com/locations/new-york-state): Yes.
+- [Ecommerce Marketing Agency Illinois: Paid Growth for DTC Brands in the State](https://www.brandscalinghacks.com/locations/illinois): Yes.
+- [Shopify Agency in New York (NYC)](https://www.brandscalinghacks.com/locations/new-york): Yes.
 - [Shopify and Ecommerce Agency in Los Angeles](https://www.brandscalinghacks.com/locations/los-angeles): Yes.
 - [Facebook Ads and Ecommerce Agency in Miami](https://www.brandscalinghacks.com/locations/miami): Brand Scaling runs Facebook and Instagram ads for Miami DTC brands, remotely from our New York office on the same Eastern time zone.
 - [Shopify and Facebook Ads Agency in Austin](https://www.brandscalinghacks.com/locations/austin): Brand Scaling works with Austin DTC brands remotely from New York, one hour ahead of Central time.
 - [Shopify and Facebook Ads Agency in Dallas](https://www.brandscalinghacks.com/locations/dallas): Brand Scaling runs Facebook and Instagram ads, Google Shopping and Shopify CRO for Dallas and DFW DTC brands, remotely from New York.
+- [Ecommerce Marketing Agency San Francisco: Paid Growth Run From New York](https://www.brandscalinghacks.com/locations/san-francisco): No.
+- [Ecommerce Marketing Agency San Diego Brands Can Work With Remotely](https://www.brandscalinghacks.com/locations/san-diego): Yes, remotely.
+- [Ecommerce Marketing Agency Chicago: One Hour From Our New York Desk](https://www.brandscalinghacks.com/locations/chicago): Brand Scaling works with Chicago DTC brands remotely from New York.
+- [Ecommerce Marketing Agency Seattle Brands Can Work With Remotely](https://www.brandscalinghacks.com/locations/seattle): Brand Scaling works with Seattle DTC brands remotely from New York.
+- [Ecommerce Marketing Agency Boston: Same Time Zone, Run From New York](https://www.brandscalinghacks.com/locations/boston): Brand Scaling works with Boston DTC brands remotely from its New York office.
+- [Shopify Agency Atlanta DTC Brands Use for Paid Growth](https://www.brandscalinghacks.com/locations/atlanta): Brand Scaling is a New York agency that works with Atlanta Shopify brands remotely.
+
+          
+        
+          United Kingdom
+          
+          
+          
+          
+          - [Ecommerce Marketing Agency UK: Paid Growth for British DTC Brands](https://www.brandscalinghacks.com/locations/united-kingdom): Yes.
 - [Ecommerce Marketing Agency London: Paid Growth for UK DTC Brands](https://www.brandscalinghacks.com/locations/london): Yes.
-- [Ecommerce Marketing Agency Toronto: Growth for Canadian DTC Brands](https://www.brandscalinghacks.com/locations/toronto): Look for an agency that runs paid ads, creative and retention for Canadian buyers specifically: CAD pricing, provincial sales tax, PIPEDA and anti-spam consent, cross-border shipping and French for Quebec.
-- [Ecommerce Marketing Agency Sydney: Growth for Australian DTC Brands](https://www.brandscalinghacks.com/locations/sydney): Brand Scaling works with Australian brands remotely from New York.
-- [Ecommerce Marketing Agency UK: Paid Growth for British DTC Brands](https://www.brandscalinghacks.com/locations/united-kingdom): Yes.
 - [Ecommerce Marketing Agency Manchester: Remote Paid Growth From New York](https://www.brandscalinghacks.com/locations/manchester): No.
-- [Ecommerce Marketing Agency Australia: Remote Growth for Australian DTC Brands](https://www.brandscalinghacks.com/locations/australia): Yes, remotely.
-- [Ecommerce Marketing Agency Melbourne: Remote Paid Growth From New York](https://www.brandscalinghacks.com/locations/melbourne): No.
-- [Ecommerce Marketing Agency Canada: Paid Growth for Canadian DTC Brands](https://www.brandscalinghacks.com/locations/canada): Yes.
+- [Ecommerce Marketing Agency Birmingham: Remote Paid Growth for Brands in England](https://www.brandscalinghacks.com/locations/birmingham): No.
+- [Ecommerce Marketing Agency Leeds: Remote Paid Growth From New York](https://www.brandscalinghacks.com/locations/leeds): No.
+
+          
+        
+          Canada
+          
+          
+          
+          
+          - [Ecommerce Marketing Agency Canada: Paid Growth for Canadian DTC Brands](https://www.brandscalinghacks.com/locations/canada): Yes.
+- [Ecommerce Marketing Agency Toronto: Growth for Canadian DTC Brands](https://www.brandscalinghacks.com/locations/toronto): Look for an agency that runs paid ads, creative and retention for Canadian buyers specifically: CAD pricing, provincial sales tax, PIPEDA and anti-spam consent, cross-border shipping and French for Quebec.
 - [Ecommerce Marketing Agency Vancouver: Paid Growth on Pacific Time](https://www.brandscalinghacks.com/locations/vancouver): Remotely, with most of the working day shared.
-- [Ecommerce Marketing Agency Germany: Paid Growth, Run in English from New York](https://www.brandscalinghacks.com/locations/germany): Yes, in English.
+- [Ecommerce Marketing Agency Montreal: Paid Growth on the Same Clock as New York](https://www.brandscalinghacks.com/locations/montreal): Remotely, in English, on the same clock.
+- [Ecommerce Marketing Agency Calgary: Paid Growth on Alberta Time](https://www.brandscalinghacks.com/locations/calgary): Remotely, with almost the whole working day shared.
+
+          
+        
+          Australia
+          
+          
+          
+          
+          - [Ecommerce Marketing Agency Australia: Remote Growth for Australian DTC Brands](https://www.brandscalinghacks.com/locations/australia): Yes, remotely.
+- [Ecommerce Marketing Agency Sydney: Growth for Australian DTC Brands](https://www.brandscalinghacks.com/locations/sydney): Brand Scaling works with Australian brands remotely from New York.
+- [Ecommerce Marketing Agency Melbourne: Remote Paid Growth From New York](https://www.brandscalinghacks.com/locations/melbourne): No.
+- [Ecommerce Marketing Agency Brisbane: Remote Paid Growth From New York](https://www.brandscalinghacks.com/locations/brisbane): No.
+- [Ecommerce Marketing Agency Perth: Remote Paid Growth From New York](https://www.brandscalinghacks.com/locations/perth): No.
+
+          
+        
+          Germany
+          
+          
+          
+          
+          - [Ecommerce Marketing Agency Germany: Paid Growth, Run in English from New York](https://www.brandscalinghacks.com/locations/germany): Yes, in English.
 - [Ecommerce Marketing Agency Berlin: English-Language Paid Growth from New York](https://www.brandscalinghacks.com/locations/berlin): Remotely and in English.
-- [Ecommerce Marketing Agency UAE: Paid Growth for DTC Brands in the Emirates](https://www.brandscalinghacks.com/locations/united-arab-emirates): Yes, with clear limits.
+- [Ecommerce Marketing Agency Munich: English-Language Paid Growth from New York](https://www.brandscalinghacks.com/locations/munich): Remotely and in English.
+- [Ecommerce Marketing Agency Hamburg: Paid Growth in English, Run from New York](https://www.brandscalinghacks.com/locations/hamburg): Yes, remotely and in English.
+
+          
+        
+          United Arab Emirates
+          
+          
+          
+          
+          - [Ecommerce Marketing Agency UAE: Paid Growth for DTC Brands in the Emirates](https://www.brandscalinghacks.com/locations/united-arab-emirates): Yes, with clear limits.
 - [Ecommerce Marketing Agency Dubai: Remote Paid Growth from New York](https://www.brandscalinghacks.com/locations/dubai): Remotely, and mostly in writing.
+- [Ecommerce Marketing Agency Abu Dhabi: Remote Paid Growth, Run from New York](https://www.brandscalinghacks.com/locations/abu-dhabi): Remotely, in English, and mostly in writing.
 
           
         

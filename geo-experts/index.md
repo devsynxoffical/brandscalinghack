@@ -193,10 +193,10 @@ Book a free Brand Growth Audit. We run buyer prompts in ChatGPT, Perplexity, Cop
 - [Marketing for fitness brands](https://www.brandscalinghacks.com/for/fitness)
 
 ### Markets we serve
-- [Ecommerce marketing in Sydney and Australia](https://www.brandscalinghacks.com/locations/sydney)
-- [Ecommerce marketing in United Kingdom](https://www.brandscalinghacks.com/locations/united-kingdom)
-- [Ecommerce marketing in Manchester and the North West](https://www.brandscalinghacks.com/locations/manchester)
-- [Ecommerce marketing in Australia](https://www.brandscalinghacks.com/locations/australia)
+- [Ecommerce marketing in Chicago](https://www.brandscalinghacks.com/locations/chicago)
+- [Ecommerce marketing in Seattle](https://www.brandscalinghacks.com/locations/seattle)
+- [Ecommerce marketing in Boston](https://www.brandscalinghacks.com/locations/boston)
+- [Ecommerce marketing in Atlanta](https://www.brandscalinghacks.com/locations/atlanta)
 
 ### Free tools
 - [Facebook Ads Budget Calculator](https://www.brandscalinghacks.com/tools/meta-ads-budget-calculator)

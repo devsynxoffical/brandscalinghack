@@ -3,7 +3,7 @@
 URL: https://www.brandscalinghacks.com/locations/dallas
 Summary: Shopify and Facebook ads agency for Dallas and DFW DTC brands: Meta ads, creative testing, Google Shopping and Shopify CRO. Book a free Brand Growth Audit.
 
-[Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / Dallas
+[Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / [Texas](https://www.brandscalinghacks.com/locations/texas) / Dallas
 
         
         Brand Scaling is a Shopify and Facebook ads agency for Dallas and Dallas-Fort Worth [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands). There is no Dallas office: we work with Texas brands remotely from New York, one hour ahead of Central time, with weekly calls and a shared reporting dashboard.

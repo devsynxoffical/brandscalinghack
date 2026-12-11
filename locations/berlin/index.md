@@ -3,7 +3,7 @@
 URL: https://www.brandscalinghacks.com/locations/berlin
 Summary: Ecommerce marketing agency Berlin DTC teams can work with in English, remotely from New York: afternoon calls, Berlin holidays and one clear split of work.
 
-[Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / Berlin
+[Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / [Germany](https://www.brandscalinghacks.com/locations/germany) / Berlin
 
         
         If you are searching for an [ecommerce marketing agency](https://www.brandscalinghacks.com/services) Berlin teams can work with in English, here is the plain version. Brand Scaling has one office, at 27 W 24th Street, Suite 702, New York. We have no office, team or meetings in Berlin or anywhere in Germany. We work remotely, in English, and we have no published result from a German client yet, so the proof on this page is agency-wide.
@@ -140,11 +140,11 @@ Meet Gaurav on a video call, in English, between 3pm and 6pm your time. We revie
 
 ### Other markets we serve
 - [Ecommerce marketing in Dubai, United Arab Emirates](https://www.brandscalinghacks.com/locations/dubai)
-- [Ecommerce marketing in New York](https://www.brandscalinghacks.com/locations/new-york)
-- [Ecommerce marketing in Los Angeles](https://www.brandscalinghacks.com/locations/los-angeles)
-- [Ecommerce marketing in Miami](https://www.brandscalinghacks.com/locations/miami)
-- [Ecommerce marketing in Austin](https://www.brandscalinghacks.com/locations/austin)
-- [Ecommerce marketing in Dallas](https://www.brandscalinghacks.com/locations/dallas)
+- [Ecommerce marketing in California](https://www.brandscalinghacks.com/locations/california)
+- [Ecommerce marketing in Texas](https://www.brandscalinghacks.com/locations/texas)
+- [Ecommerce marketing in Florida](https://www.brandscalinghacks.com/locations/florida)
+- [Ecommerce marketing in New York State](https://www.brandscalinghacks.com/locations/new-york-state)
+- [Ecommerce marketing in Illinois](https://www.brandscalinghacks.com/locations/illinois)
 
 ### Industries
 - [Marketing for skincare and beauty](https://www.brandscalinghacks.com/for/skincare-beauty)

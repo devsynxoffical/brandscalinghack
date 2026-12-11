@@ -3,7 +3,7 @@
 URL: https://www.brandscalinghacks.com/locations/austin
 Summary: Shopify and Facebook ads agency for Austin DTC brands: Meta and TikTok ads, creative and Shopify CRO, run remotely on Central time. Book a free audit.
 
-[Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / Austin
+[Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / [Texas](https://www.brandscalinghacks.com/locations/texas) / Austin
 
         
         Brand Scaling is a Shopify and Facebook ads agency for Austin [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) that have found product-market fit and now need paid growth that stays profitable. We have no Austin office; we work with Texas brands remotely from New York, and the one-hour time difference means calls and approvals fit easily in the same working day.

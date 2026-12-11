@@ -157,10 +157,10 @@ Book a free Brand Growth Audit. We review your ads, creative and margins, set yo
 - [Marketing for outdoor brands](https://www.brandscalinghacks.com/for/outdoor)
 
 ### Markets we serve
-- [Ecommerce marketing in New York](https://www.brandscalinghacks.com/locations/new-york)
-- [Ecommerce marketing in Los Angeles](https://www.brandscalinghacks.com/locations/los-angeles)
-- [Ecommerce marketing in Miami](https://www.brandscalinghacks.com/locations/miami)
-- [Ecommerce marketing in Austin](https://www.brandscalinghacks.com/locations/austin)
+- [Ecommerce marketing in California](https://www.brandscalinghacks.com/locations/california)
+- [Ecommerce marketing in Texas](https://www.brandscalinghacks.com/locations/texas)
+- [Ecommerce marketing in Florida](https://www.brandscalinghacks.com/locations/florida)
+- [Ecommerce marketing in New York State](https://www.brandscalinghacks.com/locations/new-york-state)
 
 ### Free tools
 - [Stripe Fee Calculator](https://www.brandscalinghacks.com/tools/stripe-fee-calculator)

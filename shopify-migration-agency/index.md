@@ -138,10 +138,10 @@ Book a free Brand Growth Audit. We review your store, traffic and tracking and t
 - [Marketing for skincare and beauty](https://www.brandscalinghacks.com/for/skincare-beauty)
 
 ### Markets we serve
-- [Ecommerce marketing in Los Angeles](https://www.brandscalinghacks.com/locations/los-angeles)
-- [Ecommerce marketing in Miami](https://www.brandscalinghacks.com/locations/miami)
-- [Ecommerce marketing in Austin](https://www.brandscalinghacks.com/locations/austin)
-- [Ecommerce marketing in Dallas](https://www.brandscalinghacks.com/locations/dallas)
+- [Ecommerce marketing in Texas](https://www.brandscalinghacks.com/locations/texas)
+- [Ecommerce marketing in Florida](https://www.brandscalinghacks.com/locations/florida)
+- [Ecommerce marketing in New York State](https://www.brandscalinghacks.com/locations/new-york-state)
+- [Ecommerce marketing in Illinois](https://www.brandscalinghacks.com/locations/illinois)
 
 ### Free tools
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)

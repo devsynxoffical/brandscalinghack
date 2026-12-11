@@ -146,12 +146,12 @@ Meet Gaurav on a video call at the end of your working day. We review your ad ac
 ## Explore more
 
 ### Other markets we serve
-- [Ecommerce marketing in New York](https://www.brandscalinghacks.com/locations/new-york)
-- [Ecommerce marketing in Los Angeles](https://www.brandscalinghacks.com/locations/los-angeles)
-- [Ecommerce marketing in Miami](https://www.brandscalinghacks.com/locations/miami)
-- [Ecommerce marketing in Austin](https://www.brandscalinghacks.com/locations/austin)
-- [Ecommerce marketing in Dallas](https://www.brandscalinghacks.com/locations/dallas)
-- [Ecommerce marketing in London and the UK](https://www.brandscalinghacks.com/locations/london)
+- [Ecommerce marketing in California](https://www.brandscalinghacks.com/locations/california)
+- [Ecommerce marketing in Texas](https://www.brandscalinghacks.com/locations/texas)
+- [Ecommerce marketing in Florida](https://www.brandscalinghacks.com/locations/florida)
+- [Ecommerce marketing in New York State](https://www.brandscalinghacks.com/locations/new-york-state)
+- [Ecommerce marketing in Illinois](https://www.brandscalinghacks.com/locations/illinois)
+- [Ecommerce marketing in San Francisco](https://www.brandscalinghacks.com/locations/san-francisco)
 
 ### Industries
 - [Marketing for apparel and fashion](https://www.brandscalinghacks.com/for/apparel-fashion)

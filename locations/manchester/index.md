@@ -3,7 +3,7 @@
 URL: https://www.brandscalinghacks.com/locations/manchester
 Summary: Ecommerce marketing agency Manchester brands can work with remotely from New York: afternoon calls, England bank holiday planning and North West dispatch.
 
-[Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / Manchester and the North West
+[Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / [United Kingdom](https://www.brandscalinghacks.com/locations/united-kingdom) / Manchester and the North West
 
         
         If you want an [ecommerce marketing agency](https://www.brandscalinghacks.com/services) Manchester founders can meet for coffee, we are not it. Brand Scaling's only office is at 27 W 24th Street, Suite 702, New York. We have no office, no staff and no meetings in Manchester or anywhere in the UK. We work with Manchester brands remotely, over video, in English.

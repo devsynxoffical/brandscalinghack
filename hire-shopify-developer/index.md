@@ -153,10 +153,10 @@ Book a free Brand Growth Audit. We review your store and ads and scope the devel
 - [Marketing for health and wellness](https://www.brandscalinghacks.com/for/health-wellness)
 
 ### Markets we serve
-- [Ecommerce marketing in Austin](https://www.brandscalinghacks.com/locations/austin)
-- [Ecommerce marketing in Dallas](https://www.brandscalinghacks.com/locations/dallas)
-- [Ecommerce marketing in London and the UK](https://www.brandscalinghacks.com/locations/london)
-- [Ecommerce marketing in Toronto and Canada](https://www.brandscalinghacks.com/locations/toronto)
+- [Ecommerce marketing in New York State](https://www.brandscalinghacks.com/locations/new-york-state)
+- [Ecommerce marketing in Illinois](https://www.brandscalinghacks.com/locations/illinois)
+- [Ecommerce marketing in San Francisco](https://www.brandscalinghacks.com/locations/san-francisco)
+- [Ecommerce marketing in San Diego](https://www.brandscalinghacks.com/locations/san-diego)
 
 ### Free tools
 - [MER Calculator](https://www.brandscalinghacks.com/tools/mer-calculator)

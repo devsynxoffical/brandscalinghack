@@ -164,7 +164,7 @@ Book a free Brand Growth Audit. We will calculate your break-even ROAS, review t
 - [Ecommerce marketing in Berlin](https://www.brandscalinghacks.com/locations/berlin)
 - [Ecommerce marketing in United Arab Emirates](https://www.brandscalinghacks.com/locations/united-arab-emirates)
 - [Ecommerce marketing in Dubai, United Arab Emirates](https://www.brandscalinghacks.com/locations/dubai)
-- [Ecommerce marketing in New York](https://www.brandscalinghacks.com/locations/new-york)
+- [Ecommerce marketing in California](https://www.brandscalinghacks.com/locations/california)
 
 ### Free tools
 - [Etsy Fee Calculator](https://www.brandscalinghacks.com/tools/etsy-fee-calculator)

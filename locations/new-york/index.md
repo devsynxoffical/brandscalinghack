@@ -3,7 +3,7 @@
 URL: https://www.brandscalinghacks.com/locations/new-york
 Summary: Shopify agency in New York for DTC brands: Meta and TikTok ads, creative and Shopify CRO from our Manhattan office. Book your free Brand Growth Audit.
 
-[Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / New York Office
+[Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / [New York State](https://www.brandscalinghacks.com/locations/new-york-state) / New York Office
 
         
         Brand Scaling is a [Shopify agency](https://www.brandscalinghacks.com/shopify-agency) in New York for [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) that already sell and want to scale profitably. We run paid acquisition on Meta, TikTok and Google, produce the ad creative, and improve the Shopify store so paid traffic converts. Our partners usually do about $20K to $2M+ a month in revenue and spend at least $10,000 to $20,000 a month on ads. The fee is quoted after a free [Brand Growth Audit](https://www.brandscalinghacks.com/book), so you see the plan before you commit.

@@ -3,7 +3,7 @@
 URL: https://www.brandscalinghacks.com/locations/toronto
 Summary: An ecommerce marketing agency Toronto brands work with on Eastern time: Meta, TikTok and Shopify growth for CAD pricing, sales tax and Quebec French.
 
-[Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / Toronto and Canada
+[Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / [Canada](https://www.brandscalinghacks.com/locations/canada) / Toronto and Canada
 
         
         Searching for an [ecommerce marketing agency](https://www.brandscalinghacks.com/services) Toronto teams can work with day to day usually means you want someone who keeps your hours and understands Canadian buyers. Brand Scaling is a New York agency with no Toronto office or local team. We serve Canadian brands remotely, and because Toronto and New York share Eastern time, it rarely feels remote: we work the same hours you do.

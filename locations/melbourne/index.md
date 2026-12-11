@@ -3,7 +3,7 @@
 URL: https://www.brandscalinghacks.com/locations/melbourne
 Summary: Ecommerce marketing agency Melbourne brands can work with remotely from New York: morning calls, Victorian public holidays and honest delivery promises.
 
-[Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / Melbourne and Victoria
+[Home](https://www.brandscalinghacks.com/) / [Locations](https://www.brandscalinghacks.com/locations) / [Australia](https://www.brandscalinghacks.com/locations/australia) / Melbourne and Victoria
 
         
         If you want an [ecommerce marketing agency](https://www.brandscalinghacks.com/services) Melbourne based, with people you can meet in the CBD, we are the wrong choice. Brand Scaling's only office is at 27 W 24th Street, Suite 702, New York. We have no office, staff or meetings in Melbourne or anywhere in Australia, and we have no published result from an Australian brand yet. We work with Melbourne brands remotely, in English.
@@ -148,7 +148,7 @@ Meet Gaurav on a video call in the Melbourne morning. We review your ad account,
 - [Ecommerce marketing in Berlin](https://www.brandscalinghacks.com/locations/berlin)
 - [Ecommerce marketing in United Arab Emirates](https://www.brandscalinghacks.com/locations/united-arab-emirates)
 - [Ecommerce marketing in Dubai, United Arab Emirates](https://www.brandscalinghacks.com/locations/dubai)
-- [Ecommerce marketing in New York](https://www.brandscalinghacks.com/locations/new-york)
+- [Ecommerce marketing in California](https://www.brandscalinghacks.com/locations/california)
 
 ### Industries
 - [Marketing for luxury and premium](https://www.brandscalinghacks.com/for/luxury)

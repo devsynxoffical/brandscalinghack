@@ -135,10 +135,10 @@ Book a free Brand Growth Audit. We review your store and ads and show which page
 - [Marketing for home goods](https://www.brandscalinghacks.com/for/home-goods)
 
 ### Markets we serve
-- [Ecommerce marketing in Dallas](https://www.brandscalinghacks.com/locations/dallas)
-- [Ecommerce marketing in London and the UK](https://www.brandscalinghacks.com/locations/london)
-- [Ecommerce marketing in Toronto and Canada](https://www.brandscalinghacks.com/locations/toronto)
-- [Ecommerce marketing in Sydney and Australia](https://www.brandscalinghacks.com/locations/sydney)
+- [Ecommerce marketing in Illinois](https://www.brandscalinghacks.com/locations/illinois)
+- [Ecommerce marketing in San Francisco](https://www.brandscalinghacks.com/locations/san-francisco)
+- [Ecommerce marketing in San Diego](https://www.brandscalinghacks.com/locations/san-diego)
+- [Ecommerce marketing in Chicago](https://www.brandscalinghacks.com/locations/chicago)
 
 ### Free tools
 - [CAC Calculator](https://www.brandscalinghacks.com/tools/cac-calculator)
