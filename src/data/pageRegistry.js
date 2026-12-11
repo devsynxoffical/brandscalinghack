@@ -60,7 +60,9 @@ const LEAF_PAGES = [...LEAF_PAGES_RAW.filter((p) => !(p.kind === 'glossary' && p
   .map((p) => ({ ...p, related: [...new Set((p.related || []).map(mapGlossaryHref))].filter((h) => h !== p.path) }));
 
 const byKind = (kind) => LEAF_PAGES.filter((p) => p.kind === kind);
-const card = (p) => ({ href: p.path, title: p.term ? `${p.term.name}${p.term.alternateName && p.term.alternateName !== p.term.name ? ` (${p.term.alternateName})` : ''}` : p.h1, text: p.term ? p.term.shortDefinition : p.quickAnswer.answer.split(/(?<=\.)\s/)[0] });
+// First sentence of an answer; when it is only a word or two ("Yes."), the next sentence is added
+const firstSentences = (t) => { const parts = String(t || '').split(/(?<=\.)\s/); return parts[0].length < 25 && parts[1] ? `${parts[0]} ${parts[1]}` : parts[0]; };
+const card = (p) => ({ href: p.path, title: p.term ? `${p.term.name}${p.term.alternateName && p.term.alternateName !== p.term.name ? ` (${p.term.alternateName})` : ''}` : p.h1, text: p.term ? p.term.shortDefinition : firstSentences(p.quickAnswer.answer) });
 
 /* -------------------------------------------------------------------------- */
 /* Hubs                                                                        */
@@ -324,12 +326,13 @@ const hubWithChildren = (h) => {
   if (h.childKind === 'location') {
     const GROUPS = [['US', 'United States'], ['GB', 'United Kingdom'], ['CA', 'Canada'], ['AU', 'Australia'], ['DE', 'Germany'], ['AE', 'United Arab Emirates']];
     const rank = (p) => (p.location?.state ? 1 : p.location?.city ? 2 : 0);
+    const locCard = (p) => ({ href: p.path, title: p.titleTag.replace(/\s*\|\s*Brand Scaling$/, ''), text: p.metaDescription });
     const sections = GROUPS.map(([code, name]) => ({
       id: `market-${code.toLowerCase()}`,
       h2: name,
-      cards: children.filter((c) => (c.location?.country || 'US') === code).sort((x, y) => rank(x) - rank(y)).map(card)
+      cards: children.filter((c) => (c.location?.country || 'US') === code).sort((x, y) => rank(x) - rank(y)).map(locCard)
     })).filter((sec) => sec.cards.length);
-    return { ...h, published: CONTENT_PUBLISHED, updated: HUB_UPDATED[h.path] || CONTENT_PUBLISHED, children: children.map(card), sections: [...sections, ...h.sections] };
+    return { ...h, published: CONTENT_PUBLISHED, updated: HUB_UPDATED[h.path] || CONTENT_PUBLISHED, children: children.map(locCard), sections: [...sections, ...h.sections] };
   }
   // extraLinksFirst: the hub leads with its extra link (on /tools, the main ROAS calculator,
   // so the hub stops competing with /roas-calculator for "roas calculator ecommerce")
