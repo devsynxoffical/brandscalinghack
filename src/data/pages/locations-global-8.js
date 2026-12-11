@@ -27,7 +27,9 @@ This page covers what is specific to Munich and Bavaria: the hours we share, the
         h2: 'Munich and New York: the gap, week by week in 2027',
         content: `Munich is six hours ahead of New York for most of the year. When New York opens at 9am, it is 3pm in Munich. That leaves about three shared hours on a normal working day, and we use them for the weekly call, creative reviews and budget decisions. Everything else is written, so your team is never waiting on a meeting.
 
-The gap is not constant. The US and the EU change their clocks on different Sundays, so for a few weeks each year Munich is only five hours ahead. In 2027 the US moves on 14 March and 7 November, and the EU moves on 28 March and 31 October. We reschedule recurring calls in those weeks so the slot in your calendar stays where it is.`,
+The gap is not constant. The US and the EU change their clocks on different Sundays, so for a few weeks each year Munich is only five hours ahead. In 2027 the US moves on 14 March and 7 November, and the EU moves on 28 March and 31 October. We reschedule recurring calls in those weeks so the slot in your calendar stays where it is.
+
+The written side carries most of the work. Our team is in the account through your evening, so launches and budget changes are live before Munich wakes up. A report on spend, revenue, MER and creative results is in your inbox each morning. Anything you send before lunch is answered at 3pm, when New York starts.`,
         table: {
           headers: ['Period in 2027', 'Munich is ahead of New York by', '9am in New York is'],
           rows: [
