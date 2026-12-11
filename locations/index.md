@@ -21,22 +21,22 @@ Brand Scaling has one office, in New York at 27 W 24th Street, Suite 702. We run
           
           
           
-          - [Ecommerce Marketing Agency California: Paid Growth for DTC Brands in the State](https://www.brandscalinghacks.com/locations/california): Yes.
-- [Ecommerce Marketing Agency Texas: Paid Growth for DTC Brands in the State](https://www.brandscalinghacks.com/locations/texas): Yes.
-- [Ecommerce Marketing Agency Florida: Paid Growth for DTC Brands in the State](https://www.brandscalinghacks.com/locations/florida): Yes.
-- [Ecommerce Marketing Agency New York State: Paid Growth for DTC Brands](https://www.brandscalinghacks.com/locations/new-york-state): Yes.
-- [Ecommerce Marketing Agency Illinois: Paid Growth for DTC Brands in the State](https://www.brandscalinghacks.com/locations/illinois): Yes.
-- [Shopify Agency in New York (NYC)](https://www.brandscalinghacks.com/locations/new-york): Yes.
-- [Shopify and Ecommerce Agency in Los Angeles](https://www.brandscalinghacks.com/locations/los-angeles): Yes.
-- [Facebook Ads and Ecommerce Agency in Miami](https://www.brandscalinghacks.com/locations/miami): Brand Scaling runs Facebook and Instagram ads for Miami DTC brands, remotely from our New York office on the same Eastern time zone.
-- [Shopify and Facebook Ads Agency in Austin](https://www.brandscalinghacks.com/locations/austin): Brand Scaling works with Austin DTC brands remotely from New York, one hour ahead of Central time.
-- [Shopify and Facebook Ads Agency in Dallas](https://www.brandscalinghacks.com/locations/dallas): Brand Scaling runs Facebook and Instagram ads, Google Shopping and Shopify CRO for Dallas and DFW DTC brands, remotely from New York.
-- [Ecommerce Marketing Agency San Francisco: Paid Growth Run From New York](https://www.brandscalinghacks.com/locations/san-francisco): No.
-- [Ecommerce Marketing Agency San Diego Brands Can Work With Remotely](https://www.brandscalinghacks.com/locations/san-diego): Yes, remotely.
-- [Ecommerce Marketing Agency Chicago: One Hour From Our New York Desk](https://www.brandscalinghacks.com/locations/chicago): Brand Scaling works with Chicago DTC brands remotely from New York.
-- [Ecommerce Marketing Agency Seattle Brands Can Work With Remotely](https://www.brandscalinghacks.com/locations/seattle): Brand Scaling works with Seattle DTC brands remotely from New York.
-- [Ecommerce Marketing Agency Boston: Same Time Zone, Run From New York](https://www.brandscalinghacks.com/locations/boston): Brand Scaling works with Boston DTC brands remotely from its New York office.
-- [Shopify Agency Atlanta DTC Brands Use for Paid Growth](https://www.brandscalinghacks.com/locations/atlanta): Brand Scaling is a New York agency that works with Atlanta Shopify brands remotely.
+          - [Ecommerce Marketing Agency California](https://www.brandscalinghacks.com/locations/california): Ecommerce marketing agency California brands hire remotely from New York: Meta, TikTok and Shopify growth planned around 7.25% sales tax and the CCPA.
+- [Ecommerce Marketing Agency Texas](https://www.brandscalinghacks.com/locations/texas): Ecommerce marketing agency Texas brands hire remotely from New York: Meta, TikTok and Shopify growth planned around 6.25% sales tax and the tax holiday.
+- [Ecommerce Marketing Agency Florida](https://www.brandscalinghacks.com/locations/florida): Ecommerce marketing agency Florida brands hire remotely from New York: Meta, TikTok and Shopify growth planned around 6% sales tax and state tax holidays.
+- [Ecommerce Marketing Agency New York State](https://www.brandscalinghacks.com/locations/new-york-state): Ecommerce marketing agency New York State brands hire from our one office in New York City: Meta, TikTok and Shopify growth, with the 4% sales tax.
+- [Ecommerce Marketing Agency Illinois](https://www.brandscalinghacks.com/locations/illinois): Ecommerce marketing agency Illinois brands hire remotely from New York: Meta, TikTok and Shopify growth planned around 6.25% sales tax and nexus rules.
+- [Shopify Agency in New York, NY (NYC)](https://www.brandscalinghacks.com/locations/new-york): Shopify agency in New York for DTC brands: Meta and TikTok ads, creative and Shopify CRO from our Manhattan office. Book your free Brand Growth Audit.
+- [Shopify and Ecommerce Agency in Los Angeles](https://www.brandscalinghacks.com/locations/los-angeles): Shopify and ecommerce agency for Los Angeles DTC brands: Meta and TikTok ads, creator content and Shopify CRO, run remotely. Book a free growth audit.
+- [Facebook Ads and Ecommerce Agency in Miami](https://www.brandscalinghacks.com/locations/miami): Facebook ads and ecommerce agency for Miami DTC brands: Meta and Instagram ads, creative testing and Shopify CRO on Eastern time. Book a free audit now.
+- [Shopify and Facebook Ads Agency in Austin](https://www.brandscalinghacks.com/locations/austin): Shopify and Facebook ads agency for Austin DTC brands: Meta and TikTok ads, creative and Shopify CRO, run remotely on Central time. Book a free audit.
+- [Shopify and Facebook Ads Agency in Dallas](https://www.brandscalinghacks.com/locations/dallas): Shopify and Facebook ads agency for Dallas and DFW DTC brands: Meta ads, creative testing, Google Shopping and Shopify CRO. Book a free Brand Growth Audit.
+- [Ecommerce Marketing Agency San Francisco](https://www.brandscalinghacks.com/locations/san-francisco): Ecommerce marketing agency San Francisco brands work with remotely from New York: six shared hours a day, the 8.625% city sales tax and a free audit.
+- [Ecommerce Marketing Agency San Diego](https://www.brandscalinghacks.com/locations/san-diego): Ecommerce marketing agency San Diego DTC brands can hire remotely: Meta ads, creative and Shopify CRO from New York, plus the 7.75% city sales tax.
+- [Ecommerce Marketing Agency Chicago](https://www.brandscalinghacks.com/locations/chicago): Ecommerce marketing agency Chicago DTC brands work with remotely from New York, one hour ahead. Covers the 10.5% Chicago sales tax and how we start.
+- [Ecommerce Marketing Agency Seattle](https://www.brandscalinghacks.com/locations/seattle): Ecommerce marketing agency for Seattle DTC brands, run remotely from New York: Meta and TikTok ads, creative and Shopify CRO. Book a free audit.
+- [Ecommerce Marketing Agency Boston](https://www.brandscalinghacks.com/locations/boston): Ecommerce marketing agency for Boston DTC brands. Same time zone as our New York office. Meta ads, creative, Shopify CRO and email. Book a free audit.
+- [Shopify Agency Atlanta for DTC Growth](https://www.brandscalinghacks.com/locations/atlanta): Shopify agency for Atlanta DTC brands, run remotely from New York on Eastern time. Shopify CRO, Meta ads, Google Shopping and creative. Book a free audit.
 
           
         
@@ -45,11 +45,11 @@ Brand Scaling has one office, in New York at 27 W 24th Street, Suite 702. We run
           
           
           
-          - [Ecommerce Marketing Agency UK: Paid Growth for British DTC Brands](https://www.brandscalinghacks.com/locations/united-kingdom): Yes.
-- [Ecommerce Marketing Agency London: Paid Growth for UK DTC Brands](https://www.brandscalinghacks.com/locations/london): Yes.
-- [Ecommerce Marketing Agency Manchester: Remote Paid Growth From New York](https://www.brandscalinghacks.com/locations/manchester): No.
-- [Ecommerce Marketing Agency Birmingham: Remote Paid Growth for Brands in England](https://www.brandscalinghacks.com/locations/birmingham): No.
-- [Ecommerce Marketing Agency Leeds: Remote Paid Growth From New York](https://www.brandscalinghacks.com/locations/leeds): No.
+          - [Ecommerce Marketing Agency UK](https://www.brandscalinghacks.com/locations/united-kingdom): Ecommerce marketing agency UK brands can hire remotely from New York: Meta, TikTok and Shopify growth planned around 20% VAT, PECR consent and GBP pricing.
+- [Ecommerce Marketing Agency London](https://www.brandscalinghacks.com/locations/london): Ecommerce marketing agency London DTC brands can work with remotely from New York: Meta, TikTok and Shopify growth built for UK VAT, GDPR and Boxing Day.
+- [Ecommerce Marketing Agency Manchester](https://www.brandscalinghacks.com/locations/manchester): Ecommerce marketing agency Manchester brands can work with remotely from New York: afternoon calls, England bank holiday planning and North West dispatch.
+- [Ecommerce Marketing Agency Birmingham UK](https://www.brandscalinghacks.com/locations/birmingham): Ecommerce marketing agency Birmingham brands in England can hire remotely from New York: afternoon calls, 2027 bank holidays and West Midlands ads.
+- [Ecommerce Marketing Agency Leeds](https://www.brandscalinghacks.com/locations/leeds): Ecommerce marketing agency Leeds brands can work with remotely from New York: a shared afternoon, England and Scotland holiday dates, West Yorkshire ads.
 
           
         
@@ -58,11 +58,11 @@ Brand Scaling has one office, in New York at 27 W 24th Street, Suite 702. We run
           
           
           
-          - [Ecommerce Marketing Agency Canada: Paid Growth for Canadian DTC Brands](https://www.brandscalinghacks.com/locations/canada): Yes.
-- [Ecommerce Marketing Agency Toronto: Growth for Canadian DTC Brands](https://www.brandscalinghacks.com/locations/toronto): Look for an agency that runs paid ads, creative and retention for Canadian buyers specifically: CAD pricing, provincial sales tax, PIPEDA and anti-spam consent, cross-border shipping and French for Quebec.
-- [Ecommerce Marketing Agency Vancouver: Paid Growth on Pacific Time](https://www.brandscalinghacks.com/locations/vancouver): Remotely, with most of the working day shared.
-- [Ecommerce Marketing Agency Montreal: Paid Growth on the Same Clock as New York](https://www.brandscalinghacks.com/locations/montreal): Remotely, in English, on the same clock.
-- [Ecommerce Marketing Agency Calgary: Paid Growth on Alberta Time](https://www.brandscalinghacks.com/locations/calgary): Remotely, with almost the whole working day shared.
+          - [Ecommerce Marketing Agency Canada](https://www.brandscalinghacks.com/locations/canada): Ecommerce marketing agency Canada DTC brands can work with remotely from New York: Meta, TikTok and Shopify growth built for CAD, GST/HST and CASL.
+- [Ecommerce Marketing Agency Toronto](https://www.brandscalinghacks.com/locations/toronto): An ecommerce marketing agency Toronto brands work with on Eastern time: Meta, TikTok and Shopify growth for CAD pricing, sales tax and Quebec French.
+- [Ecommerce Marketing Agency Vancouver](https://www.brandscalinghacks.com/locations/vancouver): Ecommerce marketing agency Vancouver DTC brands can work with remotely from New York: live calls on Pacific time, B.C. PST and GST, and B.C. holidays.
+- [Ecommerce Marketing Agency Montreal](https://www.brandscalinghacks.com/locations/montreal): Ecommerce marketing agency Montreal brands can work with remotely from New York, in English: same clock, GST plus QST, French rules and Law 25 explained.
+- [Ecommerce Marketing Agency Calgary](https://www.brandscalinghacks.com/locations/calgary): Ecommerce marketing agency Calgary brands can work with remotely from New York: one to two hours apart on Alberta Time, 5% GST only and Alberta holidays.
 
           
         
@@ -71,11 +71,11 @@ Brand Scaling has one office, in New York at 27 W 24th Street, Suite 702. We run
           
           
           
-          - [Ecommerce Marketing Agency Australia: Remote Growth for Australian DTC Brands](https://www.brandscalinghacks.com/locations/australia): Yes, remotely.
-- [Ecommerce Marketing Agency Sydney: Growth for Australian DTC Brands](https://www.brandscalinghacks.com/locations/sydney): Brand Scaling works with Australian brands remotely from New York.
-- [Ecommerce Marketing Agency Melbourne: Remote Paid Growth From New York](https://www.brandscalinghacks.com/locations/melbourne): No.
-- [Ecommerce Marketing Agency Brisbane: Remote Paid Growth From New York](https://www.brandscalinghacks.com/locations/brisbane): No.
-- [Ecommerce Marketing Agency Perth: Remote Paid Growth From New York](https://www.brandscalinghacks.com/locations/perth): No.
+          - [Ecommerce Marketing Agency Australia](https://www.brandscalinghacks.com/locations/australia): Ecommerce marketing agency Australia brands can hire remotely from New York. Meta, TikTok and Shopify growth planned around 10% GST, the Spam Act and EOFY.
+- [Ecommerce Marketing Agency Sydney](https://www.brandscalinghacks.com/locations/sydney): Ecommerce marketing agency Sydney brands can run remotely with a New York team: async reports, an early call slot, AUD pricing, GST and EOFY sale planning.
+- [Ecommerce Marketing Agency Melbourne](https://www.brandscalinghacks.com/locations/melbourne): Ecommerce marketing agency Melbourne brands can work with remotely from New York: morning calls, Victorian public holidays and honest delivery promises.
+- [Ecommerce Marketing Agency Brisbane](https://www.brandscalinghacks.com/locations/brisbane): Ecommerce marketing agency Brisbane brands can work with remotely from New York: a steady Queensland clock, morning calls and 2027 Queensland holidays.
+- [Ecommerce Marketing Agency Perth](https://www.brandscalinghacks.com/locations/perth): Ecommerce marketing agency Perth brands can work with remotely from New York: a 12 to 13 hour gap, evening calls, WA public holidays and delivery times.
 
           
         
@@ -84,10 +84,10 @@ Brand Scaling has one office, in New York at 27 W 24th Street, Suite 702. We run
           
           
           
-          - [Ecommerce Marketing Agency Germany: Paid Growth, Run in English from New York](https://www.brandscalinghacks.com/locations/germany): Yes, in English.
-- [Ecommerce Marketing Agency Berlin: English-Language Paid Growth from New York](https://www.brandscalinghacks.com/locations/berlin): Remotely and in English.
-- [Ecommerce Marketing Agency Munich: English-Language Paid Growth from New York](https://www.brandscalinghacks.com/locations/munich): Remotely and in English.
-- [Ecommerce Marketing Agency Hamburg: Paid Growth in English, Run from New York](https://www.brandscalinghacks.com/locations/hamburg): Yes, remotely and in English.
+          - [Ecommerce Marketing Agency Germany](https://www.brandscalinghacks.com/locations/germany): Ecommerce marketing agency Germany DTC brands can work with in English, remotely from New York: Meta and Shopify growth built for 19% VAT and consent.
+- [Ecommerce Marketing Agency Berlin](https://www.brandscalinghacks.com/locations/berlin): Ecommerce marketing agency Berlin DTC teams can work with in English, remotely from New York: afternoon calls, Berlin holidays and one clear split of work.
+- [Ecommerce Marketing Agency Munich](https://www.brandscalinghacks.com/locations/munich): Ecommerce marketing agency Munich DTC teams can work with in English, remotely from New York: planned around 13 Bavarian holidays and a 3pm call window.
+- [Ecommerce Marketing Agency Hamburg](https://www.brandscalinghacks.com/locations/hamburg): Ecommerce marketing agency Hamburg DTC teams can work with in English, remotely from New York: planned around Hamburg holidays and southern German ones.
 
           
         
@@ -96,9 +96,9 @@ Brand Scaling has one office, in New York at 27 W 24th Street, Suite 702. We run
           
           
           
-          - [Ecommerce Marketing Agency UAE: Paid Growth for DTC Brands in the Emirates](https://www.brandscalinghacks.com/locations/united-arab-emirates): Yes, with clear limits.
-- [Ecommerce Marketing Agency Dubai: Remote Paid Growth from New York](https://www.brandscalinghacks.com/locations/dubai): Remotely, and mostly in writing.
-- [Ecommerce Marketing Agency Abu Dhabi: Remote Paid Growth, Run from New York](https://www.brandscalinghacks.com/locations/abu-dhabi): Remotely, in English, and mostly in writing.
+          - [Ecommerce Marketing Agency UAE](https://www.brandscalinghacks.com/locations/united-arab-emirates): Ecommerce marketing agency UAE brands can hire remotely from New York: Meta, TikTok and Shopify growth, in English, built for 5% VAT, AED and Ramadan.
+- [Ecommerce Marketing Agency Dubai](https://www.brandscalinghacks.com/locations/dubai): Ecommerce marketing agency Dubai brands can hire remotely from New York: paid ads and Shopify growth planned around Dubai Shopping Festival and delivery.
+- [Ecommerce Marketing Agency Abu Dhabi](https://www.brandscalinghacks.com/locations/abu-dhabi): Ecommerce marketing agency Abu Dhabi brands can hire remotely from New York, in English: built around your licence, ADGM data rules and the time gap.
 
           
         
