@@ -94,7 +94,7 @@ Most DTC products sell across the whole UK, so the default is national targeting
       {
         id: 'birmingham-no-local-tax',
         h2: 'No city or regional sales tax',
-        content: `US founders are used to state and city sales taxes. England has none. VAT is a UK-wide tax, so a Birmingham brand uses one GBP price list and one break-even ROAS for the whole country. The rate, the rule on VAT-inclusive prices and the margin math are on the United Kingdom page at /locations/united-kingdom.`,
+        content: `US founders are used to state and city sales taxes. England has none. VAT is a UK-wide tax, so a Birmingham brand uses one GBP price list and one break-even ROAS for the whole country. The rate, the rule on VAT-inclusive prices and the margin math are on the United Kingdom page.`,
         sources: [
           { href: 'https://www.gov.uk/vat-rates', text: 'GOV.UK: VAT rates' }
         ]
@@ -228,7 +228,7 @@ Where you are based and who buys from you are separate questions. Most DTC produ
       {
         id: 'leeds-no-local-tax',
         h2: 'One price list for the whole country',
-        content: `There is no Leeds or Yorkshire sales tax. VAT is set for the UK as a whole, so a Leeds brand charges the same VAT on an order to Bradford as on one to Bristol. One GBP price list and one break-even ROAS cover the country. The VAT rate, the rule on VAT-inclusive prices and the margin math are on the United Kingdom page at /locations/united-kingdom.`,
+        content: `There is no Leeds or Yorkshire sales tax. VAT is set for the UK as a whole, so a Leeds brand charges the same VAT on an order to Bradford as on one to Bristol. One GBP price list and one break-even ROAS cover the country. The VAT rate, the rule on VAT-inclusive prices and the margin math are on the United Kingdom page.`,
         sources: [
           { href: 'https://www.gov.uk/vat-rates', text: 'GOV.UK: VAT rates' }
         ]
@@ -360,7 +360,7 @@ For each date we agree the offer and the last dispatch time in advance. A Queens
       {
         id: 'queensland-no-state-sales-tax',
         h2: 'No Queensland sales tax on top of GST',
-        content: `There is no state sales tax to add for Queensland. GST is a national tax, so a Brisbane brand uses one AUD price list and one break-even ROAS for the whole country. The GST math, the rule on showing a single total price and the thresholds for overseas sellers are on the Australia page at /locations/australia.`,
+        content: `There is no state sales tax to add for Queensland. GST is a national tax, so a Brisbane brand uses one AUD price list and one break-even ROAS for the whole country. The GST math, the rule on showing a single total price and the thresholds for overseas sellers are on the Australia page.`,
         sources: [
           { href: 'https://www.ato.gov.au/businesses-and-organisations/international-tax-for-business/gst-for-non-resident-businesses/how-australian-gst-works', text: 'ATO: How Australian GST works' }
         ]
@@ -506,7 +506,7 @@ We write the delivery promise from those published ranges and from your own disp
       {
         id: 'wa-no-state-sales-tax',
         h2: 'No WA sales tax on top of GST',
-        content: `Western Australia adds no state sales tax to online retail. GST is national, so a Perth brand uses one AUD price list and one break-even ROAS for the whole country. The GST math and the rule on showing a single total price are on the Australia page at /locations/australia.`,
+        content: `Western Australia adds no state sales tax to online retail. GST is national, so a Perth brand uses one AUD price list and one break-even ROAS for the whole country. The GST math and the rule on showing a single total price are on the Australia page.`,
         sources: [
           { href: 'https://www.ato.gov.au/businesses-and-organisations/international-tax-for-business/gst-for-non-resident-businesses/how-australian-gst-works', text: 'ATO: How Australian GST works' }
         ]
@@ -579,12 +579,9 @@ This page covers what is specific to Montreal and Quebec: the clock, the QST, th
         h2: 'Same time as New York, with one thing to watch',
         content: `Montreal and New York are on the same clock. Quebec's Legal Time Act sets Eastern Standard Time, five hours behind UTC, for the part of the province west of 63 degrees longitude, and Eastern Daylight Time from the second Sunday in March to the first Sunday in November. Those are the same change dates the US uses, so in 2027 both cities move on 14 March and 7 November. Checked on 11 December 2026.
 
-In practice there is no overlap to plan. A 9am call is 9am for both of us, and a budget decision at 4pm on a Friday is made by both teams at once.
-
-The thing to watch: in late October 2026 the Quebec government said it intends to end the twice-yearly clock change, and it had not decided whether to keep standard or daylight time. Nothing has changed in law as of 11 December 2026. If Quebec does stop changing its clocks while New York continues, the two cities would be an hour apart for part of the year. We will update this page and our call times if that happens.`,
+In practice there is no overlap to plan. A 9am call is 9am for both of us, and a budget decision at 4pm on a Friday is made by both teams at once.`,
         sources: [
           { href: 'https://www.legisquebec.gouv.qc.ca/en/document/cs/T-5.1', text: 'Légis Québec: Legal Time Act, chapter T-5.1' },
-          { href: 'https://globalnews.ca/news/12124122/quebec-government-time-change/', text: 'Global News: Quebec government says it plans to end the time change' },
           { href: 'https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst', text: 'NIST: Daylight Saving Time rules' }
         ]
       },

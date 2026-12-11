@@ -91,7 +91,7 @@ Pricing is quoted after a free Brand Growth Audit. In the audit we review your a
       },
       {
         id: 'san-francisco-proof',
-        h2: 'Results: none from San Francisco yet',
+        h2: 'Proof from our published case studies',
         content: `We have no published result from a San Francisco brand, and we will not imply one. The results we can show are agency-wide. We have managed more than $50M in Meta ad spend. One DTC brand made $2.3M in sales at 11.6x ROAS on $200K of Meta spend over a full year. One skincare brand made $146,184 in 27 days at 3.64x ROAS. Each links to the full case study below.`
       },
       {
@@ -189,7 +189,7 @@ After the audit you get a quote. If you go ahead, the work runs in four phases.`
       },
       {
         id: 'san-diego-proof',
-        h2: 'Proof, and what we cannot show',
+        h2: 'Proof from real ad accounts',
         content: `We have no published result from a San Diego brand. Saying otherwise would be invented. What we can show is agency-wide: more than $50M in Meta ad spend managed, 30 to 50+ new ad creatives produced a month, and two published case studies. One DTC brand reached $2.3M in sales at 11.6x ROAS on $200K of Meta spend over a full year. One skincare brand made $146,184 in 27 days at 3.64x ROAS.`
       },
       {

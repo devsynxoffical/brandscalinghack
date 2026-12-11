@@ -104,7 +104,7 @@ Because of the three-hour gap, a sale that starts at midnight Eastern starts at 
       },
       {
         id: 'seattle-how-we-work',
-        h2: 'What we run, and what we cannot claim',
+        h2: 'What we run for Seattle brands',
         content: `We have no published result from a Seattle or Washington brand yet. The numbers on this page are agency-wide and each links to its source.
 
 The work is the same four phases for every partner: Foundation in days 1 to 14 (tracking, offer and landing pages), Test in days 15 to 45, Optimize in days 45 to 90, and Scale from day 90. We work with brands spending at least $10K to $20K a month on ads. Pricing is quoted after a free Brand Growth Audit.`,
@@ -321,7 +321,7 @@ The order count is the part that catches DTC brands. A store with a $40 product 
       },
       {
         id: 'georgia-privacy-and-holidays',
-        h2: 'Privacy law and tax holidays: what Georgia does not have',
+        h2: 'Privacy law and tax holidays in Georgia',
         content: `Two things a brand might expect are absent in Georgia, as far as we could confirm on 11 December 2026.
 
 First, we found no comprehensive consumer privacy law in force. A bill titled the Georgia Consumer Privacy Protection Act passed the state Senate in March 2025. A May 2026 legal analysis reports that the House replaced its text with unrelated tax credit provisions, so no privacy law came out of the 2026 session. Federal rules and other states' laws still apply to a store that sells nationally, so your consent setup is usually driven by California and similar states, not by Georgia.

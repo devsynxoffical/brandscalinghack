@@ -24,15 +24,22 @@ All location pages sit in one flat folder under the `/locations` hub. Each count
 | `/locations/united-arab-emirates` | Dubai (new) |
 | United States (homepage is the country page) | New York, Los Angeles, Miami, Austin, Dallas (existing) |
 
+## Phases 2 to 4 (live 11 December 2026)
+
+| Group | Pages |
+|---|---|
+| USA states | California, Texas, Florida, New York State, Illinois |
+| USA cities | San Francisco, San Diego, Chicago, Seattle, Boston, Atlanta |
+| Second cities | Birmingham and Leeds (UK), Brisbane and Perth (AU), Montreal and Calgary (CA), Munich and Hamburg (DE), Abu Dhabi (UAE) |
+
+Structure added with this batch: the hub groups pages by country, city pages carry a parent level in breadcrumbs (country, or state in the USA), and state pages use State markup.
+
 ## Next phases
 
 Each phase ships once the pages of the phase before it are indexed in Google.
 
 | Phase | Pages |
 |---|---|
-| 2: USA states | California, Texas, Florida, New York State, Illinois |
-| 3: USA cities | San Francisco, Chicago, San Diego, Seattle, Boston, Atlanta |
-| 4: second cities | Birmingham and Leeds (UK), Brisbane and Perth (AU), Montreal and Calgary (CA), Munich and Hamburg (DE), Abu Dhabi (UAE) |
 | 5: new countries | Ireland, New Zealand, Netherlands, Singapore, Saudi Arabia |
 | 6: regions | England, Scotland, New South Wales, Victoria, Ontario, British Columbia, Bavaria |
 

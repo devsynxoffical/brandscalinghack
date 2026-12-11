@@ -305,7 +305,7 @@ Each engagement starts with a free Brand Growth Audit with Gaurav over video. Fo
     },
     intro: `If you are looking for an ecommerce marketing agency Abu Dhabi brands can hand ad spend to, you should know where we are. Brand Scaling has one office, at 27 W 24th Street, Suite 702, New York, NY 10010. We have no office, staff or meetings in Abu Dhabi or anywhere in the UAE. We work remotely, in English only, and we have no published result from an Abu Dhabi or UAE brand yet.
 
-This page covers what is specific to Abu Dhabi: the hours we share, how the emirate licenses online sellers, which data protection rules apply inside and outside ADGM, and what we could not confirm about local sale dates and customs. VAT, AED pricing, the federal data protection law and the Ramadan calendar are on our UAE page. Nothing here is legal or tax advice.`,
+This page covers what is specific to Abu Dhabi: the hours we share, how the emirate licenses online sellers, which data protection rules apply inside and outside ADGM, and how sale dates and customs differ from Dubai. VAT, AED pricing, the federal data protection law and the Ramadan calendar are on our UAE page. Nothing here is legal or tax advice.`,
     sections: [
       {
         id: 'abu-dhabi-hours',
@@ -366,8 +366,8 @@ Our part is the marketing setup, not the legal sign-off. We document which tags 
       },
       {
         id: 'abu-dhabi-unverified',
-        h2: 'What we could not confirm for Abu Dhabi',
-        content: `Two things on our Dubai page should not be copied to Abu Dhabi, and we would rather say so than guess.
+        h2: 'Sale dates and customs: where Abu Dhabi differs from Dubai',
+        content: `Two things on our Dubai page do not carry over to Abu Dhabi, so we plan them separately.
 
 The first is the retail calendar. Dubai publishes a citywide retail calendar a year ahead. We did not find an official 2027 calendar for Abu Dhabi when we checked on 11 December 2026. The Department of Culture and Tourism has run an Abu Dhabi Shopping Season in past years, but we could not confirm dates for 2027. We plan an Abu Dhabi account around the national dates on the UAE page, then add local sale periods once the organiser confirms them.
 

@@ -443,7 +443,7 @@ This page stays at state level. For Miami and its local rate, see /locations/mia
     },
     intro: `If you are searching for an ecommerce marketing agency New York State brands can work with, this is our home state, so the honest picture is simple. Brand Scaling has one office, at 27 W 24th Street, Suite 702, New York, NY 10010, in Manhattan. We have no other office anywhere in New York State, and no team or meetings based outside New York City. Brands in the rest of the state work with us remotely.
 
-The city itself has its own page at /locations/new-york, and we do not repeat it here. This page covers the state-level rules: the state sales tax and local add-ons, the clothing exemption, the threshold for sellers outside the state and the state's privacy position. Tax and privacy points here are general information, not legal or tax advice.`,
+The city itself is covered on our New York City page, and we do not repeat it here. This page covers the state-level rules: the state sales tax and local add-ons, the clothing exemption, the threshold for sellers outside the state and the state's privacy position. Tax and privacy points here are general information, not legal or tax advice.`,
     sections: [
       {
         id: 'new-york-state-sales-tax',

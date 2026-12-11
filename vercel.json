@@ -668,11 +668,6 @@
       "statusCode": 301
     },
     {
-      "source": "/locations/san-francisco",
-      "destination": "/locations",
-      "statusCode": 301
-    },
-    {
       "source": "/cases/new-dtc-client-results-last-16-days-132832-ad-spend-374103",
       "destination": "/cases/dtc-case-study-374103-in-16-days",
       "statusCode": 301
