@@ -357,6 +357,23 @@ function App() {
     }
   };
 
+  // Count every click on a WhatsApp or email link as a GA4 event, wherever the link sits on the site,
+  // so leads that leave through those channels show up next to form leads
+  useEffect(() => {
+    const onClick = (e) => {
+      const a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a || typeof window.gtag !== 'function') return;
+      const href = a.getAttribute('href') || '';
+      const method = /^https:\/\/(wa\.me|api\.whatsapp\.com)\//.test(href) ? 'whatsapp' : href.startsWith('mailto:') ? 'email' : '';
+      if (!method) return;
+      const params = { method, page_path: window.location.pathname, link_text: (a.textContent || '').trim().slice(0, 60) };
+      window.gtag('event', `${method}_click`, params);
+      window.gtag('event', 'generate_lead', params);
+    };
+    document.addEventListener('click', onClick, true);
+    return () => document.removeEventListener('click', onClick, true);
+  }, []);
+
   // Every "Book Audit" / "Book a call" button goes to the standalone booking page
   // Booking buttons (not links) open /book in the app; record them like a click on a /book link,
   // so GA4 counts every booking intent, not only the ones made through <a href="/book">
