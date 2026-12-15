@@ -531,8 +531,8 @@ export const CONTENT_INDEX = [
   {
     "path": "/compare/omnisend-vs-klaviyo",
     "kind": "comparison",
-    "titleTag": "Omnisend vs Klaviyo: Pricing and Features | Brand Scaling",
-    "metaDescription": "Omnisend vs Klaviyo compared on published pricing, features, send limits and SMS, checked on 1 December 2026, with a clear guide to which fits your store.",
+    "titleTag": "Omnisend vs Klaviyo: Pricing at 5 List Sizes Compared",
+    "metaDescription": "Omnisend vs Klaviyo pricing side by side, from $16 vs $20 a month at 500 contacts up to 10,000, plus send limits, SMS and which one fits your store.",
     "h1": "Omnisend vs Klaviyo: Which Email Platform Fits Your Store?",
     "eyebrow": "Omnisend vs Klaviyo"
   },

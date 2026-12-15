@@ -18,6 +18,15 @@ Every "done" item was deployed to main and checked (build, seo:audit, lint, brow
 
 ## Daily sessions
 
+### 15 Dec 2026 (scheduled daily run)
+Search Console, 7 to 13 Dec against 30 Nov to 6 Dec: 3,519 impressions against 2,105 (up 67%), 1 click against 3. Change log rows 58 and 59.
+- /blog/meta-ads-library: title now "Facebook Ad Library (Meta Ad Library): How to Use It Free" and a new description. Reason: 286 impressions at position 17.9 for the week, with "meta ad library" at 8.1 and "facebook ads library" at 8, and no clicks. The title now carries the exact official name and the how-to and free angle.
+- /compare/omnisend-vs-klaviyo: title now "Omnisend vs Klaviyo: Pricing at 5 List Sizes Compared" and a description that quotes the published $16 against $20 entry prices. Reason: "omnisend vs klaviyo" at position 13 with 79 impressions and no clicks; the pricing table is the strongest thing on the page.
+- Design check: 14 pages at 390px and 1366px (the 2 changed pages, /viral-creatives, /blog/performance-marketing-agency and 10 rotating sitemap pages). Clean: no overflow, broken images, script errors or extra H1s.
+- Checks: build 338 pages, SEO audit 0 problems, structured data 0 errors, lint 0 errors, no duplicate titles.
+- Watch list for coming runs: /blog/performance-marketing-agency ranks for "dtc marketing agency" and "dtc growth agency" ahead of the home page (home unlocks 16 Dec); /viral-creatives sits at 11.6 for "video ad creative scaling".
+- Needs owner: mark generate_lead, whatsapp_click, email_click and book_click as key events in GA4 so leads show by channel.
+
 ### 20 Nov 2026 (owner: implement the SEO Recovery Plan keyword strategy)
 Source: Gaurav_Sir_SEO_Recovery_Plan_20-Nov-2026.pdf and Gaurav_Sir_Keyword_Map_20-Nov-2026.csv (section 5, brandscalinghacks.com). Change log rows 8 to 11.
 - Saved the 17 brandscalinghacks keywords to docs/keyword-plan-2026-11-20.csv; the 12-hour tracker now reports each one.
