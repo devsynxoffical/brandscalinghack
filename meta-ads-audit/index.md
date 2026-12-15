@@ -214,7 +214,7 @@ Start with a call. Gaurav will review your ad account, creative, store and unit 
 
 ### Compare and research
 - [Omnisend Pricing: Plans, Costs and Limits](https://www.brandscalinghacks.com/compare/omnisend-pricing)
-- [Omnisend vs Klaviyo: Pricing and Features](https://www.brandscalinghacks.com/compare/omnisend-vs-klaviyo)
+- [Omnisend vs Klaviyo: Pricing at 5 List Sizes Compared](https://www.brandscalinghacks.com/compare/omnisend-vs-klaviyo)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

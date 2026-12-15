@@ -151,7 +151,7 @@ Book a Brand Growth Audit. Gaurav reviews your ad account, creative, store and u
 - [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 
 ### Guides
-- [Facebook Ad Library (Meta Ads Library): Find Winning Ads](https://www.brandscalinghacks.com/blog/meta-ads-library)
+- [Facebook Ad Library (Meta Ad Library): How to Use It Free](https://www.brandscalinghacks.com/blog/meta-ads-library)
 - [Meta Andromeda Explained for Ecommerce Ads](https://www.brandscalinghacks.com/blog/meta-andromeda)
 
 ---

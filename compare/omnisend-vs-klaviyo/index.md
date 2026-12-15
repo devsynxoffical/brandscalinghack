@@ -1,7 +1,7 @@
 # Omnisend vs Klaviyo: Which Email Platform Fits Your Store?
 
 URL: https://www.brandscalinghacks.com/compare/omnisend-vs-klaviyo
-Summary: Omnisend vs Klaviyo compared on published pricing, features, send limits and SMS, checked on 1 December 2026, with a clear guide to which fits your store.
+Summary: Omnisend vs Klaviyo pricing side by side, from $16 vs $20 a month at 500 contacts up to 10,000, plus send limits, SMS and which one fits your store.
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / Omnisend vs Klaviyo
 

@@ -155,7 +155,7 @@ When a product sells steadily and you can forecast demand, holding inventory or 
 - [Marketing for consumer electronics](https://www.brandscalinghacks.com/for/electronics)
 
 ### Compare and research
-- [Omnisend vs Klaviyo: Pricing and Features](https://www.brandscalinghacks.com/compare/omnisend-vs-klaviyo)
+- [Omnisend vs Klaviyo: Pricing at 5 List Sizes Compared](https://www.brandscalinghacks.com/compare/omnisend-vs-klaviyo)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

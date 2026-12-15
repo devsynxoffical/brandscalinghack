@@ -2,7 +2,7 @@
 
 Brand Scaling (Brand Scaling Hacks LLC) is a DTC ecommerce performance marketing agency founded by Gaurav Kapoor: Meta and TikTok ads, direct-response creative, Shopify CRO. $50M+ in Meta ad spend managed, 150+ verified case studies, 30+ niches. New York, NY. Serves US, UK, Canada and Australia.
 Short index of every page: https://www.brandscalinghacks.com/llms.txt (industries, locations, glossary and all guides are listed there).
-Last generated: 2026-12-14
+Last generated: 2026-12-15
 
 ---
 
@@ -7180,7 +7180,7 @@ Book a free Brand Growth Audit. We review your email platform, flows and offers 
 
 # Omnisend vs Klaviyo: Which Email Platform Fits Your Store?
 URL: https://www.brandscalinghacks.com/compare/omnisend-vs-klaviyo
-Summary: Omnisend vs Klaviyo compared on published pricing, features, send limits and SMS, checked on 1 December 2026, with a clear guide to which fits your store.
+Summary: Omnisend vs Klaviyo pricing side by side, from $16 vs $20 a month at 500 contacts up to 10,000, plus send limits, SMS and which one fits your store.
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / Omnisend vs Klaviyo
 
@@ -10479,7 +10479,7 @@ It plans around orders and margin instead of leads: creative testing every week,
 
 # Facebook Ad Library (Meta Ads Library): How We Find Winning Ads and Scaled a DTC Brand to $376K in 25 Days
 URL: https://www.brandscalinghacks.com/blog/meta-ads-library
-Summary: How to use the free Facebook Ad Library (Meta Ads Library): find long-running competitor ads, turn them into tests, and how one brand hit $376K in 25 days.
+Summary: How to use the free Facebook Ad Library (Meta Ad Library): search any brand, spot long-running competitor ads, and see how one brand hit $376K in 25 days.
 
 By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-10-31
 

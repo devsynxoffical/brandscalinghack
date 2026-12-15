@@ -1,7 +1,7 @@
 # Facebook Ad Library (Meta Ads Library): How We Find Winning Ads and Scaled a DTC Brand to $376K in 25 Days
 
 URL: https://www.brandscalinghacks.com/blog/meta-ads-library
-Summary: How to use the free Facebook Ad Library (Meta Ads Library): find long-running competitor ads, turn them into tests, and how one brand hit $376K in 25 days.
+Summary: How to use the free Facebook Ad Library (Meta Ad Library): search any brand, spot long-running competitor ads, and see how one brand hit $376K in 25 days.
 
 By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-10-31
 
