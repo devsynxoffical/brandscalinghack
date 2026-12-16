@@ -18,6 +18,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
 That control is the advantage and the burden. A DTC brand keeps the retailer's margin and learns directly what customers want, but it also has to create every sale itself. Nobody walks past a Shopify store by accident. Traffic has to be bought, earned or brought back, and every customer has a cost.
 
         
+        
         DTC (own store)Retail and wholesaleWho owns the customerThe brand: email, order history, reviewsThe retailerMarginFull retail margin, minus marketing costWholesale margin, retailer takes the restHow sales startAds, content, search, email, referralsShelf placement and retailer promotionWhat decides successCost to win a customer vs profit from that customerDistribution and sell-through
         
       
@@ -26,6 +27,7 @@ That control is the advantage and the burden. A DTC brand keeps the retailer's m
 
         Most [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) grow on a small number of channels, added in a sensible order rather than all at once.
 
+        
         
         
         
@@ -62,6 +64,7 @@ Creators make content that works as ads and send their own audience. Affiliate p
 
         
         
+        
       
         
 ## A simple DTC marketing strategy, in order
@@ -78,12 +81,14 @@ Creators make content that works as ads and send their own audience. Affiliate p
 
         
         
+        
       
         
 ## What it looks like in real accounts
 
         These are published Brand Scaling [case studies](https://www.brandscalinghacks.com/case-studies), each with dashboard screenshots. They come from brands that already had a product people wanted; DTC marketing scaled demand that existed, it did not create a product-market fit that was missing.
 
+        
         
         Brand typePublished resultDTC brand, full year$2.3M in sales at 11.6x ROAS on $200K Meta spendSkincare brand$146,184 in 27 days at 3.64x ROAS, 957 ordersSupplement brand$137,620 in one month at 3.89x ROASClinical skincare store5.25% store conversion rate in a $61,000 month
         
@@ -94,6 +99,7 @@ Creators make content that works as ads and send their own audience. Affiliate p
         A [DTC marketing agency](https://www.brandscalinghacks.com/) makes sense once the product sells and the problem becomes doing more of everything at once: more creative, more channels, a store that converts colder traffic, and retention. In practice that is usually a brand doing roughly $20K to $2M+ a month, spending or ready to spend $10K to $20K+ a month on ads.
 Before that point, the best money is usually spent finding the offer and the product that sell, and a retainer rarely pays back. When you do hire, look for one team that owns ads, creative and the store together and reports on Shopify revenue and margin rather than platform ROAS. Brand Scaling is a DTC marketing agency in New York that works this way, and every engagement starts with a free [Brand Growth Audit](https://www.brandscalinghacks.com/book).
 
+        
         
         
         
@@ -110,6 +116,7 @@ Before that point, the best money is usually spent finding the offer and the pro
 - Treating email as an afterthought, so every repeat sale has to be bought again.
 - Adding new channels before the first one is profitable.
 
+        
         
         
       

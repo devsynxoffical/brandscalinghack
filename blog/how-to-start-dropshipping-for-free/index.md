@@ -22,12 +22,14 @@ This guide is general information, not legal, tax or financial advice. Rules on 
         
         
         
+        
       
         
 ## What is free and what is not
 
         This table splits a typical dropshipping launch into the parts you can get free and the parts that cost money. Figures for third-party tools are not listed where they change often; check each company's pricing page.
 
+        
         
         ItemCan it be free?NotesStore platformFor a short trialShopify: 3 days free, then $1 a month for 3 months, then a paid plan (checked 1 December 2026)Store themeYesShopify lists free themes in its theme storeLogo and business nameYesShopify offers a free business name generator and a free AI logo makerSupplier appOften, with limitsZendrop lists a $0 plan with limited access; AutoDS lists a 3 day trial for $0.99Domain nameNoA custom domain is a yearly costProduct samples and test ordersNoYou should order the product yourself before you sell itTrafficOrganic is free, ads are notOrganic content costs time; paid ads cost money every day they runPayment processingNoCard fees are taken from each sale
         
@@ -37,6 +39,7 @@ This guide is general information, not legal, tax or financial advice. Rules on 
 
         These are the free or near free options we checked on 1 December 2026 on each company's own website. Use the trial periods for building and testing, not for browsing.
 
+        
         
         
         
@@ -69,6 +72,7 @@ Organic short video on TikTok, Instagram Reels, YouTube Shorts and Pinterest cos
 
         
         
+        
       
         
 ## Organic content or paid ads: which should you start with?
@@ -76,6 +80,7 @@ Organic short video on TikTok, Instagram Reels, YouTube Shorts and Pinterest cos
         Organic content is the free route and the right place to start with no money. It is slow and uneven, but each video teaches you something about your product and buyer. Paid ads on Meta or TikTok are faster and more predictable, but they cost money while you learn, and a store with no proven product can spend a budget quickly.
 A good rule: earn your first sales organically, then move to paid ads once you know which angle sells. When you do, set a [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) first so you know what each sale is allowed to cost.
 
+        
         
         FactorOrganic contentPaid adsCash costNoneDaily ad spendTime costHigh: daily filming and postingLower, but needs creative and testingSpeed to first saleUneven, can take weeksFaster when the product and creative workPredictabilityLowHigher once tracking and creative are in placeBest forTesting angles with no budgetScaling a product that already sells
         
@@ -86,6 +91,7 @@ A good rule: earn your first sales organically, then move to paid ads once you k
         A free start suits you if you have more time than money, you are willing to film and post content every day, and you want to learn ecommerce before investing. It also suits people testing whether a product idea has demand before ordering inventory.
 It does not suit you if you need income quickly, or if you are not willing to spend anything at all. Even a lean launch needs a store plan after the trial, a domain and a test order. If you already have a product that sells and want to scale it with paid media, read our guide to Facebook ads for dropshipping or see how we work with a [dropshipping store](https://www.brandscalinghacks.com/for/dropshipping) on our dropshipping page. Our pricing for that work is a monthly fee quoted after a free [Brand Growth Audit](https://www.brandscalinghacks.com/book), plus ad spend, and we usually work with brands doing about $20K to $2M+ a month, so it is not for a store still looking for its first sale.
 
+        
         
         
         

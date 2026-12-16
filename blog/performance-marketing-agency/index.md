@@ -3,7 +3,7 @@
 URL: https://www.brandscalinghacks.com/blog/performance-marketing-agency
 Summary: What a DTC performance marketing agency does: Meta, TikTok and Google ads, creative, CRO and margin-based reporting, plus how to choose one.
 
-By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-12
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-16
 
       Direct Answer: A DTC performance marketing agency runs paid acquisition for brands that sell direct to consumers and is paid to grow revenue, not impressions. More broadly, a performance marketing agency is a growth firm that drives direct, trackable commercial outcomes, such as verified revenue, ROAS, customer acquisition, and qualified leads, rather than abstract vanity metrics like impressions or follower counts. In modern DTC ecommerce, high tier performance agencies combine algorithmic media buying across Meta and TikTok with in house direct response creative production and Shopify conversion rate optimization.
 
@@ -25,6 +25,7 @@ At Brand Scaling, managing over $50M in paid advertising across 150+ Shopify sto
         
         
         
+        
       
         
 ## What is DTC performance marketing?
@@ -32,6 +33,7 @@ At Brand Scaling, managing over $50M in paid advertising across 150+ Shopify sto
         DTC performance marketing is paid advertising for direct-to-consumer brands that is judged only on what it sells. An ecommerce performance marketing agency is the team that runs it for you, paid to grow orders and profit rather than reach. Every campaign on Meta, TikTok or Google is measured on orders, revenue, cost per new customer and profit after ad spend, not on reach or awareness.
 It differs from performance marketing for lead generation or apps in three ways. The product is bought on the spot, often from a single video, so creative carries most of the work. The store is part of the funnel, so product page speed, the offer and checkout decide how much of the paid traffic converts. And margins are thin enough that the same ROAS can be profitable for one brand and a loss for another, so targets start from unit economics rather than benchmarks.
 
+        
         
         
         
@@ -46,6 +48,7 @@ It differs from performance marketing for lead generation or apps in three ways.
 - Store and offer: product page, bundles and post-purchase upsells, so each click is worth more.
 - Measurement: [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) and blended MER, so you can see whether a higher platform ROAS is real or only a shift in attribution.
 
+        
         
         
       
@@ -63,12 +66,14 @@ Use five checks before you sign. They apply whether you are hiring for Meta, Tik
 
         
         
+        
       
         
 ## Traditional marketing agencies vs. performance agencies
 
         Understanding the distinction between traditional creative agencies and performance driven growth partners is critical for brand founders looking to scale beyond $100K/month:
 
+        
         
         DimensionTraditional Creative AgencyPerformance Marketing AgencyPrimary KPIBrand awareness, impressions, reach, social engagementNet revenue, blended ROAS, CPA, and customer LTVCreative ApproachPolished, cinema style brand films produced over monthsRapid UGC, native TikTok hooks, and weekly iterative testingChannel MasteryBroad media placements, PR, and billboard takeoversAlgorithmic Meta Ads, TikTok Shop, Google PMax, and CAPIReporting CadenceMonthly slide decks with vanity metricsDaily live dashboards, blended MER tracking, and Slack commsAccountabilityPaid regardless of whether the campaign drives salesRetainers and scale incentives tied to performance targets
         
@@ -88,6 +93,7 @@ Scaling spend without understanding break even metrics leads to bankruptcy. Top 
         
         
         
+        
       
         
 ## The metrics that matter: Beyond vanity ROAS
@@ -98,6 +104,7 @@ Customer Acquisition Cost (CAC): The exact cost to acquire a first time purchasi
 Contribution Margin (CM): Net profit remaining after subtracting COGS, ad spend, shipping, and merchant processing fees.
 First Time vs. Returning Customer Split: Ensuring that paid acquisition fuels sustainable long term business equity.
 
+        
         
         
         
@@ -114,6 +121,7 @@ First Time vs. Returning Customer Split: Ensuring that paid acquisition fuels su
         
         
         
+        
       
         
 ## How to choose an ecommerce growth agency that specializes in scaling DTC brands
@@ -121,6 +129,7 @@ First Time vs. Returning Customer Split: Ensuring that paid acquisition fuels su
         Ecommerce growth agencies that specialize in scaling DTC brands look similar on their websites: the same platform logos, the same ROAS screenshots. The difference shows up in how the work is set up. A specialist runs creative, media buying, the store and retention as one system, because a DTC brand rarely stalls for a single reason. Spend stops scaling when creative fatigues, when the product page cannot convert colder traffic, or when first-order margin cannot cover the cost of a new customer.
 So judge an agency on three things: who makes the ads and how many new ones launch each month, whether they will change the store and the offer rather than only the campaigns, and which number they report first. An agency that leads with blended MER and new-customer CAC is managing your business; one that leads with platform ROAS is managing a dashboard. Ask the questions below on the first call.
 
+        
         
         
         
@@ -145,6 +154,7 @@ So judge an agency on three things: who makes the ads and how many new ones laun
         Performance marketing for a DTC brand is not one channel. Each one has a different job, and a good agency budgets for the job, not for the channel.
 
         
+        
         ChannelMain jobWhen it leadsMeta ads (Facebook, Instagram)Finding new customers at scale with creativeMost DTC brands from $20K to $2M+ a monthTikTok ads and TikTok ShopReach and creator-led discovery, in-app checkoutVisual, demo-friendly and impulse productsGoogle Search and ShoppingCapturing people already searchingBrands with search demand or a known categoryEmail and SMS (Klaviyo)Repeat purchases and lifetime valueEvery brand once traffic is flowingShopify CROTurning more paid traffic into ordersBefore scaling any paid channel
         
       
@@ -154,6 +164,24 @@ So judge an agency on three things: who makes the ads and how many new ones laun
         If Google is part of the mix, the agency should be able to: run a clean Merchant Center feed with optimised titles and images; separate brand search from non-brand so brand traffic does not inflate results; run [Performance Max](https://www.brandscalinghacks.com/google-shopping-ads-agency) with audience signals from your customer lists; set target ROAS from your margins rather than a default; and report Google alongside Meta on blended MER so the two channels are not both claiming the same sale. For most DTC brands Google captures demand that Meta and TikTok create, so the agency should plan them together.
 
         
+        
+        
+        
+      
+        
+## Hiring Brand Scaling as your DTC performance marketing agency
+
+        Brand Scaling is a DTC marketing agency in New York that runs this whole system for ecommerce brands: media buying, ad creative, store conversion and retention under one team. If you are comparing agencies, this is what an engagement includes.
+The first step is a Brand Growth Audit. It is a call where we look at your ad account, store and margins and tell you what we would change first. You can also message the team on WhatsApp from any page.
+
+        - Channels: Meta ads, TikTok ads and TikTok Shop, Google Shopping, Shopify CRO and store builds, Klaviyo email and SMS.
+- Creative: 30 to 50+ new ad creatives a month, briefed from a 45+ cell hook and angle matrix.
+- First 14 days: tracking, offers and landing pages are fixed first, and weekly creative testing starts in the first month.
+- Reporting: Shopify revenue, blended MER, new-customer CAC and contribution margin, not platform ROAS alone.
+- Proof: 128 published case studies, for example $2.3M in sales at 11.6x ROAS on $200K Meta spend.
+
+        [Book a Brand Growth Audit](https://www.brandscalinghacks.com/book)
+
         
         
       

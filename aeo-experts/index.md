@@ -204,7 +204,7 @@ Book a free Brand Growth Audit. We check the questions your customers ask, who g
 - [Facebook Ads Budget Calculator](https://www.brandscalinghacks.com/tools/meta-ads-budget-calculator)
 
 ### Compare and research
-- [Shopify vs Squarespace for Ecommerce](https://www.brandscalinghacks.com/compare/shopify-vs-squarespace)
+- [Shopify vs Squarespace: Cost, Fees and Which to Pick](https://www.brandscalinghacks.com/compare/shopify-vs-squarespace)
 - [Etsy Alternatives for Sellers](https://www.brandscalinghacks.com/compare/etsy-alternatives)
 
 ---

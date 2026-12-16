@@ -20,6 +20,7 @@ If sessions fell, the problem is traffic. If sessions held but conversion rate f
         
         
         
+        
       
         
 ## The diagnostic checklist, in order
@@ -37,12 +38,14 @@ If sessions fell, the problem is traffic. If sessions held but conversion rate f
 
         
         
+        
       
         
 ## Common causes and where they show up
 
         Match what you see to the likely cause.
 
+        
         
         What fellLikely causesWhere to look firstSessions from paid socialCreative fatigue, budget cuts, tracking break, rising costsAds Manager: spend, frequency, ad ageSessions from searchLost rankings, site changes, seasonalitySearch Console: queries and pagesSessions from emailFlows paused, deliverability problemsKlaviyo: flow status, open and click ratesConversion rateBroken checkout, slow mobile pages, stock-outs, weaker offerShopify conversion funnel, mobile test orderAverage order valueDiscount or bundle ended, top product sold outShopify sales by product
         
@@ -55,12 +58,14 @@ If sessions fell, the problem is traffic. If sessions held but conversion rate f
         
         
         
+        
       
         
 ## When to get outside help
 
         If you have ruled out site problems and tracking and the drop is in conversion rate, an [ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency) can research why visitors stop buying and test fixes. If the drop is in paid traffic, a [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit) will show whether the cause is [creative fatigue](https://www.brandscalinghacks.com/glossary/meta-ads-metrics), account structure or tracking. Brand Scaling covers both in its free [Brand Growth Audit](https://www.brandscalinghacks.com/book). One clinical skincare store we work with reached a 5.25% store conversion rate in a $61,000 month after this kind of work.
 
+        
         
         
         

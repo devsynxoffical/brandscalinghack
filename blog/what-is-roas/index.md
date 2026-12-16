@@ -19,6 +19,7 @@ Take the revenue your ad platform (or your analytics) credits to a campaign, and
 Three rules keep the number honest: use the same date range for spend and revenue, use the same attribution setting every time you compare (for example 7-day click, 1-day view on Meta), and use revenue after discounts but before tax and shipping charged to the customer.
 
         
+        
         Ad spendAttributed revenueROASAs a percentage$1,000$2,0002.0x200%$5,000$20,0004.0x400%$40,124$146,1843.64x364% (real skincare account, 27 days)$28,391$112,8663.98x398% (real early-BFCM result, 13 days)
         
 ### ROAS as a percentage, and converting ACoS to ROAS
@@ -40,6 +41,7 @@ It measures revenue, not profit. A 4x ROAS means $4 of sales for every $1 of ads
         
         
         
+        
       
         
 ## Break-even ROAS: the number that matters
@@ -48,6 +50,7 @@ It measures revenue, not profit. A 4x ROAS means $4 of sales for every $1 of ads
 Break-even ROAS = 1 / [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) %, where contribution margin is what is left of the order value after product cost (COGS), shipping and fulfilment, and payment fees.
 Example: an $80 order with $24 product cost, $9 shipping and a 3 percent payment fee leaves $44.60, a 55.75 percent contribution margin. Break-even ROAS = 1 / 0.5575 = 1.79x. Below 1.79x that order loses money on ads; above it, the difference is profit. Work out your own with the break-even [ROAS calculator](https://www.brandscalinghacks.com/roas-calculator) before setting any target.
 
+        
         
         Contribution marginBreak-even ROAS70%1.43x60%1.67x50%2.0x40%2.5x30%3.33x
         
@@ -61,6 +64,7 @@ Use ROAS to compare ads and campaigns day to day, because it is fast and every p
         
         
         
+        
       
         
 ## ROAS vs MER: which should you scale on?
@@ -68,6 +72,7 @@ Use ROAS to compare ads and campaigns day to day, because it is fast and every p
         Since iOS 14.5 and browser privacy changes, platform-reported ROAS misses some sales and double counts others. MER (marketing efficiency ratio) avoids attribution entirely: total store revenue divided by total marketing spend across every channel.
 Run campaigns on platform ROAS, because it is the only number available at ad level. Judge the business on MER and new-customer acquisition cost, because they match what actually lands in Shopify. If Meta ROAS dips but MER holds, the ads are usually still working and the purchases are being credited elsewhere.
 
+        
         
         
         
@@ -85,6 +90,7 @@ The gap matters most for brands with high return rates or heavy discounting. If 
 
         
         
+        
       
         
 ## How to set a target ROAS
@@ -96,6 +102,7 @@ The gap matters most for brands with high return rates or heavy discounting. If 
 - Contribution margin 40%: break-even 2.5x; target 3.5x to 4x, or raise order value with bundles first.
 - Subscription or high-repeat brands can accept a lower first-order target, because repeat purchases pay back the acquisition cost.
 
+        
         
         
       
@@ -112,6 +119,7 @@ The gap matters most for brands with high return rates or heavy discounting. If 
 
         
         
+        
       
         
 ## What ROAS looks like in real accounts
@@ -119,6 +127,7 @@ The gap matters most for brands with high return rates or heavy discounting. If 
         Across the 25 Brand Scaling [case studies](https://www.brandscalinghacks.com/case-studies) that publish a ROAS, the median is 3.97x and the middle half sits between 3.61x and 4.39x. By niche: supplements 3.89x to 4.51x, fashion 3.56x to 5.49x, fitness 3.61x to 4.37x, skincare 3.64x to 4.39x. These are accounts that scaled well enough to publish, so treat them as what good looks like, not as an average.
 For the full breakdown by niche, see the ecommerce [ROAS benchmarks](https://www.brandscalinghacks.com/benchmarks/ecommerce-roas); for how to judge your own number against your margin, see [what a good ROAS](https://www.brandscalinghacks.com/blog/good-roas-for-ecommerce) is for ecommerce.
 
+        
         
         
         

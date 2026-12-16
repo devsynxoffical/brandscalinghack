@@ -20,12 +20,14 @@ We do not rank suppliers by score in this guide. Any ranking would need data we 
         
         
         
+        
       
         
 ## What types of dropshipping suppliers are there?
 
         Most suppliers fall into five groups. Each fits a different stage of a store.
 
+        
         
         Supplier typeHow it worksBest forMain drawbackMarketplace sellers (for example AliExpress)You buy each order from an independent sellerCheap product testingUneven quality and slower deliverySupplier platforms and appsAn app connects your store to a catalog of suppliersFast setup with automationPlan fees and less control over each supplierUS or EU based suppliersStock sits in a warehouse near your customersFaster local deliveryHigher product costSourcing agentsAn agent buys from factories, stores stock and shipsProven products with steady volumeMore setup: quotes, samples, minimumsBrand-to-store networks (Shopify Collective)You sell another Shopify brand's products and it shipsAdding branded products to a storeNeeds eligible stores and willing brands
         
@@ -35,6 +37,7 @@ We do not rank suppliers by score in this guide. Any ranking would need data we 
 
         These are widely used suppliers and supplier platforms. Each description uses only what the company says on its own website or its own Shopify App Store listing, checked on 1 December 2026. Listing them is not an endorsement, and the order is alphabetical.
 
+        
         
         
         
@@ -76,6 +79,7 @@ Zendrop's homepage describes an all-in-one dropshipping platform with an AI-buil
 
         
         
+        
       
         
 ## Overseas vs US dropshipping suppliers
@@ -83,6 +87,7 @@ Zendrop's homepage describes an all-in-one dropshipping platform with an AI-buil
         This is the main choice most US stores face. Overseas suppliers, mostly in China, usually offer lower product costs and a far wider range. US-based suppliers and US warehouses usually deliver faster, which cuts "where is my order" tickets, refunds and chargebacks, and helps ads because buyers trust faster delivery.
 A common path is to test on overseas suppliers, then move proven products into US stock through an agent or a platform with US warehousing once daily orders justify it. The higher unit cost is often repaid by fewer refunds and better repeat rates. Our guide to dropshipping suppliers in the USA covers the domestic side in more detail.
 
+        
         
         
         
@@ -96,6 +101,7 @@ Supplier quality decides refunds, but it does not create demand. Even the best s
         
         
         
+        
       
         
 ## Which supplier type fits your store?
@@ -103,6 +109,7 @@ Supplier quality decides refunds, but it does not create demand. Even the best s
         If you are testing your first products, start with a marketplace or a supplier platform. If you have a product selling every day to US buyers, look at US warehousing or a sourcing agent. If you run a branded store and want to add complementary products without stock, look at Shopify Collective. If you sell on eBay, use a wholesale supplier, since eBay's policy bans buying from other retailers to fill orders.
 Once supply is solid, growth comes from creative and ads. Brand Scaling works with stores doing about $20K to $2M+ a month as a [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) and creative partner. Pricing is a monthly fee quoted after a free [Brand Growth Audit](https://www.brandscalinghacks.com/book), plus ad spend.
 
+        
         
         
         

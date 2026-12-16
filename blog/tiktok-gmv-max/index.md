@@ -21,12 +21,14 @@ Two setup rules trip people up: the ad account, TikTok accounts and shop must si
         
         
         
+        
       
         
 ## Product GMV Max vs LIVE GMV Max
 
         Product GMV Max promotes chosen products all day using short videos and product cards. LIVE GMV Max drives viewers into a LIVE stream while it is on air and optimizes for the revenue the stream makes. Most brands start with Product GMV Max and add LIVE GMV Max once they run LIVE on a steady schedule.
 
+        
         
         Product GMV MaxLIVE GMV MaxWhat it promotesSelected products from your shopA LIVE stream from a linked TikTok accountWhen it runsAlways on, for as long as the campaign is activeAround LIVE sessionsCreative it usesShop videos, authorized affiliate creator posts and product cardsThe stream itself, plus short videos that send viewers into the LIVE (TikTok calls these Video-to-live and Live-to-live)What ROI measuresGross revenue from the selected products divided by ad costTotal LIVE room gross revenue divided by ad cost, according to TikTokBest forHero products with lots of video content and sales historyBrands with a regular LIVE schedule and a host who can sellMain riskReported ROI includes organic orders, so it can look better than paid performance really isSpend during weak streams, and results tied to host quality
         
@@ -39,6 +41,7 @@ Start with Product GMV Max on a few hero products that already sell and already 
 
         GMV Max has two main ways to spend. Target ROI tries to keep your return close to a number you set. Max delivery tries to spend the whole budget and treats ROI as secondary. TikTok's help center describes Max delivery as something you can turn on for individual products inside a Product GMV Max campaign, and TikTok keeps adding options, so the exact names in your account may differ.
 
+        
         
         OptionWhat it doesWhen to use itWhat to watchTarget ROIAims to keep return near your target. A lower target lets it spend more, a higher target restricts spend.The default for most brands. Use it whenever profit per order matters.A target set above your history often means very little spend.Max deliverySpends the budget first and optimizes ROI second, so ROI can swing.Product launches, sale events or pushing a proven product for more volume.TikTok's own guidance suggests a budget of 1 to 5 times what the product spends on Target ROI, and warns that going above 5 times can cut ROI sharply.Growth autopilotA newer option TikTok describes for Product GMV Max that works to a 7-day ROI target and 7-day budget.Brands that want smoother weekly pacing.TikTok advises against changing the target mid-cycle. Check the help center, as this is still changing.
         
@@ -60,6 +63,7 @@ Our free calculator does this for you: enter your price, costs, referral fee and
 
         
         
+        
       
         
 ## Why GMV Max is not spending
@@ -73,6 +77,7 @@ Our free calculator does this for you: enter your price, costs, referral fee and
 - Products locked elsewhere. A product already running in other Shop ads, or not set up correctly in the same Business Center, may not deliver in GMV Max.
 - Changes made too soon. Every edit gives the system less time to settle. TikTok's troubleshooting guidance suggests watching new or adjusted campaigns for 2 to 3 days.
 
+        
         
         
 ### What not to do
@@ -92,6 +97,7 @@ So your [affiliate program](https://www.brandscalinghacks.com/blog/dtc-affiliate
 
         
         
+        
       
         
 ## How GMV Max counts organic and affiliate sales
@@ -100,6 +106,7 @@ So your [affiliate program](https://www.brandscalinghacks.com/blog/dtc-affiliate
 So reported ROI looks higher than the paid return really is, GMV Max can appear to "take over" sales that were already happening, and comparing its ROI with your Meta ROAS is not like for like.
 TikTok itself recommends judging products and videos on gross revenue, because ROI and cost per order mix paid and organic orders. The better test is the whole shop: total TikTok Shop revenue and profit against total ad spend, before and after a change. If both go up, the campaign is adding sales. If revenue stays flat while ad spend rises, GMV Max is mostly claiming sales you would have had anyway.
 
+        
         
         
         

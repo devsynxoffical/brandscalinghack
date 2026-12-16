@@ -21,12 +21,14 @@ This guide covers the eight flows we build first, how many messages each needs, 
         
         
         
+        
       
         
 ## The core flows, timing and email count
 
         These are the starting points we use. Treat the timing as a default to test against, not a rule. A low-priced consumable buys faster than a considered purchase like furniture or jewelry, so the delays stretch as price and consideration go up.
 
+        
         
         FlowTriggerEmailsTypical timingWelcomeJoins list or signup form3 to 5Immediately, then day 1, 3, 5 and 7Browse abandonmentViewed product, no cart2 to 32 to 4 hours, then day 1 and day 3Cart abandonmentAdded to cart, no checkout2 to 31 to 4 hours, then day 1Checkout abandonmentStarted checkout, no order31 hour, 24 hours, 48 to 72 hoursPost-purchasePlaced order3 to 5Order day, shipping, delivery, day 14Cross-sellOrder of product A2 to 310 to 30 days after deliveryReplenishmentExpected run-out date2 to 35 to 7 days before run-outWin-backNo order in 60 to 180 days3 to 4Spread over 2 to 3 weeksSunsetNo opens or clicks in 90 to 180 days1 to 2Over one week, then suppress
         
@@ -36,6 +38,7 @@ This guide covers the eight flows we build first, how many messages each needs, 
 
         The pre-purchase flows turn interest into a first order. Build them in order of intent: checkout first, then cart, then welcome, then browse.
 
+        
         
         
         
@@ -63,6 +66,7 @@ Replenishment only works for consumables. Set the delay from the real usage peri
 
         
         
+        
       
         
 ## Win-back and sunset flows
@@ -70,6 +74,7 @@ Replenishment only works for consumables. Set the delay from the real usage peri
         A win-back flow targets customers who have bought before but have gone past your normal repurchase window. Find that window from your own data: look at the typical gap between first and second orders and trigger the flow a little after it. Open with what is new, follow with social proof, and hold any offer for the third or fourth message.
 The sunset flow protects deliverability. Subscribers who have not opened or clicked in months drag down inbox placement for everyone else. Send one or two "do you still want to hear from us" messages, then suppress anyone who does not engage. Your list gets smaller, but your campaigns land in the inbox more often, which is worth more than the raw count.
 
+        
         
         
         
@@ -87,6 +92,7 @@ The sunset flow protects deliverability. Subscribers who have not opened or clic
 
         
         
+        
       
         
 ## Segmentation inside your flows
@@ -100,6 +106,7 @@ Use the same segments in your paid media. Customer lists exported from Klaviyo f
         
         
         
+        
       
         
 ## How to measure flow revenue
@@ -108,6 +115,7 @@ Use the same segments in your paid media. Customer lists exported from Klaviyo f
 Read flow performance on three levels. First, revenue per recipient for each flow and each message, which shows where to rewrite. Second, the share of total store revenue that comes from flows over time. Third, and most honest, a holdout test: keep a small random group out of a flow for a few weeks and compare their order rate with the group that received it. The gap is the flow's real lift.
 Then connect it to your unit economics. Better flows raise repeat purchase rate and LTV, which raises how much you can afford to pay for a new customer on paid social. That is the real return on email work: it widens the room your ads have to scale.
 
+        
         
         
         

@@ -25,6 +25,7 @@ At this size Meta already has enough purchase data to find buyers. What stops sc
 
         
         
+        
       
         
 ## When you are ready to scale Facebook ads
@@ -41,6 +42,7 @@ Check these conditions before you add budget. If two or more are missing, fix th
 
         
         
+        
       
         
 ## Vertical scaling: 20 to 30% budget steps
@@ -48,6 +50,7 @@ Check these conditions before you add budget. If two or more are missing, fix th
         Vertical scaling means raising the budget on a campaign that is already working. Large jumps can push Meta to find many more buyers overnight, and it reaches less likely ones to do it, so CPA often spikes. Steps of 20 to 30% every two to three days give delivery time to settle while still compounding quickly.
 Example arithmetic: a campaign at $500 a day, raised 25% every other day, grows like this.
 
+        
         
         DayDaily budgetChangeDay 1$500Starting budgetDay 3$625+25%Day 5$781+25%Day 7$977+25%Day 9$1,221+25%Day 11$1,526+25%
         
@@ -68,6 +71,7 @@ Judge each step on at least two or three days of data, not a single afternoon. I
 
         
         
+        
       
         
 ## CBO and Advantage campaign budget
@@ -79,12 +83,14 @@ When you raise an Advantage campaign budget, the same 20 to 30% rule applies. An
         
         
         
+        
       
         
 ## Cost caps and bid caps: scaling with a ceiling
 
         Highest volume bidding spends the whole budget and accepts whatever CPA the auction gives. That is fine at low spend, but at high spend it lets cost per purchase drift. Cost controls put a ceiling on what you will pay, which is why we add them once a brand moves into its scale phase.
 
+        
         
         Bid strategyWhat it controlsUse it whenRiskHighest volumeNothing, spends the full budgetTesting and early scalingCPA drifts as spend risesCost per result goal (cost cap)Average CPA over timeYou know your target CPAUnder-delivery if the cap is too tightBid capMaximum bid in each auctionPeak periods and volatile CPMsVery low spend if set too lowROAS goalMinimum return on spendCatalogues with mixed pricesVolume drops when the goal is ambitious
         
@@ -100,6 +106,7 @@ Meta's Andromeda retrieval system makes this stronger. It matches ads to people 
 Plan creative ahead of budget. Before each big step up, make sure the testing campaign has produced at least a few new winners ready to join the scaling campaigns.
 Variety means more than new hooks on the same video. Mix formats such as [UGC](https://www.brandscalinghacks.com/viral-creatives), founder clips, demonstrations, static images and carousels, and mix angles such as problem, result, comparison and gift. Each new combination gives Meta another route to a buyer who ignored your previous ads. The creative testing guide linked below covers how to find those winners without wasting budget.
 
+        
         
         
         
@@ -119,6 +126,7 @@ When a signal appears, diagnose before you cut. Check whether the cause is creat
 
         
         
+        
       
         
 ## What scaling looks like on real accounts
@@ -126,6 +134,7 @@ When a signal appears, diagnose before you cut. Check whether the cause is creat
         During Q4, one [dropshipping brand](https://www.brandscalinghacks.com/case-studies/dropshipping-dtc) generated $133,420 in 7 days at 4.06x ROAS on $32,857 of spend. On a body contouring account, a disciplined scaling rule of thumb produced $19,977 in a day at 3.77x ROAS on $5,294 spend. Neither result came from one clever setting. They came from proven creative, budgets raised in steps and cost controls that kept CPA in range while spend grew.
 If you want a second opinion before your next push, a [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit) or a full management engagement can map where your account's ceiling sits and what it will take to raise it.
 
+        
         
         
         

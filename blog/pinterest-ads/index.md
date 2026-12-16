@@ -21,12 +21,14 @@ For an ecommerce store the important difference from social feeds is timing. Man
         
         
         
+        
       
         
 ## Which Pinterest campaign objective should you choose?
 
         Your campaign objective decides how you bid in Pinterest's ad auction and which formats you can use. Pinterest's help center lists five objectives, checked on 1 December 2026. For most stores the sales objective with a product catalog is where the money is, and the others support it.
 
+        
         
         ObjectiveWhat it does (per Pinterest)How you can bidBrand awarenessHelps people discover your brand, products or servicesPerformance+ (Pinterest manages bids) or a custom maximum CPMVideo completionIncreases completed views of video ads (95% completion marker)Performance+ onlyConsiderationIncreases Pin clicks or outbound clicksPerformance+ or a custom maximum CPC; outbound click optimization needs Performance+LeadsDrives actions such as checkout, sign up or add to cart on your sitePerformance+ or a custom target average CPASalesPromotes your products while people search Pinterest, using shopping adsPerformance+ or a custom target average CPA
         
@@ -38,6 +40,7 @@ For an ecommerce store the important difference from social feeds is timing. Man
 Shopping ads sit on top of your product catalog. Pinterest's help center names four types: standard shopping ads (a single static image), video shopping ads, personalized collections ads (one large lifestyle image or video with three supporting product images) and carousel shopping ads. Pinterest notes that if a product has both an image and a video, it promotes the video.
 Creative rules are simple. Use vertical images, show the product in use, keep text on the image short and make the first frame of a video carry the idea. Pins that look like useful ideas, not banner ads, tend to fit the feed better.
 
+        
         
         
         
@@ -53,6 +56,7 @@ So the useful question is not "what does Pinterest charge" but "what can I affor
 - CPC you can afford: target CPA multiplied by your site conversion rate for Pinterest traffic.
 - Test budget: enough to buy at least a few dozen clicks per ad, so results are not noise.
 
+        
         
         
       
@@ -72,6 +76,7 @@ So the useful question is not "what does Pinterest charge" but "what can I affor
 
         
         
+        
       
         
 ## Pinterest ads vs Meta ads: which should you run?
@@ -79,6 +84,7 @@ So the useful question is not "what does Pinterest charge" but "what can I affor
         For most [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands), Meta is the main paid channel and Pinterest is a second one. Meta's audience is larger and its delivery system finds buyers fast, which suits testing many creatives at once. Pinterest is slower to build but reaches people earlier in their planning, often with less competition for the same buyer.
 The two work well together. Use Meta to find which angles and products sell, then bring the winning products and visuals to Pinterest as shopping ads. If you are still struggling to make Meta profitable, fix that first with a [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) or your own testing, because Pinterest will rarely rescue a weak offer.
 
+        
         
         FactorPinterest adsMeta adsUser mindsetPlanning and searching for ideasScrolling social feeds and videoBest productsVisual, considered, seasonal, giftingBroad range, including impulse buysCreative stylePolished, idea-led vertical PinsUGC, hooks and fast videoShopping adsCatalog-based shopping adsCatalog ads and Advantage+ campaignsRole for most DTC brandsSecond channel, often seasonalMain paid acquisition channel
         
@@ -89,6 +95,7 @@ The two work well together. Use Meta to find which angles and products sell, the
         Pinterest ads suit stores whose products are easy to show in a picture and that people plan ahead for: home decor, furniture, kitchen, fashion, jewelry, beauty, wedding, baby, food and seasonal gifting. They also suit brands with a clean, catalog-ready feed and good product photography.
 They are a weaker fit for brand-new stores with no proven product, very low-priced impulse items, and products that need a demonstration or a strong claim to sell. If that is you, a [DTC marketing agency](https://www.brandscalinghacks.com/) would usually start on Meta or TikTok and add Pinterest once there is a proven winner.
 
+        
         
         
         

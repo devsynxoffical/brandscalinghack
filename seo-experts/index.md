@@ -204,7 +204,7 @@ Book a free Brand Growth Audit. We check crawling, indexing, collection pages an
 
 ### Compare and research
 - [Shopify vs Etsy: Fees, Control and Growth](https://www.brandscalinghacks.com/compare/shopify-vs-etsy)
-- [Shopify vs Squarespace for Ecommerce](https://www.brandscalinghacks.com/compare/shopify-vs-squarespace)
+- [Shopify vs Squarespace: Cost, Fees and Which to Pick](https://www.brandscalinghacks.com/compare/shopify-vs-squarespace)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

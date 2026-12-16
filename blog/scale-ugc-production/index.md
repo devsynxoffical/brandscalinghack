@@ -20,12 +20,14 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
         
         
         
+        
       
         
 ## How many UGC ads a month do you need?
 
         Volume should follow spend. Too few new ads and the account fatigues; too many and the budget is spread across ads that never get enough data. These are the ranges we plan around for partner brands.
 
+        
         
         Monthly Meta spendNew ads per monthNew concepts vs iterations$5K to $15K8 to 15About half new concepts$15K to $50K15 to 30Two thirds new concepts$50K to $150K30 to 50Two thirds new concepts, the rest iterations of winners$150K+50+Dedicated weekly concept sprints plus winner iterations
         
@@ -35,6 +37,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
 
         The most common UGC mistake is hiring creators first and deciding what they should say later. Decide the angles first. We brief UGC from a 45+ cell matrix: 5 angles x 3 hook styles x 3 formats. Every cell is one distinct concept, so a full matrix gives 45 starting points that Meta treats as genuinely different ads.
 
+        
         
         DimensionOptionsExample for a skincare serumAngleProblem, mechanism, objection, identity, offer"Why your vitamin C turns orange" (mechanism)Hook styleQuestion, bold claim, visual pattern breakClose-up of day 1 vs day 30 skin, no wordsFormatTestimonial, demo, founder, split screen, staticCreator applying the serum on camera
         
@@ -55,6 +58,7 @@ Search your category in the [Meta Ads Library](https://www.brandscalinghacks.com
 
         
         
+        
       
         
 ## The UGC brief that gets usable footage
@@ -70,6 +74,7 @@ Search your category in the [Meta Ads Library](https://www.brandscalinghacks.com
 
         
         
+        
       
         
 ## Film in batches, multiply in the edit
@@ -77,6 +82,7 @@ Search your category in the [Meta Ads Library](https://www.brandscalinghacks.com
         The cheapest way to scale UGC is to get more ads from every shoot. Ask each creator for raw clips, not a finished edit: several hooks, the body of the message, proof shots and a call to action. An editor then combines them.
 One shoot with 5 hooks, 2 bodies and 2 calls to action can produce 10 or more ads, and the hooks alone can be tested against each other. Add on-screen text, captions and a clear offer in the first 2 seconds; most people watch with the sound off. Keep the editing light: UGC that looks over-produced loses the trust that makes it work.
 
+        
         
         
         
@@ -94,6 +100,7 @@ One shoot with 5 hooks, 2 bodies and 2 calls to action can produce 10 or more ad
 
         
         
+        
       
         
 ## UGC costs and usage rights
@@ -104,12 +111,14 @@ Always agree usage rights in writing before the shoot: how long you can run the 
         
         
         
+        
       
         
 ## The weekly UGC production system
 
         This is the cadence that lets partner brands ship 30 to 50 new ads a month without the team guessing.
 
+        
         
         DayStepOutputMondayResearch and results reviewLast week's winners and losers logged; new angles from the Ads Library and reviewsTuesdayBriefs4 to 8 one-page briefs sent to the creator benchWednesday to ThursdayFilming and editingRaw clips back; editor cuts hooks, bodies and formatsFridayLaunch8 to 12 new ads live in the testing campaignFollowing weekDecideWinners to the scale campaign, iterations briefed, losers off
         

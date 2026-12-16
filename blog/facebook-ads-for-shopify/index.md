@@ -25,12 +25,14 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
 
         
         
+        
       
         
 ## How to connect Facebook ads to Shopify
 
         The connection runs through one Shopify app. It replaces the old method of pasting pixel code into your theme, and it is the only setup we recommend for Shopify stores.
 
+        
         
         
         
@@ -54,6 +56,7 @@ In Meta Business Settings, add and verify your store domain. Then confirm that t
 If Purchase fires twice per order, you still have an old pixel in the theme or a second app sending events. If Purchase does not fire at all, the checkout is not connected: re-run the app setup. Then check Event Match Quality in Events Manager; aim for 8 or higher on Purchase, which usually means email and phone are being passed from checkout.
 
         
+        
         EventWhen it firesWhat to checkPageViewEvery page loadFires once per page, from both browser and serverViewContentProduct page viewIncludes product ID and priceAddToCartAdd to cart clickValue and currency match the productInitiateCheckoutCheckout startsFires on Shopify checkout, not only the cart pagePurchaseOrder confirmedExactly one per order, correct value, deduplicated
         
       
@@ -62,6 +65,7 @@ If Purchase fires twice per order, you still have an old pixel in the theme or a
 
         Keep the first campaign simple. Complexity is the most common reason new Shopify accounts never leave the learning phase.
 
+        
         
         
         
@@ -82,6 +86,7 @@ Send each ad to the page that continues its promise. A single hero product goes 
 That is the aim, not the minimum. The honest minimum for testing is a daily budget of 2 to 3 times your target cost per purchase, held for 7 days. Below that, results swing too much to read. Work out your target CPA from your margins first with the [free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator): [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) is 1 divided by your gross margin.
 
         
+        
         Target cost per purchaseTesting minimum (2 to 3x CPA per day)Learning aim (CPA x 50 / 7 per day)$20$40 to $60about $143$30$60 to $90about $214$40$80 to $120about $286$60$120 to $180about $429
         
       
@@ -98,6 +103,7 @@ That is the aim, not the minimum. The honest minimum for testing is a daily budg
 
         
         
+        
 ### Research competitors in the Facebook ads library
 Before briefing creative, search your product category and your competitors in the [Meta Ads Library](https://www.brandscalinghacks.com/blog/meta-ads-library) (often called the Facebook ads library). Ads that have run for 2 weeks or more are paying for themselves; study why they work and brief your own versions. Our Meta Ads Library case study shows the full process that took a [skincare brand](https://www.brandscalinghacks.com/case-studies/skincare-beauty) to $376K in 25 days.
 
@@ -107,6 +113,7 @@ Before briefing creative, search your product category and your competitors in t
 
         Give a new campaign 7 days before big changes. Then read it on cost per purchase and blended [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) (total revenue divided by total ad spend), not on clicks or platform ROAS alone.
 
+        
         
         
         
@@ -131,6 +138,7 @@ For a fashion [apparel brand](https://www.brandscalinghacks.com/case-studies/app
 - Judging ads after one day: daily results swing. Decide on 3 to 7 days of data unless an ad is clearly failing the kill rules.
 - Duplicate pixels: a theme snippet plus the app doubles every purchase and makes ROAS look twice as good as it is.
 
+        
         
         
       

@@ -20,6 +20,7 @@ That difference matters because the line is easy to copy and the brand is not. B
         
         
         
+        
       
         
 ## How to start a clothing brand in 10 steps
@@ -39,6 +40,7 @@ That difference matters because the line is easy to copy and the brand is not. B
 
         
         
+        
       
         
 ## Print on demand, private label or cut and sew: which model should you start with?
@@ -46,6 +48,7 @@ That difference matters because the line is easy to copy and the brand is not. B
         The production model sets your upfront cost, your margin and how different your product can be. Most first-time founders compare print on demand with ordering their own stock, so that is the main choice to get right.
 Print on demand means a partner prints your design on a blank garment only after a customer orders. You hold no stock, but you pay more per unit and the blank is the same one other brands use. Private label means a manufacturer adds your labels and finishes to a garment it already makes. Cut and sew means a factory makes your own pattern from fabric you choose. It gives the most control and the highest upfront cost and risk.
 
+        
         
         ModelUpfront costUnit costHow uniqueBest forPrint on demandLowest: samples and setup onlyHighest per unitLow: graphics on shared blanksTesting designs and audiencesPrivate label / blanks plus decorationMedium: minimum order per styleMediumMedium: your labels, prints and trimsBrands with a proven design and some demandCut and sewHighest: patterns, samples and minimum runsLowest at volumeHigh: your own fit and fabricBrands with cash, demand and a clear product edge
         
@@ -59,6 +62,7 @@ Start with print on demand or small private label runs to learn which designs, c
         There is no honest single number, because the cost depends on the production model, how many styles you launch and how much stock you order. Use the line items below to build your own budget with real quotes. The only fixed prices shown are Shopify's published plan prices, checked on 1 December 2026.
 
         
+        
         Cost line itemWhat it coversTypical costSamplesFirst and revised samples of each styleVaries by maker and modelFirst inventoryYour first production run, if not print on demandVaries with minimums and stylesLabels, tags and packagingNeck labels, hang tags, mailers, insertsVaries by quantityPhotographyProduct, on-body and lifestyle photosVariesShopify planStore, checkout and hostingBasic $39 a month billed monthly, or $29 a month billed yearlyDomain and appsYour web address and any paid appsVariesBusiness setupRegistration and any licenses where you liveVaries by state and countryLaunch marketingContent, creators and paid adsVaries: set a test budget you can afford to lose
         
 ### Shopify plans as published
@@ -71,6 +75,7 @@ On 1 December 2026, Shopify's pricing page listed Basic at $39 a month billed mo
         Start from landed cost: the garment, printing or making, labels, packaging and inbound shipping for one unit. Then add the costs of selling it: card fees, outbound shipping you do not charge for, returns and the ad spend it takes to win a customer. Clothing has returns and size exchanges, so leave room for them.
 A simple check: if your landed cost is a hypothetical $20 and you sell at $50, your markup is 150% and your gross margin is 60%. Our markup calculator does this math for any cost and price, so you can see the margin before you commit to a retail price. If the margin only works with no ad spend at all, the price or the cost needs to change before launch, not after.
 
+        
         
         
         
@@ -88,6 +93,7 @@ A simple check: if your landed cost is a hypothetical $20 and you sell at $50, y
 
         
         
+        
 ### When paid ads make sense
 Paid social works for apparel once you have a product people buy without a push from friends, enough margin to pay for ads and enough creative to test. Apparel ads depend on fresh creative: try-ons, styling videos, fit comparisons and creator content. We cover how we approach this on our apparel and fashion page.
 
@@ -98,6 +104,7 @@ Paid social works for apparel once you have a product people buy without a push 
         A clothing brand suits founders who know a specific customer well, can create a steady flow of content and are willing to sell through several small drops before anything takes off. It is a harder fit if you want passive income, because fashion needs constant new product, photos and marketing.
 You do not need an agency to launch. Many founders build the first store themselves. Bring in a [Shopify agency](https://www.brandscalinghacks.com/shopify-agency) when the store is holding sales back, for example when product pages convert poorly on mobile. Bring in a [DTC marketing agency](https://www.brandscalinghacks.com/) once you have product market fit and want to scale paid social. Brand Scaling works with brands doing about $20K to $2M+ a month, and our free [Brand Growth Audit](https://www.brandscalinghacks.com/book) shows where growth is stuck.
 
+        
         
         
         

@@ -20,12 +20,14 @@ The stakes are real for any brand that buys traffic. If you judge ads only on th
         
         
         
+        
       
         
 ## Which ecommerce metrics should you track?
 
         These are the metrics we review for every DTC client. Each has a simple formula, so you can rebuild it from raw numbers instead of trusting one tool's version.
 
+        
         
         MetricFormulaWhat it tells youRevenueTotal sales in the period (state whether net of refunds)Top-line growthConversion rateOrders divided by sessionsHow well the store turns visits into buyersAverage order value (AOV)Revenue divided by ordersBasket size, and the effect of bundles and upsellsMERTotal revenue divided by total ad spendOverall paid media efficiency, across all channelsBlended CACTotal ad spend divided by new customersWhat a new customer really costsContribution marginRevenue minus product cost, shipping, fees and ad spendWhether growth is profitableRepeat purchase rateCustomers with 2+ orders divided by all customersRetention and LTV potentialRefund rateRefunded orders divided by all ordersProduct, fit or expectation problems
         
@@ -43,12 +45,14 @@ Shopify groups traffic by marketing channel dimensions, such as the ad product o
         
         
         
+        
       
         
 ## Shopify analytics vs Google Analytics vs attribution tools
 
         Most stores need two or three tools, each used for what it is good at. The mistake is expecting any one of them to be the single source of truth for every question.
 
+        
         
         Tool typeBest forWatch out forShopify analytics and reportsOrders, revenue, AOV, products, customers, store conversion rateSessions are cookie based and channel credit is not ad-levelGoogle AnalyticsOn-site behavior, landing pages, funnels and contentTotals rarely match Shopify; needs careful setupAd platforms (Meta, Google, TikTok, Pinterest)Comparing ads, audiences and creatives inside one platformEach claims credit with its own rules, so totals overlapAttribution toolsCredit across channels for brands with large, multi-channel spendMonthly cost and setup time; models still disagreeA simple spreadsheetMER, CAC and contribution margin by weekOnly as good as the inputs you update
         
@@ -71,6 +75,7 @@ Usually not below a few hundred thousand dollars a month in spend across several
 
         
         
+        
       
         
 ## Common ecommerce analytics mistakes
@@ -86,6 +91,7 @@ Usually not below a few hundred thousand dollars a month in spend across several
 
         
         
+        
       
         
 ## Who needs more than the built-in reports?
@@ -93,6 +99,7 @@ Usually not below a few hundred thousand dollars a month in spend across several
         A new store doing its first few hundred orders needs Shopify's reports, a clean pixel setup and a weekly sheet. That is enough.
 Brands spending heavily across several channels, selling on more than one storefront, or running subscriptions need more: cohort views of repeat purchase, contribution margin by channel, and often a dedicated attribution tool. If your conversion rate is the weak point, an [ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency) can turn the analytics into tests. If paid acquisition is the weak point, a [DTC marketing agency](https://www.brandscalinghacks.com/) that reports on MER and contribution margin, not just platform ROAS, will give you a truer picture.
 
+        
         
         
         

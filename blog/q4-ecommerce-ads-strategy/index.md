@@ -21,12 +21,14 @@ Expensive attention is only half the picture. Shoppers are also more willing to 
         
         
         
+        
       
         
 ## The Q4 calendar at a glance
 
         Here is how we split the quarter for partner brands. Exact dates move each year, so set them against your own shipping carriers and promo calendar.
 
+        
         
         WindowMain goalAd focusOwned channel focusEarly to mid OctoberFind winnersWeekly creative tests at controlled budgetsGrow email and SMS listsLate October to mid NovemberWarm the audienceScale proven ads, run lead and teaser adsVIP and early access listsLate NovemberHarvest demandBFCM offers, scaled winners, cost controlsEarly access, then sale sendsEarly to mid DecemberGiftingGift guides, bundles, shipping cutoff urgencyGift flows and remindersLate DecemberLast-minute buyersGift cards, local pickup, digital giftsGift card and after-cutoff sendsJanuaryCheap acquisition and repeat ordersProspecting while CPMs fallPost-holiday win-back and replenishment
         
@@ -41,6 +43,7 @@ At the same time, build owned audiences. Run lead or signup ads for an early acc
         
         
         
+        
       
         
 ## November: the peak
@@ -49,6 +52,7 @@ At the same time, build owned audiences. Run lead or signup ads for an early acc
 Three principles carry over. First, open offers to your [email and SMS](https://www.brandscalinghacks.com/klaviyo-agency) lists early, before auctions peak, so you collect sales and purchase signals ahead of the crowd. Second, scale ads that already worked in October instead of launching untested concepts on the most expensive days. Third, protect margin with structured offers such as bundles, tiered spend-and-save and gifts with purchase rather than deep sitewide discounts.
 Plan what happens on 1 December before the peak starts. Brands that go quiet after Cyber Monday lose the gifting weeks that follow.
 
+        
         
         
         
@@ -66,6 +70,7 @@ Shipping cutoffs drive December urgency. Publish your last order date for delive
 
         
         
+        
       
         
 ## January: the quiet opportunity
@@ -74,6 +79,7 @@ Shipping cutoffs drive December urgency. Publish your last order date for delive
 Use January to prospect with your best evergreen creative and to bring Q4 buyers back. Holiday customers who bought once at a discount need a reason to come back at full price: post-purchase education, replenishment reminders and a cross-sell in your email flows. The second order is where most Q4 acquisitions turn profitable.
 January is also the month to review the quarter honestly. Compare blended CAC, [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) and new customer counts for each window against your plan, note which creative carried the peak, and record which offers protected margin and which only moved volume. Keep the winning ads running into the new year rather than switching everything off with the decorations. Ads that worked in November often keep working once the discount is removed and the copy shifts from "sale" to the core problem the product solves. Those notes become the starting point for next year's Q4 plan.
 
+        
         
         
         
@@ -92,6 +98,7 @@ Inventory is the constraint most brands forget. Running out of a hero SKU in lat
 
         
         
+        
       
         
 ## Q4 results from client accounts
@@ -100,6 +107,7 @@ Inventory is the constraint most brands forget. Running out of a hero SKU in lat
 A [dropshipping brand](https://www.brandscalinghacks.com/case-studies/dropshipping-dtc) that started its Q4 run-up early generated $449,221 in 49 days. Another Q4 dropshipping account produced $133,420 in 7 days at 4.06x ROAS on $32,857 in spend over a weekend when many brands slowed down. A [skincare brand](https://www.brandscalinghacks.com/case-studies/skincare-beauty) made $146,184 in 27 days on $40,124 in spend, a 3.64x ROAS across 957 orders, as Q4 began.
 The common thread was preparation: the creative and audiences were tested before costs peaked, so budget could follow results instead of hope.
 
+        
         
         
         

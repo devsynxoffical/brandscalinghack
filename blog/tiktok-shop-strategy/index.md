@@ -21,6 +21,7 @@ Before you start, decide what TikTok Shop is for. For some brands it is a new cu
         
         
         
+        
       
         
 ## Product listings built for search and the feed
@@ -36,6 +37,7 @@ Before you start, decide what TikTok Shop is for. For some brands it is a new cu
 
         
         
+        
 ### Choose which products to list first
 Start with one to three hero products that are easy to show on camera, priced for an impulse decision and strong enough on margin to pay creator commission. A focused catalogue concentrates sales and reviews, which helps ranking. Add the rest of the range once the first products have momentum and creators are asking for more.
 
@@ -46,6 +48,7 @@ Start with one to three hero products that are easy to show on camera, priced fo
         TikTok Shop rewards impulse purchases, so pricing and offers carry more weight than on a typical Shopify store. But every sale has extra costs: platform fees, affiliate commission and often a promotional discount. Work out the margin before you set the price.
 Example arithmetic only, using assumed rates rather than TikTok's actual fee schedule, which you should check for your market: a $40 product with $10 product cost, an assumed 8% platform fee, a 20% affiliate commission and $5 of shipping and packing.
 
+        
         
         LineAmountSelling price$40.00Product cost-$10.00Platform fee (assumed 8%)-$3.20Affiliate commission (20%)-$8.00Shipping and packing-$5.00Contribution before ads$13.80
         
@@ -65,6 +68,7 @@ Every creator who gets a sample should also get a short brief: the problem the p
         
         
         
+        
       
         
 ## Selling on TikTok LIVE
@@ -76,12 +80,14 @@ Choose the host carefully. A founder or team member who knows the product and en
         
         
         
+        
       
         
 ## Spark Ads and GMV Max
 
         Organic and affiliate content gets the loop started. Paid media makes it bigger. Two tools matter most for Shop sellers.
 
+        
         
         ToolWhat it doesBest useSpark AdsRuns an existing organic or creator post as an ad, keeping its likes, comments and handleScaling creator videos that already sell organicallyGMV MaxTikTok's automated Shop campaign that optimises for total gross merchandise value across videos, LIVE and product cardsThe main paid engine for Shop products once you have content and sales history
         
@@ -102,6 +108,7 @@ Choose the host carefully. A founder or team member who knows the product and en
 
         
         
+        
       
         
 ## Operations that protect your shop
@@ -109,6 +116,7 @@ Choose the host carefully. A founder or team member who knows the product and en
         TikTok scores shops on how well they serve customers, and a weak score can reduce reach and restrict features. Operations is a growth lever, not a back-office task.
 Ship within the handling time TikTok requires and upload tracking quickly. Keep inventory synced with Shopify so you never sell stock you do not have. Answer customer messages fast, process returns and refunds cleanly and fix the causes of bad reviews, such as sizing confusion or damaged packaging. Where available, fulfilment by TikTok can take shipping off your plate. Finally, review compliance before you launch: product category rules and claims policies, especially for supplements and skincare, are stricter than many founders expect.
 
+        
         
         
         

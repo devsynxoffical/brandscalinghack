@@ -45,12 +45,14 @@ For a DTC brand it is the cheapest market research you can do: it shows you exac
         
         
         
+        
       
         
 ## How to find winning ads in the Meta Ads Library
 
         This is the exact process from the video, run for a DTC [skincare client](https://www.brandscalinghacks.com/case-studies/skincare-beauty) selling a vitamin C serum.
 
+        
         
         FilterBest setting for ecommerce researchWhyCountryYour main market (US, UK, CA, AU)Ads are localised; the US shows the most volumeAd categoryAll adsThe political category hides every commerce adActive statusActiveInactive ads include failed tests and old offersMedia typeVideo first, then imageVideo carries most DTC spend and shows the hookPlatformInstagram, then FacebookShows which placements the brand invests inDate rangeLast 90 daysSeparates proven evergreen ads from fresh tests
         
@@ -72,6 +74,7 @@ One search does not always show everything. Open the brand's Facebook page and i
         Because the library hides performance data, you infer it. Score every ad you save on these six signals; anything that scores 9 or more out of 12 goes into your next creative brief.
 
         
+        
         SignalWhat to checkScore 0 to 2Run timeStarted running on date0: under 14 days, 1: 14 to 30 days, 2: 30+ daysVersionsSee ad details, version count0: one, 1: two to three, 2: four or moreDuplicationSame creative under several ads0: none, 1: two, 2: three or moreBrand activityNew ads from the page this week0: none, 1: one to two, 2: three or moreLanding pageDedicated page, bundle or offer0: generic product page, 1: offer on page, 2: dedicated pageCommentsEngagement on the ad post0: under 20, 1: 20 to 100, 2: 100+
         
       
@@ -80,6 +83,7 @@ One search does not always show everything. Open the brand's Facebook page and i
 
         Finding a winner is half the job. The other half is understanding why it wins, so you copy the structure, not the ad.
 
+        
         
         
         
@@ -111,12 +115,14 @@ A carousel [retargeting](https://www.brandscalinghacks.com/blog/retargeting-for-
 
         
         
+        
       
         
 ## The 8 audience types we test
 
         Each ad set in the test targets one audience type. Combining interests this way keeps each ad set distinct, so Meta is not bidding against itself.
 
+        
         
         Ad setWho it targetsSkincare exampleMagazineReaders of trade, lifestyle and category magazinesBeauty and skincare publicationsInformationalPeople learning about your category and its problemsSkincare blogs and education sitesCategoryInterest in the product type itselfAnti aging cream, cleanser, moisturizerPassionPeople passionate about the lifestyle around your productBeauty content consumersPopular groupFollowers of well known creators, experts and communitiesSkincare creators and communitiesSeedBuilt around your use case and ideal customerSunscreen, serum, premium vs budget buyersBuyersPages liked by people who praise competitor ads in the commentsBrands found on commenters' profilesBrandCompeting brands in your marketLarge beauty retailers and cosmetic brands
         
@@ -135,6 +141,7 @@ Find a competitor ad with thousands of shares and positive comments. Open the pr
         Change one element at a time across the ad sets, so you know which change moved the numbers.
 
         
+        
         ElementWhat to testCreative conceptProduct demo, how to use, customer testimonial, founder story, benefit focusHook (first 3 seconds)Bold claim, question, problem statement, visual resultVisualsClose up, product in use, UGC video, lifestyle shot, unboxingAd copyConvenience, quality, value and identity anglesHeadlineShort, and name the offerOffer15% off first order, bundles, free shipping, buy more save more, 25% off subscriptionCall to actionShop now, discover the collection, explore the rangeSocial proofVerified reviews, Amazon review screenshotsFormatUGC video, static image, carousel, collection ad
         
       
@@ -143,6 +150,7 @@ Find a competitor ad with thousands of shares and positive comments. Open the pr
 
         Track the whole funnel, not just ROAS, so you can see where a losing ad set breaks.
 
+        
         
         
         
@@ -172,6 +180,7 @@ Find a competitor ad with thousands of shares and positive comments. Open the pr
 
         
         
+        
 ### When to pause or adjust the CBO
 - CPA rises above 2 times your target.
 - CTR drops by 1 point: a sign of [creative fatigue](https://www.brandscalinghacks.com/glossary/meta-ads-metrics).
@@ -185,6 +194,7 @@ Find a competitor ad with thousands of shares and positive comments. Open the pr
         We used this exact process for a DTC skincare brand selling a vitamin C serum. In 25 days the brand did $376,000 in revenue and sold 2,508 units, around $150 per order. Results are from one client account, shared with permission. They are not typical and not a guarantee.
 The method is repeatable even if your numbers are smaller: find ads that have survived 2 weeks, copy why they work rather than what they look like, test at $20 per ad set with clear kill rules, and only scale what has proven itself into a CBO. Need ad creatives to test? Our creative studio, SevenFigureStudio, makes [UGC video ads](https://www.brandscalinghacks.com/viral-creatives) for DTC brands (link below).
 
+        
         
         MetricResultRevenue$376,000Timeframe25 daysUnits sold2,508Average order valueAbout $150ProductVitamin C serum (DTC skincare)ChannelMeta ads (Facebook and Instagram)
         
@@ -200,6 +210,7 @@ Can you sort by impressions? Not for commercial ads. Sorting by impressions and 
         
         
         
+        
       
         
 ## Downloads, the API and when the library is not working
@@ -208,6 +219,7 @@ Can you sort by impressions? Not for commercial ads. Sorting by impressions and 
 The Meta Ad Library API. It is free but limited: it covers ads about social issues, elections and politics plus EU transparency data, and needs a Meta developer account with confirmed identity. For ecommerce competitor research the web tool shows the same commercial ad fields, so most brands do not need the API.
 When the library is not working, check these in order: the country is set to your market; the category is All ads; ad blockers and privacy extensions are off (try a private window); the search type matches what you pasted (Keyword vs Ad ID); and if nothing else works, Meta's tool may be down for a short time.
 
+        
         
         
         

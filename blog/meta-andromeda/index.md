@@ -21,6 +21,7 @@ In plain words: the first cut used to be rough and mostly driven by your targeti
         
         
         
+        
       
         
 ## How Meta Andromeda works (retrieval, then ranking)
@@ -29,6 +30,7 @@ In plain words: the first cut used to be rough and mostly driven by your targeti
 Step 2: Ranking models pick the final ad and the price. The retrieved candidates are scored by Meta's ranking models for predicted action rate, combined with the advertiser's bid and the ad quality signals, and the auction decides the winner and the price. This is where cost caps, [bid caps](https://www.brandscalinghacks.com/cases/why-your-facebook-ads-aren-scaling-fix-these-manual-bidding) and your optimisation event matter.
 The practical consequence: an ad that never makes it through retrieval never gets the chance to prove itself in ranking, no matter how good the offer. Getting through retrieval depends on being different enough from your own other ads and relevant enough to a real slice of people.
 
+        
         
         StageWhat happensWhat you controlAll eligible adsTens of millions of active ads could be shownBeing active, within policy and with the right placementsRetrieval (Andromeda)A personalised model shortlists a few thousand candidatesCreative diversity, concept variety, clear hooksRankingHeavy models predict the action rate of each candidateOptimisation event, Conversions API signal quality, landing pageAuctionBid times predicted value plus quality picks the winnerBudget, bid strategy, cost caps
         
@@ -39,6 +41,7 @@ The practical consequence: an ad that never makes it through retrieval never get
         People mix these up because Meta published both as parts of its ads AI stack. Andromeda is retrieval: it chooses which ads are candidates for a given person. GEM (Generative Ads Recommendation Model) is Meta's large ranking foundation model, described separately by Meta as a transformer based system trained across its ads data that improves how candidates are scored.
 A simple way to hold it: Andromeda decides who gets to audition, GEM decides who gets the part. Both reward the same two things from an advertiser: creatives that are genuinely different from each other, and clean conversion signals so the models learn from real purchases rather than noise.
 
+        
         
         
         
@@ -53,6 +56,7 @@ The 45+ hook and angle matrix. For partner brands we brief creatives from a matr
         
         
         
+        
       
         
 ## Meta Andromeda campaign structure
@@ -61,6 +65,7 @@ The 45+ hook and angle matrix. For partner brands we brief creatives from a matr
 When cost caps and bid caps still help. Cost controls do not fight Andromeda; they protect margin once a concept is proven. For a DTC partner we scaled $13,195 in spend into $54,552 in 7 days at 4.43x ROAS by duplicating the winning ad sets with bid caps set 20% higher than the original, which let the winners buy more volume without reopening the test budget.
 Before and after. Before: 12 ad sets, 3 creatives each, interest targeting per ad set, 36 ads of which 30 were near duplicates. After: 2 campaigns, broad targeting, 20 distinct concepts plus 10 iterations of the top 3, a weekly refresh. Same spend, and the account exits learning faster because conversions are pooled.
 
+        
         
         ElementPre-Andromeda habitAndromeda structureCampaigns6 to 12 split by audience2 to 3: scale, test, retargetingTargetingInterests, lookalikes, stacked exclusionsBroad with Advantage+ audienceCreatives per campaign3 to 5, mostly iterations15 to 25 distinct conceptsTestingSeparate CBO per ideaNew concepts inside one testing campaignBiddingLowest cost everywhereLowest cost to learn, cost caps to protect margin at scaleRefreshWhen fatigue showsWeekly, from a hook and angle matrix
         
@@ -80,6 +85,7 @@ Before and after. Before: 12 ad sets, 3 creatives each, interest targeting per a
         
         
         
+        
       
         
 ## What did not change
@@ -87,6 +93,7 @@ Before and after. Before: 12 ad sets, 3 creatives each, interest targeting per a
         Andromeda changed delivery, not economics. The offer, the product, the landing page and your margins still decide whether scale is profitable. A 4x ROAS on a 40% margin product still loses money after returns and fees; a 2.5x ROAS on a 75% margin bundle can fund aggressive growth.
 Before you add creative volume, know your [break even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) (1 divided by gross margin) and your target CAC. Our [free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator) gives you both in under a minute, and the [Shopify agency](https://www.brandscalinghacks.com/shopify-agency) page covers the product page, bundle and checkout fixes that raise the ceiling creative can scale into.
 
+        
         
         
         
@@ -98,6 +105,7 @@ Before you add creative volume, know your [break even ROAS](https://www.brandsca
 What we can say with confidence as of 30 October 2026: creative diversity is the primary scaling lever, broad consolidated structures outperform segmented ones for most [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands), and cost controls remain useful for margin protection. What we avoid claiming: specific thresholds Meta has not published (an exact number of creatives, a precise similarity cut off). When Meta publishes more detail we update this page and change the date above.
 If your account was built in 2022 and has not been restructured since, the fastest check is a [Brand Growth Audit](https://www.brandscalinghacks.com/book): we map your current structure against the Andromeda layout in the table above and show the creative gaps in your matrix before any spend changes.
 
+        
         
         
         

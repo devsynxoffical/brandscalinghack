@@ -25,12 +25,14 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
 
         
         
+        
       
         
 ## Commission structures that scale
 
         Start from what one new customer is worth to you, not from what competitors pay. Use the [free ROAS calculator](https://www.brandscalinghacks.com/roas-calculator) to see your margin per order; the commission plus any discount must leave profit after product cost, shipping and fees. Then pick a structure that rewards the behaviour you want.
 
+        
         
         StructureHow it worksBest forFlat percentage10% to 20% of order value on every saleSimple programs, most DTC brands starting outTieredRate rises at sales thresholds (for example 12%, then 15%, then 20%)Motivating mid-tier creators to keep postingNew customer bonusHigher rate or a fixed bonus for first orders onlyBrands that want growth, not repeat-buyer cannibalisationFlat fee plus commissionA fee per video plus a lower commissionRecruiting proven creators who will not work on commission aloneProduct seeding onlyFree product, no fee, commission on salesBuilding a large base of smaller creators
         
@@ -40,6 +42,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
 
         The affiliates who [scale a DTC brand](https://www.brandscalinghacks.com/blog/how-to-scale-a-dtc-brand) are creators who already talk to your buyer, not coupon sites. Recruit where your customers already watch.
 
+        
         
         
         
@@ -65,6 +68,7 @@ Set an open commission that any creator can join plus targeted collaborations wi
         
         
         
+        
       
         
 ## Amplify affiliate content with paid ads
@@ -78,12 +82,14 @@ Set an open commission that any creator can join plus targeted collaborations wi
 
         
         
+        
       
         
 ## Tracking and the metrics that matter
 
         Track every affiliate with a unique link and a unique discount code, because many sales start on a phone app and finish on a laptop. Shopify apps such as Shopify Collabs or a dedicated affiliate platform handle links, codes and payouts. Then judge the program on new customers, not total sales.
 
+        
         
         MetricWhy it mattersNew customer shareSales from first-time buyers; coupon traffic is mostly existing customersRevenue per active affiliateShows whether you are recruiting the right creatorsActive affiliate rateShare of affiliates who posted in the last 30 daysCost per acquisitionCommission plus discount plus product seeding, per new customerBlended MERTotal revenue / total marketing spend, so affiliates and ads are judged together
         
@@ -94,6 +100,7 @@ Set an open commission that any creator can join plus targeted collaborations wi
         Affiliate ROAS is the revenue affiliates drive divided by everything the program costs: commissions, the discount on affiliate codes, free product sent to creators, platform fees and any paid ads that boost affiliate content. Commission alone sets a ceiling, not a benchmark. At a 15% commission, commission-only ROAS is always 6.67x (100 / 15), and at 20% it is 5x, so a number like that says nothing about whether the program works.
 The useful benchmark is your own [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator). Add every program cost, divide affiliate revenue by it, and compare the result with the break-even ROAS you use for paid ads. Then check the share of affiliate orders from new customers. A program that mostly pays commission on orders from existing customers can show a high ROAS while adding very little revenue the brand would not have made anyway.
 
+        
         
         Commission rateCommission-only ROASWhat to add before judging it10%10xDiscount on the code, product seeding, platform fees15%6.67xSame, plus any Spark Ads or partnership ads spend20%5xSame, and check the new-customer share closely30%3.33xUsually only works with high gross margins
         
@@ -112,6 +119,7 @@ The useful benchmark is your own [break-even ROAS](https://www.brandscalinghacks
 
         
         
+        
       
         
 ## Protecting margin and stopping fraud
@@ -126,12 +134,14 @@ The useful benchmark is your own [break-even ROAS](https://www.brandscalinghacks
 
         
         
+        
       
         
 ## A 90-day plan to scale your program
 
         This is the order we work in when we take over a DTC affiliate or creator program.
 
+        
         
         DaysFocusOutput1 to 14Economics and setupCommission set from margin, tracking live, affiliate kit ready15 to 45Recruiting and seeding30 to 50 creators seeded, first wave of content posted45 to 75AmplificationBest 5 to 10 affiliate videos running as partnership ads or Spark Ads75 to 90Scale and pruneTiered rates for top creators, inactive affiliates replaced, monthly recruiting cadence
         

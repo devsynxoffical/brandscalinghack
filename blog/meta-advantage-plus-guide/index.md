@@ -21,12 +21,14 @@ Advantage+ depends on how Meta finds people for each ad. Our guide to [Meta Andr
         
         
         
+        
       
         
 ## Advantage+ versus manual campaigns
 
         The main difference is who makes the targeting and allocation decisions.
 
+        
         
         AreaAdvantage+ shoppingManual sales campaignTargetingMostly automated, broad by defaultYou choose audiences, interests and exclusionsPlacementsAutomatic across Meta placementsAutomatic or chosen manuallyStructureOne campaign, few or no ad set choicesMultiple ad sets you designNew versus existing customersControlled through customer settings or a budget capControlled through audience exclusionsBest useScaling proven creative efficientlyTesting, specific audiences, tight control
         
@@ -46,6 +48,7 @@ Advantage+ depends on how Meta finds people for each ad. Our guide to [Meta Andr
 
         
         
+        
       
         
 ## The existing customer budget cap
@@ -57,6 +60,7 @@ A practical starting point for a prospecting-focused campaign is a low cap on ex
         
         
         
+        
       
         
 ## Creative inputs: what to feed it
@@ -65,6 +69,7 @@ A practical starting point for a prospecting-focused campaign is a low cap on ex
 Feed the campaign variety: different angles (problem, result, objection, offer), different hook styles and different formats ([UGC video](https://www.brandscalinghacks.com/viral-creatives), demo, static, carousel, catalog). Add new creative regularly so the campaign does not lean on one ad until it fatigues. For partner brands we produce 30 to 50+ new creatives a month, and the best performers from testing graduate into Advantage+.
 Check the creative enhancement settings. Meta can apply automatic edits such as cropping, music or text variations. Some help, some change how your brand looks, so review them rather than accepting every default.
 
+        
         
         
         
@@ -88,6 +93,7 @@ Write several primary texts and headlines that match the angles in your videos, 
 
         
         
+        
       
         
 ## Reporting on Advantage+ campaigns
@@ -100,6 +106,7 @@ Judge the campaign against your blended numbers, not only Ads Manager. Compare n
 - Before scaling: confirm efficiency held for at least a week, then raise budget in 20 to 30% steps.
 - Every time: compare purchase counts in Ads Manager with Shopify orders to catch tracking drift.
 
+        
         
         
       
@@ -115,6 +122,7 @@ Judge the campaign against your blended numbers, not only Ads Manager. Compare n
 - Running several Advantage+ campaigns that compete for the same buyers.
 - Judging success on platform ROAS alone instead of blended CAC and MER.
 
+        
         
         
       

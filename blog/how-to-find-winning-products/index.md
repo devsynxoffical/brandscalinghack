@@ -25,12 +25,14 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
 
         
         
+        
       
         
 ## Where to find product ideas
 
         The best [product ideas](https://www.brandscalinghacks.com/blog/product-ideas) come from evidence that real people are already buying. These are the sources we use.
 
+        
         
         
         
@@ -56,6 +58,7 @@ Use tools to find ideas, then do the research yourself: check how long ads have 
         
         
         
+        
       
         
 ## How to test products with ads
@@ -66,12 +69,14 @@ Launch each product with several creatives on different angles, broad targeting 
         
         
         
+        
       
         
 ## How many products you will need to test
 
         More than most people expect. These are the published examples on this site.
 
+        
         
         StoreProducts testedResultGeneral store, later niched25 tested, 6 showed promise, 1 consistent winner$148K in one day, $294K month at 37% net marginHigh-ticket storeAlmost 23 tested, 7 winners$100K in 23 daysDropshipping storeOne product scaled$10,809 in 24 hours on $2,882 ad spend, 3.75x ROAS
         
@@ -82,6 +87,7 @@ Launch each product with several creatives on different angles, broad targeting 
         Finding a winner is the start, not the finish. The stores that went on to large results did three things next.
 They built the store around the product: the $148K-in-a-day store was niched around its winner before it scaled. They kept the creative fresh, adding new hooks on the winning angle as frequency rose. And they raised order value with bundles and upsells, which lets the ads afford a higher cost per customer as the budget grows.
 
+        
         
         
         

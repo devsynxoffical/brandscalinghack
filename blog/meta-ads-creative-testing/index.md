@@ -21,12 +21,14 @@ This matters more now than it did a few years ago. Targeting is broad, bidding i
         
         
         
+        
       
         
 ## Concept tests vs iteration tests
 
         There are two kinds of test, and mixing them up wastes budget. A concept test asks whether a new idea works at all. An iteration test asks whether a better version of a proven idea works even better.
 
+        
         
         Concept testIteration testQuestionDoes this angle or idea sell?Can we improve a proven ad?What changesAngle, message, format, creatorHook, first frame, length, caption, CTAAds per test3 to 5 genuinely different executions3 to 5 variations of one winnerTypical win sizeLarge but rareSmall but frequentWhen to runEvery week, for new audiencesAs soon as a concept wins
         
@@ -45,12 +47,14 @@ Keep a simple test log alongside the account: the date, the hypothesis, the ads,
         
         
         
+        
       
         
 ## How much budget each test needs
 
         Each ad needs enough spend to show whether it can win a purchase at your target cost. A practical rule is 2 to 3 times your target CPA per ad. Example arithmetic only, for a brand with a $40 target CPA.
 
+        
         
         ItemCalculationBudgetPer ad$40 x 2 to 3$80 to $120Per concept (4 ads)4 x $80 to $120$320 to $480Per week (5 concepts)5 x $320 to $480$1,600 to $2,400
         
@@ -72,12 +76,14 @@ Test fewer concepts with fewer ads each rather than starving every ad. Two well-
 
         
         
+        
       
         
 ## What to test first: hooks, angles and formats
 
         Test in order of impact. The angle decides who the ad speaks to, the hook decides whether they stop scrolling, and the format decides how the message is delivered.
 
+        
         
         
         
@@ -101,6 +107,7 @@ Finally, check results by placement and age range before drawing conclusions. A 
         
         
         
+        
       
         
 ## Graduating winners to scale
@@ -108,6 +115,7 @@ Finally, check results by placement and age range before drawing conclusions. A 
         When an ad passes, move it into your scaling campaigns using the same post ID, so the likes and comments it has earned come with it. Add it alongside existing winners rather than replacing them, and let the campaign budget decide how much it gets.
 Then put the winner straight back into testing as the base for iterations: new hooks, new creators, new lengths. Most of the long-term value of a winning concept comes from the variations built on it. Our partner brands ship 30 to 50+ new creatives and angles a month, and that volume only works because the testing system tells the team which ideas deserve more versions.
 
+        
         
         
         

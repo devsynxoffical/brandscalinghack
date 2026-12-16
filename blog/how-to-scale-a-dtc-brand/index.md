@@ -21,12 +21,14 @@ After 12+ years in ecommerce and $50M+ in Meta ad spend managed, the pattern we 
         
         
         
+        
       
         
 ## The five scaling stages at a glance
 
         Use this table to locate your brand. Most brands are mostly in one stage with a little overlap into the next. Work on the earliest stage where the measure is still weak.
 
+        
         
         StageMain constraintWhat to fixWhat to measure1. Product-market fitDemand is unprovenOffer, positioning, product page, reviewsConversion rate, repeat rate, unprompted reviews2. Repeatable unit economicsEach customer costs too muchMargins, AOV, tracking, creative testingContribution margin per order, break-even ROAS, CAC3. Channel expansionOne channel caps outNew channels, new audiences, more creative volumeMER, new customer share, CAC by channel4. Retention and LTVCustomers buy onceEmail and SMS flows, subscriptions, cross-sellRepeat purchase rate, 90 and 180 day LTV5. Team and cash flowOperations and cashInventory planning, hiring, agency rolesCash conversion cycle, stockouts, payback period
         
@@ -38,6 +40,7 @@ After 12+ years in ecommerce and $50M+ in Meta ad spend managed, the pattern we 
 If those signs are missing, more spend just buys more expensive proof that the offer is not ready. Fix the basics first. Sharpen the positioning so the ad and the product page make one clear promise. Make the product page answer the questions buyers actually ask. Test the offer: bundles, a starter kit, a guarantee or a price point that changes perceived value.
 This is also where tracking needs to be right. Without [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) and clean purchase events, you cannot tell whether a test worked. The typical clients we take on already have product-market fit and are doing about $20K a month or more, because before that point the work is mostly product and offer, not media buying.
 
+        
         
         
         
@@ -55,6 +58,7 @@ Creative testing becomes a system at this stage. Our partner brands typically ge
 
         
         
+        
       
         
 ## Stage 3: Channel expansion
@@ -63,6 +67,7 @@ Creative testing becomes a system at this stage. Our partner brands typically ge
 Add channels when the main one starts to cap out: CAC rising faster than budget, frequency climbing, or new customer share falling. The usual next steps for [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) are TikTok, through in-feed ads, [Spark Ads](https://www.brandscalinghacks.com/tiktok-ads-agency) and [TikTok Shop](https://www.brandscalinghacks.com/tiktok-shop-agency) with creator affiliates, and Google, through Shopping, [Performance Max](https://www.brandscalinghacks.com/google-shopping-ads-agency) and brand search to capture the demand that social creates. New markets such as the UK, Canada or Australia are another form of expansion once fulfilment and currency are sorted.
 Some of our case results came from this stage. A UK [skincare brand](https://www.brandscalinghacks.com/case-studies/skincare-beauty) generated EUR 118,000 in its first month with us, and one DTC brand reached $2.3M in sales at 11.6x ROAS on $200K of Meta spend over a year. Neither number is typical, and both depended on the earlier stages already working. Judge expansion on blended MER and total new customers, not on each platform's own report.
 
+        
         
         
         
@@ -77,6 +82,7 @@ Measure LTV by cohort, for example the revenue per customer 90 and 180 days afte
         
         
         
+        
       
         
 ## Stage 5: Team and cash flow
@@ -85,6 +91,7 @@ Measure LTV by cohort, for example the revenue per customer 90 and 180 days afte
 The team question is about roles, not headcount. Someone has to own media buying, creative production, the store, retention and operations. Early on that is often the founder plus freelancers. As spend grows, brands usually choose between hiring in-house specialists and working with an agency, or a mix. Our comparison of agency versus in-house media buyers covers the trade-offs, and the guide to DTC agency costs explains the common pricing models.
 Scaling also raises the cost of mistakes. A tracking error at $2,000 a day is annoying; at $20,000 a day it is expensive. Weekly reporting on contribution margin, MER and cash keeps decisions grounded as volume rises.
 
+        
         
         
         
@@ -102,6 +109,7 @@ Scaling also raises the cost of mistakes. A tracking error at $2,000 a day is an
 - Ordering inventory without linking it to the ad spend plan, leading to stockouts at peak.
 - Measuring each channel in isolation instead of tracking blended MER and new customer growth.
 
+        
         
         
       

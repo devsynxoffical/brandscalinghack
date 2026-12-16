@@ -19,6 +19,7 @@ The same page draws a hard line. Listing an item on eBay and then buying it from
 eBay also says that if you dropship, you are still responsible for the safe delivery of the item within the time frame stated in your listing and for the buyer's overall satisfaction. If activity breaks the policy, eBay says it may remove listings, issue warnings, restrict activity or suspend the account.
 
         
+        
         ModelAllowed on eBay?WhyWholesale supplier ships to your buyerYesPermitted under eBay's dropshipping policyBuying from another retailer or marketplace that ships to your buyerNoBanned under the same policyYour own stock or a 3PL ships to your buyerYesNormal selling, not dropshipping
         
       
@@ -33,6 +34,7 @@ For a dropshipper, stock-outs at the supplier turn directly into cancellations, 
         
         
         
+        
 ### Buyer claims under the eBay Money Back Guarantee
 eBay's Money Back Guarantee policy, checked the same day, says sellers are responsible for delivering the item described, honoring their return policy and resolving problems. When a buyer reports an item has not arrived, the seller must respond with tracking, a delivery update or a refund within 3 business days. Upload valid tracking for every order so cases can close on their own.
 
@@ -43,6 +45,7 @@ eBay's Money Back Guarantee policy, checked the same day, says sellers are respo
         eBay's selling fees page, checked on 1 December 2026, lists two main fees: an insertion fee when you create a listing and a final value fee when the item sells. It says sellers get up to 250 zero insertion fee listings a month, or more with an eBay Store. The final value fee is a percentage of the total sale plus a per order fee of $0.30 for orders of $10.00 or less and $0.40 for orders over $10.00.
 The percentage varies by category, store subscription and seller performance, so we do not quote it here. Check eBay's selling fees page for your category, then build it into your price along with supplier cost, shipping and refunds.
 
+        
         
         
         
@@ -63,6 +66,7 @@ The percentage varies by category, store subscription and seller performance, so
 
         
         
+        
       
         
 ## Where do eBay dropshippers find suppliers?
@@ -73,12 +77,14 @@ Some automation tools support eBay. AutoDS, for example, lists eBay tools on its
         
         
         
+        
       
         
 ## eBay vs Shopify for dropshipping
 
         The main alternative is your own store, usually on Shopify. The two suit different goals, and many sellers use both.
 
+        
         
         FactoreBayYour own Shopify storeTrafficBuilt-in buyers searching eBayYou bring traffic through ads, content and emailBrandingLimited: buyers see an eBay listingFull control of brand, pages and offersRuleseBay dropshipping policy and seller standardsShopify terms plus the law; no marketplace defect metricsFeesInsertion and final value fees per eBay's fee pageShopify plan, payment fees and appsCustomer dataOwned by the marketplace relationshipYou own the customer list for email and SMSBest forCommodity products people search forProducts that sell through video ads and a story
         
@@ -91,6 +97,7 @@ Products that need a demonstration rarely get found in search. They sell when so
 
         It suits sellers with access to a real wholesale supplier, products that buyers already search for on eBay, and the discipline to keep handling times and stock accurate. It is a poor fit for anyone planning to source from other retailers, which eBay bans, or for products that only sell with video ads and a brand story. If you want a brand you own, build your own store and treat eBay as an extra channel.
 
+        
         
         
         

@@ -20,6 +20,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
         
         
         
+        
       
         
 ## Before you spend: product, margin and tracking
@@ -35,6 +36,7 @@ Tracking has to be right. Install the Meta pixel and the [Conversions API](https
 
         
         
+        
       
         
 ## How to set up the ad account
@@ -42,6 +44,7 @@ Tracking has to be right. Install the Meta pixel and the [Conversions API](https
         Keep the structure simple. One testing campaign for new products and creatives, and one scaling campaign for proven winners, is enough for most stores. Too many campaigns and ad sets split a small budget so none of them gathers enough purchases to exit the learning phase.
 In the $148K-in-a-day store, the team launched with automatic bidding and broad targeting from the start, and used [manual bidding](https://www.brandscalinghacks.com/cases/why-your-facebook-ads-aren-scaling-fix-these-manual-bidding) only once an offer showed consistent results. Broad targeting lets Meta find buyers from the creative itself, which is why the creative matters more than interest stacks.
 
+        
         
         
         
@@ -70,6 +73,7 @@ Test several angles for each product, not one. An angle is the reason someone wo
 
         
         
+        
       
         
 ## Testing budgets and kill rules
@@ -78,6 +82,7 @@ Test several angles for each product, not one. An angle is the reason someone wo
 Set a break-even cost per purchase from your margin (price multiplied by the margin share). An ad set that spends that amount without a sale is a warning; one that spends around twice that without a sale is usually cut. Ads that sell below break-even cost per purchase stay on and get more creative behind them.
 Expect most products to fail. In the $148K-in-a-day store, 25 products were tested, six showed promise and one became the consistent winner. In the $100K-in-23-days store, almost 23 products were tested and 7 became winners. Budget for the losers; they are part of finding the winner.
 
+        
         
         Signal after testing spendWhat it usually meansActionNo sale after about 1x break-even CPAToo early to judgeLet it run if clicks and add to carts look healthyNo sale after about 2x break-even CPAThe ad or the product is not workingCut the ad set; test a new angle or productSales above break-even CPAInterest but weak economicsTest new creative, offer or bundle before scalingSales below break-even CPA for several daysA potential winnerMove it to the scaling campaign and add new creatives
         
@@ -92,12 +97,14 @@ Then widen the offer. Bundles, quantity breaks and post-purchase upsells raise o
         
         
         
+        
       
         
 ## Real results from dropshipping stores
 
         These are published Brand Scaling [case studies](https://www.brandscalinghacks.com/case-studies) from dropshipping stores, each with dashboard screenshots. They show what is possible, not what every store will get.
 
+        
         
         Store resultDetail$2.3M in sales at 11.6x ROAS$200,000 of Meta ad spend in 2022, one consolidated structure$148K in one day25 products tested, one winner, 37% net margin for the month$133,420 in 7 days at 4.06x ROAS$32,857 of ad spend in Q4$185,936 in 21 days56% profit margin$10,809 in 24 hours at 3.75x ROASOne product, $2,882 of ad spend
         
@@ -114,6 +121,7 @@ Then widen the offer. Bundles, quantity breaks and post-purchase upsells raise o
 - Leaving tracking unchecked, so Meta optimises on missing purchases.
 - Keeping a general store after a clear winner appears, instead of building around it.
 
+        
         
         
       

@@ -20,12 +20,14 @@ Top performing Shopify brands do not wait until Thanksgiving morning to launch c
         
         
         
+        
       
         
 ## BFCM 2026 dates and the Meta ads timeline
 
         Timing ad budget deployment is the single biggest factor separating profitable 4x+ ROAS scale from wasted margin burn. Below is the exact operational calendar we deploy across our partner ad accounts:
 
+        
         
         Date WindowDayMeta Ads Action PlanTarget Metric FocusTue 3 Nov to Fri 13 NovPre Season Phase 1Produce 20+ creative variations; test angles & hooks at low budgetThumbstop Rate (>35%), Hold RateMon 16 Nov to Wed 25 NovEarly Access Phase 2Launch VIP early access; list building via Lead/Conversion adsEarly ROAS (>3.5x), CPA stabilityThu 26 NovThanksgivingScale top 3 creative winners; turn on cost caps for midnight surgeConversion Rate (>4%)Fri 27 NovBlack FridayFull budget release on Advantage+ & bid capped scaling campaignsDaily Revenue MilestoneSat 28 to Sun 29 NovCyber WeekendConsolidate budget; push quantity breaks & bundles to replenish AOVBlended MER (>3.2x)Mon 30 NovCyber MondayFinal push with countdown urgency creative; extended flash dealsCheckout completion rateTue 1 Dec to Fri 4 DecPost Cyber WeekLast chance extended offers; transition into December gift flowsFirst party customer LTV
         
@@ -46,6 +48,7 @@ Work through this list in order this week. Each item is something we check on pa
 
         
         
+        
       
         
 ## BFCM ads in the last two weeks (14 to 26 Nov)
@@ -59,6 +62,7 @@ Use this order, with the dates for 2026.
 - 24 to 26 Nov: set the guardrails. Confirm the daily budget steps, the CPA or ROAS level that triggers a pull-back and who checks the account each morning, then leave the structure alone.
 - Every day: watch blended [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) from Shopify alongside Meta ROAS, because attribution gets noisier when every channel is pushing the same offer at once.
 
+        
         
         
       
@@ -79,6 +83,7 @@ Do these in order, and stop when you run out of time.
 
         
         
+        
       
         
 ## Cyber Monday ads (30 Nov): the final push
@@ -86,6 +91,7 @@ Do these in order, and stop when you run out of time.
         Cyber Monday is a separate buying day, not a quieter Black Friday. Many shoppers who browsed on Friday come back to buy, so the people who visited, added to cart or opened your emails over the weekend are the most valuable audience of the day.
 Swap every ad to a Cyber Monday or "ends tonight" version on Sunday evening so nothing still says Black Friday. Lead with the deadline and the exact saving, keep the bundle or quantity offer that held AOV over the weekend, and keep the budget rules unchanged. If you extend the sale, say so clearly from Tuesday 1 December with a "last chance" message, then move to gifting creative with shipping deadlines.
 
+        
         
         
         
@@ -103,6 +109,7 @@ Key angles to test immediately:
         
         
         
+        
       
         
 ## Phase 2 (16 to 25 Nov): Early access & warm audiences
@@ -110,6 +117,7 @@ Key angles to test immediately:
         Opening early access to email and SMS subscribers 7 to 10 days before Black Friday unlocks two immense advantages: it captures sales before Meta ad CPMs peak, and it feeds fresh purchase pixel signals to the algorithm.
 In our client [case studies](https://www.brandscalinghacks.com/case-studies), scaling early access offers generated $112,866 in 13 days at 3.98x ROAS before Cyber Week officially kicked off. Run teaser ads with direct early access unlock hooks to build high intent [retargeting](https://www.brandscalinghacks.com/blog/retargeting-for-dtc-brands) pools.
 
+        
         
         
         
@@ -125,12 +133,14 @@ In our client accounts, this combination allowed a women's [fashion brand](https
         
         
         
+        
       
         
 ## BFCM offers that work on Meta
 
         Flat sitewide discounts often hurt net profit margins. Structuring tiered offers protects your contribution margin while increasing cart sizes:
 
+        
         
         Offer ArchitectureBest Suited ForMargin ImpactReal-World ExampleTiered Spend & SaveStores with wide catalog & variable pricesLow to ModerateSpend $100 get $20 off, spend $200 get $50 offCurated BundlesSkincare, supplements, apparel essentialsLowest (Preserves Margin)Buy 3 Step Routine, get free full size toner ($135 value)Quantity BreaksSingle hero SKU stores, consumablesLowBuy 2 get 10% off, Buy 3 get 25% off + free shippingGift With Purchase (GWP)Luxury goods, jewelry, high AOV brandsVery LowFree travel leather pouch on orders over $150
         
@@ -149,12 +159,14 @@ Single unambiguous CTA: Direct users to Shop the Black Friday Sale with no confu
         
         
         
+        
       
         
 ## BFCM ad strategy: the campaign structure that holds CPA
 
         Most BFCM accounts break in the same way: ten new campaigns launched on Thanksgiving, all in learning, all competing for the same people at the most expensive CPMs of the year. The structure below is the one we run for Shopify clients, and it is built before the peak so nothing important is learning on Black Friday.
 
+        
         
         
         
@@ -177,6 +189,7 @@ Your early access list from Phase 2 is the cheapest revenue of the weekend. Send
         Budget follows the calendar, not the other way round. This is how we usually split a brand's November Meta budget; adjust the shares to your margins and inventory. Never raise a campaign's budget by more than about 20% to 30% in one step, even on Black Friday, or it re-enters learning at the worst moment.
 
         
+        
         WindowShare of November budgetWhat the money buys3 to 13 Nov10% to 15%Creative testing at low budgets, finding the 5 to 10 winners16 to 25 Nov20% to 25%Early access offers, list building, warming audiences26 to 30 Nov (Thanksgiving to Cyber Monday)45% to 55%Scaling proven ads in the Advantage+ and cost-capped campaigns1 to 4 Dec10% to 15%Extended offers, last chance creative, December gifting
         
       
@@ -190,6 +203,7 @@ Your early access list from Phase 2 is the cheapest revenue of the weekend. Send
 - Change the message, not just the audience: lead with the deadline and the bundle, because these people already know the product.
 - Exclude buyers from the last 30 days, and anyone who purchased during early access.
 
+        
         
         
       
@@ -208,12 +222,14 @@ Your early access list from Phase 2 is the cheapest revenue of the weekend. Send
 
         
         
+        
       
         
 ## BFCM and Q4 results from our client accounts
 
         These are published results from Brand Scaling client accounts during Q4 and BFCM. Each has its own case study with the dashboard proof.
 
+        
         
         BrandResultWindowDetailDropshipping brand, early BFCM offers$112,86613 days$28,391 Meta ad spend, about 3.98x ROASWomen's fashion brand$59,241BFCM peak$16,630 spend, 3.56x ROASDropshipping brand, Q4$133,4207 days$32,857 spend, 4.06x ROASSkincare brand, Q4$146,18427 days3.64x ROAS, 957 orders
         
@@ -223,6 +239,7 @@ Your early access list from Phase 2 is the cheapest revenue of the weekend. Send
 
         The week after Cyber Monday is usually cheaper than the peak and full of warm buyers. Run a short last chance or extended offer from 1 to 4 December, then switch creative to gifting with shipping deadlines. Move the best BFCM ads back to full price with the gifting angle; the concept still works, only the offer changes. Finally, segment everyone who bought during BFCM for a post-purchase flow: a second order in December or January is what turns a BFCM sale into profitable lifetime value.
 
+        
         
         
         
@@ -239,6 +256,7 @@ Your early access list from Phase 2 is the cheapest revenue of the weekend. Send
 - Reading platform ROAS instead of blended MER, and over-crediting retargeting.
 - No cost controls, so the account buys expensive sales when CPMs spike.
 
+        
         
         
       

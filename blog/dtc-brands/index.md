@@ -21,6 +21,7 @@ DTC is sometimes written as D2C. Both mean the same thing. Many DTC brands later
         
         
         
+        
       
         
 ## Examples of DTC brands
@@ -31,12 +32,14 @@ Most DTC brands are far smaller than those names. The typical DTC brand is a fou
         
         
         
+        
       
         
 ## DTC brands vs retail and marketplace brands
 
         The difference comes down to who owns the customer and who keeps the margin. This table shows the trade.
 
+        
         
         DTC brandRetail or wholesale brandMarketplace sellerWhere it sellsIts own online storeOther companies' shopsAmazon and similar platformsWho owns the customerThe brandThe retailerThe marketplaceMargin per unitHighest, but the brand pays for adsLower, the retailer takes a shareLower, after platform feesMain cost of growthCustomer acquisition through adsSales team, listings and trade termsFees and on-platform adsCustomer dataFull order and contact dataVery littleLimited
         
@@ -51,6 +54,7 @@ Most DTC brands are far smaller than those names. The typical DTC brand is a fou
 - The store: product pages, offers and bundles that turn paid clicks into orders and lift [average order value](https://www.brandscalinghacks.com/glossary/ecommerce-kpis), so each click is worth more.
 - Retention: [email and SMS flows](https://www.brandscalinghacks.com/klaviyo-agency) and campaigns that bring customers back for a second and third order without another paid click.
 
+        
         
         
       
@@ -68,6 +72,7 @@ Most DTC brands are far smaller than those names. The typical DTC brand is a fou
 
         
         
+        
       
         
 ## What results look like for DTC brands
@@ -75,6 +80,7 @@ Most DTC brands are far smaller than those names. The typical DTC brand is a fou
         Results vary a lot by product, margin and offer, so the honest way to show them is with spend and return side by side. Across our 25 published [case studies](https://www.brandscalinghacks.com/case-studies) the median ROAS is 3.97x. One [skincare brand](https://www.brandscalinghacks.com/case-studies/skincare-beauty) made $146,184 in 27 days on $40,124 of ad spend, a 3.64x ROAS. At the larger end, a DTC and [dropshipping brand](https://www.brandscalinghacks.com/case-studies/dropshipping-dtc) reached $2.3M in sales at 11.6x ROAS on $200K of Meta spend across a year.
 A high ROAS is not the goal by itself. A brand with thin margins can lose money at 3x, and a brand with strong margins and repeat customers can scale happily at 2x. That is why every result should be read against break-even ROAS and contribution margin.
 
+        
         
         
         
@@ -90,6 +96,7 @@ A high ROAS is not the goal by itself. A brand with thin margins can lose money 
 - Ignoring retention: without email and SMS, every sale has to be bought again from scratch.
 - Trusting platform dashboards alone: Meta, TikTok and Google each claim the same order, so blended numbers from the store are the ones to manage by.
 
+        
         
         
       

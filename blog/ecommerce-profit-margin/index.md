@@ -21,6 +21,7 @@ This guide breaks margin into three levels, walks through each cost line, works 
         
         
         
+        
       
         
 ## Gross vs contribution vs net margin
@@ -30,6 +31,7 @@ This guide breaks margin into three levels, walks through each cost line, works 
         - Fixed overhead such as salaries, software and rent sits below all three. It is paid from the total net profit of all orders, not from any single one.
 - Some teams call the figure after ad cost "contribution margin after marketing". The label matters less than using the same definition every week.
 
+        
         MarginFormula per orderWhat it tells youGross margin(Price minus COGS) divided by priceWhether pricing covers product cost with room to spareContribution margin (before ads)Price minus COGS, shipping and fulfilment, and payment feesThe most you can spend to acquire the order and break evenNet margin per orderContribution margin minus ad cost per order, returns and discounts, divided by priceWhat each order really earns before fixed overhead
         
       
@@ -47,12 +49,14 @@ This guide breaks margin into three levels, walks through each cost line, works 
 
         
         
+        
       
         
 ## Worked example: margin on a $70 order
 
         This is an example, not a benchmark. It uses a $70 order with $21 COGS, $8 shipping and fulfilment, a 3 percent payment fee, a $25 ad cost per order and a 6 percent return rate. To keep it simple, returns are treated as full refunds, so the expected return cost per order is 6 percent of $70, or $4.20. There is no discount in this example.
 
+        
         
         Line (example)Per orderRunning totalPrice$70.00$70.00COGSminus $21.00$49.00 (gross margin 70.0%)Shipping and fulfilmentminus $8.00$41.00Payment fee (3% of $70)minus $2.10$38.90 contribution before adsAd cost per order (CPA)minus $25.00$13.90Returns (6% of $70)minus $4.20$9.70 net profit per orderNet margin$9.70 divided by $7013.9%
         
@@ -70,12 +74,14 @@ The lower your margin, the higher the ROAS your ads must reach. This is why two 
         
         
         
+        
       
         
 ## How to raise your margin
 
         There are only a few ways to make each order more profitable: earn more per order, spend less to deliver it, spend less to acquire it or earn more from the customer later. These are the levers we work on most often with partner brands.
 
+        
         
         
         
@@ -105,6 +111,7 @@ What these share is that margin was tracked during the scale, not checked afterw
         
         
         
+        
       
         
 ## Track margin weekly, not yearly
@@ -112,6 +119,7 @@ What these share is that margin was tracked during the scale, not checked afterw
         Build a simple weekly sheet with revenue, orders, COGS, shipping, fees, ad spend, refunds and discounts. Work out contribution margin per order and net profit per order each week, alongside [blended ROAS](https://www.brandscalinghacks.com/glossary/attribution) or MER. When net profit per order falls, the sheet shows you which line moved.
 Review it per product as well as per store, because a bestseller with thin margins can hide behind a healthy store average. Recheck COGS and shipping whenever a supplier or carrier changes prices, and recheck ad cost per order whenever you raise budget. Our profit margin calculator gives you the per-order figures, and the contribution margin glossary entry explains the definition in more detail.
 
+        
         
         
         

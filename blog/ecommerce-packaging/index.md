@@ -20,12 +20,14 @@ For a DTC brand that pays to acquire each customer through ads, the unboxing is 
         
         
         
+        
       
         
 ## What are the main types of ecommerce packaging?
 
         Shopify's guide to ecommerce packaging (checked on 1 December 2026) describes corrugated cardboard boxes as the most common choice for online retailers, padded mailers for small, flat or delicate items such as jewelry and books, and unpadded poly mailers for soft items that need no impact protection, such as apparel. The table below sets out how we think about each for a DTC store.
 
+        
         
         PackagingBest forStrengthsTrade-offsCorrugated boxFragile, heavy or boxy items; premium unboxingStrong, stackable, easy to brandBulkier and costlier to ship than a mailerMailer boxSubscription boxes, beauty, giftingOpens like a gift; prints wellHigher unit cost; needs right sizingPadded mailerSmall, flat or delicate itemsLight, cushioned, compactLimited protection against crushingPoly mailerApparel and soft goodsLight, cheap, self-sealingNo impact protection; less premium feelFiller and insertsAny order with empty space or loose partsStops movement and breakageAdds cost and waste if overused
         
@@ -44,6 +46,7 @@ For a DTC brand that pays to acquire each customer through ads, the unboxing is 
 
         
         
+        
 ### Put packaging into your unit economics
 Add packaging per order to your product cost when you calculate [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) and [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator). A $1.50 difference per order sounds small until you multiply it by every order you ship in a year, or set it against a $40 average order value.
 
@@ -54,6 +57,7 @@ Add packaging per order to your product cost when you calculate [contribution ma
         This is the main decision most stores face. Stock packaging is cheaper, has low minimum orders and is quick to restock. Branded packaging costs more per unit and usually needs larger orders, but it makes the product feel premium and is more likely to be shared online.
 There is a middle path that works for most early brands: plain stock boxes or mailers with a branded sticker, branded tape, a printed insert card and tissue paper. Shopify's guide makes the same point, suggesting stickers and tape as lower-cost ways to brand plain packaging. Move to fully printed packaging once order volume brings unit costs down and your product and price point justify it.
 
+        
         
         FactorStock packagingFully branded packagingUnit costLowerHigher, falls with volumeMinimum orderSmallOften largeLead timeShortLonger, includes proofingBrand impressionNeutral; add stickers or insertsStrong and consistentBest stageTesting products, early salesProven products, premium price points
         
@@ -74,6 +78,7 @@ There is a middle path that works for most early brands: plain stock boxes or ma
 
         
         
+        
       
         
 ## Is sustainable ecommerce packaging worth it?
@@ -84,6 +89,7 @@ Be careful with claims. Only say packaging is recyclable or compostable if your 
         
         
         
+        
       
         
 ## Who should invest in custom packaging?
@@ -91,6 +97,7 @@ Be careful with claims. Only say packaging is recyclable or compostable if your 
         Custom packaging pays off fastest for brands where the unboxing is part of the product: beauty, skincare, jewelry, candles, gifting, subscription boxes and premium apparel. It also suits brands whose customers post on social media, because a good unboxing becomes free content.
 It matters less for low-priced, practical products, for stores still testing which product will sell, and for [dropshipping stores](https://www.brandscalinghacks.com/for/dropshipping) where the supplier packs the order. If you dropship, ask suppliers what branding options they offer, such as inserts or custom packaging, before promising a branded experience in your ads.
 
+        
         
         
         

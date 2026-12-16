@@ -21,12 +21,14 @@ The other reason costs vary is risk. An agency paid only on results carries more
         
         
         
+        
       
         
 ## The five agency pricing models
 
         Almost every DTC agency uses one of these models or a mix of them. Each one creates a different incentive, and that incentive matters more than the headline fee.
 
+        
         
         ModelHow it worksWorks best whenWatch out forMonthly retainerFixed fee for a defined scopeScope is clear and spend is stablePaying the same in slow months; scope creepPercentage of ad spendFee rises and falls with spendSpend is growing and the agency drives creativeIncentive to raise spend rather than profitPerformance feeShare of revenue or profit above a baselineTracking is clean and the baseline is agreedDisputes over attribution and baselineHybridLower base fee plus a percentage or bonusYou want shared risk with predictable costComplex terms that are hard to auditProject feeOne-off price for a build, audit or launchYou need a store build, setup or Q4 pushNo ongoing ownership once the project ends
         
@@ -37,6 +39,7 @@ The other reason costs vary is risk. An agency paid only on results carries more
         The figures below are an illustration we made up to show how the models behave. They are not market rates and not our prices. Assume a brand spends $40,000 a month on ads and does $150,000 in revenue, of which $30,000 is above an agreed baseline.
 Notice what happens when spend doubles. The retainer stays flat, the percentage fee doubles, and the performance fee only grows if revenue above the baseline grows. That is why the percentage model needs a profit guardrail, such as a minimum [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) the agency must hold before it raises budgets.
 
+        
         
         Example structureFee at $40K spendFee if spend doubles to $80KRetainer of $5,000 a month$5,000$5,00010% of ad spend$4,000$8,00010% of revenue above baseline ($30,000)$3,000Depends on new revenue above baseline$2,500 base plus 5% of ad spend$4,500$6,500
         
@@ -54,6 +57,7 @@ Notice what happens when spend doubles. The retainer stays flat, the percentage 
 
         
         
+        
       
         
 ## Hidden costs founders miss
@@ -69,6 +73,7 @@ Notice what happens when spend doubles. The retainer stays flat, the percentage 
 
         
         
+        
       
         
 ## How to judge value with contribution margin and MER
@@ -78,6 +83,7 @@ Example only: before the agency, a brand does $120,000 a month on $40,000 of ad 
 Three months later it does $160,000 on $45,000 spend, an MER of about 3.56. Contribution is $160,000 x 0.6 = $96,000, minus $45,000 spend, a $5,000 fee and $3,000 of creative, which leaves $43,000. The agency costs $8,000 and adds $11,000 a month, so it pays for itself with room to spare.
 Run the same test on any quote. Use MER, total revenue divided by total marketing spend, rather than platform ROAS, because platform numbers can rise while the business stands still.
 
+        
         
         
         
@@ -98,6 +104,7 @@ Run the same test on any quote. Use MER, total revenue divided by total marketin
 
         
         
+        
       
         
 ## How Brand Scaling prices an engagement
@@ -106,6 +113,7 @@ Run the same test on any quote. Use MER, total revenue divided by total marketin
 Our partners are usually DTC brands with product-market fit doing roughly $20K to $2M+ a month, spending at least $10K to $20K a month on paid ads. Below that level, a full agency fee is often a large share of the budget, and a focused audit or project can be the better first step.
 Whoever you talk to, ask for the quote in writing with the scope attached: channels, creative volume, reporting cadence and who owns which task. That single page makes it far easier to compare agencies fairly and to hold the one you choose to what was promised.
 
+        
         
         
         

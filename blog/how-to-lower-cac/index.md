@@ -20,12 +20,14 @@ Track both monthly, and always next to [contribution margin](https://www.brandsc
         
         
         
+        
       
         
 ## A worked example of CAC math
 
         For paid traffic, CAC breaks down into two numbers you can improve separately. If you pay a cost per click (CPC) and a share of those clicks buy (conversion rate, CVR), then CAC = CPC / CVR. Here is an example brand spending $30,000 a month. These figures are illustrative, chosen to show the maths.
 
+        
         
         ScenarioCPCClicksCVRNew customersCACBaseline$1.2524,0002.5%600$50.00Better creative only$1.1027,2732.5%682$44.00Better CVR only$1.2524,0003.0%720$41.67Both improvements$1.1027,2733.0%818$36.67
         
@@ -47,6 +49,7 @@ The practical move is volume and variety. Test new angles, hooks and formats eve
 
         
         
+        
       
         
 ## Lever 2: offer and AOV
@@ -57,6 +60,7 @@ Good offers add perceived value without cutting deep into margin: bundles of com
         
         
         
+        
       
         
 ## Lever 3: conversion rate
@@ -64,6 +68,7 @@ Good offers add perceived value without cutting deep into margin: bundles of com
         Conversion rate improves CAC on every channel at once, which makes it the most underused lever. If your store converts 2.5% and you lift it to 3.0%, every ad, email and influencer post gets cheaper per customer.
 Start where paid traffic lands. Speed up mobile load times, put the main benefit and price above the fold, show reviews with photos close to the add to cart button, answer shipping and return questions on the page, and remove steps from checkout. A clinical skincare store we worked on reached a 5.25% conversion rate in a $61,000 month after this kind of product page and store work.
 
+        
         
         
         
@@ -81,6 +86,7 @@ Set up the [Conversions API](https://www.brandscalinghacks.com/glossary/attribut
 
         
         
+        
       
         
 ## Lever 5: audience consolidation
@@ -92,12 +98,14 @@ A simple structure works for most brands spending in the tens of thousands a mon
         
         
         
+        
       
         
 ## Levers 6 and 7: retention, referral and channel mix
 
         The cheapest customer is one you do not have to buy twice. Strong [email and SMS flows](https://www.brandscalinghacks.com/klaviyo-agency), replenishment reminders and post-purchase cross-sells raise repeat purchase rate, which raises LTV and lets you accept a higher first-order CAC while blended CAC falls.
 
+        
         
         
         

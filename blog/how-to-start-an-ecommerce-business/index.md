@@ -29,12 +29,14 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
 
         
         
+        
       
         
 ## Which ecommerce business model should you choose?
 
         The model you choose decides how much cash you need, how much control you have over the product and how easy you are to copy. There is no best model, only a best fit for your cash, skills and time.
 
+        
         
         ModelHow it worksUpfront cashControl and marginMain riskDropshippingA supplier ships each order for youLowLow control, thinner marginSlow shipping and easy to copyPrint on demandA partner prints your design per orderLowSome control, thinner marginGeneric blanks and qualityPrivate labelA manufacturer makes a product under your brandMedium to highMore control, better marginMinimum orders and unsold stockWholesale or curated retailYou buy other brands' products to resellMediumCuration control, set by brand pricingCompeting on priceMake your ownYou create the product yourselfVariesFull controlTime and capacity limits
         
@@ -49,6 +51,7 @@ If you want to test products without inventory, [Shopify Collective](https://www
 Many brands use both: a marketplace for search demand and their own store for repeat buyers and paid social traffic. Check each marketplace's own fee page before you decide, because fees change and differ by category.
 
         
+        
         FactorOwn store (for example Shopify)MarketplaceTrafficYou bring it yourselfBuilt-in shoppersCustomer dataYou own the listLimited or noneBrandingFull controlSet by the marketplace layoutFeesPlan fee plus payment feesMarketplace fees, check their fee pageBest forBrands building repeat buyersProducts people actively search for
         
       
@@ -57,6 +60,7 @@ Many brands use both: a marketplace for search demand and their own store for re
 
         Startup costs range from very little to a large inventory bet, depending on your model. List each line item and get real quotes. The only fixed prices below are Shopify's published plans, checked on 1 December 2026.
 
+        
         
         Cost line itemTypical costBusiness registration and licensesVaries by state and countryProduct samplesVaries by supplierFirst inventoryNone for dropshipping or print on demand; varies for stock modelsStore platformShopify Basic: $39 a month billed monthly or $29 a month billed yearlyPayment processingShopify Payments online card rate on Basic from 2.9% + 30 centsDomain, theme and appsFree options exist; paid ones varyPhotography and contentVariesPackaging and shipping suppliesVaries by productMarketing testsVaries: a budget you can afford to lose while you learn
         
@@ -74,6 +78,7 @@ On the legal side, register the business, collect and pay sales tax where requir
         
         
         
+        
       
         
 ## How do you get your first sales?
@@ -84,6 +89,7 @@ For most consumer products that is content on TikTok, Instagram and short video,
         
         
         
+        
       
         
 ## Who should start an ecommerce business, and when should you get help?
@@ -91,6 +97,7 @@ For most consumer products that is content on TikTok, Instagram and short video,
         Ecommerce suits people who like testing, are comfortable with numbers and can live with slow early months. It is less suited to anyone expecting quick, passive income: the work is in finding the product, making content and fixing what the data shows.
 Many founders build the first store alone. A [Shopify agency](https://www.brandscalinghacks.com/shopify-agency) helps when the store itself is the bottleneck, for example slow mobile pages or a weak product page. A [DTC marketing agency](https://www.brandscalinghacks.com/) helps once a product sells and you want to scale paid traffic with more creative. Brand Scaling works with brands doing about $20K to $2M+ a month. If that is you, start with our free [Brand Growth Audit](https://www.brandscalinghacks.com/book).
 
+        
         
         
         

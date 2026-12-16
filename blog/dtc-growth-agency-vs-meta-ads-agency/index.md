@@ -17,6 +17,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
         The names get used loosely, so judge an agency by what it takes responsibility for, not by its label.
 
         
+        
         Meta ads agencyDTC growth agencyScopeFacebook and Instagram adsMeta, TikTok and Google ads, creative, store CRO, email and SMSCreativeSometimes included, sometimes supplied by youMade and tested every week as part of the engineStore and offerUsually outside the scopeProduct pages, offers, bundles and checkout are worked onJudged onROAS and cost per purchase in MetaShopify revenue, blended MER, new-customer CAC and marginTypical riskGood ads sent to a store that does not convertPaying for scope you do not need yet
         
       
@@ -29,6 +30,7 @@ It is also the cheaper option when your spend is concentrated on Meta and you do
         
         
         
+        
       
         
 ## When a DTC growth agency is the right hire
@@ -36,6 +38,7 @@ It is also the cheaper option when your spend is concentrated on Meta and you do
         A DTC growth agency fits when the problem is spread across several areas and nobody owns the whole result. Common signs: ROAS falls every time you raise budget, ads look fine in Meta but Shopify revenue does not move, creative runs out every few weeks, and the ads, store and email are handled by different people who blame each other.
 In those cases, fixing the ads alone usually moves the problem somewhere else. One team that can change the creative, the landing page and the email flow in the same week tends to fix it faster.
 
+        
         
         
         
@@ -53,6 +56,7 @@ In those cases, fixing the ads alone usually moves the problem somewhere else. O
 
         
         
+        
       
         
 ## How each is usually priced
@@ -63,6 +67,7 @@ Brand Scaling quotes a monthly fee after a free [Brand Growth Audit](https://www
         
         
         
+        
       
         
 ## How Brand Scaling works
@@ -70,6 +75,7 @@ Brand Scaling quotes a monthly fee after a free [Brand Growth Audit](https://www
         Brand Scaling works as a DTC growth agency with Meta ads at the core. One team runs Meta, TikTok and Google ads, makes 30 to 50+ new ad creatives a month, works on the Shopify store and builds Klaviyo email and SMS, all reported on Shopify revenue, blended MER and new-customer CAC.
 Published results include $2.3M in sales at 11.6x ROAS on $200K Meta spend over a full year, and $307,950 in 30 days for a [fitness brand](https://www.brandscalinghacks.com/case-studies/fitness-health). If the audit shows you only need media buying, we will say so.
 
+        
         
         
         

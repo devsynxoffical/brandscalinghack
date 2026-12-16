@@ -21,12 +21,14 @@ This guide covers what to make: the formats, hooks and script structure that sel
         
         
         
+        
       
         
 ## UGC ad formats that work
 
         Most winning UGC ads fall into a handful of formats. Test several, because the format that works for a skincare serum may not suit a hoodie.
 
+        
         
         FormatWhat it showsBest forTestimonialA customer explains the problem they had and what changedProducts with a clear result, such as skincare or supplementsUnboxingOpening the package, first reactions, what is insideGiftable products, premium packaging, bundlesDemoThe product in use, close up, step by stepGadgets, tools, apparel fit, anything visualProblem-solutionA frustrating moment, then the product fixing itProducts that solve an everyday annoyanceComparisonYour product next to the usual alternativeCategories where shoppers already use somethingFounder storyWhy the product exists and how it is madeNewer brands, mission-led products, premium price points
         
@@ -45,12 +47,14 @@ This guide covers what to make: the formats, hooks and script structure that sel
 
         
         
+        
       
         
 ## How to structure a UGC script
 
         Good UGC sounds unscripted, but it follows a structure. Give creators the structure and key points rather than word-for-word lines, so the delivery stays natural.
 
+        
         
         
         
@@ -78,6 +82,7 @@ Creator videos give you range. Different ages, styles and situations let you fin
         
         
         
+        
       
         
 ## Where UGC fits in the funnel
@@ -91,6 +96,7 @@ Creator videos give you range. Different ages, styles and situations let you fin
 
         
         
+        
       
         
 ## Before and after ads: policy limits
@@ -98,6 +104,7 @@ Creator videos give you range. Different ages, styles and situations let you fin
         Before and after content is persuasive, which is exactly why platforms restrict it. Meta and TikTok limit before and after images for weight loss, and both are strict about ads that imply negative self-perception or make health claims. Rules change often, so check the current advertising policies for your category before you brief.
 Safer approaches: show the product in use rather than a body transformation, let the creator describe their experience without dramatic split screens, avoid language that asserts personal attributes such as "Are you overweight?", and never edit footage to exaggerate a result. If you sell supplements or skincare, expect closer review and plan alternative versions of each ad.
 
+        
         
         
         
@@ -114,6 +121,7 @@ Usage rights decide where and how long you can run the content. Agree them in wr
 - Raw footage: whether you receive unedited clips to re-cut into new versions.
 - Exclusivity: whether the creator can promote competitors during the term.
 
+        
         
         
       

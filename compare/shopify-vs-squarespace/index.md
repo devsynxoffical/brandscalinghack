@@ -1,7 +1,7 @@
 # Shopify vs Squarespace: Which Is Better for Selling Online?
 
 URL: https://www.brandscalinghacks.com/compare/shopify-vs-squarespace
-Summary: Shopify vs Squarespace with prices from each company's own site: plans, transaction fees, apps, checkout and which suits a brand that sells through ads.
+Summary: Shopify vs Squarespace cost compared: plans from $19 and $29 a month on annual billing, transaction fees, apps and checkout, from each company's own site.
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / Shopify vs Squarespace
 

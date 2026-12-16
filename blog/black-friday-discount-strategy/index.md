@@ -21,6 +21,7 @@ This guide covers the offer itself: the math, the alternatives and how the offer
         
         
         
+        
       
         
 ## The contribution margin math behind a discount
@@ -33,6 +34,7 @@ This guide covers the offer itself: the math, the alternatives and how the offer
 - Orders needed for the same profit = margin before discount divided by margin after discount.
 - [Break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) after discount = discounted price divided by margin after discount.
 
+        
         
         
 ### Why the fee moves but COGS does not
@@ -48,6 +50,7 @@ Payment processing fees are a percentage of what the customer pays, so they shri
 - At 25 percent off, you need 1.77 times the orders to make the same contribution profit, before any ad cost.
 - At 40 percent off, you need 3.29 times the orders, and the ROAS needed just to break even rises from 1.79x to 3.54x.
 
+        
         Discount (example)Price paidContribution margin per orderBreak-even ROASOrders needed for same profit0 percent$80.00$44.601.79x1.0015 percent$68.00$32.962.06x1.3525 percent$60.00$25.202.38x1.7740 percent$48.00$13.563.54x3.29
         
       
@@ -61,12 +64,14 @@ Also count the orders you would have had anyway. Customers who were going to buy
         
         
         
+        
       
         
 ## Alternatives to deep percentage discounts
 
         A strong Black Friday offer does not have to be a big number off everything. These options often feel just as generous to the customer while protecting more margin, because they raise order value or use costs you control.
 
+        
         
         
         
@@ -96,6 +101,7 @@ So before the sale starts, reset every target in the account to the discounted n
         
         
         
+        
       
         
 ## Send the offer to email and SMS first
@@ -107,6 +113,7 @@ Run paid ads mostly to new customers and to warm visitors who never gave you an 
         
         
         
+        
       
         
 ## What to do after Cyber Monday
@@ -115,6 +122,7 @@ Run paid ads mostly to new customers and to warm visitors who never gave you an 
 Then reset the ad account. Return cost caps, bid caps and ROAS targets to full-price margins, swap discount creative for evergreen and gifting creative, and expect conversion rate to drop for a few days as shoppers pause. The new customers you acquired are the real return on the sale, so move them into a post-purchase flow with product education, a review request and a timed second-purchase offer that is smaller than the Black Friday one.
 Finally, write down the real numbers while they are fresh: orders, AOV, contribution margin after the discount, ad spend and how many buyers were new. That record makes next year's discount decision a calculation instead of a guess. If you would like us to plan the offer and run the campaigns, see our [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management) service.
 
+        
         
         
         

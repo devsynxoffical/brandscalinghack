@@ -21,12 +21,14 @@ The trade-off is cost. US suppliers usually charge more per unit than overseas f
         
         
         
+        
       
         
 ## What types of US dropshipping suppliers are there?
 
         "US supplier" covers several different business models. Knowing which one you are dealing with tells you what to expect on price, range and branding.
 
+        
         
         Supplier typeHow it worksBest forWatch out forUS warehouse program in a dropshipping platformThe platform stores products in its own US warehouses and ships your ordersStores moving a proven product closer to US buyersPlan costs and which products are stocked in the USUS brand networkEstablished brands let your store sell their products and ship orders for youCurated stores and adding trusted brands to a catalogYou sell their brand, not yoursPrint on demand printerProducts are printed when ordered, often in US facilitiesApparel, merch and custom designsLower margins on basic itemsUS wholesaler or distributor with dropshippingA wholesaler ships single orders to your customersEstablished product categoriesApplications, minimums and limited brandingYour own stock in a US 3PLYou buy inventory and a third-party warehouse ships itProven products with steady salesUpfront inventory cost; this is no longer pure dropshipping
         
@@ -36,6 +38,7 @@ The trade-off is cost. US suppliers usually charge more per unit than overseas f
 
         We only name suppliers here whose own websites we could read on 1 December 2026, and we only repeat what those sites say. Several other well known supplier sites could not be reached from our tools that day, so we left them out rather than describe them from memory. Always confirm details on the supplier's own site before you sign up.
 
+        
         
         
         
@@ -59,6 +62,7 @@ Tools such as AutoDS are not suppliers themselves in the usual sense. AutoDS's s
 A common path is to test a product with an overseas supplier, then move the winners to a US warehouse once they sell steadily. That way you do not pay US prices on products that never sell, and you do not keep slow shipping on products that do.
 
         
+        
         FactorUS-based supplierOverseas supplierDelivery time to US buyersUsually shorterUsually longerUnit costUsually higherUsually lowerProduct rangeNarrowerVery wideCustomer service loadLowerHigher, more delivery questionsBest stageScaling proven productsTesting new products
         
       
@@ -78,6 +82,7 @@ A common path is to test a product with an overseas supplier, then move the winn
 
         
         
+        
       
         
 ## Who should use US-based dropshipping suppliers?
@@ -85,6 +90,7 @@ A common path is to test a product with an overseas supplier, then move the winn
         US suppliers suit stores that sell mostly to US customers, have at least one product with steady sales, and are losing money or reviews to slow delivery. They also suit stores planning to run paid ads at scale, where delivery complaints in comments can raise costs.
 If you are still testing many products with a small budget, overseas suppliers are often the cheaper place to start. Once a product is proven, moving it to the US is usually one of the simplest ways to improve reviews and repeat orders. If you want help scaling a [dropshipping store](https://www.brandscalinghacks.com/for/dropshipping) with paid media once fulfillment is solid, see our dropshipping page or our [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) page.
 
+        
         
         
         

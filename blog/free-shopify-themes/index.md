@@ -17,6 +17,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
         We checked the Shopify Theme Store on 1 December 2026 with the price filter set to free. It showed 24 free themes, against 1,371 paid themes. Every free theme lists Shopify as the designer. The descriptions below are Shopify's own, shortened in a few places. The list changes as Shopify adds and retires themes, so check the Theme Store before you decide.
 
         
+        
         ThemeHow Shopify describes itHorizonPolished design with a clean setup, to launch faster without sacrificing styleDawnA minimalist theme that lets product images take center stageSpotlightA streamlined theme designed to quickly start sellingRefreshA bold theme that elevates product quality and brand storytellingSenseAn energizing theme featuring extensive product detail layoutsRiseA flexible theme with detail-focused layouts for catalogs of any sizeCraftA refined theme that celebrates craftsmanshipCraveAn eye-catching theme optimized for shopping on the goOriginA stylish theme designed for makers selling unique piecesStudioA stylish theme with special attention to artists and collectionsTasteIdeal for speciality products and bold brandingColorblockA striking theme ideal for high-end fashionPublisherAn avant-garde theme inspired by independent studios and publishersRideA distinct, dynamic theme that champions the world of sportsTradeA professional theme specifically designed for wholesaleAtelierA luxurious, handcrafted shopping experience with calming eleganceDwellA warm, inviting space where customers love to dwellFabricA versatile, modern storefront with bold, casual appealHeritageTell an authentic story with rich visuals and immersive experiencesPitchBright, beautiful, enticing layouts for a bold pitchRitualBold luxury and designer-inspired aestheticsSavorA tasteful theme that brings spice and brightness to any brandTinkerA smart, modern storefront that showcases your creative visionVesselSophisticated warmth that turns shoppers into loyal customers
         
       
@@ -27,6 +28,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
 Some features show zero free themes in the filter: age verifier, countdown timer, before and after image slider, back-to-top button, breadcrumbs and right-to-left support. If you need one of those, you will need a paid theme, an app or custom code.
 On catalog size, the filter tags 20 free themes for some products (11 to 100+), 3 for lots of products (500+) and 1 for a few products (2 to 10). Dawn's listing shows the detail for one theme: features such as quick buy, cart notes, in-store pickup, cross-selling, size chart, image zoom, product videos, enhanced search and product filtering.
 
+        
         
         
         
@@ -46,6 +48,7 @@ On catalog size, the filter tags 20 free themes for some products (11 to 100+), 
 
         
         
+        
       
         
 ## Free vs paid Shopify themes: when should you pay?
@@ -53,6 +56,7 @@ On catalog size, the filter tags 20 free themes for some products (11 to 100+), 
         Free themes are not a cheap version. They are built by Shopify, and Shopify's help center says help with customizations for free themes is supported by Shopify. Paid themes come from third-party designers and are licensed to the store you buy them for; Shopify notes that unlicensed themes are not eligible for support or updates. You can try a paid theme in the editor before buying, but you must buy it before you publish it.
 Pay for a theme when it has a specific feature you need and cannot easily add, such as one of the features the free filter shows at zero, or a layout built for your exact catalog. Do not pay because a demo looks nicer. Demo stores use professional photography and copy; your results depend far more on your images, offer and product page content.
 
+        
         
         FactorFree Shopify themesPaid themesPriceFreeOne-time price set by the designerDesignerShopifyThird-party theme designersSupportCustomization help supported by ShopifyFrom the theme designer, for licensed storesChoice24 themes when checkedOver 1,300 themes when checkedBest forMost new and growing storesStores needing a specific feature or layout
         
@@ -72,6 +76,7 @@ Pay for a theme when it has a specific feature you need and cannot easily add, s
 
         
         
+        
       
         
 ## Who should use a free Shopify theme?
@@ -79,6 +84,7 @@ Pay for a theme when it has a specific feature you need and cannot easily add, s
         Almost every new store, and many established ones. A free theme, set up well, is enough to test products, run paid traffic and reach strong conversion rates. In our own work, the gains come from product page content, offers, speed and trust, not from the theme's price tag.
 Consider a paid theme or custom work when you need a feature the free themes lack, when you have outgrown the layout, or when your brand needs a look the free options cannot reach. A [Shopify agency](https://www.brandscalinghacks.com/shopify-agency) or [ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency) can customize a free theme first, which is usually cheaper than replacing it.
 
+        
         
         
         

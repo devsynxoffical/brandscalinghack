@@ -21,12 +21,14 @@ An idea that passes all five is worth testing. An idea that fails the margin que
         
         
         
+        
       
         
 ## 30 product ideas to sell online
 
         These are starting points grouped by category, not proven winners. For each one, ask who exactly would buy it, and what would make your version better than what is already sold. Categories that touch health, children, food or safety usually come with extra rules, so check them before you commit.
 
+        
         
         CategoryProduct ideasWhat to check firstHome and organizationDrawer organizers, cable management kits, closet storage systemsBulky items raise shipping costsKitchenSpecialty cooking tools, storage containers, coffee accessoriesFood-contact material rulesPetsEnrichment toys, travel accessories, grooming toolsDurability and pet safetyFitnessResistance bands, home gym accessories, recovery toolsCrowded: needs a clear angleBeauty and personal careHair accessories, makeup tools, grooming kitsIngredient and labeling rules for formulasApparel and accessoriesNiche graphic apparel, bags, hatsSizing and returnsJewelryPersonalized pieces, everyday minimal jewelry, gift setsAccurate material descriptionsHome fragrance and decorCandles, diffusers, wall artBreakage and safety labelingOutdoor and travelPacking organizers, camping accessories, travel comfort itemsSeasonalityHobbies and craftsStarter kits, specialist tools, refill suppliesRepeat purchase potential
         
@@ -46,6 +48,7 @@ An idea that passes all five is worth testing. An idea that fails the margin que
 
         
         
+        
       
         
 ## How do you validate a product idea before buying stock?
@@ -62,6 +65,7 @@ An idea that passes all five is worth testing. An idea that fails the margin que
 
         
         
+        
 ### From idea to winner
 An idea that passes these steps is a candidate, not a winner yet. Our guide on how to find winning products covers how to read ad tests, when to cut a product and when to put more budget behind it.
 
@@ -73,6 +77,7 @@ An idea that passes these steps is a candidate, not a winner yet. Our guide on h
 Trend products can sell fast, but demand can fade quickly and copycats arrive early. Problem products often sell more slowly at first but can keep selling for years and are easier to build a brand around. Many stores test trend products for cash flow, but build the business on problem products.
 
         
+        
         FactorProblem productsTrend productsDemandSteady, tied to an ongoing needSpiky, tied to a momentLifespanLongerOften shortCompetitionBuilds over timeCopycats arrive fastBrand potentialHighLowerInventory riskLowerHigher: demand can drop before stock sells
         
       
@@ -82,6 +87,7 @@ Trend products can sell fast, but demand can fade quickly and copycats arrive ea
         This guide is for founders choosing a first product, dropshippers looking for a next test and brands adding a new product line. In each case the process is the same: shortlist ideas from evidence, check margin with real costs, then test with real buyers.
 Once a product is selling, the store and the creative decide how far it scales. A [Shopify agency](https://www.brandscalinghacks.com/shopify-agency) can build product pages that convert paid traffic, and a [DTC marketing agency](https://www.brandscalinghacks.com/) can produce and test the 30 to 50+ new ad creatives a month that scaling usually needs. That is the work Brand Scaling does, and the free [Brand Growth Audit](https://www.brandscalinghacks.com/book) is where we start.
 
+        
         
         
         

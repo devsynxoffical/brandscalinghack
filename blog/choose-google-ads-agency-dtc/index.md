@@ -26,6 +26,7 @@ We will not rank or name other agencies here. Instead, this guide sets out what 
 
         
         
+        
       
         
 ## Why feed management matters most
@@ -37,6 +38,7 @@ Ask any agency to show you a before and after of a feed they have improved. If t
         
         
         
+        
       
         
 ## Brand vs non-brand search
@@ -45,6 +47,7 @@ Ask any agency to show you a before and after of a feed they have improved. If t
 Non-brand search and Shopping are where an agency earns its fee: reaching people who do not know you yet. Insist that reports split brand and non-brand performance, and that Performance Max is set up so it does not quietly fill its results with branded searches. Brand exclusions and separate brand campaigns help with this.
 A useful question is: what share of new customers came from non-brand traffic last month, and what did each one cost? An agency that can answer clearly is managing growth. One that only quotes blended account ROAS may be taking credit for demand your other channels created.
 
+        
         
         
         
@@ -65,6 +68,7 @@ A useful question is: what share of new customers came from non-brand traffic la
 
         
         
+        
       
         
 ## Red flags to watch for
@@ -77,12 +81,14 @@ No feed work is a sign that Shopping is being treated as an afterthought. Long l
         
         
         
+        
       
         
 ## How Google Ads agencies charge
 
         Google Ads agencies use the same few pricing models as other performance agencies. Each changes the agency's incentives, so pick the one that matches what you care about. We do not publish our own prices because they depend on scope, which we set after a [Brand Growth Audit](https://www.brandscalinghacks.com/book); our guide to DTC agency costs explains the models in more detail.
 
+        
         
         ModelHow it worksWatch forMonthly retainerFixed fee for an agreed scopeScope creep, or effort dropping once the fee is setPercentage of ad spendFee rises with the budget managedIncentive to raise spend rather than efficiencyPerformance feeFee tied to revenue, profit or new customersHow the metric is defined and who measures itHybridBase retainer plus a performance or spend componentMake sure the variable part rewards the right metric
         
@@ -97,12 +103,14 @@ Google also tends to scale differently. Shopping and search volume is limited by
         
         
         
+        
       
         
 ## Agency evaluation checklist
 
         Score each agency you speak with on these points. A strong candidate should be clearly good on most of them, and honest about the ones they do not cover.
 
+        
         
         AreaWhat good looks likeQuestion to confirm itFeed managementTitles, categories, custom labels and disapprovals handled monthlyShow me a feed you improvedCampaign scopeShopping, PMax, brand, non-brand and YouTube coveredWhich campaign types will you run for us?ReportingBrand and non-brand split, tied to Shopify revenue and marginCan I see a sample report?Account ownershipYou own Google Ads, Merchant Center and AnalyticsWhose account will the ads run in?Team loadSenior strategist with a manageable rosterHow many brands does my manager run?Cross-channel viewWorks with Meta and TikTok data, uses MERHow do you handle double-counted orders?Contract termsShort notice period or a performance exitWhat happens if results miss after 90 days?DTC experienceShopify and ecommerce accounts, not lead generationWhich ecommerce categories have you run?
         

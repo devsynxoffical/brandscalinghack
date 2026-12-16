@@ -29,6 +29,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
 
         
         
+        
       
         
 ## How do you develop a candle that is ready to sell?
@@ -37,6 +38,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
 Keep a log for every test: the recipe, the wick size, the vessel, the cure time, and what you saw at each stage of the burn. Note the flame height, the melt pool, any soot or tunneling and how strong the scent is cold and when lit. Only sell a combination after it has passed repeated burns. Your suppliers often publish guidance for their own waxes and wicks, so read it and follow it.
 This is also the step that protects your brand. A candle that tunnels or smokes leads to returns and poor reviews, which are hard to recover from in a crowded category.
 
+        
         
         
         
@@ -51,12 +53,14 @@ This section is general information, not legal advice. Speak to a qualified prof
         
         
         
+        
       
         
 ## How much does it cost to start a candle business?
 
         A home candle business can start small, but costs add up across materials, testing and packaging. Build your budget from real supplier quotes using the line items below. The only fixed prices shown are Shopify's published plans, checked on 1 December 2026.
 
+        
         
         Cost line itemWhat it coversTypical costWax, wicks and fragranceRaw materials for test and sale batchesVaries by supplier and volumeVessels and lidsJars, tins or containersVaries by style and order sizeEquipmentMelting pot, thermometer, scale, pouring toolsVariesTestingMaterials used up in test burnsVaries with how many combinations you testLabels and packagingWarning and brand labels, boxes, protective shipping packagingVariesInsuranceProduct liability or business insuranceVaries: get quotesShopify planOnline store and checkoutBasic $39 a month billed monthly, or $29 a month billed yearlyPhotography and marketingProduct photos, content, adsVaries
         
@@ -70,12 +74,14 @@ Candles are heavy and fragile for their price, so shipping often decides whether
         
         
         
+        
       
         
 ## Handmade or white label candles: which should you start with?
 
         The main alternative to pouring your own candles is white label: a maker produces candles and you sell them under your brand. Handmade gives you full control over the product and story. White label lets you focus on brand and marketing, but you depend on the maker's quality and minimum orders, and other brands may sell similar products.
 
+        
         
         FactorHandmadeWhite labelProduct controlFullLimited to the maker's optionsTime per orderHigh: you pour, cure and packLow: you sell and ship or the maker shipsUpfront costEquipment and materialsMinimum order quantitiesStoryStrong maker storyBrand and scent storyScaling limitYour production capacityYour cash and the maker's capacity
         
@@ -86,6 +92,7 @@ Candles are heavy and fragile for their price, so shipping often decides whether
         Most candle brands combine their own store with local markets, gift shops and creator content. Your own Shopify store lets you sell bundles, build an email list and run seasonal drops, which suit candles well because gifting peaks around holidays. Short video works for candles: the pour, the first light, the melt pool and the room it suits.
 A candle business suits makers who enjoy product testing and can build a recognizable look. It is harder for anyone who wants to compete only on price. When you are ready to grow, a [Shopify agency](https://www.brandscalinghacks.com/shopify-agency) can improve product pages and bundles, and a [DTC marketing agency](https://www.brandscalinghacks.com/) can scale paid social once you have proven sellers. Brand Scaling's free [Brand Growth Audit](https://www.brandscalinghacks.com/book) is a good place to start.
 
+        
         
         
         

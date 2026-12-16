@@ -21,12 +21,14 @@ This article is general information only. It is not legal, tax or financial advi
         
         
         
+        
       
         
 ## Where does the legal risk in dropshipping come from?
 
         Most problems fall into a few areas. The table shows each one and the habit that keeps you on the right side of it.
 
+        
         
         Risk areaWhat goes wrongSafer habitAdvertising claimsClaims you cannot prove, fake scarcity, fake reviewsOnly claim what you can back up with evidenceShipping promisesAds say "fast shipping" but orders take weeksState realistic delivery times and tell buyers about delaysProduct safetyUnsafe electronics, toys or cosmetics from unvetted sellersAvoid regulated categories unless you can verify complianceIntellectual propertyCounterfeits, brand names in listings, copied photosSell unbranded or authorized products and use your own contentSales tax and business setupNo registration, tax not collected where requiredRegister the business and get tax advice for your statesPlatform policiesRetail arbitrage on marketplaces that ban itRead and follow each platform's dropshipping policy
         
@@ -38,6 +40,7 @@ This article is general information only. It is not legal, tax or financial advi
 [Dropshipping stores](https://www.brandscalinghacks.com/for/dropshipping) often copy claims from a supplier listing, such as "relieves back pain" or "100% waterproof". If you repeat a claim in your ad, it becomes your claim. If you cannot prove it, cut it or rewrite it as a description of what the product is and does.
 Read the FTC's own business guidance on advertising, endorsements and reviews on ftc.gov before you write your ads. We do not quote it here because ftc.gov did not load for our automated check on 1 December 2026, and you should read the current text yourself.
 
+        
         
         
         
@@ -55,6 +58,7 @@ The practical point is simple. If your supplier ships from overseas, do not adve
         
         
         
+        
       
         
 ## Is dropshipping allowed on eBay, Amazon and Shopify?
@@ -63,6 +67,7 @@ The practical point is simple. If your supplier ships from overseas, do not adve
 Shopify presents dropshipping as a supported way to run a store and offers tools for it, including [Shopify Collective](https://www.brandscalinghacks.com/glossary/shopify-terms), which lets Shopify stores sell other Shopify brands' products without holding inventory.
 Amazon and other marketplaces have their own dropshipping rules. Read the current policy on each platform before you list, since they differ on who must appear as the seller and on packaging.
 
+        
         
         
         
@@ -83,6 +88,7 @@ Amazon and other marketplaces have their own dropshipping rules. Read the curren
 
         
         
+        
       
         
 ## Who should get professional advice?
@@ -90,6 +96,7 @@ Amazon and other marketplaces have their own dropshipping rules. Read the curren
         Everyone benefits from a short session with a lawyer and an accountant before launch, but it matters most if you sell in regulated categories, sell into several countries, use an overseas supplier for products that need safety testing, or plan to build a brand on a name you have not cleared. Professional advice costs far less than a product recall, a chargeback wave or a trademark claim.
 Dropshipping vs holding stock is not a legal choice: both models face the same consumer rules. Holding stock gives you more control over quality and delivery, which makes it easier to keep promises. Many stores dropship to test, then move proven products to their own stock or a 3PL.
 
+        
         
         
         

@@ -20,12 +20,14 @@ An account with many genuinely different ads gives Andromeda more ways to match 
         
         
         
+        
       
         
 ## What counts as a different ad?
 
         Changing a colour, a caption or the first frame of the same video is an iteration. It is useful for improving a winner, but it does not add a new way to reach people. A different ad changes the reason someone would buy.
 
+        
         
         ChangeIteration or new concept?Use it forNew buyer problem or desire (for example, gifting instead of self-purchase)New conceptReaching a new group of buyersNew promise or angle (price, speed, results, social proof)New conceptTesting a different reason to buyNew format (creator video, product demo, static, carousel)New conceptReaching people who respond to different formatsNew creator or on-screen personUsually a new conceptMatching different audiencesNew hook on the same videoIterationImproving a proven conceptNew caption, colour or end cardIterationSmall lifts on a winner
         
@@ -43,6 +45,7 @@ An account with many genuinely different ads gives Andromeda more ways to match 
 
         
         
+        
       
         
 ## How many new creatives should you make?
@@ -50,6 +53,7 @@ An account with many genuinely different ads gives Andromeda more ways to match 
         There is no number that suits every account; it depends on budget, product and how fast ads fatigue. Two rules hold in practice. First, keep adding genuinely new concepts every week, so the account never depends on one or two ads. Second, scale production with spend: the more budget an account runs, the faster each ad reaches its audience and the more new concepts it needs.
 For the DTC accounts we manage, that means 30 to 50+ new ad creatives a month, briefed from the matrix above. Smaller brands can start with a handful of new concepts a week and grow output as budget grows.
 
+        
         
         
         
@@ -68,6 +72,7 @@ For the DTC accounts we manage, that means 30 to 50+ new ad creatives a month, b
 
         
         
+        
       
         
 ## Common Andromeda creative mistakes
@@ -80,6 +85,7 @@ For the DTC accounts we manage, that means 30 to 50+ new ad creatives a month, b
 - Letting one winner run until it fatigues, with nothing new ready to replace it.
 - Copying competitor ads exactly instead of using them to find untested angles.
 
+        
         
         
       

@@ -20,6 +20,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
 - Repeated rejections matter, though. A pattern of rejected ads can lead to wider restrictions on the account or the people running it.
 - A profile restriction follows the person, not the brand. If your media buyer's profile is restricted, adding a different admin may let the brand keep advertising while that person appeals.
 
+        
         What you seeWhat is affectedWhat it usually meansAd account disabledOne ad account. Its ads stop and you cannot create new ones in it.Meta flagged activity in that account, such as policy violations, a payment problem or suspicious behaviour.Advertising access restricted on a profileA person's Facebook profile. They cannot create or manage ads on any account, even ones they admin.Meta has concerns about that person's activity, identity or links to other restricted assets.Business portfolio restrictedThe whole business portfolio (formerly Business Manager) and often every ad account inside it.Meta flagged the business itself, its admins or the assets connected to it.Ad rejectedOne ad. Other ads keep running.That ad, its landing page or its targeting did not meet Meta's Advertising Standards.
         
       
@@ -30,6 +31,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
 You can usually reach Account Quality from Meta Business Suite, from the menu in Ads Manager, or from the notice Meta shows when an asset is restricted. It lists each restricted asset, the reason Meta gives, and whether you can request a review. Meta also sends notices by email and in the Business Suite notifications, so check those too.
 Read the stated reason closely. "Unacceptable business practices", "circumventing systems", "unpaid balance" and a specific ad policy all point to different fixes. If the reason is unclear, open the Meta Business Help Center for the latest guidance on that reason, because Meta updates the wording, menus and options regularly.
 
+        
         
         
         
@@ -46,6 +48,7 @@ Before you submit, do the groundwork:
 - Request one review per asset and wait. The number of reviews you can request may be limited, and some decisions are final.
 - Keep a record of dates, screenshots and the reasons shown, in case you need to contact Meta support or your rep later.
 
+        
         
         
 ### How long does a review take?
@@ -67,6 +70,7 @@ Meta does not commit to a fixed review time, and it varies by case. Some reviews
 
         
         
+        
 ### Higher-risk categories
 Supplements, health and wellness, skincare, weight management and anything that touches medical claims draw the most scrutiny. If you sell in these categories, write ads that describe the product and the experience of using it rather than promising a result, and make sure the landing page follows the same rules. Our health and wellness and supplement pages cover how we approach compliant creative for these brands.
 
@@ -77,6 +81,7 @@ Supplements, health and wellness, skincare, weight management and anything that 
         A payment restriction is usually the quickest to fix: pay the outstanding balance and the account can often return to normal. Go to Billing and payments for the ad account, check the failed charge, and either retry it or add a working payment method and pay the balance.
 To stop it happening again, keep a backup payment method on the account, make sure your card limit can cover your daily spend, and tell your bank to expect regular charges from Meta. Give each ad account its own payment method where you can, so one failed card does not affect every account in the portfolio. If the account stays disabled after the balance is paid, request a review from Account Quality.
 
+        
         
         
         
@@ -93,6 +98,7 @@ Avoid these as well:
 - Using landing pages or redirects that show Meta's reviewers something different from what customers see.
 - Deleting the assets or admins involved and starting over. Meta can link new assets to old ones.
 
+        
         
         
       
@@ -112,6 +118,7 @@ Avoid these as well:
 - Watch your customer feedback score and fix shipping or product issues that drive complaints.
 - Check Account Quality every week, so you catch warnings and rejected ads before they build up.
 
+        
         
         
 ### If you are restricted right now

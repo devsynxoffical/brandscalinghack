@@ -18,6 +18,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
 Before changing anything, record your baseline for a few weeks: conversion rate by device and traffic source, add to cart rate, checkout completion rate, AOV and revenue per session. Without a baseline you cannot tell whether a change helped, and you risk keeping changes that only looked good during a strong sales week.
 
         
+        
         AreaWhat good looks like1. SpeedPages load fast on a mid-range phone on mobile data2. Above the foldProduct, benefit, price, reviews and add to cart visible without scrolling3. Product pageAnswers the top objections before the shopper has to ask4. ReviewsStar rating near the title, photo reviews lower down5. Offers and bundlesA clear reason to buy more than one6. Cart drawerOpens on add to cart, shows progress to free shipping and one relevant add-on7. CheckoutExpress payment options and no surprise costs8. Post-purchaseOne-click upsell and a confirmation that builds trust9. MobileThumb-friendly buttons and a sticky add to cart10. TestingOne change at a time, judged on real orders
         
       
@@ -32,6 +33,7 @@ Before changing anything, record your baseline for a few weeks: conversion rate 
 - Use a lightweight, well-maintained theme rather than stacking customisations on an old one.
 - Limit custom fonts to one or two weights.
 
+        
         
         
 ### Check speed after every app install
@@ -53,6 +55,7 @@ Below the fold, the product page has one job: answer every objection before the 
 
         
         
+        
       
         
 ## Reviews, offers and bundles
@@ -61,6 +64,7 @@ Below the fold, the product page has one job: answer every objection before the 
 Offers and bundles raise order value, which means each visitor is worth more even if conversion rate stays the same. Quantity breaks such as buy two, save more suit consumables. Curated bundles suit routines and sets. A free gift above a spend threshold works well when the gift costs little but feels valuable. Show the saving clearly in money, not just as a percentage, and make the bundle the default choice where it suits most buyers.
 Check margin before you launch any offer. A bundle that lifts AOV but gives away most of the profit on each order can raise revenue while lowering [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis). Work out the profit on each bundle option at its discounted price, and design the ladder so the option you want most buyers to choose is also the one that earns you the most.
 
+        
         
         
         
@@ -77,6 +81,7 @@ Check margin before you launch any offer. A bundle that lifts AOV but gives away
 
         
         
+        
 ### Checkout
 Shopify's checkout is already well optimised, so focus on what you control. Turn on express payment options such as [Shop Pay](https://www.brandscalinghacks.com/glossary/shopify-terms), Apple Pay and Google Pay. Show shipping costs before checkout so there are no surprises. Keep discount code fields from sending shoppers off to hunt for codes, for example by applying offers automatically.
 
@@ -90,6 +95,7 @@ Most paid social traffic is mobile, so review every step above on a real phone, 
         
         
         
+        
       
         
 ## Testing changes the right way
@@ -97,6 +103,7 @@ Most paid social traffic is mobile, so review every step above on a real phone, 
         Change one thing at a time and measure it on real orders, not clicks. If traffic is high enough, run a proper A/B test. If it is not, make one change, keep traffic sources steady and compare a few weeks before and after, knowing the result is directional.
 Small lifts are worth chasing. Example arithmetic only: a store with 20,000 monthly sessions and a $70 AOV.
 
+        
         
         Conversion rateOrdersRevenue2.5%500$35,0003.0%600$42,0003.5%700$49,000
         
@@ -110,6 +117,7 @@ In that example, half a point of conversion rate adds $7,000 a month with no ext
         When we rebuilt a clinical skincare store around this checklist, focusing on speed, product page structure, reviews and bundles, it reached a 5.25% store conversion rate and a $61,000 month. The work was not a redesign for its own sake. Each change answered a specific question: why do visitors leave, what do they need to see, and what would make them buy more than one.
 Run through the ten points on your own store this week. Most brands find two or three gaps they can close quickly, and those quick fixes often matter more than any new campaign.
 
+        
         
         
         

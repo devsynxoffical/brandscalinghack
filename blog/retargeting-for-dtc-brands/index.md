@@ -21,6 +21,7 @@ The brands we see scale treat retargeting as a support layer: a modest, capped s
         
         
         
+        
       
         
 ## Retargeting audiences and windows
@@ -31,6 +32,7 @@ The brands we see scale treat retargeting as a support layer: a modest, capped s
 - Match the past purchaser window to how often people actually reorder, not to a round number.
 - Feed purchase and checkout events through the [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) so these audiences fill accurately.
 
+        
         AudienceTypical windowIntent levelMain job of the adVideo viewers (50 percent or more)7 to 30 daysLowMove from interest to a site visitSocial engagers (Instagram and Facebook)30 to 60 daysLow to mediumShow the product working and the offerSite visitors and product viewers7 to 30 daysMediumAnswer the main objection and show proofAdd to cart3 to 14 daysHighRemove friction: shipping, returns, guaranteeInitiated checkout1 to 7 daysVery highShort reminder, often handled by email and SMS firstPast purchasers30 to 180 daysDepends on productCross-sell, replenishment or new launch
         
       
@@ -45,6 +47,7 @@ Refresh warm creative on a schedule, because small audiences see the same ads of
         
         
         
+        
       
         
 ## How Advantage+ and broad campaigns change retargeting
@@ -53,6 +56,7 @@ Refresh warm creative on a schedule, because small audiences see the same ads of
 Advantage+ sales campaigns let you tell Meta who your existing customers are by connecting customer lists, pixel purchasers and engaged audiences, and then set a cap on how much of the budget can be spent on that group. The exact controls and naming change as Meta updates the product, so check the current settings in your account. The principle is stable: cap existing customer spend so the campaign does not drift toward easy repeat buyers and report that as growth.
 In practice we keep one small, tightly defined retargeting ad set or campaign for high-intent stages such as add to cart, with its own stage-specific creative, and let broad campaigns handle the rest. We watch the new customer share of purchases each week. If it falls while ROAS rises, the account is retargeting more and acquiring less.
 
+        
         
         
         
@@ -69,6 +73,7 @@ In practice we keep one small, tightly defined retargeting ad set or campaign fo
 
         
         
+        
       
         
 ## Measuring incrementality with holdouts
@@ -77,6 +82,7 @@ In practice we keep one small, tightly defined retargeting ad set or campaign fo
 The honest check is a holdout. Split a warm audience at random, show ads to one group and withhold them from the other for a few weeks, then compare the purchase rate. The gap is the real lift. Meta offers conversion lift studies for accounts with enough volume, and smaller brands can run a simpler version by pausing retargeting in one period and comparing total store revenue and new customer orders against the prior period, keeping prospecting spend steady.
 Also track blended numbers. [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis), which is total revenue divided by total marketing spend, does not care which campaign claims the order. If cutting retargeting spend in half barely moves MER or total orders, most of that spend was not incremental. Our ecommerce [ROAS benchmark](https://www.brandscalinghacks.com/benchmarks/ecommerce-roas) page explains why platform ROAS and blended ROAS often tell different stories.
 
+        
         
         
         
@@ -91,6 +97,7 @@ The same rule applies on every platform. Treat warm spend as a cost of closing d
         
         
         
+        
       
         
 ## Email and SMS: the cheapest retargeting
@@ -99,6 +106,7 @@ The same rule applies on every platform. Treat warm spend as a cost of closing d
 So build the owned layer first. Capture emails and phone numbers early with a clear reason to sign up, make sure [Klaviyo](https://www.brandscalinghacks.com/klaviyo-agency) receives viewed product, added to cart and started checkout events from Shopify, and run the core abandonment flows before scaling paid retargeting. Then use paid retargeting to reach the people email cannot: visitors who never gave you an address, and engagers who never reached the site.
 When we audit accounts, an oversized retargeting budget sitting on top of weak email flows is one of the most common patterns. Fixing the flows and cutting the warm budget usually frees money for prospecting, which is the part that actually grows the brand. Our guide to ecommerce email flows covers the timing and message count for each flow.
 
+        
         
         
         

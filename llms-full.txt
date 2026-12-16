@@ -2,7 +2,7 @@
 
 Brand Scaling (Brand Scaling Hacks LLC) is a DTC ecommerce performance marketing agency founded by Gaurav Kapoor: Meta and TikTok ads, direct-response creative, Shopify CRO. $50M+ in Meta ad spend managed, 150+ verified case studies, 30+ niches. New York, NY. Serves US, UK, Canada and Australia.
 Short index of every page: https://www.brandscalinghacks.com/llms.txt (industries, locations, glossary and all guides are listed there).
-Last generated: 2026-12-15
+Last generated: 2026-12-16
 
 ---
 
@@ -104,11 +104,11 @@ A DTC marketing agency grows direct-to-consumer brands that sell online through 
 ## Most searched
 
 ## Latest Ecommerce Scaling Playbooks
+- [DTC Performance Marketing Agency: What It Does and How to Choose One](https://www.brandscalinghacks.com/blog/performance-marketing-agency): What a DTC performance marketing agency does: Meta, TikTok and Google ads, creative, CRO and margin-based reporting, plus how to choose one.
 - [DTC Brands: What They Are, How They Grow and What They Measure](https://www.brandscalinghacks.com/blog/dtc-brands): DTC brands sell straight to shoppers through their own store. See how they work, well-known examples, the numbers they run on and how the best ones scale.
 - [How to Sell on TikTok Shop: Setup to First Sales](https://www.brandscalinghacks.com/blog/tiktok-shop-strategy): How to sell on TikTok Shop: set up listings and pricing, recruit affiliate creators with samples, sell on LIVE and scale with Spark Ads and GMV Max.
 - [AliExpress Dropshipping: How It Works and How to Do It Well](https://www.brandscalinghacks.com/blog/aliexpress-dropshipping): AliExpress dropshipping explained: how orders flow, how to vet suppliers, which apps connect to Shopify and how to price for real margins.
 - [Is Dropshipping Legal? What US Store Owners Should Know](https://www.brandscalinghacks.com/blog/is-dropshipping-legal): Is dropshipping legal? Yes in general, but ads, shipping promises, products and platform rules create risk. A plain-English checklist for US stores.
-- [eBay Dropshipping: What eBay Allows and How to Do It Right](https://www.brandscalinghacks.com/blog/ebay-dropshipping): eBay dropshipping explained from eBay's own policy: what is allowed, what is banned, seller standards, fees and how to set up a compliant store.
 
 ## Frequently Asked Questions
 
@@ -8839,7 +8839,7 @@ Book a free Brand Growth Audit. We look at your products, margins and audience a
 
 # Shopify vs Squarespace: Which Is Better for Selling Online?
 URL: https://www.brandscalinghacks.com/compare/shopify-vs-squarespace
-Summary: Shopify vs Squarespace with prices from each company's own site: plans, transaction fees, apps, checkout and which suits a brand that sells through ads.
+Summary: Shopify vs Squarespace cost compared: plans from $19 and $29 a month on annual billing, transaction fees, apps and checkout, from each company's own site.
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / Shopify vs Squarespace
 
@@ -10108,6 +10108,7 @@ Take the revenue your ad platform (or your analytics) credits to a campaign, and
 Three rules keep the number honest: use the same date range for spend and revenue, use the same attribution setting every time you compare (for example 7-day click, 1-day view on Meta), and use revenue after discounts but before tax and shipping charged to the customer.
 
         
+        
         Ad spendAttributed revenueROASAs a percentage$1,000$2,0002.0x200%$5,000$20,0004.0x400%$40,124$146,1843.64x364% (real skincare account, 27 days)$28,391$112,8663.98x398% (real early-BFCM result, 13 days)
         
 ### ROAS as a percentage, and converting ACoS to ROAS
@@ -10129,6 +10130,7 @@ It measures revenue, not profit. A 4x ROAS means $4 of sales for every $1 of ads
         
         
         
+        
       
         
 ## Break-even ROAS: the number that matters
@@ -10137,6 +10139,7 @@ It measures revenue, not profit. A 4x ROAS means $4 of sales for every $1 of ads
 Break-even ROAS = 1 / [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) %, where contribution margin is what is left of the order value after product cost (COGS), shipping and fulfilment, and payment fees.
 Example: an $80 order with $24 product cost, $9 shipping and a 3 percent payment fee leaves $44.60, a 55.75 percent contribution margin. Break-even ROAS = 1 / 0.5575 = 1.79x. Below 1.79x that order loses money on ads; above it, the difference is profit. Work out your own with the break-even [ROAS calculator](https://www.brandscalinghacks.com/roas-calculator) before setting any target.
 
+        
         
         Contribution marginBreak-even ROAS70%1.43x60%1.67x50%2.0x40%2.5x30%3.33x
         
@@ -10150,6 +10153,7 @@ Use ROAS to compare ads and campaigns day to day, because it is fast and every p
         
         
         
+        
       
         
 ## ROAS vs MER: which should you scale on?
@@ -10157,6 +10161,7 @@ Use ROAS to compare ads and campaigns day to day, because it is fast and every p
         Since iOS 14.5 and browser privacy changes, platform-reported ROAS misses some sales and double counts others. MER (marketing efficiency ratio) avoids attribution entirely: total store revenue divided by total marketing spend across every channel.
 Run campaigns on platform ROAS, because it is the only number available at ad level. Judge the business on MER and new-customer acquisition cost, because they match what actually lands in Shopify. If Meta ROAS dips but MER holds, the ads are usually still working and the purchases are being credited elsewhere.
 
+        
         
         
         
@@ -10174,6 +10179,7 @@ The gap matters most for brands with high return rates or heavy discounting. If 
 
         
         
+        
       
         
 ## How to set a target ROAS
@@ -10185,6 +10191,7 @@ The gap matters most for brands with high return rates or heavy discounting. If 
 - Contribution margin 40%: break-even 2.5x; target 3.5x to 4x, or raise order value with bundles first.
 - Subscription or high-repeat brands can accept a lower first-order target, because repeat purchases pay back the acquisition cost.
 
+        
         
         
       
@@ -10201,6 +10208,7 @@ The gap matters most for brands with high return rates or heavy discounting. If 
 
         
         
+        
       
         
 ## What ROAS looks like in real accounts
@@ -10208,6 +10216,7 @@ The gap matters most for brands with high return rates or heavy discounting. If 
         Across the 25 Brand Scaling [case studies](https://www.brandscalinghacks.com/case-studies) that publish a ROAS, the median is 3.97x and the middle half sits between 3.61x and 4.39x. By niche: supplements 3.89x to 4.51x, fashion 3.56x to 5.49x, fitness 3.61x to 4.37x, skincare 3.64x to 4.39x. These are accounts that scaled well enough to publish, so treat them as what good looks like, not as an average.
 For the full breakdown by niche, see the ecommerce [ROAS benchmarks](https://www.brandscalinghacks.com/benchmarks/ecommerce-roas); for how to judge your own number against your margin, see [what a good ROAS](https://www.brandscalinghacks.com/blog/good-roas-for-ecommerce) is for ecommerce.
 
+        
         
         
         
@@ -10260,7 +10269,7 @@ ROAS compares revenue to ad spend only. ROI compares profit to all costs, includ
 URL: https://www.brandscalinghacks.com/blog/performance-marketing-agency
 Summary: What a DTC performance marketing agency does: Meta, TikTok and Google ads, creative, CRO and margin-based reporting, plus how to choose one.
 
-By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-12
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-16
 
       Direct Answer: A DTC performance marketing agency runs paid acquisition for brands that sell direct to consumers and is paid to grow revenue, not impressions. More broadly, a performance marketing agency is a growth firm that drives direct, trackable commercial outcomes, such as verified revenue, ROAS, customer acquisition, and qualified leads, rather than abstract vanity metrics like impressions or follower counts. In modern DTC ecommerce, high tier performance agencies combine algorithmic media buying across Meta and TikTok with in house direct response creative production and Shopify conversion rate optimization.
 
@@ -10282,6 +10291,7 @@ At Brand Scaling, managing over $50M in paid advertising across 150+ Shopify sto
         
         
         
+        
       
         
 ## What is DTC performance marketing?
@@ -10289,6 +10299,7 @@ At Brand Scaling, managing over $50M in paid advertising across 150+ Shopify sto
         DTC performance marketing is paid advertising for direct-to-consumer brands that is judged only on what it sells. An ecommerce performance marketing agency is the team that runs it for you, paid to grow orders and profit rather than reach. Every campaign on Meta, TikTok or Google is measured on orders, revenue, cost per new customer and profit after ad spend, not on reach or awareness.
 It differs from performance marketing for lead generation or apps in three ways. The product is bought on the spot, often from a single video, so creative carries most of the work. The store is part of the funnel, so product page speed, the offer and checkout decide how much of the paid traffic converts. And margins are thin enough that the same ROAS can be profitable for one brand and a loss for another, so targets start from unit economics rather than benchmarks.
 
+        
         
         
         
@@ -10303,6 +10314,7 @@ It differs from performance marketing for lead generation or apps in three ways.
 - Store and offer: product page, bundles and post-purchase upsells, so each click is worth more.
 - Measurement: [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) and blended MER, so you can see whether a higher platform ROAS is real or only a shift in attribution.
 
+        
         
         
       
@@ -10320,12 +10332,14 @@ Use five checks before you sign. They apply whether you are hiring for Meta, Tik
 
         
         
+        
       
         
 ## Traditional marketing agencies vs. performance agencies
 
         Understanding the distinction between traditional creative agencies and performance driven growth partners is critical for brand founders looking to scale beyond $100K/month:
 
+        
         
         DimensionTraditional Creative AgencyPerformance Marketing AgencyPrimary KPIBrand awareness, impressions, reach, social engagementNet revenue, blended ROAS, CPA, and customer LTVCreative ApproachPolished, cinema style brand films produced over monthsRapid UGC, native TikTok hooks, and weekly iterative testingChannel MasteryBroad media placements, PR, and billboard takeoversAlgorithmic Meta Ads, TikTok Shop, Google PMax, and CAPIReporting CadenceMonthly slide decks with vanity metricsDaily live dashboards, blended MER tracking, and Slack commsAccountabilityPaid regardless of whether the campaign drives salesRetainers and scale incentives tied to performance targets
         
@@ -10345,6 +10359,7 @@ Scaling spend without understanding break even metrics leads to bankruptcy. Top 
         
         
         
+        
       
         
 ## The metrics that matter: Beyond vanity ROAS
@@ -10355,6 +10370,7 @@ Customer Acquisition Cost (CAC): The exact cost to acquire a first time purchasi
 Contribution Margin (CM): Net profit remaining after subtracting COGS, ad spend, shipping, and merchant processing fees.
 First Time vs. Returning Customer Split: Ensuring that paid acquisition fuels sustainable long term business equity.
 
+        
         
         
         
@@ -10371,6 +10387,7 @@ First Time vs. Returning Customer Split: Ensuring that paid acquisition fuels su
         
         
         
+        
       
         
 ## How to choose an ecommerce growth agency that specializes in scaling DTC brands
@@ -10378,6 +10395,7 @@ First Time vs. Returning Customer Split: Ensuring that paid acquisition fuels su
         Ecommerce growth agencies that specialize in scaling DTC brands look similar on their websites: the same platform logos, the same ROAS screenshots. The difference shows up in how the work is set up. A specialist runs creative, media buying, the store and retention as one system, because a DTC brand rarely stalls for a single reason. Spend stops scaling when creative fatigues, when the product page cannot convert colder traffic, or when first-order margin cannot cover the cost of a new customer.
 So judge an agency on three things: who makes the ads and how many new ones launch each month, whether they will change the store and the offer rather than only the campaigns, and which number they report first. An agency that leads with blended MER and new-customer CAC is managing your business; one that leads with platform ROAS is managing a dashboard. Ask the questions below on the first call.
 
+        
         
         
         
@@ -10402,6 +10420,7 @@ So judge an agency on three things: who makes the ads and how many new ones laun
         Performance marketing for a DTC brand is not one channel. Each one has a different job, and a good agency budgets for the job, not for the channel.
 
         
+        
         ChannelMain jobWhen it leadsMeta ads (Facebook, Instagram)Finding new customers at scale with creativeMost DTC brands from $20K to $2M+ a monthTikTok ads and TikTok ShopReach and creator-led discovery, in-app checkoutVisual, demo-friendly and impulse productsGoogle Search and ShoppingCapturing people already searchingBrands with search demand or a known categoryEmail and SMS (Klaviyo)Repeat purchases and lifetime valueEvery brand once traffic is flowingShopify CROTurning more paid traffic into ordersBefore scaling any paid channel
         
       
@@ -10411,6 +10430,24 @@ So judge an agency on three things: who makes the ads and how many new ones laun
         If Google is part of the mix, the agency should be able to: run a clean Merchant Center feed with optimised titles and images; separate brand search from non-brand so brand traffic does not inflate results; run [Performance Max](https://www.brandscalinghacks.com/google-shopping-ads-agency) with audience signals from your customer lists; set target ROAS from your margins rather than a default; and report Google alongside Meta on blended MER so the two channels are not both claiming the same sale. For most DTC brands Google captures demand that Meta and TikTok create, so the agency should plan them together.
 
         
+        
+        
+        
+      
+        
+## Hiring Brand Scaling as your DTC performance marketing agency
+
+        Brand Scaling is a DTC marketing agency in New York that runs this whole system for ecommerce brands: media buying, ad creative, store conversion and retention under one team. If you are comparing agencies, this is what an engagement includes.
+The first step is a Brand Growth Audit. It is a call where we look at your ad account, store and margins and tell you what we would change first. You can also message the team on WhatsApp from any page.
+
+        - Channels: Meta ads, TikTok ads and TikTok Shop, Google Shopping, Shopify CRO and store builds, Klaviyo email and SMS.
+- Creative: 30 to 50+ new ad creatives a month, briefed from a 45+ cell hook and angle matrix.
+- First 14 days: tracking, offers and landing pages are fixed first, and weekly creative testing starts in the first month.
+- Reporting: Shopify revenue, blended MER, new-customer CAC and contribution margin, not platform ROAS alone.
+- Proof: 128 published case studies, for example $2.3M in sales at 11.6x ROAS on $200K Meta spend.
+
+        [Book a Brand Growth Audit](https://www.brandscalinghacks.com/book)
+
         
         
       
@@ -10523,12 +10560,14 @@ For a DTC brand it is the cheapest market research you can do: it shows you exac
         
         
         
+        
       
         
 ## How to find winning ads in the Meta Ads Library
 
         This is the exact process from the video, run for a DTC [skincare client](https://www.brandscalinghacks.com/case-studies/skincare-beauty) selling a vitamin C serum.
 
+        
         
         FilterBest setting for ecommerce researchWhyCountryYour main market (US, UK, CA, AU)Ads are localised; the US shows the most volumeAd categoryAll adsThe political category hides every commerce adActive statusActiveInactive ads include failed tests and old offersMedia typeVideo first, then imageVideo carries most DTC spend and shows the hookPlatformInstagram, then FacebookShows which placements the brand invests inDate rangeLast 90 daysSeparates proven evergreen ads from fresh tests
         
@@ -10550,6 +10589,7 @@ One search does not always show everything. Open the brand's Facebook page and i
         Because the library hides performance data, you infer it. Score every ad you save on these six signals; anything that scores 9 or more out of 12 goes into your next creative brief.
 
         
+        
         SignalWhat to checkScore 0 to 2Run timeStarted running on date0: under 14 days, 1: 14 to 30 days, 2: 30+ daysVersionsSee ad details, version count0: one, 1: two to three, 2: four or moreDuplicationSame creative under several ads0: none, 1: two, 2: three or moreBrand activityNew ads from the page this week0: none, 1: one to two, 2: three or moreLanding pageDedicated page, bundle or offer0: generic product page, 1: offer on page, 2: dedicated pageCommentsEngagement on the ad post0: under 20, 1: 20 to 100, 2: 100+
         
       
@@ -10558,6 +10598,7 @@ One search does not always show everything. Open the brand's Facebook page and i
 
         Finding a winner is half the job. The other half is understanding why it wins, so you copy the structure, not the ad.
 
+        
         
         
         
@@ -10589,12 +10630,14 @@ A carousel [retargeting](https://www.brandscalinghacks.com/blog/retargeting-for-
 
         
         
+        
       
         
 ## The 8 audience types we test
 
         Each ad set in the test targets one audience type. Combining interests this way keeps each ad set distinct, so Meta is not bidding against itself.
 
+        
         
         Ad setWho it targetsSkincare exampleMagazineReaders of trade, lifestyle and category magazinesBeauty and skincare publicationsInformationalPeople learning about your category and its problemsSkincare blogs and education sitesCategoryInterest in the product type itselfAnti aging cream, cleanser, moisturizerPassionPeople passionate about the lifestyle around your productBeauty content consumersPopular groupFollowers of well known creators, experts and communitiesSkincare creators and communitiesSeedBuilt around your use case and ideal customerSunscreen, serum, premium vs budget buyersBuyersPages liked by people who praise competitor ads in the commentsBrands found on commenters' profilesBrandCompeting brands in your marketLarge beauty retailers and cosmetic brands
         
@@ -10613,6 +10656,7 @@ Find a competitor ad with thousands of shares and positive comments. Open the pr
         Change one element at a time across the ad sets, so you know which change moved the numbers.
 
         
+        
         ElementWhat to testCreative conceptProduct demo, how to use, customer testimonial, founder story, benefit focusHook (first 3 seconds)Bold claim, question, problem statement, visual resultVisualsClose up, product in use, UGC video, lifestyle shot, unboxingAd copyConvenience, quality, value and identity anglesHeadlineShort, and name the offerOffer15% off first order, bundles, free shipping, buy more save more, 25% off subscriptionCall to actionShop now, discover the collection, explore the rangeSocial proofVerified reviews, Amazon review screenshotsFormatUGC video, static image, carousel, collection ad
         
       
@@ -10621,6 +10665,7 @@ Find a competitor ad with thousands of shares and positive comments. Open the pr
 
         Track the whole funnel, not just ROAS, so you can see where a losing ad set breaks.
 
+        
         
         
         
@@ -10650,6 +10695,7 @@ Find a competitor ad with thousands of shares and positive comments. Open the pr
 
         
         
+        
 ### When to pause or adjust the CBO
 - CPA rises above 2 times your target.
 - CTR drops by 1 point: a sign of [creative fatigue](https://www.brandscalinghacks.com/glossary/meta-ads-metrics).
@@ -10663,6 +10709,7 @@ Find a competitor ad with thousands of shares and positive comments. Open the pr
         We used this exact process for a DTC skincare brand selling a vitamin C serum. In 25 days the brand did $376,000 in revenue and sold 2,508 units, around $150 per order. Results are from one client account, shared with permission. They are not typical and not a guarantee.
 The method is repeatable even if your numbers are smaller: find ads that have survived 2 weeks, copy why they work rather than what they look like, test at $20 per ad set with clear kill rules, and only scale what has proven itself into a CBO. Need ad creatives to test? Our creative studio, SevenFigureStudio, makes [UGC video ads](https://www.brandscalinghacks.com/viral-creatives) for DTC brands (link below).
 
+        
         
         MetricResultRevenue$376,000Timeframe25 daysUnits sold2,508Average order valueAbout $150ProductVitamin C serum (DTC skincare)ChannelMeta ads (Facebook and Instagram)
         
@@ -10678,6 +10725,7 @@ Can you sort by impressions? Not for commercial ads. Sorting by impressions and 
         
         
         
+        
       
         
 ## Downloads, the API and when the library is not working
@@ -10686,6 +10734,7 @@ Can you sort by impressions? Not for commercial ads. Sorting by impressions and 
 The Meta Ad Library API. It is free but limited: it covers ads about social issues, elections and politics plus EU transparency data, and needs a Meta developer account with confirmed identity. For ecommerce competitor research the web tool shows the same commercial ad fields, so most brands do not need the API.
 When the library is not working, check these in order: the country is set to your market; the category is All ads; ad blockers and privacy extensions are off (try a private window); the search type matches what you pasted (Keyword vs Ad ID); and if nothing else works, Meta's tool may be down for a short time.
 
+        
         
         
         
@@ -10761,12 +10810,14 @@ The other reason costs vary is risk. An agency paid only on results carries more
         
         
         
+        
       
         
 ## The five agency pricing models
 
         Almost every DTC agency uses one of these models or a mix of them. Each one creates a different incentive, and that incentive matters more than the headline fee.
 
+        
         
         ModelHow it worksWorks best whenWatch out forMonthly retainerFixed fee for a defined scopeScope is clear and spend is stablePaying the same in slow months; scope creepPercentage of ad spendFee rises and falls with spendSpend is growing and the agency drives creativeIncentive to raise spend rather than profitPerformance feeShare of revenue or profit above a baselineTracking is clean and the baseline is agreedDisputes over attribution and baselineHybridLower base fee plus a percentage or bonusYou want shared risk with predictable costComplex terms that are hard to auditProject feeOne-off price for a build, audit or launchYou need a store build, setup or Q4 pushNo ongoing ownership once the project ends
         
@@ -10777,6 +10828,7 @@ The other reason costs vary is risk. An agency paid only on results carries more
         The figures below are an illustration we made up to show how the models behave. They are not market rates and not our prices. Assume a brand spends $40,000 a month on ads and does $150,000 in revenue, of which $30,000 is above an agreed baseline.
 Notice what happens when spend doubles. The retainer stays flat, the percentage fee doubles, and the performance fee only grows if revenue above the baseline grows. That is why the percentage model needs a profit guardrail, such as a minimum [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) the agency must hold before it raises budgets.
 
+        
         
         Example structureFee at $40K spendFee if spend doubles to $80KRetainer of $5,000 a month$5,000$5,00010% of ad spend$4,000$8,00010% of revenue above baseline ($30,000)$3,000Depends on new revenue above baseline$2,500 base plus 5% of ad spend$4,500$6,500
         
@@ -10794,6 +10846,7 @@ Notice what happens when spend doubles. The retainer stays flat, the percentage 
 
         
         
+        
       
         
 ## Hidden costs founders miss
@@ -10809,6 +10862,7 @@ Notice what happens when spend doubles. The retainer stays flat, the percentage 
 
         
         
+        
       
         
 ## How to judge value with contribution margin and MER
@@ -10818,6 +10872,7 @@ Example only: before the agency, a brand does $120,000 a month on $40,000 of ad 
 Three months later it does $160,000 on $45,000 spend, an MER of about 3.56. Contribution is $160,000 x 0.6 = $96,000, minus $45,000 spend, a $5,000 fee and $3,000 of creative, which leaves $43,000. The agency costs $8,000 and adds $11,000 a month, so it pays for itself with room to spare.
 Run the same test on any quote. Use MER, total revenue divided by total marketing spend, rather than platform ROAS, because platform numbers can rise while the business stands still.
 
+        
         
         
         
@@ -10838,6 +10893,7 @@ Run the same test on any quote. Use MER, total revenue divided by total marketin
 
         
         
+        
       
         
 ## How Brand Scaling prices an engagement
@@ -10846,6 +10902,7 @@ Run the same test on any quote. Use MER, total revenue divided by total marketin
 Our partners are usually DTC brands with product-market fit doing roughly $20K to $2M+ a month, spending at least $10K to $20K a month on paid ads. Below that level, a full agency fee is often a large share of the budget, and a focused audit or project can be the better first step.
 Whoever you talk to, ask for the quote in writing with the scope attached: channels, creative volume, reporting cadence and who owns which task. That single page makes it far easier to compare agencies fairly and to hold the one you choose to what was promised.
 
+        
         
         
         
@@ -10920,6 +10977,7 @@ At this size Meta already has enough purchase data to find buyers. What stops sc
 
         
         
+        
       
         
 ## When you are ready to scale Facebook ads
@@ -10936,6 +10994,7 @@ Check these conditions before you add budget. If two or more are missing, fix th
 
         
         
+        
       
         
 ## Vertical scaling: 20 to 30% budget steps
@@ -10943,6 +11002,7 @@ Check these conditions before you add budget. If two or more are missing, fix th
         Vertical scaling means raising the budget on a campaign that is already working. Large jumps can push Meta to find many more buyers overnight, and it reaches less likely ones to do it, so CPA often spikes. Steps of 20 to 30% every two to three days give delivery time to settle while still compounding quickly.
 Example arithmetic: a campaign at $500 a day, raised 25% every other day, grows like this.
 
+        
         
         DayDaily budgetChangeDay 1$500Starting budgetDay 3$625+25%Day 5$781+25%Day 7$977+25%Day 9$1,221+25%Day 11$1,526+25%
         
@@ -10963,6 +11023,7 @@ Judge each step on at least two or three days of data, not a single afternoon. I
 
         
         
+        
       
         
 ## CBO and Advantage campaign budget
@@ -10974,12 +11035,14 @@ When you raise an Advantage campaign budget, the same 20 to 30% rule applies. An
         
         
         
+        
       
         
 ## Cost caps and bid caps: scaling with a ceiling
 
         Highest volume bidding spends the whole budget and accepts whatever CPA the auction gives. That is fine at low spend, but at high spend it lets cost per purchase drift. Cost controls put a ceiling on what you will pay, which is why we add them once a brand moves into its scale phase.
 
+        
         
         Bid strategyWhat it controlsUse it whenRiskHighest volumeNothing, spends the full budgetTesting and early scalingCPA drifts as spend risesCost per result goal (cost cap)Average CPA over timeYou know your target CPAUnder-delivery if the cap is too tightBid capMaximum bid in each auctionPeak periods and volatile CPMsVery low spend if set too lowROAS goalMinimum return on spendCatalogues with mixed pricesVolume drops when the goal is ambitious
         
@@ -10995,6 +11058,7 @@ Meta's Andromeda retrieval system makes this stronger. It matches ads to people 
 Plan creative ahead of budget. Before each big step up, make sure the testing campaign has produced at least a few new winners ready to join the scaling campaigns.
 Variety means more than new hooks on the same video. Mix formats such as [UGC](https://www.brandscalinghacks.com/viral-creatives), founder clips, demonstrations, static images and carousels, and mix angles such as problem, result, comparison and gift. Each new combination gives Meta another route to a buyer who ignored your previous ads. The creative testing guide linked below covers how to find those winners without wasting budget.
 
+        
         
         
         
@@ -11014,6 +11078,7 @@ When a signal appears, diagnose before you cut. Check whether the cause is creat
 
         
         
+        
       
         
 ## What scaling looks like on real accounts
@@ -11021,6 +11086,7 @@ When a signal appears, diagnose before you cut. Check whether the cause is creat
         During Q4, one [dropshipping brand](https://www.brandscalinghacks.com/case-studies/dropshipping-dtc) generated $133,420 in 7 days at 4.06x ROAS on $32,857 of spend. On a body contouring account, a disciplined scaling rule of thumb produced $19,977 in a day at 3.77x ROAS on $5,294 spend. Neither result came from one clever setting. They came from proven creative, budgets raised in steps and cost controls that kept CPA in range while spend grew.
 If you want a second opinion before your next push, a [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit) or a full management engagement can map where your account's ceiling sits and what it will take to raise it.
 
+        
         
         
         
@@ -11101,6 +11167,7 @@ Before you start, decide what TikTok Shop is for. For some brands it is a new cu
         
         
         
+        
       
         
 ## Product listings built for search and the feed
@@ -11116,6 +11183,7 @@ Before you start, decide what TikTok Shop is for. For some brands it is a new cu
 
         
         
+        
 ### Choose which products to list first
 Start with one to three hero products that are easy to show on camera, priced for an impulse decision and strong enough on margin to pay creator commission. A focused catalogue concentrates sales and reviews, which helps ranking. Add the rest of the range once the first products have momentum and creators are asking for more.
 
@@ -11126,6 +11194,7 @@ Start with one to three hero products that are easy to show on camera, priced fo
         TikTok Shop rewards impulse purchases, so pricing and offers carry more weight than on a typical Shopify store. But every sale has extra costs: platform fees, affiliate commission and often a promotional discount. Work out the margin before you set the price.
 Example arithmetic only, using assumed rates rather than TikTok's actual fee schedule, which you should check for your market: a $40 product with $10 product cost, an assumed 8% platform fee, a 20% affiliate commission and $5 of shipping and packing.
 
+        
         
         LineAmountSelling price$40.00Product cost-$10.00Platform fee (assumed 8%)-$3.20Affiliate commission (20%)-$8.00Shipping and packing-$5.00Contribution before ads$13.80
         
@@ -11145,6 +11214,7 @@ Every creator who gets a sample should also get a short brief: the problem the p
         
         
         
+        
       
         
 ## Selling on TikTok LIVE
@@ -11156,12 +11226,14 @@ Choose the host carefully. A founder or team member who knows the product and en
         
         
         
+        
       
         
 ## Spark Ads and GMV Max
 
         Organic and affiliate content gets the loop started. Paid media makes it bigger. Two tools matter most for Shop sellers.
 
+        
         
         ToolWhat it doesBest useSpark AdsRuns an existing organic or creator post as an ad, keeping its likes, comments and handleScaling creator videos that already sell organicallyGMV MaxTikTok's automated Shop campaign that optimises for total gross merchandise value across videos, LIVE and product cardsThe main paid engine for Shop products once you have content and sales history
         
@@ -11182,6 +11254,7 @@ Choose the host carefully. A founder or team member who knows the product and en
 
         
         
+        
       
         
 ## Operations that protect your shop
@@ -11189,6 +11262,7 @@ Choose the host carefully. A founder or team member who knows the product and en
         TikTok scores shops on how well they serve customers, and a weak score can reduce reach and restrict features. Operations is a growth lever, not a back-office task.
 Ship within the handling time TikTok requires and upload tracking quickly. Keep inventory synced with Shopify so you never sell stock you do not have. Answer customer messages fast, process returns and refunds cleanly and fix the causes of bad reviews, such as sizing confusion or damaged packaging. Where available, fulfilment by TikTok can take shipping off your plate. Finally, review compliance before you launch: product category rules and claims policies, especially for supplements and skincare, are stricter than many founders expect.
 
+        
         
         
         
@@ -11256,6 +11330,7 @@ ROAS measures revenue per dollar of ad spend. It says nothing about what that re
         
         
         
+        
       
         
 ## Break-even ROAS by margin
@@ -11263,6 +11338,7 @@ ROAS measures revenue per dollar of ad spend. It says nothing about what that re
         [Break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) is 1 divided by your [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) before ad spend. Contribution margin here means what is left from each sale after product cost, shipping, packaging, payment fees and discounts. At break-even, ad spend uses up all of it.
 The table below is calculated, not surveyed. The last column shows the ROAS needed to keep 15% of revenue as profit after ads, which is 1 divided by (margin minus 0.15).
 
+        
         
         Contribution marginBreak-even ROASMargin on a $100 orderROAS for 15% profit after ads30%3.33x$306.67x40%2.50x$404.00x50%2.00x$502.86x60%1.67x$602.22x70%1.43x$701.82x
         
@@ -11280,6 +11356,7 @@ That does not mean you should run at 1.11x. Repeat revenue arrives later, so you
         
         
         
+        
       
         
 ## Prospecting vs retargeting ROAS
@@ -11288,6 +11365,7 @@ That does not mean you should run at 1.11x. Repeat revenue arrives later, so you
 Prospecting campaigns find new buyers, so their ROAS looks lower while doing more of the real growth work. If you judge both against one target, you will move budget toward retargeting, the reported ROAS will rise and new customer growth will quietly stall.
 Set separate expectations. Hold prospecting to a target based on new-customer economics, keep retargeting budgets small and capped, and judge the whole account on blended results. With broad [Advantage+ campaigns](https://www.brandscalinghacks.com/glossary/meta-ads-metrics) mixing both audiences, check the new versus existing customer split in your reporting.
 
+        
         
         
         
@@ -11302,6 +11380,7 @@ Use platform ROAS to compare campaigns and ads inside one platform. Use blended 
         
         
         
+        
       
         
 ## What ROAS looks like in our published case studies
@@ -11309,6 +11388,7 @@ Use platform ROAS to compare campaigns and ads inside one platform. Use blended 
         Across 25 published [case studies](https://www.brandscalinghacks.com/case-studies) with a stated ROAS, the median is 3.97x. The middle half of results sits between 3.61x and 4.39x, and the full range runs from 2.06x to 11.6x. Treat these as success-biased: brands publish good months, not bad ones, so they show what strong performance looks like rather than an industry average.
 Use the figures as context, not as a target. A [supplement brand](https://www.brandscalinghacks.com/case-studies/supplements-nutrition) at 3.9x and a [dropshipping store](https://www.brandscalinghacks.com/for/dropshipping) at 11.6x tell you little about your own break-even line, because their margins, prices and repeat rates differ from yours. The useful lesson is that strong accounts across very different niches cluster around 3.5x to 4.5x on the campaigns they chose to publish, while their own margins decided whether that was a good result.
 
+        
         
         NichePublished ROAS rangeSupplements3.89x to 4.51xFashion3.56x to 5.49xFitness3.61x to 4.37xSkincare3.64x to 4.39xDropshipping2.53x to 11.6xGeneral DTC2.06x to 3.8xJewelry4.43x
         
@@ -11320,6 +11400,7 @@ Use the figures as context, not as a target. A [supplement brand](https://www.br
 Launching a new product is one example. Early campaigns are buying data and reviews as well as sales, so a ROAS near break-even can be fine for a few weeks. Q4 is another: customers acquired in November can buy again in January, so brands with strong repeat rates often accept a lower first-order ROAS during the peak. Clearing old stock is a third, because recovering cash can matter more than margin.
 The opposite also happens. A ROAS far above target can mean you are under-spending. If every campaign returns well above break-even, you are probably leaving profitable customers on the table, and a controlled budget increase is worth testing. Profit in dollars, not ROAS as a ratio, is what pays the bills.
 
+        
         
         
         
@@ -11336,6 +11417,7 @@ Example arithmetic only: a brand with a $75 AOV keeps $33.75 per order after pro
 - Adjust for repeat purchases using real cohort data, not hopes.
 - Track blended ROAS weekly, and raise budgets only while it stays above target.
 
+        
         
         
       
@@ -11403,6 +11485,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
 Before changing anything, record your baseline for a few weeks: conversion rate by device and traffic source, add to cart rate, checkout completion rate, AOV and revenue per session. Without a baseline you cannot tell whether a change helped, and you risk keeping changes that only looked good during a strong sales week.
 
         
+        
         AreaWhat good looks like1. SpeedPages load fast on a mid-range phone on mobile data2. Above the foldProduct, benefit, price, reviews and add to cart visible without scrolling3. Product pageAnswers the top objections before the shopper has to ask4. ReviewsStar rating near the title, photo reviews lower down5. Offers and bundlesA clear reason to buy more than one6. Cart drawerOpens on add to cart, shows progress to free shipping and one relevant add-on7. CheckoutExpress payment options and no surprise costs8. Post-purchaseOne-click upsell and a confirmation that builds trust9. MobileThumb-friendly buttons and a sticky add to cart10. TestingOne change at a time, judged on real orders
         
       
@@ -11417,6 +11500,7 @@ Before changing anything, record your baseline for a few weeks: conversion rate 
 - Use a lightweight, well-maintained theme rather than stacking customisations on an old one.
 - Limit custom fonts to one or two weights.
 
+        
         
         
 ### Check speed after every app install
@@ -11438,6 +11522,7 @@ Below the fold, the product page has one job: answer every objection before the 
 
         
         
+        
       
         
 ## Reviews, offers and bundles
@@ -11446,6 +11531,7 @@ Below the fold, the product page has one job: answer every objection before the 
 Offers and bundles raise order value, which means each visitor is worth more even if conversion rate stays the same. Quantity breaks such as buy two, save more suit consumables. Curated bundles suit routines and sets. A free gift above a spend threshold works well when the gift costs little but feels valuable. Show the saving clearly in money, not just as a percentage, and make the bundle the default choice where it suits most buyers.
 Check margin before you launch any offer. A bundle that lifts AOV but gives away most of the profit on each order can raise revenue while lowering [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis). Work out the profit on each bundle option at its discounted price, and design the ladder so the option you want most buyers to choose is also the one that earns you the most.
 
+        
         
         
         
@@ -11462,6 +11548,7 @@ Check margin before you launch any offer. A bundle that lifts AOV but gives away
 
         
         
+        
 ### Checkout
 Shopify's checkout is already well optimised, so focus on what you control. Turn on express payment options such as [Shop Pay](https://www.brandscalinghacks.com/glossary/shopify-terms), Apple Pay and Google Pay. Show shipping costs before checkout so there are no surprises. Keep discount code fields from sending shoppers off to hunt for codes, for example by applying offers automatically.
 
@@ -11475,6 +11562,7 @@ Most paid social traffic is mobile, so review every step above on a real phone, 
         
         
         
+        
       
         
 ## Testing changes the right way
@@ -11482,6 +11570,7 @@ Most paid social traffic is mobile, so review every step above on a real phone, 
         Change one thing at a time and measure it on real orders, not clicks. If traffic is high enough, run a proper A/B test. If it is not, make one change, keep traffic sources steady and compare a few weeks before and after, knowing the result is directional.
 Small lifts are worth chasing. Example arithmetic only: a store with 20,000 monthly sessions and a $70 AOV.
 
+        
         
         Conversion rateOrdersRevenue2.5%500$35,0003.0%600$42,0003.5%700$49,000
         
@@ -11495,6 +11584,7 @@ In that example, half a point of conversion rate adds $7,000 a month with no ext
         When we rebuilt a clinical skincare store around this checklist, focusing on speed, product page structure, reviews and bundles, it reached a 5.25% store conversion rate and a $61,000 month. The work was not a redesign for its own sake. Each change answered a specific question: why do visitors leave, what do they need to see, and what would make them buy more than one.
 Run through the ten points on your own store this week. Most brands find two or three gaps they can close quickly, and those quick fixes often matter more than any new campaign.
 
+        
         
         
         
@@ -11562,12 +11652,14 @@ After 12+ years in ecommerce and $50M+ in Meta ad spend managed, the pattern we 
         
         
         
+        
       
         
 ## The five scaling stages at a glance
 
         Use this table to locate your brand. Most brands are mostly in one stage with a little overlap into the next. Work on the earliest stage where the measure is still weak.
 
+        
         
         StageMain constraintWhat to fixWhat to measure1. Product-market fitDemand is unprovenOffer, positioning, product page, reviewsConversion rate, repeat rate, unprompted reviews2. Repeatable unit economicsEach customer costs too muchMargins, AOV, tracking, creative testingContribution margin per order, break-even ROAS, CAC3. Channel expansionOne channel caps outNew channels, new audiences, more creative volumeMER, new customer share, CAC by channel4. Retention and LTVCustomers buy onceEmail and SMS flows, subscriptions, cross-sellRepeat purchase rate, 90 and 180 day LTV5. Team and cash flowOperations and cashInventory planning, hiring, agency rolesCash conversion cycle, stockouts, payback period
         
@@ -11579,6 +11671,7 @@ After 12+ years in ecommerce and $50M+ in Meta ad spend managed, the pattern we 
 If those signs are missing, more spend just buys more expensive proof that the offer is not ready. Fix the basics first. Sharpen the positioning so the ad and the product page make one clear promise. Make the product page answer the questions buyers actually ask. Test the offer: bundles, a starter kit, a guarantee or a price point that changes perceived value.
 This is also where tracking needs to be right. Without [Conversions API](https://www.brandscalinghacks.com/glossary/attribution) and clean purchase events, you cannot tell whether a test worked. The typical clients we take on already have product-market fit and are doing about $20K a month or more, because before that point the work is mostly product and offer, not media buying.
 
+        
         
         
         
@@ -11596,6 +11689,7 @@ Creative testing becomes a system at this stage. Our partner brands typically ge
 
         
         
+        
       
         
 ## Stage 3: Channel expansion
@@ -11604,6 +11698,7 @@ Creative testing becomes a system at this stage. Our partner brands typically ge
 Add channels when the main one starts to cap out: CAC rising faster than budget, frequency climbing, or new customer share falling. The usual next steps for [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) are TikTok, through in-feed ads, [Spark Ads](https://www.brandscalinghacks.com/tiktok-ads-agency) and [TikTok Shop](https://www.brandscalinghacks.com/tiktok-shop-agency) with creator affiliates, and Google, through Shopping, [Performance Max](https://www.brandscalinghacks.com/google-shopping-ads-agency) and brand search to capture the demand that social creates. New markets such as the UK, Canada or Australia are another form of expansion once fulfilment and currency are sorted.
 Some of our case results came from this stage. A UK [skincare brand](https://www.brandscalinghacks.com/case-studies/skincare-beauty) generated EUR 118,000 in its first month with us, and one DTC brand reached $2.3M in sales at 11.6x ROAS on $200K of Meta spend over a year. Neither number is typical, and both depended on the earlier stages already working. Judge expansion on blended MER and total new customers, not on each platform's own report.
 
+        
         
         
         
@@ -11618,6 +11713,7 @@ Measure LTV by cohort, for example the revenue per customer 90 and 180 days afte
         
         
         
+        
       
         
 ## Stage 5: Team and cash flow
@@ -11626,6 +11722,7 @@ Measure LTV by cohort, for example the revenue per customer 90 and 180 days afte
 The team question is about roles, not headcount. Someone has to own media buying, creative production, the store, retention and operations. Early on that is often the founder plus freelancers. As spend grows, brands usually choose between hiring in-house specialists and working with an agency, or a mix. Our comparison of agency versus in-house media buyers covers the trade-offs, and the guide to DTC agency costs explains the common pricing models.
 Scaling also raises the cost of mistakes. A tracking error at $2,000 a day is annoying; at $20,000 a day it is expensive. Weekly reporting on contribution margin, MER and cash keeps decisions grounded as volume rises.
 
+        
         
         
         
@@ -11643,6 +11740,7 @@ Scaling also raises the cost of mistakes. A tracking error at $2,000 a day is an
 - Ordering inventory without linking it to the ad spend plan, leading to stockouts at peak.
 - Measuring each channel in isolation instead of tracking blended MER and new customer growth.
 
+        
         
         
       
@@ -11712,6 +11810,7 @@ This guide breaks margin into three levels, walks through each cost line, works 
         
         
         
+        
       
         
 ## Gross vs contribution vs net margin
@@ -11721,6 +11820,7 @@ This guide breaks margin into three levels, walks through each cost line, works 
         - Fixed overhead such as salaries, software and rent sits below all three. It is paid from the total net profit of all orders, not from any single one.
 - Some teams call the figure after ad cost "contribution margin after marketing". The label matters less than using the same definition every week.
 
+        
         MarginFormula per orderWhat it tells youGross margin(Price minus COGS) divided by priceWhether pricing covers product cost with room to spareContribution margin (before ads)Price minus COGS, shipping and fulfilment, and payment feesThe most you can spend to acquire the order and break evenNet margin per orderContribution margin minus ad cost per order, returns and discounts, divided by priceWhat each order really earns before fixed overhead
         
       
@@ -11738,12 +11838,14 @@ This guide breaks margin into three levels, walks through each cost line, works 
 
         
         
+        
       
         
 ## Worked example: margin on a $70 order
 
         This is an example, not a benchmark. It uses a $70 order with $21 COGS, $8 shipping and fulfilment, a 3 percent payment fee, a $25 ad cost per order and a 6 percent return rate. To keep it simple, returns are treated as full refunds, so the expected return cost per order is 6 percent of $70, or $4.20. There is no discount in this example.
 
+        
         
         Line (example)Per orderRunning totalPrice$70.00$70.00COGSminus $21.00$49.00 (gross margin 70.0%)Shipping and fulfilmentminus $8.00$41.00Payment fee (3% of $70)minus $2.10$38.90 contribution before adsAd cost per order (CPA)minus $25.00$13.90Returns (6% of $70)minus $4.20$9.70 net profit per orderNet margin$9.70 divided by $7013.9%
         
@@ -11761,12 +11863,14 @@ The lower your margin, the higher the ROAS your ads must reach. This is why two 
         
         
         
+        
       
         
 ## How to raise your margin
 
         There are only a few ways to make each order more profitable: earn more per order, spend less to deliver it, spend less to acquire it or earn more from the customer later. These are the levers we work on most often with partner brands.
 
+        
         
         
         
@@ -11796,6 +11900,7 @@ What these share is that margin was tracked during the scale, not checked afterw
         
         
         
+        
       
         
 ## Track margin weekly, not yearly
@@ -11803,6 +11908,7 @@ What these share is that margin was tracked during the scale, not checked afterw
         Build a simple weekly sheet with revenue, orders, COGS, shipping, fees, ad spend, refunds and discounts. Work out contribution margin per order and net profit per order each week, alongside [blended ROAS](https://www.brandscalinghacks.com/glossary/attribution) or MER. When net profit per order falls, the sheet shows you which line moved.
 Review it per product as well as per store, because a bestseller with thin margins can hide behind a healthy store average. Recheck COGS and shipping whenever a supplier or carrier changes prices, and recheck ad cost per order whenever you raise budget. Our profit margin calculator gives you the per-order figures, and the contribution margin glossary entry explains the definition in more detail.
 
+        
         
         
         
@@ -11874,6 +11980,7 @@ Learning happens at the ad set level. Each ad set learns on its own, even when s
         
         
         
+        
       
         
 ## The 50 conversions per week rule
@@ -11884,6 +11991,7 @@ Two parts of that rule are easy to miss. First, it counts events for the ad set,
         
         
         
+        
       
         
 ## How long is the Facebook learning phase?
@@ -11891,6 +11999,7 @@ Two parts of that rule are easy to miss. First, it counts events for the ad set,
         The Facebook learning phase lasts until the ad set collects about 50 optimization events, and Meta gives it a 7-day window from the last significant edit to get there. With a large enough budget, an ad set can leave learning in two or three days. With a small budget, it may never leave.
 So the honest answer to "how long" is that it depends on your budget and your cost per result, not on the calendar. An ad set spending enough to buy 15 purchases a day will usually exit learning within about four days. An ad set buying three purchases a day will collect about 21 in a week and stay stuck. Plan for this before launch: if your budget cannot buy about 50 events a week, change the structure or the optimization event first.
 
+        
         
         
         
@@ -11907,6 +12016,7 @@ When you hover over the status in Ads Manager, Meta usually suggests a cause. Th
 - Too many ad sets in the account competing for similar people, so each gets a thin slice of the results.
 - An optimization event that is too rare, such as purchases on a product that sells only a few times a week.
 
+        
         
         
 ### Is Learning Limited always bad?
@@ -11927,6 +12037,7 @@ Not always. A small [retargeting](https://www.brandscalinghacks.com/blog/retarge
 
         
         
+        
 ### What Meta does not publish
 Meta does not publish an exact percentage at which a budget change becomes significant. Advice such as "raise budgets by no more than 20 percent" is a rule of thumb from practitioners, not Meta's rule. Small, spaced changes are less likely to reset learning than one large jump, which is why gradual increases are the safe default. Small edits such as fixing a typo in ad copy may or may not count, so batch your edits and make them together rather than one at a time over several days.
 
@@ -11942,6 +12053,7 @@ Worked example: a DTC brand sells a $60 product and expects a cost per purchase 
 - Moving the same $240 into one ad set gets that ad set past 50 without spending a dollar more.
 - CPA during learning is usually higher than the stable CPA, so budget 20 to 30 percent above the formula if you can. In this example that is roughly $260 to $280 a day.
 
+        
         Setup (example)Daily budget per ad setWeekly spend per ad setEvents per ad set per weekEnough to exit learning?One ad set optimizing for purchase, $30 CPA$90$63021 purchasesNoFour ad sets at $60 a day each, $30 CPA$60$42014 purchasesNo, in any of themThe same $240 a day in one ad set, $30 CPA$240$1,68056 purchasesYesBudget from the formula, $30 CPA$215$1,50550 purchasesJust, with no bufferOne ad set optimizing for add to cart, $9 per add to cart$65$45550 add to cartsYes, for that event
         
 ### Check the budget against your margin
@@ -11953,6 +12065,7 @@ The formula tells you what learning needs. It does not tell you whether that CPA
 
         To exit the learning phase, give each ad set more optimization events per week: fewer ad sets, broader audiences, enough budget and fewer edits. If even that cannot reach 50 a week, temporarily optimize for a more frequent event. These are the moves that work most often in DTC accounts.
 
+        
         
         
         
@@ -11980,6 +12093,7 @@ If purchases are not reaching Meta reliably, the ad set learns from fewer events
         
         
         
+        
 ### Gradual budget increases
 Raise the budget of a stable ad set by a modest amount, many teams use about 20 to 30 percent, then wait two or three days before the next step. This is a rule of thumb rather than a Meta threshold, but it keeps each change small enough that delivery usually stays stable. If CPA rises above target after a step, hold the budget there until it settles.
 
@@ -11997,6 +12111,7 @@ With Advantage campaign budget, previously called campaign budget optimization o
 If you have consolidated, broadened and funded an ad set properly and CPA is still above break-even, look at the creative, the offer and the landing page before touching structure again. More events will not fix a weak hook or an unclear product page. Our guide to Meta ads creative testing explains how to find new winners without breaking learning on the ads that already work, and our guide to what ROAS is covers how to set the target your ads need to hit.
 If you want a second pair of eyes on an account that never seems to leave learning, our [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) team can review the structure, tracking and budgets and show you where the events are being split.
 
+        
         
         
         
@@ -12071,6 +12186,7 @@ The two do different jobs. Shopify is infrastructure: a store, a checkout and a 
         
         
         
+        
       
         
 ## What TikTok Shop and Shopify actually are
@@ -12079,6 +12195,7 @@ The two do different jobs. Shopify is infrastructure: a store, a checkout and a 
 On TikTok Shop, you list products in TikTok's Seller Center. Shoppers find them in videos, LIVE streams, the Shop tab and search, and pay inside TikTok, which sets the rules on listings, checkout, shipping, returns and customer contact. It is only available in some countries, so check that your market is supported.
 On Shopify, you pay for the software and build a store on your own domain. You choose the theme, the checkout settings, the apps and the payment options, and you decide how to talk to customers after they buy. Shopify does not send you shoppers. Traffic comes from your ads, search, email, social and word of mouth.
 
+        
         
         
         
@@ -12093,6 +12210,7 @@ A Shopify checkout sends the shopper from the ad or post to your site. That extr
         
         
         
+        
       
         
 ## Where the traffic comes from
@@ -12104,6 +12222,7 @@ On Shopify, every visitor has a cost or an effort behind it: Meta ads, TikTok ad
         
         
         
+        
       
         
 ## TikTok Shop fees vs Shopify fees
@@ -12111,6 +12230,7 @@ On Shopify, every visitor has a cost or an effort behind it: Meta ads, TikTok ad
         TikTok Shop mainly charges a referral fee on each sale, a percentage of the order that varies by category and region, while Shopify mainly charges a monthly plan fee plus payment processing. Both change over time, so check TikTok's current seller fee page for your market and Shopify's pricing page before you model margins. We do not quote exact rates here because they differ by country, category and date.
 The bigger cost difference is usually not the platform fee itself. On TikTok Shop, creator commission and seller-funded promotions often cost more per order than the referral fee. On Shopify, paying for traffic usually costs more than the subscription and processing combined.
 
+        
         
         Cost typeTikTok ShopShopifyPlatform fee per saleReferral fee as a percentage of the order, by category and region. Check TikTok's seller fee page.No sales commission when you use Shopify Payments. An extra transaction fee applies if you use a third-party payment provider.SubscriptionCheck your region's seller terms.Monthly plan fee that depends on the plan you choose.Payment processingCheck whether it is included in the referral fee or charged separately in your region.Card processing rate per order, set by your plan and region.Creator and affiliate commissionSet by you per product, paid on sales creators drive.Only if you run your own affiliate or influencer program.PromotionsSeller-funded discounts and campaign participation.Discounts you choose to run.TrafficOptional ads such as GMV Max and Spark Ads.You pay for or earn all traffic: ads, SEO, email, social.Apps and toolsSeller Center tools are included.Many brands pay monthly for apps on top of the plan.
         
@@ -12128,6 +12248,7 @@ A TikTok Shop order gives you what you need to ship it, but TikTok limits how yo
         
         
         
+        
       
         
 ## Affiliates and creators
@@ -12139,6 +12260,7 @@ On Shopify, you can run an [affiliate program](https://www.brandscalinghacks.com
         
         
         
+        
       
         
 ## Fulfilment and shipping
@@ -12147,6 +12269,7 @@ On Shopify, you can run an [affiliate program](https://www.brandscalinghacks.com
 On TikTok Shop, you can usually ship orders yourself or through your [3PL](https://www.brandscalinghacks.com/glossary/shopify-terms), and in some markets you can use Fulfilled by TikTok. Either way, TikTok tracks metrics such as late dispatch, cancellations and returns, and poor performance can lead to warnings or limits on the shop. Viral moments also create sudden spikes in orders, so stock and fulfilment capacity matter more than on a steady paid traffic channel.
 On Shopify, you choose your shipping times, carriers and return policy. Customers still expect speed, and slow shipping hurts reviews and repeat purchases, but there is no platform scoring your account. If you already ship well from Shopify, the main TikTok Shop work is meeting its dispatch deadlines and keeping inventory in sync so you do not oversell.
 
+        
         
         
         
@@ -12166,12 +12289,14 @@ A sensible setup looks like this:
 
         
         
+        
       
         
 ## Decision guide: which should you sell on?
 
         Use Shopify if control, margin and repeat customers drive your business, use TikTok Shop if impulse demand and creators drive it, and use both if you have the operations to support two channels. The table below matches common situations to a starting point.
 
+        
         
         Your situationStart withWhyNew brand, low-priced product that demonstrates well on videoTikTok Shop, with a basic Shopify storeTikTok brings shoppers and creators without paid traffic; Shopify gives you a home base.Established Shopify brand with steady Meta adsShopify, then add TikTok Shop as a channelKeep what works and test TikTok Shop on hero products.Higher price, longer consideration or subscription modelShopifyYou need the product page, checkout control and customer data.Brand relies on email, SMS and repeat purchasesShopify as the hubYou keep the customer contact that drives lifetime value.Thin margins that cannot carry creator commission and feesShopify, until margins improveTikTok Shop costs per order may leave nothing after the sale.Market where TikTok Shop is not availableShopifyYou can still use TikTok ads to send traffic to your store.Strong product and capacity for creators and LIVE sellingBoth, connectedShopify runs operations; TikTok Shop adds reach and creator sales.
         
@@ -12241,6 +12366,7 @@ Send the account ownership and pricing questions in writing before the call, so 
         
         
         
+        
       
         
 ## Proof and fit
@@ -12251,6 +12377,7 @@ Send the account ownership and pricing questions in writing before the call, so 
 - 2. Can you walk us through a real account, with the client's permission, rather than showing screenshots of ROAS?
 - 3. Who will run our account day to day, what is their experience, and how many other accounts do they manage?
 
+        
         
         
 ### Good answer vs red flag
@@ -12269,6 +12396,7 @@ Red flags: only screenshots of a single great day, results with no spend or time
 
         
         
+        
 ### Good answer vs red flag
 A good answer describes a testing rhythm, how new concepts differ from small variations of the same ad, and the metrics used to judge a test, such as cost per purchase and thumb-stop rate, over a set amount of spend. It should also be clear on who pays for creators and that you keep the files and usage rights you paid for.
 Red flags: "we will use your existing ads", no answer on volume, testing judged on likes or clicks, or creative that stays with the agency when you leave. If the agency does not make creative, that can still work, but ask who will, how fast, and who writes the [creative strategy](https://www.brandscalinghacks.com/creative-strategy-agency) behind the briefs.
@@ -12283,6 +12411,7 @@ Red flags: "we will use your existing ads", no answer on volume, testing judged 
 - 8. What access level do you need, and how do we remove it if we part ways?
 - 9. Whose payment method will be on the ad account, and who pays Meta directly?
 
+        
         
         
 ### Good answer vs red flag
@@ -12302,6 +12431,7 @@ Red flags: running your ads from an ad account the agency owns, asking for your 
 
         
         
+        
 ### Good answer vs red flag
 A good answer talks about [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) or a target cost per acquisition built from your product cost, shipping and fees, and about checking results at a total business level, such as revenue against total ad spend, alongside platform numbers. The agency should plan to audit tracking first, because every decision after that depends on it. Reports should explain what changed, why, and what happens next.
 Red flags: promising a specific ROAS before seeing your account, reporting only Meta's numbers, no interest in your margins, or reports that are a dashboard link with no commentary.
@@ -12318,6 +12448,7 @@ Red flags: promising a specific ROAS before seeing your account, reporting only 
 
         
         
+        
 ### Good answer vs red flag
 A good answer gives a clear fee structure, a written scope, and a notice period you can live with. Longer commitments are not automatically bad, since Meta accounts take time to test properly, but there should be a sensible exit if the work is not delivered.
 Red flags: pricing that changes once you ask for detail, long lock-ins with no performance review points, hidden creative or "tech" fees, and guaranteed results. No agency controls Meta's auction, your product or your margins, so a guarantee usually means fine print you will not like.
@@ -12332,6 +12463,7 @@ Red flags: pricing that changes once you ask for detail, long lock-ins with no p
 - Whatever the model, compare total cost, including creative, against the contribution margin the agency needs to add to pay for itself.
 - Ask how the fee changes as you scale, so you know what you will pay at double your current spend.
 
+        
         ModelHow it worksWhat it rewardsWatch out forPercentage of ad spendThe fee is a share of what you spend on Meta each month, often with a minimum fee.Managing and growing spend.The agency earns more when spend rises, whether or not that spend is profitable.Flat retainerA fixed monthly fee for an agreed scope of work.Predictable work and planning.Scope creep, and no direct link between the fee and results.Performance feePart or all of the fee is tied to an outcome, such as revenue or profit above a baseline.Hitting the agreed outcome.How the outcome is measured. Revenue-based fees can reward discounting and attributed sales that would have happened anyway.HybridA base retainer plus a performance or spend-based element.A balance of stable work and growth.Complex terms that are hard to check. Make sure you can audit the numbers.
         
 ### Agency, freelancer or in-house?
@@ -12349,6 +12481,7 @@ An agency is not always the right answer. If you spend enough to keep one person
 
         
         
+        
 ### Good answer vs red flag
 A good answer covers an account and tracking review, a look at your margins and offers, a creative and testing plan, and a clear first round of launches. It sets a realistic review point and admits that not every early test will work.
 Red flags: rebuilding the whole account on day one with no review, no questions about your margins or customers, and no agreed point at which you will judge progress. If you want an independent view before you commit, a fixed-scope [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit) is a lower-risk first step than a long contract.
@@ -12359,6 +12492,7 @@ Red flags: rebuilding the whole account on day one with no review, no questions 
 
         Score each agency from 0 to 2 in each area after the call: 0 for a red flag or no answer, 1 for a reasonable but vague answer, and 2 for a specific answer backed by evidence. An agency that scores 0 on account ownership should be ruled out whatever its total, because that risk is hard to undo.
 
+        
         
         AreaScores 2 when the agencyScores 0 when the agencyScore (0 to 2)Proof and fitShows relevant work in context and offers a referenceShows only screenshots or results with no contextCreativeExplains volume, testing method and ownershipHas no plan for new creativeAccount ownershipWorks as a partner in your business portfolioWants to run ads from its own accountMeasurementSets targets from your margins and audits trackingPromises a ROAS before seeing the accountPricing and contractGives a clear written scope and exit termsGuarantees results or hides feesOnboardingHas a week-by-week first month and review pointPlans to scale spend straight away
         
@@ -12431,6 +12565,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
 - Repeated rejections matter, though. A pattern of rejected ads can lead to wider restrictions on the account or the people running it.
 - A profile restriction follows the person, not the brand. If your media buyer's profile is restricted, adding a different admin may let the brand keep advertising while that person appeals.
 
+        
         What you seeWhat is affectedWhat it usually meansAd account disabledOne ad account. Its ads stop and you cannot create new ones in it.Meta flagged activity in that account, such as policy violations, a payment problem or suspicious behaviour.Advertising access restricted on a profileA person's Facebook profile. They cannot create or manage ads on any account, even ones they admin.Meta has concerns about that person's activity, identity or links to other restricted assets.Business portfolio restrictedThe whole business portfolio (formerly Business Manager) and often every ad account inside it.Meta flagged the business itself, its admins or the assets connected to it.Ad rejectedOne ad. Other ads keep running.That ad, its landing page or its targeting did not meet Meta's Advertising Standards.
         
       
@@ -12441,6 +12576,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
 You can usually reach Account Quality from Meta Business Suite, from the menu in Ads Manager, or from the notice Meta shows when an asset is restricted. It lists each restricted asset, the reason Meta gives, and whether you can request a review. Meta also sends notices by email and in the Business Suite notifications, so check those too.
 Read the stated reason closely. "Unacceptable business practices", "circumventing systems", "unpaid balance" and a specific ad policy all point to different fixes. If the reason is unclear, open the Meta Business Help Center for the latest guidance on that reason, because Meta updates the wording, menus and options regularly.
 
+        
         
         
         
@@ -12457,6 +12593,7 @@ Before you submit, do the groundwork:
 - Request one review per asset and wait. The number of reviews you can request may be limited, and some decisions are final.
 - Keep a record of dates, screenshots and the reasons shown, in case you need to contact Meta support or your rep later.
 
+        
         
         
 ### How long does a review take?
@@ -12478,6 +12615,7 @@ Meta does not commit to a fixed review time, and it varies by case. Some reviews
 
         
         
+        
 ### Higher-risk categories
 Supplements, health and wellness, skincare, weight management and anything that touches medical claims draw the most scrutiny. If you sell in these categories, write ads that describe the product and the experience of using it rather than promising a result, and make sure the landing page follows the same rules. Our health and wellness and supplement pages cover how we approach compliant creative for these brands.
 
@@ -12488,6 +12626,7 @@ Supplements, health and wellness, skincare, weight management and anything that 
         A payment restriction is usually the quickest to fix: pay the outstanding balance and the account can often return to normal. Go to Billing and payments for the ad account, check the failed charge, and either retry it or add a working payment method and pay the balance.
 To stop it happening again, keep a backup payment method on the account, make sure your card limit can cover your daily spend, and tell your bank to expect regular charges from Meta. Give each ad account its own payment method where you can, so one failed card does not affect every account in the portfolio. If the account stays disabled after the balance is paid, request a review from Account Quality.
 
+        
         
         
         
@@ -12504,6 +12643,7 @@ Avoid these as well:
 - Using landing pages or redirects that show Meta's reviewers something different from what customers see.
 - Deleting the assets or admins involved and starting over. Meta can link new assets to old ones.
 
+        
         
         
       
@@ -12523,6 +12663,7 @@ Avoid these as well:
 - Watch your customer feedback score and fix shipping or product issues that drive complaints.
 - Check Account Quality every week, so you catch warnings and rejected ads before they build up.
 
+        
         
         
 ### If you are restricted right now
@@ -12599,12 +12740,14 @@ Two setup rules trip people up: the ad account, TikTok accounts and shop must si
         
         
         
+        
       
         
 ## Product GMV Max vs LIVE GMV Max
 
         Product GMV Max promotes chosen products all day using short videos and product cards. LIVE GMV Max drives viewers into a LIVE stream while it is on air and optimizes for the revenue the stream makes. Most brands start with Product GMV Max and add LIVE GMV Max once they run LIVE on a steady schedule.
 
+        
         
         Product GMV MaxLIVE GMV MaxWhat it promotesSelected products from your shopA LIVE stream from a linked TikTok accountWhen it runsAlways on, for as long as the campaign is activeAround LIVE sessionsCreative it usesShop videos, authorized affiliate creator posts and product cardsThe stream itself, plus short videos that send viewers into the LIVE (TikTok calls these Video-to-live and Live-to-live)What ROI measuresGross revenue from the selected products divided by ad costTotal LIVE room gross revenue divided by ad cost, according to TikTokBest forHero products with lots of video content and sales historyBrands with a regular LIVE schedule and a host who can sellMain riskReported ROI includes organic orders, so it can look better than paid performance really isSpend during weak streams, and results tied to host quality
         
@@ -12617,6 +12760,7 @@ Start with Product GMV Max on a few hero products that already sell and already 
 
         GMV Max has two main ways to spend. Target ROI tries to keep your return close to a number you set. Max delivery tries to spend the whole budget and treats ROI as secondary. TikTok's help center describes Max delivery as something you can turn on for individual products inside a Product GMV Max campaign, and TikTok keeps adding options, so the exact names in your account may differ.
 
+        
         
         OptionWhat it doesWhen to use itWhat to watchTarget ROIAims to keep return near your target. A lower target lets it spend more, a higher target restricts spend.The default for most brands. Use it whenever profit per order matters.A target set above your history often means very little spend.Max deliverySpends the budget first and optimizes ROI second, so ROI can swing.Product launches, sale events or pushing a proven product for more volume.TikTok's own guidance suggests a budget of 1 to 5 times what the product spends on Target ROI, and warns that going above 5 times can cut ROI sharply.Growth autopilotA newer option TikTok describes for Product GMV Max that works to a 7-day ROI target and 7-day budget.Brands that want smoother weekly pacing.TikTok advises against changing the target mid-cycle. Check the help center, as this is still changing.
         
@@ -12638,6 +12782,7 @@ Our free calculator does this for you: enter your price, costs, referral fee and
 
         
         
+        
       
         
 ## Why GMV Max is not spending
@@ -12651,6 +12796,7 @@ Our free calculator does this for you: enter your price, costs, referral fee and
 - Products locked elsewhere. A product already running in other Shop ads, or not set up correctly in the same Business Center, may not deliver in GMV Max.
 - Changes made too soon. Every edit gives the system less time to settle. TikTok's troubleshooting guidance suggests watching new or adjusted campaigns for 2 to 3 days.
 
+        
         
         
 ### What not to do
@@ -12670,6 +12816,7 @@ So your [affiliate program](https://www.brandscalinghacks.com/blog/dtc-affiliate
 
         
         
+        
       
         
 ## How GMV Max counts organic and affiliate sales
@@ -12678,6 +12825,7 @@ So your [affiliate program](https://www.brandscalinghacks.com/blog/dtc-affiliate
 So reported ROI looks higher than the paid return really is, GMV Max can appear to "take over" sales that were already happening, and comparing its ROI with your Meta ROAS is not like for like.
 TikTok itself recommends judging products and videos on gross revenue, because ROI and cost per order mix paid and organic orders. The better test is the whole shop: total TikTok Shop revenue and profit against total ad spend, before and after a change. If both go up, the campaign is adding sales. If revenue stays flat while ad spend rises, GMV Max is mostly claiming sales you would have had anyway.
 
+        
         
         
         
@@ -12754,6 +12902,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
 That control is the advantage and the burden. A DTC brand keeps the retailer's margin and learns directly what customers want, but it also has to create every sale itself. Nobody walks past a Shopify store by accident. Traffic has to be bought, earned or brought back, and every customer has a cost.
 
         
+        
         DTC (own store)Retail and wholesaleWho owns the customerThe brand: email, order history, reviewsThe retailerMarginFull retail margin, minus marketing costWholesale margin, retailer takes the restHow sales startAds, content, search, email, referralsShelf placement and retailer promotionWhat decides successCost to win a customer vs profit from that customerDistribution and sell-through
         
       
@@ -12762,6 +12911,7 @@ That control is the advantage and the burden. A DTC brand keeps the retailer's m
 
         Most [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) grow on a small number of channels, added in a sensible order rather than all at once.
 
+        
         
         
         
@@ -12798,6 +12948,7 @@ Creators make content that works as ads and send their own audience. Affiliate p
 
         
         
+        
       
         
 ## A simple DTC marketing strategy, in order
@@ -12814,12 +12965,14 @@ Creators make content that works as ads and send their own audience. Affiliate p
 
         
         
+        
       
         
 ## What it looks like in real accounts
 
         These are published Brand Scaling [case studies](https://www.brandscalinghacks.com/case-studies), each with dashboard screenshots. They come from brands that already had a product people wanted; DTC marketing scaled demand that existed, it did not create a product-market fit that was missing.
 
+        
         
         Brand typePublished resultDTC brand, full year$2.3M in sales at 11.6x ROAS on $200K Meta spendSkincare brand$146,184 in 27 days at 3.64x ROAS, 957 ordersSupplement brand$137,620 in one month at 3.89x ROASClinical skincare store5.25% store conversion rate in a $61,000 month
         
@@ -12830,6 +12983,7 @@ Creators make content that works as ads and send their own audience. Affiliate p
         A [DTC marketing agency](https://www.brandscalinghacks.com/) makes sense once the product sells and the problem becomes doing more of everything at once: more creative, more channels, a store that converts colder traffic, and retention. In practice that is usually a brand doing roughly $20K to $2M+ a month, spending or ready to spend $10K to $20K+ a month on ads.
 Before that point, the best money is usually spent finding the offer and the product that sell, and a retainer rarely pays back. When you do hire, look for one team that owns ads, creative and the store together and reports on Shopify revenue and margin rather than platform ROAS. Brand Scaling is a DTC marketing agency in New York that works this way, and every engagement starts with a free [Brand Growth Audit](https://www.brandscalinghacks.com/book).
 
+        
         
         
         
@@ -12846,6 +13000,7 @@ Before that point, the best money is usually spent finding the offer and the pro
 - Treating email as an afterthought, so every repeat sale has to be bought again.
 - Adding new channels before the first one is profitable.
 
+        
         
         
       
@@ -12909,6 +13064,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
         The names get used loosely, so judge an agency by what it takes responsibility for, not by its label.
 
         
+        
         Meta ads agencyDTC growth agencyScopeFacebook and Instagram adsMeta, TikTok and Google ads, creative, store CRO, email and SMSCreativeSometimes included, sometimes supplied by youMade and tested every week as part of the engineStore and offerUsually outside the scopeProduct pages, offers, bundles and checkout are worked onJudged onROAS and cost per purchase in MetaShopify revenue, blended MER, new-customer CAC and marginTypical riskGood ads sent to a store that does not convertPaying for scope you do not need yet
         
       
@@ -12921,6 +13077,7 @@ It is also the cheaper option when your spend is concentrated on Meta and you do
         
         
         
+        
       
         
 ## When a DTC growth agency is the right hire
@@ -12928,6 +13085,7 @@ It is also the cheaper option when your spend is concentrated on Meta and you do
         A DTC growth agency fits when the problem is spread across several areas and nobody owns the whole result. Common signs: ROAS falls every time you raise budget, ads look fine in Meta but Shopify revenue does not move, creative runs out every few weeks, and the ads, store and email are handled by different people who blame each other.
 In those cases, fixing the ads alone usually moves the problem somewhere else. One team that can change the creative, the landing page and the email flow in the same week tends to fix it faster.
 
+        
         
         
         
@@ -12945,6 +13103,7 @@ In those cases, fixing the ads alone usually moves the problem somewhere else. O
 
         
         
+        
       
         
 ## How each is usually priced
@@ -12955,6 +13114,7 @@ Brand Scaling quotes a monthly fee after a free [Brand Growth Audit](https://www
         
         
         
+        
       
         
 ## How Brand Scaling works
@@ -12962,6 +13122,7 @@ Brand Scaling quotes a monthly fee after a free [Brand Growth Audit](https://www
         Brand Scaling works as a DTC growth agency with Meta ads at the core. One team runs Meta, TikTok and Google ads, makes 30 to 50+ new ad creatives a month, works on the Shopify store and builds Klaviyo email and SMS, all reported on Shopify revenue, blended MER and new-customer CAC.
 Published results include $2.3M in sales at 11.6x ROAS on $200K Meta spend over a full year, and $307,950 in 30 days for a [fitness brand](https://www.brandscalinghacks.com/case-studies/fitness-health). If the audit shows you only need media buying, we will say so.
 
+        
         
         
         
@@ -13026,12 +13187,14 @@ An account with many genuinely different ads gives Andromeda more ways to match 
         
         
         
+        
       
         
 ## What counts as a different ad?
 
         Changing a colour, a caption or the first frame of the same video is an iteration. It is useful for improving a winner, but it does not add a new way to reach people. A different ad changes the reason someone would buy.
 
+        
         
         ChangeIteration or new concept?Use it forNew buyer problem or desire (for example, gifting instead of self-purchase)New conceptReaching a new group of buyersNew promise or angle (price, speed, results, social proof)New conceptTesting a different reason to buyNew format (creator video, product demo, static, carousel)New conceptReaching people who respond to different formatsNew creator or on-screen personUsually a new conceptMatching different audiencesNew hook on the same videoIterationImproving a proven conceptNew caption, colour or end cardIterationSmall lifts on a winner
         
@@ -13049,6 +13212,7 @@ An account with many genuinely different ads gives Andromeda more ways to match 
 
         
         
+        
       
         
 ## How many new creatives should you make?
@@ -13056,6 +13220,7 @@ An account with many genuinely different ads gives Andromeda more ways to match 
         There is no number that suits every account; it depends on budget, product and how fast ads fatigue. Two rules hold in practice. First, keep adding genuinely new concepts every week, so the account never depends on one or two ads. Second, scale production with spend: the more budget an account runs, the faster each ad reaches its audience and the more new concepts it needs.
 For the DTC accounts we manage, that means 30 to 50+ new ad creatives a month, briefed from the matrix above. Smaller brands can start with a handful of new concepts a week and grow output as budget grows.
 
+        
         
         
         
@@ -13074,6 +13239,7 @@ For the DTC accounts we manage, that means 30 to 50+ new ad creatives a month, b
 
         
         
+        
       
         
 ## Common Andromeda creative mistakes
@@ -13086,6 +13252,7 @@ For the DTC accounts we manage, that means 30 to 50+ new ad creatives a month, b
 - Letting one winner run until it fatigues, with nothing new ready to replace it.
 - Copying competitor ads exactly instead of using them to find untested angles.
 
+        
         
         
       
@@ -13152,6 +13319,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
         Facebook ads rarely work in the first few days, and that is normal. The account has to learn who buys, and you have to learn which creative sells. This is the timeline we plan around for a new or rebuilt ecommerce account.
 
         
+        
         PeriodWhat happensWhat to watchDays 1 to 3Ads launch and start spending; delivery is unevenTracking: purchases in Ads Manager match Shopify ordersDays 3 to 14Ad sets gather purchases and move through learningCost per purchase by ad, against your break-even CPADays 14 to 30First winners clear; new creative tested every weekWhich concepts hold their cost as budget risesAfter 30 daysBudget moves to proven ads in stepsBlended revenue against total ad spend
         
       
@@ -13164,6 +13332,7 @@ Significant edits, such as large budget changes, new creative in the ad set or a
         
         
         
+        
       
         
 ## When should you judge Facebook ad results?
@@ -13171,6 +13340,7 @@ Significant edits, such as large budget changes, new creative in the ad set or a
         Judge individual ads early and the account late. An ad that has spent one to two times your break-even cost per purchase without a sale is unlikely to become a winner, so cut it and move the budget. The account as a whole needs about 30 days of weekly testing before you know whether the product, offer and creative can scale, because the first ads you launch are rarely your best ones.
 Always judge against your own break-even numbers, not against another brand's ROAS. A 2x ROAS can be profitable for one product and a loss for another.
 
+        
         
         
         
@@ -13189,6 +13359,7 @@ Always judge against your own break-even numbers, not against another brand's RO
 
         
         
+        
       
         
 ## How to get results faster, step by step
@@ -13202,6 +13373,7 @@ Always judge against your own break-even numbers, not against another brand's RO
 - 5. Fix the product page the ads send traffic to: speed, proof and a clear offer.
 - 6. Raise budget on winners in steps rather than large jumps.
 
+        
         
         
       
@@ -13274,6 +13446,7 @@ If sessions fell, the problem is traffic. If sessions held but conversion rate f
         
         
         
+        
       
         
 ## The diagnostic checklist, in order
@@ -13291,12 +13464,14 @@ If sessions fell, the problem is traffic. If sessions held but conversion rate f
 
         
         
+        
       
         
 ## Common causes and where they show up
 
         Match what you see to the likely cause.
 
+        
         
         What fellLikely causesWhere to look firstSessions from paid socialCreative fatigue, budget cuts, tracking break, rising costsAds Manager: spend, frequency, ad ageSessions from searchLost rankings, site changes, seasonalitySearch Console: queries and pagesSessions from emailFlows paused, deliverability problemsKlaviyo: flow status, open and click ratesConversion rateBroken checkout, slow mobile pages, stock-outs, weaker offerShopify conversion funnel, mobile test orderAverage order valueDiscount or bundle ended, top product sold outShopify sales by product
         
@@ -13309,12 +13484,14 @@ If sessions fell, the problem is traffic. If sessions held but conversion rate f
         
         
         
+        
       
         
 ## When to get outside help
 
         If you have ruled out site problems and tracking and the drop is in conversion rate, an [ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency) can research why visitors stop buying and test fixes. If the drop is in paid traffic, a [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit) will show whether the cause is [creative fatigue](https://www.brandscalinghacks.com/glossary/meta-ads-metrics), account structure or tracking. Brand Scaling covers both in its free [Brand Growth Audit](https://www.brandscalinghacks.com/book). One clinical skincare store we work with reached a 5.25% store conversion rate in a $61,000 month after this kind of work.
 
+        
         
         
         

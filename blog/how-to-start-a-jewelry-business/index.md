@@ -17,6 +17,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
         Jewelry covers very different businesses. The segment you choose decides your material costs, your price points, how much trust you need to earn and how you market. Pick one before anything else.
 
         
+        
         SegmentTypical materialsUpfront costWhat customers need to trustHandmade or artisanWire, beads, metal sheet, stonesLower: tools and materialsCraft and uniquenessFashion jewelryBase metals, plating, crystalsMedium: minimum ordersStyle and valueDemi-finePrecious metal or plated piecesMedium to highMaterial quality and wearFine jewelryGold, platinum, precious stonesHigh: material and stock valueAuthenticity and certificationPersonalizedEngraved or custom piecesVariesAccuracy and delivery time
         
       
@@ -38,6 +39,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
 
         
         
+        
       
         
 ## Should you make jewelry by hand or work with a manufacturer?
@@ -45,6 +47,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
         The main choice for most founders is handmade versus manufactured. Handmade gives you a strong maker story and low startup cost, but your time limits how much you can sell. Manufacturing lets you scale and keep consistent quality across many units, but needs minimum orders and careful quality checks.
 Many brands start handmade, learn which designs sell, then move best sellers to a manufacturer while keeping a few handmade or limited pieces for the story.
 
+        
         
         FactorHandmadeManufacturedStartup costLowerHigher: samples and minimum ordersCapacityLimited by your timeLimited by cash and the factoryConsistencyEach piece variesConsistent if quality control is goodStoryStrong maker storyDesign and brand storyBest forTesting designs and early salesScaling proven designs
         
@@ -54,6 +57,7 @@ Many brands start handmade, learn which designs sell, then move best sellers to 
 
         Jewelry startup costs vary more than most categories because material values differ so much between fashion and fine pieces. Use these line items with real quotes. The only fixed prices shown are Shopify's published plans, checked on 1 December 2026.
 
+        
         
         Cost line itemWhat it coversTypical costTools and workspacePliers, cutters, polishing and soldering tools if you make by handVariesMaterials or first stockMetals, stones, findings, or a first production runVaries widely by segmentSamplesPrototypes from a manufacturerVariesPackagingBoxes, pouches, cards and anti-tarnish packagingVariesPhotographyMacro close-ups, on-body photos and videoVariesShopify planStore and checkoutBasic $39 a month billed monthly, or $29 a month billed yearlyInsurance and securityEspecially for fine jewelry stockVaries: get quotesMarketingContent, creators and ad testsVaries
         
@@ -67,6 +71,7 @@ Jewelry is light and easy to ship, which helps margin, but small pieces need a l
         
         
         
+        
       
         
 ## How do you describe metals and stones correctly?
@@ -77,6 +82,7 @@ In the US, the Federal Trade Commission publishes guides on how jewelry and prec
         
         
         
+        
       
         
 ## How do you sell jewelry online, and who is this for?
@@ -84,6 +90,7 @@ In the US, the Federal Trade Commission publishes guides on how jewelry and prec
         Jewelry sells on detail and emotion. Show every piece close up and on a person, and use short videos that catch the light and show scale. Gifting is a large part of jewelry demand, so add gift wrap, gift notes and gift guides, and plan launches around holidays.
 A jewelry business suits founders with a clear design point of view who are willing to invest in photography and content. Our jewelry page shows how we approach paid social for jewelry brands. When your store needs better product pages, a [Shopify agency](https://www.brandscalinghacks.com/shopify-agency) can help. When a collection sells and you want to scale, a [DTC marketing agency](https://www.brandscalinghacks.com/) can add creative volume and paid media. Brand Scaling's free [Brand Growth Audit](https://www.brandscalinghacks.com/book) shows where to start.
 
+        
         
         
         

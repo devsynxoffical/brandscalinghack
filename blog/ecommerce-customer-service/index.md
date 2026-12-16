@@ -20,12 +20,14 @@ Support is also the cheapest research you will ever get. The questions people as
         
         
         
+        
       
         
 ## Which customer service channels should an online store offer?
 
         Offer fewer channels and answer them well. Most stores need email and on-site chat from day one, and add the others as volume grows.
 
+        
         
         ChannelBest forResponse expectationWatch out forOn-site chatPre-sale questions, sizing, shipping timesMinutes during staffed hoursLeaving chat open with nobody to answerEmail or contact formOrder issues, returns, anything needing detailWithin one business daySlow replies that trigger follow-upsSocial DMs and ad commentsQuestions from people seeing your adsSame dayUnanswered complaints under live adsSelf-service (FAQ, order tracking, returns portal)Where is my order, return requestsInstantOut-of-date policiesPhoneHigh-ticket or older audiencesLive during set hoursCost of staffing for low volume
         
@@ -47,6 +49,7 @@ Shopify Inbox is listed on the Shopify App Store as free and made by Shopify (ch
 
         
         
+        
       
         
 ## How to set up ecommerce customer service, step by step
@@ -64,12 +67,14 @@ Shopify Inbox is listed on the Shopify App Store as free and made by Shopify (ch
 
         
         
+        
       
         
 ## Which customer service metrics should you track?
 
         You do not need many. These five tell you whether service is fast, effective and shrinking over time relative to orders.
 
+        
         
         MetricHow to calculateWhy it mattersFirst response timeTime from ticket opened to first human or useful replySpeed is the biggest driver of satisfactionResolution timeTime from ticket opened to solvedShows process problems, not just staffingContact rateTickets divided by ordersFalls when pages, emails and shipping improveCustomer satisfaction (CSAT)Share of positive ratings after a ticketTracks quality, not only speedTop contact reasonsTickets by tag, as a share of totalTells you what to fix at the source
         
@@ -83,6 +88,7 @@ Many brands use a mix: an outsourced team or AI agent for order tracking and sim
         
         
         
+        
       
         
 ## Who should invest more in customer service?
@@ -90,6 +96,7 @@ Many brands use a mix: an outsourced team or AI agent for order tracking and sim
         Invest early if you sell products where fit, sizing or results drive returns, such as apparel, skincare and supplements, or if you run paid social at scale, where unanswered comments sit under ads that thousands of people see. Subscription brands need it too, because cancellations and billing questions decide retention.
 Strong service also makes the rest of your marketing work harder. A [retention marketing](https://www.brandscalinghacks.com/retention-marketing-agency) agency or [ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency) will get more from the same traffic when buyers get quick answers and smooth returns.
 
+        
         
         
         
@@ -149,7 +156,7 @@ Unanswered complaints under ads hurt click-through and trust for every new viewe
 - [Marketing for home goods](https://www.brandscalinghacks.com/for/home-goods)
 
 ### Compare and research
-- [Shopify vs Squarespace for Ecommerce](https://www.brandscalinghacks.com/compare/shopify-vs-squarespace)
+- [Shopify vs Squarespace: Cost, Fees and Which to Pick](https://www.brandscalinghacks.com/compare/shopify-vs-squarespace)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

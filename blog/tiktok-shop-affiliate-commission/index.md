@@ -20,6 +20,7 @@ As of November 2026, TikTok's Seller Center help says sellers can set an affilia
         
         
         
+        
       
         
 ## How TikTok Shop affiliate commission is calculated and paid
@@ -33,6 +34,7 @@ As of November 2026, TikTok's Seller Center help says sellers can set an affilia
 
         
         
+        
 ### How commission stacks with the referral fee
 The referral fee is TikTok's own platform fee and the affiliate commission is what you pay the creator. They are separate, both are percentages of the sale, and both come out of the same order. So a creator order costs you both, on top of product cost and shipping. TikTok's US fee table listed a 6% referral fee for most categories from April 2024, and some 2026 seller guides report a rise to 8% that we could not confirm on an official page. Use the rate Seller Center shows for your category.
 
@@ -42,6 +44,7 @@ The referral fee is TikTok's own platform fee and the affiliate commission is wh
 
         An open plan (TikTok now calls it an open collaboration) is a public rate any eligible creator can pick up. A targeted plan (target collaboration) is a private offer you send to specific creators, usually at a higher rate. TikTok's help center says that when a creator qualifies for both on the same product, the target collaboration rate takes priority, which is why TikTok advises setting it higher.
 
+        
         
         Open collaborationTarget collaborationWho sees itAny eligible creator browsing the marketplaceOnly the creators you inviteTypical useYour base rate for broad reach and discoveryHigher rate for proven or strategic creatorsRate settingOne rate per product for everyoneSet per offer, can differ by creatorPriorityUsed when no targeted offer appliesOverrides the open rate for that creator
         
@@ -59,6 +62,7 @@ TikTok's help center has said the Shop Ads rate in an open collaboration cannot 
         
         
         
+        
       
         
 ## How to set your rate from unit economics
@@ -68,6 +72,7 @@ Worked example, using the defaults in our [TikTok Shop break-even ROAS calculato
 If you want to keep at least 20% of the price as profit before ads, the most you can offer is 52% minus 20%, which is 32%. If you want to keep 25%, the ceiling is 27%. For simplicity the example assumes commission is paid on the full $35 with no discounts.
 The table shows what each rate leaves you per creator order, and the [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) for any ads layered on top, which is the price divided by profit per order.
 
+        
         
         Commission rateCommission per orderProfit per order before adsMargin before adsBreak-even ROAS for ads0% (no affiliate)$0.00$18.2052.0%1.92x10%$3.50$14.7042.0%2.38x15%$5.25$12.9537.0%2.70x20%$7.00$11.2032.0%3.13x25%$8.75$9.4527.0%3.70x30%$10.50$7.7022.0%4.55x
         
@@ -86,6 +91,7 @@ In the example above, one free sample costs about $14 in product and shipping, r
 
         
         
+        
       
         
 ## Tiering commission by creator performance
@@ -97,6 +103,7 @@ In the example above, one free sample costs about $14 in product and shipping, r
 - Top tier: your highest targeted rate, close to your ceiling, for the small group that drives most of your affiliate revenue.
 - Ad tier: a Shop Ads rate below the standard rate, so videos that GMV Max scales do not carry full commission on top of ad spend.
 
+        
         
         
 ### Avoid creeping toward the ceiling
@@ -113,6 +120,7 @@ Every tier must sit under your maximum affordable rate. If top creators want mor
 - Do not raise it if creators are posting but videos do not convert. Fix the offer, the listing or the [creator brief](https://www.brandscalinghacks.com/blog/scale-ugc-production) first.
 - Do not raise it if ads are already running on affiliate videos at the standard rate. Set a Shop Ads rate first.
 
+        
         
         
 ### Honest caveats

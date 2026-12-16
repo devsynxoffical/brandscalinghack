@@ -21,6 +21,7 @@ ROAS measures revenue per dollar of ad spend. It says nothing about what that re
         
         
         
+        
       
         
 ## Break-even ROAS by margin
@@ -28,6 +29,7 @@ ROAS measures revenue per dollar of ad spend. It says nothing about what that re
         [Break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) is 1 divided by your [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) before ad spend. Contribution margin here means what is left from each sale after product cost, shipping, packaging, payment fees and discounts. At break-even, ad spend uses up all of it.
 The table below is calculated, not surveyed. The last column shows the ROAS needed to keep 15% of revenue as profit after ads, which is 1 divided by (margin minus 0.15).
 
+        
         
         Contribution marginBreak-even ROASMargin on a $100 orderROAS for 15% profit after ads30%3.33x$306.67x40%2.50x$404.00x50%2.00x$502.86x60%1.67x$602.22x70%1.43x$701.82x
         
@@ -45,6 +47,7 @@ That does not mean you should run at 1.11x. Repeat revenue arrives later, so you
         
         
         
+        
       
         
 ## Prospecting vs retargeting ROAS
@@ -53,6 +56,7 @@ That does not mean you should run at 1.11x. Repeat revenue arrives later, so you
 Prospecting campaigns find new buyers, so their ROAS looks lower while doing more of the real growth work. If you judge both against one target, you will move budget toward retargeting, the reported ROAS will rise and new customer growth will quietly stall.
 Set separate expectations. Hold prospecting to a target based on new-customer economics, keep retargeting budgets small and capped, and judge the whole account on blended results. With broad [Advantage+ campaigns](https://www.brandscalinghacks.com/glossary/meta-ads-metrics) mixing both audiences, check the new versus existing customer split in your reporting.
 
+        
         
         
         
@@ -67,6 +71,7 @@ Use platform ROAS to compare campaigns and ads inside one platform. Use blended 
         
         
         
+        
       
         
 ## What ROAS looks like in our published case studies
@@ -74,6 +79,7 @@ Use platform ROAS to compare campaigns and ads inside one platform. Use blended 
         Across 25 published [case studies](https://www.brandscalinghacks.com/case-studies) with a stated ROAS, the median is 3.97x. The middle half of results sits between 3.61x and 4.39x, and the full range runs from 2.06x to 11.6x. Treat these as success-biased: brands publish good months, not bad ones, so they show what strong performance looks like rather than an industry average.
 Use the figures as context, not as a target. A [supplement brand](https://www.brandscalinghacks.com/case-studies/supplements-nutrition) at 3.9x and a [dropshipping store](https://www.brandscalinghacks.com/for/dropshipping) at 11.6x tell you little about your own break-even line, because their margins, prices and repeat rates differ from yours. The useful lesson is that strong accounts across very different niches cluster around 3.5x to 4.5x on the campaigns they chose to publish, while their own margins decided whether that was a good result.
 
+        
         
         NichePublished ROAS rangeSupplements3.89x to 4.51xFashion3.56x to 5.49xFitness3.61x to 4.37xSkincare3.64x to 4.39xDropshipping2.53x to 11.6xGeneral DTC2.06x to 3.8xJewelry4.43x
         
@@ -85,6 +91,7 @@ Use the figures as context, not as a target. A [supplement brand](https://www.br
 Launching a new product is one example. Early campaigns are buying data and reviews as well as sales, so a ROAS near break-even can be fine for a few weeks. Q4 is another: customers acquired in November can buy again in January, so brands with strong repeat rates often accept a lower first-order ROAS during the peak. Clearing old stock is a third, because recovering cash can matter more than margin.
 The opposite also happens. A ROAS far above target can mean you are under-spending. If every campaign returns well above break-even, you are probably leaving profitable customers on the table, and a controlled budget increase is worth testing. Profit in dollars, not ROAS as a ratio, is what pays the bills.
 
+        
         
         
         
@@ -101,6 +108,7 @@ Example arithmetic only: a brand with a $75 AOV keeps $33.75 per order after pro
 - Adjust for repeat purchases using real cohort data, not hopes.
 - Track blended ROAS weekly, and raise budgets only while it stays above target.
 
+        
         
         
       

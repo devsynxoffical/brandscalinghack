@@ -18,6 +18,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
 A boutique is usually faster to start because you skip design, sampling and production. The trade-off is that other stores can buy the same products, so you compete on curation, content and customer experience rather than on owning the design. Many boutiques add a few private label pieces later, once they know what their customers buy.
 
         
+        
         FactorOnline boutiqueClothing brandProductsCurated from other brands and suppliersDesigned and made for youTime to launchShorterLonger: design, samples, productionWhat makes you differentTaste, styling, serviceThe product and the brandPricing controlLimited by wholesale costs and brand pricingFullMain riskCompeting on the same productsUnsold inventory of your own designs
         
       
@@ -39,6 +40,7 @@ A boutique is usually faster to start because you skip design, sampling and prod
 
         
         
+        
       
         
 ## Where do online boutiques get their products?
@@ -46,6 +48,7 @@ A boutique is usually faster to start because you skip design, sampling and prod
         Sourcing decides your margin, your quality and how unique your store looks. Most boutiques use one main model and mix in others over time.
 Wholesale means buying stock from brands or wholesalers, often at trade shows or through online wholesale marketplaces. Dropshipping means a supplier ships each order for you, so you hold no stock. [Shopify Collective](https://www.brandscalinghacks.com/glossary/shopify-terms) is a supplier network inside Shopify: Shopify says retailers can import products from Shopify brands without holding inventory, orders are routed to the supplier who ships direct to the customer, and the retailer pays the supplier only for products sold once they have shipped (checked on 1 December 2026).
 
+        
         
         Sourcing modelUpfront stockMarginControl over quality and shippingWholesaleYesUsually better than dropshippingHigh: you inspect and shipDropshippingNoUsually thinnerLow: the supplier shipsShopify CollectiveNo, per ShopifySet by supplier termsMedium: the supplier shipsOwn labelYes, with minimum ordersUsually the bestHigh
         
@@ -56,6 +59,7 @@ Wholesale means buying stock from brands or wholesalers, often at trade shows or
         Your biggest cost is usually first inventory if you buy wholesale. Dropshipping cuts that, but raises the cost per unit. Build a budget from real quotes using these line items. Shopify prices below were read on Shopify's pricing page on 1 December 2026.
 
         
+        
         Cost line itemTypical costFirst inventoryNone for dropshipping; varies with wholesale minimumsSamplesVaries by supplierShopify planBasic $39 a month billed monthly, or $29 a month billed yearlyPayment processingShopify Payments online card rate on Basic from 2.9% + 30 centsPhotography and modelVariesPackaging and branded insertsVariesBusiness registrationVaries by state and countryLaunch marketingVaries: content, creators and small ad tests
         
       
@@ -65,6 +69,7 @@ Wholesale means buying stock from brands or wholesalers, often at trade shows or
         Most boutique shoppers buy on their phones, so design for mobile first. Show each product on a person, add close-ups of fabric and details, and give measurements, not just sizes. A clear size guide and an easy returns page reduce the doubts that stop people buying clothes online.
 Organize collections the way your customer shops: by occasion, by new arrivals and by best sellers. Keep checkout simple. Set up welcome, abandoned cart and back-in-stock emails early, because boutique customers often return for new arrivals. If you want help, a [Shopify agency](https://www.brandscalinghacks.com/shopify-agency) can build the theme, collections and product pages for you.
 
+        
         
         Shopify planBilled monthlyBilled yearlyOnline card rate from (Shopify Payments)Basic$39 a month$29 a month2.9% + 30 centsGrow$105 a month$79 a month2.7% + 30 centsAdvanced$399 a month$299 a month2.5% + 30 centsPlusFrom $2,300 a monthNot listed2.25% + 30 cents
         
@@ -85,6 +90,7 @@ The table above shows the plan prices and online card rates Shopify listed on 1 
 
         
         
+        
       
         
 ## Who should start an online boutique, and when should you get help?
@@ -92,6 +98,7 @@ The table above shows the plan prices and online card rates Shopify listed on 1 
         An online boutique suits people with a strong eye for style, a clear customer in mind and the energy to post content and add new products often. It is a harder fit if you want to set up once and walk away, because boutiques depend on fresh arrivals.
 When the store grows past what you can manage alone, a [DTC marketing agency](https://www.brandscalinghacks.com/) can take on paid social and creative while you focus on buying. Our apparel and fashion page shows how we approach fashion stores. Brand Scaling works with brands doing about $20K to $2M+ a month, and the free [Brand Growth Audit](https://www.brandscalinghacks.com/book) is the first step.
 
+        
         
         
         

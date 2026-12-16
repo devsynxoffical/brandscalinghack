@@ -17,6 +17,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
         Facebook ads rarely work in the first few days, and that is normal. The account has to learn who buys, and you have to learn which creative sells. This is the timeline we plan around for a new or rebuilt ecommerce account.
 
         
+        
         PeriodWhat happensWhat to watchDays 1 to 3Ads launch and start spending; delivery is unevenTracking: purchases in Ads Manager match Shopify ordersDays 3 to 14Ad sets gather purchases and move through learningCost per purchase by ad, against your break-even CPADays 14 to 30First winners clear; new creative tested every weekWhich concepts hold their cost as budget risesAfter 30 daysBudget moves to proven ads in stepsBlended revenue against total ad spend
         
       
@@ -29,6 +30,7 @@ Significant edits, such as large budget changes, new creative in the ad set or a
         
         
         
+        
       
         
 ## When should you judge Facebook ad results?
@@ -36,6 +38,7 @@ Significant edits, such as large budget changes, new creative in the ad set or a
         Judge individual ads early and the account late. An ad that has spent one to two times your break-even cost per purchase without a sale is unlikely to become a winner, so cut it and move the budget. The account as a whole needs about 30 days of weekly testing before you know whether the product, offer and creative can scale, because the first ads you launch are rarely your best ones.
 Always judge against your own break-even numbers, not against another brand's ROAS. A 2x ROAS can be profitable for one product and a loss for another.
 
+        
         
         
         
@@ -54,6 +57,7 @@ Always judge against your own break-even numbers, not against another brand's RO
 
         
         
+        
       
         
 ## How to get results faster, step by step
@@ -67,6 +71,7 @@ Always judge against your own break-even numbers, not against another brand's RO
 - 5. Fix the product page the ads send traffic to: speed, proof and a clear offer.
 - 6. Raise budget on winners in steps rather than large jumps.
 
+        
         
         
       

@@ -20,6 +20,7 @@ Send the account ownership and pricing questions in writing before the call, so 
         
         
         
+        
       
         
 ## Proof and fit
@@ -30,6 +31,7 @@ Send the account ownership and pricing questions in writing before the call, so 
 - 2. Can you walk us through a real account, with the client's permission, rather than showing screenshots of ROAS?
 - 3. Who will run our account day to day, what is their experience, and how many other accounts do they manage?
 
+        
         
         
 ### Good answer vs red flag
@@ -48,6 +50,7 @@ Red flags: only screenshots of a single great day, results with no spend or time
 
         
         
+        
 ### Good answer vs red flag
 A good answer describes a testing rhythm, how new concepts differ from small variations of the same ad, and the metrics used to judge a test, such as cost per purchase and thumb-stop rate, over a set amount of spend. It should also be clear on who pays for creators and that you keep the files and usage rights you paid for.
 Red flags: "we will use your existing ads", no answer on volume, testing judged on likes or clicks, or creative that stays with the agency when you leave. If the agency does not make creative, that can still work, but ask who will, how fast, and who writes the [creative strategy](https://www.brandscalinghacks.com/creative-strategy-agency) behind the briefs.
@@ -62,6 +65,7 @@ Red flags: "we will use your existing ads", no answer on volume, testing judged 
 - 8. What access level do you need, and how do we remove it if we part ways?
 - 9. Whose payment method will be on the ad account, and who pays Meta directly?
 
+        
         
         
 ### Good answer vs red flag
@@ -81,6 +85,7 @@ Red flags: running your ads from an ad account the agency owns, asking for your 
 
         
         
+        
 ### Good answer vs red flag
 A good answer talks about [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) or a target cost per acquisition built from your product cost, shipping and fees, and about checking results at a total business level, such as revenue against total ad spend, alongside platform numbers. The agency should plan to audit tracking first, because every decision after that depends on it. Reports should explain what changed, why, and what happens next.
 Red flags: promising a specific ROAS before seeing your account, reporting only Meta's numbers, no interest in your margins, or reports that are a dashboard link with no commentary.
@@ -97,6 +102,7 @@ Red flags: promising a specific ROAS before seeing your account, reporting only 
 
         
         
+        
 ### Good answer vs red flag
 A good answer gives a clear fee structure, a written scope, and a notice period you can live with. Longer commitments are not automatically bad, since Meta accounts take time to test properly, but there should be a sensible exit if the work is not delivered.
 Red flags: pricing that changes once you ask for detail, long lock-ins with no performance review points, hidden creative or "tech" fees, and guaranteed results. No agency controls Meta's auction, your product or your margins, so a guarantee usually means fine print you will not like.
@@ -111,6 +117,7 @@ Red flags: pricing that changes once you ask for detail, long lock-ins with no p
 - Whatever the model, compare total cost, including creative, against the contribution margin the agency needs to add to pay for itself.
 - Ask how the fee changes as you scale, so you know what you will pay at double your current spend.
 
+        
         ModelHow it worksWhat it rewardsWatch out forPercentage of ad spendThe fee is a share of what you spend on Meta each month, often with a minimum fee.Managing and growing spend.The agency earns more when spend rises, whether or not that spend is profitable.Flat retainerA fixed monthly fee for an agreed scope of work.Predictable work and planning.Scope creep, and no direct link between the fee and results.Performance feePart or all of the fee is tied to an outcome, such as revenue or profit above a baseline.Hitting the agreed outcome.How the outcome is measured. Revenue-based fees can reward discounting and attributed sales that would have happened anyway.HybridA base retainer plus a performance or spend-based element.A balance of stable work and growth.Complex terms that are hard to check. Make sure you can audit the numbers.
         
 ### Agency, freelancer or in-house?
@@ -128,6 +135,7 @@ An agency is not always the right answer. If you spend enough to keep one person
 
         
         
+        
 ### Good answer vs red flag
 A good answer covers an account and tracking review, a look at your margins and offers, a creative and testing plan, and a clear first round of launches. It sets a realistic review point and admits that not every early test will work.
 Red flags: rebuilding the whole account on day one with no review, no questions about your margins or customers, and no agreed point at which you will judge progress. If you want an independent view before you commit, a fixed-scope [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit) is a lower-risk first step than a long contract.
@@ -138,6 +146,7 @@ Red flags: rebuilding the whole account on day one with no review, no questions 
 
         Score each agency from 0 to 2 in each area after the call: 0 for a red flag or no answer, 1 for a reasonable but vague answer, and 2 for a specific answer backed by evidence. An agency that scores 0 on account ownership should be ruled out whatever its total, because that risk is hard to undo.
 
+        
         
         AreaScores 2 when the agencyScores 0 when the agencyScore (0 to 2)Proof and fitShows relevant work in context and offers a referenceShows only screenshots or results with no contextCreativeExplains volume, testing method and ownershipHas no plan for new creativeAccount ownershipWorks as a partner in your business portfolioWants to run ads from its own accountMeasurementSets targets from your margins and audits trackingPromises a ROAS before seeing the accountPricing and contractGives a clear written scope and exit termsGuarantees results or hides feesOnboardingHas a week-by-week first month and review pointPlans to scale spend straight away
         

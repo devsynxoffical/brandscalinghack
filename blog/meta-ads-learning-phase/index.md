@@ -21,6 +21,7 @@ Learning happens at the ad set level. Each ad set learns on its own, even when s
         
         
         
+        
       
         
 ## The 50 conversions per week rule
@@ -31,6 +32,7 @@ Two parts of that rule are easy to miss. First, it counts events for the ad set,
         
         
         
+        
       
         
 ## How long is the Facebook learning phase?
@@ -38,6 +40,7 @@ Two parts of that rule are easy to miss. First, it counts events for the ad set,
         The Facebook learning phase lasts until the ad set collects about 50 optimization events, and Meta gives it a 7-day window from the last significant edit to get there. With a large enough budget, an ad set can leave learning in two or three days. With a small budget, it may never leave.
 So the honest answer to "how long" is that it depends on your budget and your cost per result, not on the calendar. An ad set spending enough to buy 15 purchases a day will usually exit learning within about four days. An ad set buying three purchases a day will collect about 21 in a week and stay stuck. Plan for this before launch: if your budget cannot buy about 50 events a week, change the structure or the optimization event first.
 
+        
         
         
         
@@ -54,6 +57,7 @@ When you hover over the status in Ads Manager, Meta usually suggests a cause. Th
 - Too many ad sets in the account competing for similar people, so each gets a thin slice of the results.
 - An optimization event that is too rare, such as purchases on a product that sells only a few times a week.
 
+        
         
         
 ### Is Learning Limited always bad?
@@ -74,6 +78,7 @@ Not always. A small [retargeting](https://www.brandscalinghacks.com/blog/retarge
 
         
         
+        
 ### What Meta does not publish
 Meta does not publish an exact percentage at which a budget change becomes significant. Advice such as "raise budgets by no more than 20 percent" is a rule of thumb from practitioners, not Meta's rule. Small, spaced changes are less likely to reset learning than one large jump, which is why gradual increases are the safe default. Small edits such as fixing a typo in ad copy may or may not count, so batch your edits and make them together rather than one at a time over several days.
 
@@ -89,6 +94,7 @@ Worked example: a DTC brand sells a $60 product and expects a cost per purchase 
 - Moving the same $240 into one ad set gets that ad set past 50 without spending a dollar more.
 - CPA during learning is usually higher than the stable CPA, so budget 20 to 30 percent above the formula if you can. In this example that is roughly $260 to $280 a day.
 
+        
         Setup (example)Daily budget per ad setWeekly spend per ad setEvents per ad set per weekEnough to exit learning?One ad set optimizing for purchase, $30 CPA$90$63021 purchasesNoFour ad sets at $60 a day each, $30 CPA$60$42014 purchasesNo, in any of themThe same $240 a day in one ad set, $30 CPA$240$1,68056 purchasesYesBudget from the formula, $30 CPA$215$1,50550 purchasesJust, with no bufferOne ad set optimizing for add to cart, $9 per add to cart$65$45550 add to cartsYes, for that event
         
 ### Check the budget against your margin
@@ -100,6 +106,7 @@ The formula tells you what learning needs. It does not tell you whether that CPA
 
         To exit the learning phase, give each ad set more optimization events per week: fewer ad sets, broader audiences, enough budget and fewer edits. If even that cannot reach 50 a week, temporarily optimize for a more frequent event. These are the moves that work most often in DTC accounts.
 
+        
         
         
         
@@ -127,6 +134,7 @@ If purchases are not reaching Meta reliably, the ad set learns from fewer events
         
         
         
+        
 ### Gradual budget increases
 Raise the budget of a stable ad set by a modest amount, many teams use about 20 to 30 percent, then wait two or three days before the next step. This is a rule of thumb rather than a Meta threshold, but it keeps each change small enough that delivery usually stays stable. If CPA rises above target after a step, hold the budget there until it settles.
 
@@ -144,6 +152,7 @@ With Advantage campaign budget, previously called campaign budget optimization o
 If you have consolidated, broadened and funded an ad set properly and CPA is still above break-even, look at the creative, the offer and the landing page before touching structure again. More events will not fix a weak hook or an unclear product page. Our guide to Meta ads creative testing explains how to find new winners without breaking learning on the ads that already work, and our guide to what ROAS is covers how to set the target your ads need to hit.
 If you want a second pair of eyes on an account that never seems to leave learning, our [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) team can review the structure, tracking and budgets and show you where the events are being split.
 
+        
         
         
         
@@ -202,7 +211,7 @@ It can be useful for one clear step up, because the original ad set keeps its le
 - [Marketing for food and beverage](https://www.brandscalinghacks.com/for/food-beverage)
 
 ### Compare and research
-- [Shopify vs Squarespace for Ecommerce](https://www.brandscalinghacks.com/compare/shopify-vs-squarespace)
+- [Shopify vs Squarespace: Cost, Fees and Which to Pick](https://www.brandscalinghacks.com/compare/shopify-vs-squarespace)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

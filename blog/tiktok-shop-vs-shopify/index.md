@@ -20,6 +20,7 @@ The two do different jobs. Shopify is infrastructure: a store, a checkout and a 
         
         
         
+        
       
         
 ## What TikTok Shop and Shopify actually are
@@ -28,6 +29,7 @@ The two do different jobs. Shopify is infrastructure: a store, a checkout and a 
 On TikTok Shop, you list products in TikTok's Seller Center. Shoppers find them in videos, LIVE streams, the Shop tab and search, and pay inside TikTok, which sets the rules on listings, checkout, shipping, returns and customer contact. It is only available in some countries, so check that your market is supported.
 On Shopify, you pay for the software and build a store on your own domain. You choose the theme, the checkout settings, the apps and the payment options, and you decide how to talk to customers after they buy. Shopify does not send you shoppers. Traffic comes from your ads, search, email, social and word of mouth.
 
+        
         
         
         
@@ -42,6 +44,7 @@ A Shopify checkout sends the shopper from the ad or post to your site. That extr
         
         
         
+        
       
         
 ## Where the traffic comes from
@@ -53,6 +56,7 @@ On Shopify, every visitor has a cost or an effort behind it: Meta ads, TikTok ad
         
         
         
+        
       
         
 ## TikTok Shop fees vs Shopify fees
@@ -60,6 +64,7 @@ On Shopify, every visitor has a cost or an effort behind it: Meta ads, TikTok ad
         TikTok Shop mainly charges a referral fee on each sale, a percentage of the order that varies by category and region, while Shopify mainly charges a monthly plan fee plus payment processing. Both change over time, so check TikTok's current seller fee page for your market and Shopify's pricing page before you model margins. We do not quote exact rates here because they differ by country, category and date.
 The bigger cost difference is usually not the platform fee itself. On TikTok Shop, creator commission and seller-funded promotions often cost more per order than the referral fee. On Shopify, paying for traffic usually costs more than the subscription and processing combined.
 
+        
         
         Cost typeTikTok ShopShopifyPlatform fee per saleReferral fee as a percentage of the order, by category and region. Check TikTok's seller fee page.No sales commission when you use Shopify Payments. An extra transaction fee applies if you use a third-party payment provider.SubscriptionCheck your region's seller terms.Monthly plan fee that depends on the plan you choose.Payment processingCheck whether it is included in the referral fee or charged separately in your region.Card processing rate per order, set by your plan and region.Creator and affiliate commissionSet by you per product, paid on sales creators drive.Only if you run your own affiliate or influencer program.PromotionsSeller-funded discounts and campaign participation.Discounts you choose to run.TrafficOptional ads such as GMV Max and Spark Ads.You pay for or earn all traffic: ads, SEO, email, social.Apps and toolsSeller Center tools are included.Many brands pay monthly for apps on top of the plan.
         
@@ -77,6 +82,7 @@ A TikTok Shop order gives you what you need to ship it, but TikTok limits how yo
         
         
         
+        
       
         
 ## Affiliates and creators
@@ -88,6 +94,7 @@ On Shopify, you can run an [affiliate program](https://www.brandscalinghacks.com
         
         
         
+        
       
         
 ## Fulfilment and shipping
@@ -96,6 +103,7 @@ On Shopify, you can run an [affiliate program](https://www.brandscalinghacks.com
 On TikTok Shop, you can usually ship orders yourself or through your [3PL](https://www.brandscalinghacks.com/glossary/shopify-terms), and in some markets you can use Fulfilled by TikTok. Either way, TikTok tracks metrics such as late dispatch, cancellations and returns, and poor performance can lead to warnings or limits on the shop. Viral moments also create sudden spikes in orders, so stock and fulfilment capacity matter more than on a steady paid traffic channel.
 On Shopify, you choose your shipping times, carriers and return policy. Customers still expect speed, and slow shipping hurts reviews and repeat purchases, but there is no platform scoring your account. If you already ship well from Shopify, the main TikTok Shop work is meeting its dispatch deadlines and keeping inventory in sync so you do not oversell.
 
+        
         
         
         
@@ -115,12 +123,14 @@ A sensible setup looks like this:
 
         
         
+        
       
         
 ## Decision guide: which should you sell on?
 
         Use Shopify if control, margin and repeat customers drive your business, use TikTok Shop if impulse demand and creators drive it, and use both if you have the operations to support two channels. The table below matches common situations to a starting point.
 
+        
         
         Your situationStart withWhyNew brand, low-priced product that demonstrates well on videoTikTok Shop, with a basic Shopify storeTikTok brings shoppers and creators without paid traffic; Shopify gives you a home base.Established Shopify brand with steady Meta adsShopify, then add TikTok Shop as a channelKeep what works and test TikTok Shop on hero products.Higher price, longer consideration or subscription modelShopifyYou need the product page, checkout control and customer data.Brand relies on email, SMS and repeat purchasesShopify as the hubYou keep the customer contact that drives lifetime value.Thin margins that cannot carry creator commission and feesShopify, until margins improveTikTok Shop costs per order may leave nothing after the sale.Market where TikTok Shop is not availableShopifyYou can still use TikTok ads to send traffic to your store.Strong product and capacity for creators and LIVE sellingBoth, connectedShopify runs operations; TikTok Shop adds reach and creator sales.
         
