@@ -11642,6 +11642,13 @@ button {
   z-index: 10;
 }
 
+/* On one-column layouts the sidebar must scroll with the page, or it covers the article */
+@media (max-width: 1040px) {
+  .blog-sticky-sidebar {
+    position: static;
+  }
+}
+
 /* Sidebar TOC with Active Spy */
 .blog-sidebar-toc-card {
   background: #ffffff;

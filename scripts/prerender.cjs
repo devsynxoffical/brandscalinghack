@@ -541,6 +541,7 @@ function renderRoute(route) {
         <h2>${escapeHtml(sec.h2)}</h2>
         ${String(sec.content || '').split(/\n\s*\n/).map((para) => `<p>${linkHtml(para.trim(), ls)}</p>`).join('')}
         ${sec.list ? `<ul>${sec.list.map((i) => `<li>${linkHtml(i, ls)}</li>`).join('')}</ul>` : ''}
+        ${sec.bookCta ? `<p><a href="/book">${escapeHtml(sec.bookCta)}</a></p>` : ''}
         ${sec.table ? `<table><thead><tr>${sec.table.headers.map((h) => `<th>${escapeHtml(h)}</th>`).join('')}</tr></thead><tbody>${sec.table.rows.map((r) => `<tr>${r.map((c) => `<td>${escapeHtml(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>` : ''}
         ${(sec.subsections || []).map((sub) => `<h3>${escapeHtml(sub.h3)}</h3>${String(sub.content || '').split(/\n\s*\n/).filter(Boolean).map((para) => `<p>${linkHtml(para.trim(), ls)}</p>`).join('')}${sub.list ? `<ul>${sub.list.map((i) => `<li>${linkHtml(i, ls)}</li>`).join('')}</ul>` : ''}`).join('')}
       `).join('')}

@@ -18,6 +18,16 @@ Every "done" item was deployed to main and checked (build, seo:audit, lint, brow
 
 ## Daily sessions
 
+### 16 Dec 2026 (scheduled daily run)
+Search Console, 8 to 14 Dec against 1 to 7 Dec: 3,711 impressions against 2,269 (up 64%), 1 click against 2. Change log rows 60 to 62.
+- Design fix, all 58 blog posts: on phones and tablets (1040px and narrower) the table of contents box stayed pinned and covered the article while scrolling. It now scrolls with the page. Desktop is unchanged.
+- /blog/performance-marketing-agency: new closing section "Hiring Brand Scaling as your DTC performance marketing agency" with a "Book a Brand Growth Audit" button (services, creative volume, first 14 days, reporting and proof, the same facts as the home page table), added to the contents list; updated date 16 Dec. Reason: the guide is the page shown for "dtc marketing agency" (96 impressions, position 25.6), "dtc growth agency" (43, 17.9), "dtc performance agency" (22, 13.7) and "dtc performance marketing" (27, 14.7), and its article body had no booking link. Blog sections now accept a `bookCta` label (React page and prerendered HTML).
+- /compare/shopify-vs-squarespace: title "Shopify vs Squarespace for Ecommerce | Brand Scaling" to "Shopify vs Squarespace: Cost, Fees and Which to Pick"; description now leads with cost and the published $19 and $29 annual entry prices. Reason: "shopify vs squarespace cost" at 9.3 and "shopify vs squarespace pricing" at 11.5, while the title did not mention cost.
+- Design check: 16 pages at 390px and 1366px. Changed pages plus /blog, /blog/meta-ads-library, /blog/dtc-brands and 10 rotating pages (/blog/dtc-affiliate-program, /blog/how-to-start-an-online-boutique, /blog/tiktok-shop-strategy, /cases/dropshipping-case-study-21k-in-one-day, /cases/fitness-case-study-19167-in-one-day, /compare/minea-review, /for/dropshipping, /klaviyo-agency, /locations/manchester, /seo-experts). Clean. Booking button tested at both widths.
+- Checks: build 338 pages, SEO audit 0 problems, structured data 0 errors, lint 0 errors, no duplicate titles, no broken links.
+- Early read on 15 Dec changes: too soon to judge; 15 Dec brought 1 click.
+- Needs owner: GA4 key events (generate_lead, whatsapp_click, email_click, book_click); confirm the "$50M+ in ad spend managed" line in the blog closing banner, which the 20 Nov log marked unverified.
+
 ### 15 Dec 2026 (scheduled daily run)
 Search Console, 7 to 13 Dec against 30 Nov to 6 Dec: 3,519 impressions against 2,105 (up 67%), 1 click against 3. Change log rows 58 and 59.
 - /blog/meta-ads-library: title now "Facebook Ad Library (Meta Ad Library): How to Use It Free" and a new description. Reason: 286 impressions at position 17.9 for the week, with "meta ad library" at 8.1 and "facebook ads library" at 8, and no clicks. The title now carries the exact official name and the how-to and free angle.

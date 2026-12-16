@@ -432,6 +432,16 @@ export default function BlogPostPage({ slug, onNavigate, onOpenBooking }) {
 
               {section.list && <BlogList items={section.list} state={linkState} onNavigate={onNavigate} />}
 
+              {section.bookCta && (
+                <a
+                  href="/book"
+                  onClick={(e) => { e.preventDefault(); onOpenBooking ? onOpenBooking() : onNavigate && onNavigate('book'); }}
+                  style={{ display: 'inline-block', marginTop: '18px', background: '#ff5722', color: '#ffffff', padding: '14px 28px', borderRadius: '12px', fontSize: '15px', fontWeight: 800, textDecoration: 'none', boxShadow: '0 6px 20px rgba(255, 87, 34, 0.3)' }}
+                >
+                  {section.bookCta}
+                </a>
+              )}
+
               {section.subsections && !section.subsectionsAfterTable && section.subsections.map((sub) => (
                 <div key={sub.h3} style={{ marginTop: '26px' }}>
                   <h3 style={{ fontSize: '19px', fontWeight: 850, color: '#0f172a', margin: '0 0 10px', lineHeight: 1.35 }}>{sub.h3}</h3>

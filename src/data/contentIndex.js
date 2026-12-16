@@ -619,8 +619,8 @@ export const CONTENT_INDEX = [
   {
     "path": "/compare/shopify-vs-squarespace",
     "kind": "comparison",
-    "titleTag": "Shopify vs Squarespace for Ecommerce | Brand Scaling",
-    "metaDescription": "Shopify vs Squarespace with prices from each company's own site: plans, transaction fees, apps, checkout and which suits a brand that sells through ads.",
+    "titleTag": "Shopify vs Squarespace: Cost, Fees and Which to Pick",
+    "metaDescription": "Shopify vs Squarespace cost compared: plans from $19 and $29 a month on annual billing, transaction fees, apps and checkout, from each company's own site.",
     "h1": "Shopify vs Squarespace: Which Is Better for Selling Online?",
     "eyebrow": "Shopify vs Squarespace"
   },

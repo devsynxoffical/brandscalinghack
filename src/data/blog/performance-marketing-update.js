@@ -50,13 +50,35 @@ const extraFaqs = [
   }
 ];
 
+// 16 Dec 2026: the guide is the page Search Console shows for "dtc marketing agency", "dtc growth
+// agency" and "dtc performance agency", so it now ends with a plain lead path. Facts match the
+// "Brand Scaling at a glance" table on the home page.
+const workWithUsSection = {
+  id: 'work-with-brand-scaling',
+  h2: 'Hiring Brand Scaling as your DTC performance marketing agency',
+  content: `Brand Scaling is a DTC marketing agency in New York that runs this whole system for ecommerce brands: media buying, ad creative, store conversion and retention under one team. If you are comparing agencies, this is what an engagement includes.
+
+The first step is a Brand Growth Audit. It is a call where we look at your ad account, store and margins and tell you what we would change first. You can also message the team on WhatsApp from any page.`,
+  list: [
+    'Channels: Meta ads, TikTok ads and TikTok Shop, Google Shopping, Shopify CRO and store builds, Klaviyo email and SMS.',
+    'Creative: 30 to 50+ new ad creatives a month, briefed from a 45+ cell hook and angle matrix.',
+    'First 14 days: tracking, offers and landing pages are fixed first, and weekly creative testing starts in the first month.',
+    'Reporting: Shopify revenue, blended MER, new-customer CAC and contribution margin, not platform ROAS alone.',
+    'Proof: 128 published case studies, for example $2.3M in sales at 11.6x ROAS on $200K Meta spend.'
+  ],
+  bookCta: 'Book a Brand Growth Audit'
+};
+
 export default (post) => {
   const sections = [...post.sections];
   const at = sections.findIndex((s) => s.id === 'what-is-performance-marketing') + 1;
   sections.splice(at, 0, dtcSection, roasSection, specialistSection);
+  sections.push(workWithUsSection);
   const toc = [...post.tableOfContents];
   const tAt = toc.findIndex((t) => t.id === 'what-is-performance-marketing') + 1;
   toc.splice(tAt, 0, { id: dtcSection.id, text: 'What is DTC performance marketing?' }, { id: roasSection.id, text: 'What a ROAS improvement agency changes' }, { id: specialistSection.id, text: 'Finding an agency that specializes in DTC' });
+  const fAt = toc.findIndex((t) => /frequently asked/i.test(t.text));
+  toc.splice(fAt === -1 ? toc.length : fAt, 0, { id: workWithUsSection.id, text: 'Hiring Brand Scaling' });
   return {
     sections,
     tableOfContents: toc,
@@ -64,6 +86,6 @@ export default (post) => {
     // 12 Nov: the post now appears at position 23 for "ecommerce performance marketing agency"
     metaDescription: 'What a DTC performance marketing agency does: Meta, TikTok and Google ads, creative, CRO and margin-based reporting, plus how to choose one.',
     secondaryKeywords: [...(post.secondaryKeywords || []), 'ecommerce performance marketing agency', 'dtc performance marketing agency'],
-    updatedDate: '2026-11-12'
+    updatedDate: '2026-12-16'
   };
 };

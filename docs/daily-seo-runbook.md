@@ -76,4 +76,5 @@ This file is the standing instruction for the scheduled daily run. Read it fully
   (Admin, Events). Added to the site on 14 Dec 2026.
 - Backlink plan (`docs/reports/brandscalinghacks-backlink-plan-2026-12-11.pdf`): the listings and
   partner directories need the owner's accounts.
+- Confirm the "$50M+ in ad spend managed" line in the blog closing banner (marked unverified on 20 Nov), or approve removing it.
 - Search Console: request indexing for new pages listed in each daily report.
