@@ -140,7 +140,7 @@ Switch once your product is proven, order volume is steady enough to meet suppli
 
 ### More playbooks
 - [Shopify Dropshipping Apps Compared](https://www.brandscalinghacks.com/blog/shopify-dropshipping-apps)
-- [DTC Brands: What They Are and How They Grow](https://www.brandscalinghacks.com/blog/dtc-brands)
+- [DTC Brands: Meaning, Examples and How They Grow](https://www.brandscalinghacks.com/blog/dtc-brands)
 - [BFCM Ads 2026: Black Friday Meta Playbook](https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook)
 
 ### Services

@@ -131,7 +131,7 @@ Shopify does not publish a speed ranking for its free themes on the Theme Store.
 ## Explore more
 
 ### More playbooks
-- [DTC Brands: What They Are and How They Grow](https://www.brandscalinghacks.com/blog/dtc-brands)
+- [DTC Brands: Meaning, Examples and How They Grow](https://www.brandscalinghacks.com/blog/dtc-brands)
 - [BFCM Ads 2026: Black Friday Meta Playbook](https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook)
 - [What Is ROAS? Formula, Meaning & Examples](https://www.brandscalinghacks.com/blog/what-is-roas)
 

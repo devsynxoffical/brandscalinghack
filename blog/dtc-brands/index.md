@@ -1,7 +1,7 @@
 # DTC Brands: What They Are, How They Grow and What They Measure
 
 URL: https://www.brandscalinghacks.com/blog/dtc-brands
-Summary: DTC brands sell straight to shoppers through their own store. See how they work, well-known examples, the numbers they run on and how the best ones scale.
+Summary: DTC brand meaning: a company that sells its own products direct to shoppers through its own store. See examples, the numbers they run on and how they grow.
 
 By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-09
 

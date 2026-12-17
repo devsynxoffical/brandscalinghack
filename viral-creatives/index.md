@@ -15,9 +15,25 @@ Direct response video ads are short paid videos built to make a viewer act now: 
 
     
       
+## How video ad creative scaling works
+
+      Video ad creative scaling is the process of producing and testing new video ads fast enough that cost per purchase holds steady while ad spend grows. Budget alone does not scale an account. Every ad fatigues, so the brands that keep growing are the ones that always have the next winning video ready before the current one fades.
+At Brand Scaling it runs as a weekly loop of five steps, in this order.
+
+      - Research: pull angles from customer reviews and comments, competitor ads in the [Meta Ads Library](https://www.brandscalinghacks.com/blog/meta-ads-library) and what the ad account already shows.
+- Build the matrix: 5 angles, 3 hook styles and 3 formats for each product, which gives 45+ distinct ads from one round of research.
+- Produce in batches: creators film to the brief and editors cut several hooks for each body.
+- Test every week: new ads go live weekly and are judged on thumb-stop rate, [click-through rate](https://www.brandscalinghacks.com/glossary/meta-ads-metrics), cost per purchase and ROAS.
+- Scale the winners: winning ads are recut with new hooks and formats so they last longer, and losing ads are switched off.
+
+      
+      
+      
+    
+      
 ## Direct response video ads vs brand video
 
-      A brand video is made to be remembered. A direct response video ad is made to be acted on, and it is judged by numbers you can see within days: thumb-stop rate, [click-through rate](https://www.brandscalinghacks.com/glossary/meta-ads-metrics), cost per purchase and ROAS. That changes how it is made. Brand video is usually one polished piece with a long life. Direct response creative is many rougher variations, each testing a different hook or angle, with most of them retired within weeks.
+      A brand video is made to be remembered. A direct response video ad is made to be acted on, and it is judged by numbers you can see within days: thumb-stop rate, click-through rate, cost per purchase and ROAS. That changes how it is made. Brand video is usually one polished piece with a long life. Direct response creative is many rougher variations, each testing a different hook or angle, with most of them retired within weeks.
 The library on this page shows that approach across ecommerce and lead generation. Our core work is for DTC ecommerce brands, where the video's job is to sell a product to someone who had never heard of it a few seconds earlier.
 
       
@@ -52,7 +68,7 @@ Testing the matrix shows which angle wins first, then which hook and format sell
       
 ## From brief to weekly winners
 
-      Briefs come from data, not taste: winning comments and reviews, competitor ads in the [Meta Ads Library](https://www.brandscalinghacks.com/blog/meta-ads-library), and what the ad account already shows about which angles convert. Creators film to the brief, editors cut several hooks for each body, and new ads go into testing every week. UGC video production is handled with our sister studio, SevenFigureStudio, so volume does not depend on one freelancer's availability.
+      Briefs come from data, not taste: winning comments and reviews, competitor ads in the Meta Ads Library, and what the ad account already shows about which angles convert. Creators film to the brief, editors cut several hooks for each body, and new ads go into testing every week. UGC video production is handled with our sister studio, SevenFigureStudio, so volume does not depend on one freelancer's availability.
 Every week the numbers decide what happens next. Ads that hold attention but do not sell get a new offer or call to action. Ads that sell but lose attention early get a new hook. Ads that do neither are switched off. Winners are given new hooks and formats so they last longer before fatigue.
 
       

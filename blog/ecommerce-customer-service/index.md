@@ -144,7 +144,7 @@ Unanswered complaints under ads hurt click-through and trust for every new viewe
 ### More playbooks
 - [Free Shopify Themes: All 24 Compared](https://www.brandscalinghacks.com/blog/free-shopify-themes)
 - [Shopify Dropshipping Apps Compared](https://www.brandscalinghacks.com/blog/shopify-dropshipping-apps)
-- [DTC Brands: What They Are and How They Grow](https://www.brandscalinghacks.com/blog/dtc-brands)
+- [DTC Brands: Meaning, Examples and How They Grow](https://www.brandscalinghacks.com/blog/dtc-brands)
 
 ### Services
 - [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)

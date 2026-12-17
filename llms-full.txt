@@ -2,7 +2,7 @@
 
 Brand Scaling (Brand Scaling Hacks LLC) is a DTC ecommerce performance marketing agency founded by Gaurav Kapoor: Meta and TikTok ads, direct-response creative, Shopify CRO. $50M+ in Meta ad spend managed, 150+ verified case studies, 30+ niches. New York, NY. Serves US, UK, Canada and Australia.
 Short index of every page: https://www.brandscalinghacks.com/llms.txt (industries, locations, glossary and all guides are listed there).
-Last generated: 2026-12-16
+Last generated: 2026-12-17
 
 ---
 
@@ -105,7 +105,7 @@ A DTC marketing agency grows direct-to-consumer brands that sell online through 
 
 ## Latest Ecommerce Scaling Playbooks
 - [DTC Performance Marketing Agency: What It Does and How to Choose One](https://www.brandscalinghacks.com/blog/performance-marketing-agency): What a DTC performance marketing agency does: Meta, TikTok and Google ads, creative, CRO and margin-based reporting, plus how to choose one.
-- [DTC Brands: What They Are, How They Grow and What They Measure](https://www.brandscalinghacks.com/blog/dtc-brands): DTC brands sell straight to shoppers through their own store. See how they work, well-known examples, the numbers they run on and how the best ones scale.
+- [DTC Brands: What They Are, How They Grow and What They Measure](https://www.brandscalinghacks.com/blog/dtc-brands): DTC brand meaning: a company that sells its own products direct to shoppers through its own store. See examples, the numbers they run on and how they grow.
 - [How to Sell on TikTok Shop: Setup to First Sales](https://www.brandscalinghacks.com/blog/tiktok-shop-strategy): How to sell on TikTok Shop: set up listings and pricing, recruit affiliate creators with samples, sell on LIVE and scale with Spark Ads and GMV Max.
 - [AliExpress Dropshipping: How It Works and How to Do It Well](https://www.brandscalinghacks.com/blog/aliexpress-dropshipping): AliExpress dropshipping explained: how orders flow, how to vet suppliers, which apps connect to Shopify and how to price for real margins.
 - [Is Dropshipping Legal? What US Store Owners Should Know](https://www.brandscalinghacks.com/blog/is-dropshipping-legal): Is dropshipping legal? Yes in general, but ads, shipping promises, products and platform rules create risk. A plain-English checklist for US stores.
@@ -758,9 +758,25 @@ Direct response video ads are short paid videos built to make a viewer act now: 
 
     
       
+## How video ad creative scaling works
+
+      Video ad creative scaling is the process of producing and testing new video ads fast enough that cost per purchase holds steady while ad spend grows. Budget alone does not scale an account. Every ad fatigues, so the brands that keep growing are the ones that always have the next winning video ready before the current one fades.
+At Brand Scaling it runs as a weekly loop of five steps, in this order.
+
+      - Research: pull angles from customer reviews and comments, competitor ads in the [Meta Ads Library](https://www.brandscalinghacks.com/blog/meta-ads-library) and what the ad account already shows.
+- Build the matrix: 5 angles, 3 hook styles and 3 formats for each product, which gives 45+ distinct ads from one round of research.
+- Produce in batches: creators film to the brief and editors cut several hooks for each body.
+- Test every week: new ads go live weekly and are judged on thumb-stop rate, [click-through rate](https://www.brandscalinghacks.com/glossary/meta-ads-metrics), cost per purchase and ROAS.
+- Scale the winners: winning ads are recut with new hooks and formats so they last longer, and losing ads are switched off.
+
+      
+      
+      
+    
+      
 ## Direct response video ads vs brand video
 
-      A brand video is made to be remembered. A direct response video ad is made to be acted on, and it is judged by numbers you can see within days: thumb-stop rate, [click-through rate](https://www.brandscalinghacks.com/glossary/meta-ads-metrics), cost per purchase and ROAS. That changes how it is made. Brand video is usually one polished piece with a long life. Direct response creative is many rougher variations, each testing a different hook or angle, with most of them retired within weeks.
+      A brand video is made to be remembered. A direct response video ad is made to be acted on, and it is judged by numbers you can see within days: thumb-stop rate, click-through rate, cost per purchase and ROAS. That changes how it is made. Brand video is usually one polished piece with a long life. Direct response creative is many rougher variations, each testing a different hook or angle, with most of them retired within weeks.
 The library on this page shows that approach across ecommerce and lead generation. Our core work is for DTC ecommerce brands, where the video's job is to sell a product to someone who had never heard of it a few seconds earlier.
 
       
@@ -795,7 +811,7 @@ Testing the matrix shows which angle wins first, then which hook and format sell
       
 ## From brief to weekly winners
 
-      Briefs come from data, not taste: winning comments and reviews, competitor ads in the [Meta Ads Library](https://www.brandscalinghacks.com/blog/meta-ads-library), and what the ad account already shows about which angles convert. Creators film to the brief, editors cut several hooks for each body, and new ads go into testing every week. UGC video production is handled with our sister studio, SevenFigureStudio, so volume does not depend on one freelancer's availability.
+      Briefs come from data, not taste: winning comments and reviews, competitor ads in the Meta Ads Library, and what the ad account already shows about which angles convert. Creators film to the brief, editors cut several hooks for each body, and new ads go into testing every week. UGC video production is handled with our sister studio, SevenFigureStudio, so volume does not depend on one freelancer's availability.
 Every week the numbers decide what happens next. Ads that hold attention but do not sell get a new offer or call to action. Ads that sell but lose attention early get a new hook. Ads that do neither are switched off. Winners are given new hooks and formats so they last longer before fatigue.
 
       

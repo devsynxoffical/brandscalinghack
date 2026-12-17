@@ -164,7 +164,7 @@ Meet Gaurav on a video call. We review your ad account, creative, store and marg
 - [Ecommerce CRO Agency](https://www.brandscalinghacks.com/cro-agency)
 
 ### Guides
-- [DTC Brands: What They Are and How They Grow](https://www.brandscalinghacks.com/blog/dtc-brands)
+- [DTC Brands: Meaning, Examples and How They Grow](https://www.brandscalinghacks.com/blog/dtc-brands)
 - [BFCM Ads 2026: Black Friday Meta Playbook](https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook)
 
 ---
