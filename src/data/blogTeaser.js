@@ -12,7 +12,7 @@ export const BLOG_TEASER = [
   {
     "slug": "dtc-brands",
     "title": "DTC Brands: What They Are, How They Grow and What They Measure",
-    "metaDescription": "DTC brands sell straight to shoppers through their own store. See how they work, well-known examples, the numbers they run on and how the best ones scale.",
+    "metaDescription": "DTC brand meaning: a company that sells its own products direct to shoppers through its own store. See examples, the numbers they run on and how they grow.",
     "readTime": "8 min read",
     "category": "Strategy & Scaling",
     "publishDate": "2026-12-09",

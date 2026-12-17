@@ -18,6 +18,15 @@ Every "done" item was deployed to main and checked (build, seo:audit, lint, brow
 
 ## Daily sessions
 
+### 17 Dec 2026 (scheduled daily run)
+Search Console, 9 to 15 Dec against 2 to 8 Dec: 3,760 impressions against 2,409 (up 56%), 2 clicks against 1. 16 Dec so far: 317 impressions, 1 click. Change log rows 63 and 64.
+- /viral-creatives: new first guide section "How video ad creative scaling works" (direct answer plus a five-step weekly loop: research, matrix, batch production, weekly testing, scaling winners). It restates the process already described lower on the page, with no new figures. Reason: "video ad creative scaling" at position 13.8 with 44 impressions, answered until now only in a FAQ.
+- /blog/dtc-brands: title "DTC Brands: What They Are and How They Grow | Brand Scaling" to "DTC Brands: Meaning, Examples and How They Grow"; description now opens with "DTC brand meaning". Reason: first-week queries are "dtc brand meaning" (24.8), "dtc brands meaning" (26.8) and "what are dtc brands" (37.1).
+- Design check: 12 pages at 390px and 1366px. Changed pages plus 10 rotating pages (/blog/dtc-brands, /blog/how-to-start-dropshipping-for-free, /blog/tiktok-shop-vs-shopify, /cases/dropshipping-case-study-449221-in-49-days, /cases/fitness-case-study-19977-in-one-day, /compare/northbeam-review, /for/electronics, /locations, /locations/melbourne, /services). Clean.
+- Checks: build 338 pages, SEO audit 0 problems, structured data 0 errors, lint 0 errors, no duplicate titles, no broken links.
+- Reviewed and left alone: /compare/omnisend-pricing (position 42, title already exact), /compare/dropship-io-review (title already exact), home page (the guide still leads for "dtc marketing agency"; booking section added there on 16 Dec).
+- Needs owner: GA4 key events; the "$50M+ in ad spend managed" line in the blog closing banner.
+
 ### 16 Dec 2026 (scheduled daily run)
 Search Console, 8 to 14 Dec against 1 to 7 Dec: 3,711 impressions against 2,269 (up 64%), 1 click against 2. Change log rows 60 to 62.
 - Design fix, all 58 blog posts: on phones and tablets (1040px and narrower) the table of contents box stayed pinned and covered the article while scrolling. It now scrolls with the page. Desktop is unchanged.

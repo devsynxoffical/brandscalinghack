@@ -333,6 +333,22 @@ Most brands need both, in order. The rebuild fixes the obvious problems quickly.
       answer: 'Direct response video ads are short paid videos built to make a viewer act now: click, add to cart or buy. Unlike brand videos, they are judged on cost per purchase and ROAS. They open with a hook, show a problem and the product solving it, add proof and an offer, and are replaced often.'
     },
     sections: [
+      // 17 Dec 2026: "video ad creative scaling" sits at position 13.8 and was answered only in a FAQ.
+      // Steps restate the process described in the sections below; no new figures.
+      {
+        id: 'video-ad-creative-scaling',
+        h2: 'How video ad creative scaling works',
+        content: `Video ad creative scaling is the process of producing and testing new video ads fast enough that cost per purchase holds steady while ad spend grows. Budget alone does not scale an account. Every ad fatigues, so the brands that keep growing are the ones that always have the next winning video ready before the current one fades.
+
+At Brand Scaling it runs as a weekly loop of five steps, in this order.`,
+        list: [
+          'Research: pull angles from customer reviews and comments, competitor ads in the Meta Ads Library and what the ad account already shows.',
+          'Build the matrix: 5 angles, 3 hook styles and 3 formats for each product, which gives 45+ distinct ads from one round of research.',
+          'Produce in batches: creators film to the brief and editors cut several hooks for each body.',
+          'Test every week: new ads go live weekly and are judged on thumb-stop rate, click-through rate, cost per purchase and ROAS.',
+          'Scale the winners: winning ads are recut with new hooks and formats so they last longer, and losing ads are switched off.'
+        ]
+      },
       {
         id: 'direct-response-vs-brand-video',
         h2: 'Direct response video ads vs brand video',

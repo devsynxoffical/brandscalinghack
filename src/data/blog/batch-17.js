@@ -16,8 +16,9 @@ export default [
   {
     slug: 'dtc-brands',
     title: 'DTC Brands: What They Are, How They Grow and What They Measure',
-    titleTag: 'DTC Brands: What They Are and How They Grow | Brand Scaling',
-    metaDescription: 'DTC brands sell straight to shoppers through their own store. See how they work, well-known examples, the numbers they run on and how the best ones scale.',
+    // 17 Dec: "dtc brand meaning" at 24.8 and "what are dtc brands" at 37.1 in the first week
+    titleTag: 'DTC Brands: Meaning, Examples and How They Grow',
+    metaDescription: 'DTC brand meaning: a company that sells its own products direct to shoppers through its own store. See examples, the numbers they run on and how they grow.',
     primaryKeyword: 'dtc brands',
     secondaryKeywords: ['what is a dtc brand', 'dtc brand examples', 'direct to consumer brands', 'how dtc brands grow', 'dtc brand marketing', 'dtc vs retail'],
     publishDate: '2026-12-09',
