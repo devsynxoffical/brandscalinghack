@@ -162,7 +162,7 @@ Book a video audit with Gaurav at a time that suits Pacific time. We review your
 - [TikTok Shop Agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 
 ### Guides
-- [Facebook Ad Library (Meta Ad Library): How to Use It Free](https://www.brandscalinghacks.com/blog/meta-ads-library)
+- [Facebook Ad Library (Meta Ads Library): Find Winning Ads](https://www.brandscalinghacks.com/blog/meta-ads-library)
 - [Meta Andromeda Explained for Ecommerce Ads](https://www.brandscalinghacks.com/blog/meta-andromeda)
 
 ---

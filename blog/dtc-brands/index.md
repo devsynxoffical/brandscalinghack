@@ -139,7 +139,7 @@ Shopify is the most common store platform among the DTC brands we work with, usu
 ### More playbooks
 - [What Is ROAS? Formula, Meaning & Examples](https://www.brandscalinghacks.com/blog/what-is-roas)
 - [DTC Performance Marketing Agency Explained](https://www.brandscalinghacks.com/blog/performance-marketing-agency)
-- [Facebook Ad Library (Meta Ad Library): How to Use It Free](https://www.brandscalinghacks.com/blog/meta-ads-library)
+- [Facebook Ad Library (Meta Ads Library): Find Winning Ads](https://www.brandscalinghacks.com/blog/meta-ads-library)
 
 ### Services
 - [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)

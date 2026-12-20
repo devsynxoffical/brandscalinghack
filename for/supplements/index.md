@@ -185,7 +185,7 @@ Book a Brand Growth Audit. We review your claims, creative, subscription offer a
 - [Direct-response creatives and UGC](https://www.brandscalinghacks.com/viral-creatives)
 
 ### Guides
-- [Facebook Ad Library (Meta Ad Library): How to Use It Free](https://www.brandscalinghacks.com/blog/meta-ads-library)
+- [Facebook Ad Library (Meta Ads Library): Find Winning Ads](https://www.brandscalinghacks.com/blog/meta-ads-library)
 - [Meta Andromeda Explained for Ecommerce Ads](https://www.brandscalinghacks.com/blog/meta-andromeda)
 
 ---

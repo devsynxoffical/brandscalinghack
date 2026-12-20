@@ -148,7 +148,7 @@ Yes. Strategy decides the angle and structure, and many winning formats need no 
         
 ## Related
 - [Direct-response creatives and UGC](https://www.brandscalinghacks.com/viral-creatives)
-- [Facebook Ad Library (Meta Ad Library): How to Use It Free](https://www.brandscalinghacks.com/blog/meta-ads-library)
+- [Facebook Ad Library (Meta Ads Library): Find Winning Ads](https://www.brandscalinghacks.com/blog/meta-ads-library)
 - [How to Scale UGC Production for DTC Brands](https://www.brandscalinghacks.com/blog/scale-ugc-production)
 - [Ad Creative Testing Framework for Meta Ads](https://www.brandscalinghacks.com/blog/meta-ads-creative-testing)
 - [Meta Ads Metrics and Terms for Ecommerce Brands](https://www.brandscalinghacks.com/glossary/meta-ads-metrics)

@@ -167,7 +167,7 @@ That is the difference between a dashboard number and a decision. A 3x ROAS can 
 
 ### Guides
 - [DTC Performance Marketing Agency Explained](https://www.brandscalinghacks.com/blog/performance-marketing-agency)
-- [Facebook Ad Library (Meta Ad Library): How to Use It Free](https://www.brandscalinghacks.com/blog/meta-ads-library)
+- [Facebook Ad Library (Meta Ads Library): Find Winning Ads](https://www.brandscalinghacks.com/blog/meta-ads-library)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

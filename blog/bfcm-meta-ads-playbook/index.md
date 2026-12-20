@@ -309,7 +309,7 @@ Yes, but keep it to about 10% to 15% of spend with catalog ads, exclude recent b
 
 ### More playbooks
 - [DTC Performance Marketing Agency Explained](https://www.brandscalinghacks.com/blog/performance-marketing-agency)
-- [Facebook Ad Library (Meta Ad Library): How to Use It Free](https://www.brandscalinghacks.com/blog/meta-ads-library)
+- [Facebook Ad Library (Meta Ads Library): Find Winning Ads](https://www.brandscalinghacks.com/blog/meta-ads-library)
 - [Meta Andromeda Explained for Ecommerce Ads](https://www.brandscalinghacks.com/blog/meta-andromeda)
 
 ### Services

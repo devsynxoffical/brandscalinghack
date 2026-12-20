@@ -167,7 +167,7 @@ ROAS compares revenue to ad spend only. ROI compares profit to all costs, includ
 ## Explore more
 
 ### More playbooks
-- [Facebook Ad Library (Meta Ad Library): How to Use It Free](https://www.brandscalinghacks.com/blog/meta-ads-library)
+- [Facebook Ad Library (Meta Ads Library): Find Winning Ads](https://www.brandscalinghacks.com/blog/meta-ads-library)
 - [Meta Andromeda Explained for Ecommerce Ads](https://www.brandscalinghacks.com/blog/meta-andromeda)
 - [Facebook Ads for Shopify: The 2026 Setup](https://www.brandscalinghacks.com/blog/facebook-ads-for-shopify)
 

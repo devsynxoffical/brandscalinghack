@@ -175,7 +175,7 @@ Book a Brand Growth Audit and we will look at your cohorts, flows and unit econo
 - [FBA Calculator](https://www.brandscalinghacks.com/tools/fba-calculator)
 
 ### Compare and research
-- [Omnisend vs Klaviyo: Pricing at 5 List Sizes Compared](https://www.brandscalinghacks.com/compare/omnisend-vs-klaviyo)
+- [Omnisend vs Klaviyo: Pricing and Features](https://www.brandscalinghacks.com/compare/omnisend-vs-klaviyo)
 - [Klaviyo Alternatives for Ecommerce Brands](https://www.brandscalinghacks.com/compare/klaviyo-alternatives)
 
 ---
