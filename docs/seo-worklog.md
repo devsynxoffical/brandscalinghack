@@ -18,6 +18,15 @@ Every "done" item was deployed to main and checked (build, seo:audit, lint, brow
 
 ## Daily sessions
 
+### 20 Dec 2026 (scheduled daily run; no runs on 18 and 19 Dec)
+Search Console, 13 to 19 Dec against 6 to 12 Dec: 3,225 impressions against 3,162 (up 2%), 5 clicks against 2. Change log rows 65 to 67.
+- Reverted the two 15 Dec retitles. /blog/meta-ads-library went from about position 8 to 9 (12 to 15 Dec) to 27 to 31 (16 to 19 Dec). "omnisend vs klaviyo" went from 8 to 13 (10 to 14 Dec) to 33 to 52 (17 to 19 Dec). Titles and descriptions are back to the earlier wording exactly: "Facebook Ad Library (Meta Ads Library): Find Winning Ads" and "Omnisend vs Klaviyo: Pricing and Features | Brand Scaling".
+- New standing rule in the runbook: no title or description changes on pages already in the top 20 for their main query; improve those with content, FAQs and links, and re-check daily position 3 to 5 days after any change.
+- Blog closing banner (all posts): "Over $50M+ in ad spend managed with 150+ verified case studies" replaced by "150+ verified case studies across 30+ niches" (owner approved 20 Dec). The figure remains elsewhere on the site, listed for the owner.
+- Not judged yet: /compare/shopify-vs-squarespace (16 Dec retitle; 1 to 3 impressions a day, position 10 on 17 and 18 Dec) and /blog/dtc-brands (17 Dec retitle; no impressions since 14 Dec, which predates the change). /viral-creatives steady at 13.8.
+- Design check: 12 pages at 390px and 1366px, clean. Rotating pages: sitemap rows 18 of every 23.
+- Checks: build 338 pages, SEO audit 0 problems, structured data 0 errors, lint 0 errors, no duplicate titles, no broken links.
+
 ### 17 Dec 2026 (scheduled daily run)
 Search Console, 9 to 15 Dec against 2 to 8 Dec: 3,760 impressions against 2,409 (up 56%), 2 clicks against 1. 16 Dec so far: 317 impressions, 1 click. Change log rows 63 and 64.
 - /viral-creatives: new first guide section "How video ad creative scaling works" (direct answer plus a five-step weekly loop: research, matrix, batch production, weekly testing, scaling winners). It restates the process already described lower on the page, with no new figures. Reason: "video ad creative scaling" at position 13.8 with 44 impressions, answered until now only in a FAQ.

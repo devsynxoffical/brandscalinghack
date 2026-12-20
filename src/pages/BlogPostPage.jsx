@@ -643,7 +643,7 @@ export default function BlogPostPage({ slug, onNavigate, onOpenBooking }) {
               Ready to scale past 7 &amp; 8 figures predictably?
             </h2>
             <p style={{ color: '#94a3b8', fontSize: '16px', maxWidth: '580px', margin: '0 auto 28px', lineHeight: 1.65 }}>
-              Over $50M+ in ad spend managed with 150+ verified case studies. We build high converting direct response creatives, run broad Meta and TikTok campaigns, and optimize your Shopify store.
+              150+ verified case studies across 30+ niches. We build high converting direct response creatives, run broad Meta and TikTok campaigns, and optimize your Shopify store.
             </p>
             <button
               onClick={() => onOpenBooking && onOpenBooking()}

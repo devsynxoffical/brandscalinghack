@@ -875,9 +875,9 @@ First Time vs. Returning Customer Split: Ensuring that paid acquisition fuels su
     slug: 'meta-ads-library',
     title: 'Facebook Ad Library (Meta Ads Library): How We Find Winning Ads and Scaled a DTC Brand to $376K in 25 Days',
     // 13 Nov: position 4.4 with no clicks; the title now matches the how-to intent of the search
-    // 15 Dec: page 1 for "meta ad library" with no clicks; exact official name plus the how-to and free angle
-    titleTag: 'Facebook Ad Library (Meta Ad Library): How to Use It Free',
-    metaDescription: 'How to use the free Facebook Ad Library (Meta Ad Library): search any brand, spot long-running competitor ads, and see how one brand hit $376K in 25 days.',
+    // 20 Dec: 15 Dec retitle reverted. The page fell from about position 8 to about 30 from 16 Dec.
+    titleTag: 'Facebook Ad Library (Meta Ads Library): Find Winning Ads',
+    metaDescription: 'How to use the free Facebook Ad Library (Meta Ads Library): find long-running competitor ads, turn them into tests, and how one brand hit $376K in 25 days.',
     primaryKeyword: 'facebook ad library',
     secondaryKeywords: ['meta ads library', 'facebook ads library', 'how to find winning ads', 'meta ads case study', 'scale meta ads', 'cbo campaign', 'how to use meta ads library', 'is meta ads library free', 'meta ad library search by id'],
     publishDate: '2026-10-30',

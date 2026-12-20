@@ -19,6 +19,10 @@ This file is the standing instruction for the scheduled daily run. Read it fully
 - OpenSEO: free tools only (`get_search_console_performance`, `inspect_urls`, analytics tools,
   `submit_indexnow_urls`). Do not spend credits.
 - No URL changes, redirects, noindex or page deletions without asking the owner first.
+- Do not change the title or meta description of a page that already ranks in the top 20 for its main
+  query. Two such retitles on 15 Dec 2026 were followed by sharp drops and were reverted on 20 Dec.
+  Improve those pages by adding content, FAQs and internal links instead. Retitle only pages below
+  position 20, and check the page's daily position 3 to 5 days after any change; revert if it fell.
 - No off-site actions (directory sign-ups, outreach, profile edits). List them for the owner.
 - Commits as DEVSYNX (`git -c user.name=DEVSYNX -c user.email=devsynxoffical@users.noreply.github.com`),
   with no Co-Authored-By or Claude lines. No pull requests unless asked. Never print or commit keys.
@@ -76,5 +80,5 @@ This file is the standing instruction for the scheduled daily run. Read it fully
   (Admin, Events). Added to the site on 14 Dec 2026.
 - Backlink plan (`docs/reports/brandscalinghacks-backlink-plan-2026-12-11.pdf`): the listings and
   partner directories need the owner's accounts.
-- Confirm the "$50M+ in ad spend managed" line in the blog closing banner (marked unverified on 20 Nov), or approve removing it.
+- The "$50M+" ad spend figure still appears across the site (home hero, about page, navigation, several meta descriptions, author credentials). Owner to confirm it or approve removing it everywhere. Removed from the blog closing banner on 20 Dec.
 - Search Console: request indexing for new pages listed in each daily report.
