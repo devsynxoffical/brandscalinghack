@@ -18,6 +18,14 @@ Every "done" item was deployed to main and checked (build, seo:audit, lint, brow
 
 ## Daily sessions
 
+### 21 Dec 2026 (scheduled daily run)
+Search Console, 14 to 20 Dec against 7 to 13 Dec: 3,216 impressions against 3,519 (down 9%), 5 clicks against 1. Change log rows 68 and 69.
+- /compare/autods-pricing: 3 new FAQs with matching FAQ schema ("Do I need to subscribe to AutoDS to use it?", "How long is the AutoDS trial period?", "Is there an AutoDS discount code?"). Answers reuse the prices and trial terms already checked on 1 Dec. Reason: 116 impressions in the week around position 18, with those exact questions showing at 17 to 31. No title or description change (new rule).
+- /blog/what-is-dtc-marketing: "Book a Brand Growth Audit" button added under "When to hire a DTC marketing agency". Reason: the guide jumped to 78 and 50 impressions on 19 and 20 Dec and shows for "dtc marketing agency" at position 16 and "dtc marketing services" at 20.4, with no booking link in the article. No wording changed.
+- Follow-up on the 20 Dec reverts: /blog/meta-ads-library 39.7 and /compare/omnisend-vs-klaviyo 24.5 on 20 Dec, the day the reverts went live. Too early to read; check again from 23 Dec.
+- Design check: 12 pages at 390px and 1366px, clean. Rotating pages: sitemap rows 19 of every 23.
+- Checks: build 338 pages, SEO audit 0 problems, structured data 0 errors, lint 0 errors, no duplicate titles, no broken links.
+
 ### 20 Dec 2026 (scheduled daily run; no runs on 18 and 19 Dec)
 Search Console, 13 to 19 Dec against 6 to 12 Dec: 3,225 impressions against 3,162 (up 2%), 5 clicks against 2. Change log rows 65 to 67.
 - Reverted the two 15 Dec retitles. /blog/meta-ads-library went from about position 8 to 9 (12 to 15 Dec) to 27 to 31 (16 to 19 Dec). "omnisend vs klaviyo" went from 8 to 13 (10 to 14 Dec) to 33 to 52 (17 to 19 Dec). Titles and descriptions are back to the earlier wording exactly: "Facebook Ad Library (Meta Ads Library): Find Winning Ads" and "Omnisend vs Klaviyo: Pricing and Features | Brand Scaling".

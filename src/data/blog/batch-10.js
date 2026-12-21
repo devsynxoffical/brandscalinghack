@@ -126,7 +126,9 @@ That control is the advantage and the burden. A DTC brand keeps the retailer's m
         h2: 'When to hire a DTC marketing agency',
         content: `A DTC marketing agency makes sense once the product sells and the problem becomes doing more of everything at once: more creative, more channels, a store that converts colder traffic, and retention. In practice that is usually a brand doing roughly $20K to $2M+ a month, spending or ready to spend $10K to $20K+ a month on ads.
 
-Before that point, the best money is usually spent finding the offer and the product that sell, and a retainer rarely pays back. When you do hire, look for one team that owns ads, creative and the store together and reports on Shopify revenue and margin rather than platform ROAS. Brand Scaling is a DTC marketing agency in New York that works this way, and every engagement starts with a free Brand Growth Audit.`
+Before that point, the best money is usually spent finding the offer and the product that sell, and a retainer rarely pays back. When you do hire, look for one team that owns ads, creative and the store together and reports on Shopify revenue and margin rather than platform ROAS. Brand Scaling is a DTC marketing agency in New York that works this way, and every engagement starts with a free Brand Growth Audit.`,
+        // 21 Dec 2026: the guide now shows for "dtc marketing agency" (position 16) and "dtc marketing services"
+        bookCta: 'Book a Brand Growth Audit'
       },
       {
         id: 'mistakes',
