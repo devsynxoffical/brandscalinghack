@@ -9,6 +9,7 @@ import ToolCalculator from '../components/ToolCalculator';
 import CaseResultCards, { casesForPage } from '../components/seo/CaseResultCards';
 import ProcessSteps from '../components/seo/ProcessSteps';
 import GrowthPlanQuiz from '../components/seo/GrowthPlanQuiz';
+import WhatsAppCta from '../components/WhatsAppCta';
 import { CASE_HIGHLIGHTS } from '../data/caseHighlights';
 
 // Page kinds that get the visual layout: hero with a verified result, case cards and the process
@@ -105,7 +106,13 @@ export default function ContentPage({ path, onNavigate, onOpenBooking }) {
               <a href="/book" onClick={go('/book')} style={{ background: '#ff5722', color: '#ffffff', padding: '14px 26px', borderRadius: '10px', fontSize: '15px', fontWeight: 750, display: 'inline-flex', alignItems: 'center', gap: '8px' , textDecoration: 'none' }}>
                 Book a Brand Growth Audit <ArrowRight size={16} />
               </a>
+              <WhatsAppCta page={path.slice(1)} />
               <a href="/case-studies" onClick={go('/case-studies')} style={{ background: '#111116', color: '#e2e8f0', border: '1px solid #282836', padding: '14px 22px', borderRadius: '10px', fontSize: '15px', fontWeight: 700, textDecoration: 'none' }}>See case studies</a>
+            </div>
+          )}
+          {(page.kind === 'tool' || page.kind === 'glossary' || page.kind === 'hub') && (
+            <div style={{ display: 'flex', marginTop: '18px', marginBottom: '22px' }}>
+              <WhatsAppCta page={path.slice(1)} />
             </div>
           )}
           {paras(page.intro).slice(1).map((p, i) => <p key={i} style={{ ...pStyle, fontSize: '17.5px', color: '#b6c2d3' }}>{linked(p)}</p>)}
@@ -296,9 +303,12 @@ export default function ContentPage({ path, onNavigate, onOpenBooking }) {
           <section style={{ background: 'linear-gradient(135deg, rgba(255,87,34,0.16), rgba(255,87,34,0.04))', border: '1px solid rgba(255,87,34,0.3)', borderRadius: '18px', padding: 'clamp(22px, 4vw, 34px)', textAlign: 'center' }}>
             <h2 style={{ ...h2Style, textAlign: 'center' }}>{page.cta.heading}</h2>
             <p style={{ ...pStyle, maxWidth: '620px', margin: '0 auto 20px' }}>{page.cta.text}</p>
-            <a href="/book" onClick={go('/book')} style={{ background: '#ff5722', color: '#ffffff', padding: '14px 28px', borderRadius: '10px', fontSize: '15px', fontWeight: 750, display: 'inline-flex', alignItems: 'center', gap: '8px' , textDecoration: 'none' }}>
-              Book a Brand Growth Audit <ArrowRight size={16} />
-            </a>
+            <div className="wa-cta-row">
+              <a href="/book" onClick={go('/book')} style={{ background: '#ff5722', color: '#ffffff', padding: '14px 28px', borderRadius: '10px', fontSize: '15px', fontWeight: 750, display: 'inline-flex', alignItems: 'center', gap: '8px' , textDecoration: 'none' }}>
+                Book a Brand Growth Audit <ArrowRight size={16} />
+              </a>
+              <WhatsAppCta page={path.slice(1)} />
+            </div>
           </section>
         )}
       </div>

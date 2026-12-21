@@ -75,6 +75,10 @@ This file is the standing instruction for the scheduled daily run. Read it fully
    anything only the owner can do. If nothing was eligible under the 7-day rule, say so and report the
    data only.
 
+## WhatsApp click counter (added 21 Dec 2026)
+- /wa-click.php counts every WhatsApp click by day and page. The report needs the owner's key, which is not stored in the repository; ask the owner for the numbers or the link when the daily report needs them.
+- Do not remove public/wa-click.php or the beacon in index.html. The data file sits outside the deployed folder, so publishing does not reset the count.
+
 ## Open items for the owner (keep this list current)
 
 - Google Analytics: mark `generate_lead`, `whatsapp_click`, `email_click` and `book_click` as key events

@@ -368,7 +368,8 @@ function App() {
       if (!method) return;
       const params = { method, page_path: window.location.pathname, link_text: (a.textContent || '').trim().slice(0, 60) };
       window.gtag('event', `${method}_click`, params);
-      window.gtag('event', 'generate_lead', params);
+      // WhatsApp clicks already send generate_lead from the listener in index.html; sending it here too counted each one twice
+      if (method === 'email') window.gtag('event', 'generate_lead', params);
     };
     document.addEventListener('click', onClick, true);
     return () => document.removeEventListener('click', onClick, true);

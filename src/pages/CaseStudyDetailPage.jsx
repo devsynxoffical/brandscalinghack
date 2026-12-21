@@ -9,6 +9,7 @@ import { relatedCases, nicheForCase, servicesForCase } from '../data/caseNiches'
 import { isIndexableCase } from '../data/caseIndexing';
 import { cleanSeoText } from '../data/seoText';
 import { relatedGuidesFor, pageIdFromHref } from '../data/internalLinks';
+import WhatsAppCta from '../components/WhatsAppCta';
 
 export default function CaseStudyDetailPage({ caseStudyId, onNavigate, onOpenBooking }) {
   const [copied, setCopied] = useState(false);
@@ -399,10 +400,13 @@ export default function CaseStudyDetailPage({ caseStudyId, onNavigate, onOpenBoo
               </div>
             </div>
 
-            <button className="btn-primary" onClick={onOpenBooking} style={{ padding: '13px 30px' }}>
-              <span>SCALE MY BRAND NOW</span>
-              <ArrowRight size={18} />
-            </button>
+            <div className="wa-cta-row">
+              <button className="btn-primary" onClick={onOpenBooking} style={{ padding: '13px 30px' }}>
+                <span>SCALE MY BRAND NOW</span>
+                <ArrowRight size={18} />
+              </button>
+              <WhatsAppCta page={`case-${caseStudyId}`} />
+            </div>
           </div>
         </div>
       </section>

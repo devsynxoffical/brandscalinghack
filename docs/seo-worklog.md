@@ -18,6 +18,12 @@ Every "done" item was deployed to main and checked (build, seo:audit, lint, brow
 
 ## Daily sessions
 
+### 21 Dec 2026 (owner request: WhatsApp button and click counter)
+Change log rows 70 and 71.
+- New component src/components/WhatsAppCta.jsx (green "Chat on WhatsApp" button, page-specific opening message). Added to ContentPage (hero and closing banner, so all industry, country, city, service, comparison, glossary, tool and hub pages), ServicesPage, CaseNichePage, CaseStudyDetailPage and the blog closing banner.
+- Click counter: public/wa-click.php. The click listener in index.html sends one beacon per WhatsApp click; the script stores date, page path and count only, in a folder above the web root (falls back to /.wa-data with access denied). Bots, other sites and repeat clicks within 10 seconds are ignored. The report opens only with the owner's key (only its SHA-256 is in the code; the key itself is not in the repository).
+- GA4: App.jsx no longer sends a second generate_lead for WhatsApp clicks (index.html already sends one).
+
 ### 21 Dec 2026 (scheduled daily run)
 Search Console, 14 to 20 Dec against 7 to 13 Dec: 3,216 impressions against 3,519 (down 9%), 5 clicks against 1. Change log rows 68 and 69.
 - /compare/autods-pricing: 3 new FAQs with matching FAQ schema ("Do I need to subscribe to AutoDS to use it?", "How long is the AutoDS trial period?", "Is there an AutoDS discount code?"). Answers reuse the prices and trial terms already checked on 1 Dec. Reason: 116 impressions in the week around position 18, with those exact questions showing at 17 to 31. No title or description change (new rule).

@@ -4,6 +4,7 @@ import { SERVICES } from '../data/faqData';
 import { SERVICE_CATALOG, SERVICE_COUNT } from '../data/serviceCatalog';
 import { contentIndexOfKind as contentPagesOfKind } from '../data/contentIndex';
 import { pageIdFromHref } from '../data/internalLinks';
+import WhatsAppCta from '../components/WhatsAppCta';
 
 const SPECIALIST = contentPagesOfKind('service');
 const COMPARISONS = contentPagesOfKind('comparison');
@@ -42,9 +43,12 @@ export default function ServicesPage({ onNavigate, onOpenBooking }) {
           <p style={{ fontSize: '17px', color: '#94a3b8', maxWidth: '760px', margin: '0 auto 26px', lineHeight: 1.65 }}>
             Brand Scaling runs paid acquisition, creative, the Shopify store and retention as one growth system. Each service below can stand alone, but the results in our case studies come from running them together: $50M+ in ad spend managed across 30+ niches.
           </p>
-          <button onClick={() => onOpenBooking && onOpenBooking()} style={{ background: '#ff5722', color: '#ffffff', border: 'none', padding: '14px 28px', borderRadius: '10px', fontSize: '15px', fontWeight: 700, cursor: 'pointer', display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
-            Book a Brand Growth Audit <ArrowRight size={16} />
-          </button>
+          <div className="wa-cta-row">
+            <button onClick={() => onOpenBooking && onOpenBooking()} style={{ background: '#ff5722', color: '#ffffff', border: 'none', padding: '14px 28px', borderRadius: '10px', fontSize: '15px', fontWeight: 700, cursor: 'pointer', display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
+              Book a Brand Growth Audit <ArrowRight size={16} />
+            </button>
+            <WhatsAppCta page="services" />
+          </div>
         </div>
 
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '20px', marginBottom: '50px' }}>

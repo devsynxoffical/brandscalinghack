@@ -217,6 +217,10 @@
         // One event per channel, plus generate_lead (the key event) for WhatsApp and booking clicks
         gtag('event', { whatsapp: 'click_whatsapp', book_call: 'book_click', email: 'click_email', phone: 'click_phone' }[method], params);
         if (method === 'whatsapp' || method === 'book_call') gtag('event', 'generate_lead', params);
+        // Site's own WhatsApp click counter (wa-click.php): date and page only, no personal data
+        if (method === 'whatsapp' && navigator.sendBeacon) {
+          try { navigator.sendBeacon('/wa-click.php', new Blob([JSON.stringify({ p: location.pathname })], { type: 'text/plain' })); } catch (err) {}
+        }
       }, true);
       // scroll_75: once per page view (the SPA changes path without reloading)
       var scrolledFor = null;

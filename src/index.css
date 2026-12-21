@@ -12807,3 +12807,23 @@ a.mobile-drawer-cta { display: flex; width: 100%; }
 .header-light-page .header-mega-link { color: #334155; }
 .header-light-page .header-mega-link:hover { color: #0f172a; }
 .header-light-page .header-mega-main, .header-light-page .header-mega-foot { border-color: rgba(0, 0, 0, 0.08); }
+
+/* ---------- Inline WhatsApp button (page heroes and closing banners) ---------- */
+.wa-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 14px 24px;
+  border-radius: 10px;
+  background: #25d366;
+  color: #06220f;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+.wa-cta:hover,
+.wa-cta:focus-visible { background: #1ebe5b; transform: translateY(-2px); }
+.wa-cta-row { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; align-items: center; }

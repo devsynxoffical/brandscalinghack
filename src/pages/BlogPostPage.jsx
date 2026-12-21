@@ -25,6 +25,7 @@ import {
 import { linkifySegments, newLinkState, pageIdFromHref } from '../data/internalLinks';
 import { sourcesFor } from '../data/blogSources';
 import PreferredSourceButton from '../components/PreferredSourceButton';
+import WhatsAppCta from '../components/WhatsAppCta';
 
 // Clean any markdown formatting like ** or hyphen bullet points from rendered text
 function cleanBlogText(text) {
@@ -653,6 +654,9 @@ export default function BlogPostPage({ slug, onNavigate, onOpenBooking }) {
             >
               Book Your Brand Growth Audit
             </button>
+            <div style={{ marginTop: '14px' }}>
+              <WhatsAppCta page={`blog-${post.slug}`} />
+            </div>
           </div>
 
         </main>

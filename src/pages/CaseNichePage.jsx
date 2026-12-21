@@ -5,6 +5,7 @@ import { CASE_NICHES, nicheBySlug, casesForNiche, NICHE_INDUSTRY_PAGE } from '..
 import { isListedCase } from '../data/caseIndexing';
 import { displayFigures, caseSeo } from '../data/caseFacts';
 import NotFoundPage from './NotFoundPage';
+import WhatsAppCta from '../components/WhatsAppCta';
 
 export default function CaseNichePage({ nicheSlug, onNavigate, onOpenBooking }) {
   const niche = nicheBySlug(nicheSlug);
@@ -61,6 +62,7 @@ export default function CaseNichePage({ nicheSlug, onNavigate, onOpenBooking }) 
           <button onClick={() => onOpenBooking && onOpenBooking()} style={{ background: '#ff5722', color: '#ffffff', border: 'none', padding: '14px 28px', borderRadius: '10px', fontSize: '15px', fontWeight: 700, cursor: 'pointer', display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
             Book a Brand Growth Audit <ArrowRight size={16} />
           </button>
+          <WhatsAppCta page={`case-niche-${niche.slug}`} />
           <a href="/meta-ads-agency" onClick={go('meta-ads-agency')} style={{ background: '#111116', color: '#e2e8f0', border: '1px solid #282836', padding: '14px 24px', borderRadius: '10px', fontSize: '15px', fontWeight: 700, textDecoration: 'none' }}>
             Meta Ads Agency
           </a>
