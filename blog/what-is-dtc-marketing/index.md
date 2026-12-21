@@ -100,7 +100,8 @@ Creators make content that works as ads and send their own audience. Affiliate p
 Before that point, the best money is usually spent finding the offer and the product that sell, and a retainer rarely pays back. When you do hire, look for one team that owns ads, creative and the store together and reports on Shopify revenue and margin rather than platform ROAS. Brand Scaling is a DTC marketing agency in New York that works this way, and every engagement starts with a free [Brand Growth Audit](https://www.brandscalinghacks.com/book).
 
         
-        
+        [Book a Brand Growth Audit](https://www.brandscalinghacks.com/book)
+
         
         
       

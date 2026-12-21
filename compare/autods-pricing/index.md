@@ -120,6 +120,15 @@ On 1 December 2026, AutoDS listed Import at $26.90, Starter at $39.90 and Advanc
 ### Is AutoDS free to use?
 No free plan was listed on the AutoDS pricing page on 1 December 2026. The page offered a 3-day trial for $0.99, with plan buttons reading "Start now for $1", and said you can cancel any time. After the trial, a paid plan applies. AutoDS also publishes some free standalone tools, such as calculators, on its site.
 
+### Do I need to subscribe to AutoDS to use it?
+Yes, for the platform itself. No free plan was listed on the AutoDS pricing page on 1 December 2026, so importing products, syncing stock and prices and placing orders all need a subscription. You start with the 3-day trial for $0.99, then pay for a plan, from $26.90 a month on monthly billing or $19.90 a month billed annually.
+
+### How long is the AutoDS trial period?
+Three days. On 1 December 2026, the AutoDS pricing page offered a 3-day trial for $0.99 and said you can cancel any time. A paid plan applies after the trial, so set a reminder before the third day if you do not plan to continue.
+
+### Is there an AutoDS discount code?
+We do not publish discount codes. The saving shown on the AutoDS pricing page itself on 1 December 2026 was the annual billing toggle, labelled 25% off, which showed $84, $120 and $204 a year off Import, Starter and Advanced. AutoDS also runs sales, so check its pricing page for the current offer.
+
 ### Is the AutoDS annual plan worth it?
 Only once you know you will keep using it. The annual toggle is labelled 25% off, and the page showed savings of $84, $120 and $204 a year on Import, Starter and Advanced. That is a real saving, but paying a year up front before a product sells ties up cash you may need for ad testing.
 
