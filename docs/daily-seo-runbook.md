@@ -63,7 +63,8 @@ This file is the standing instruction for the scheduled daily run. Read it fully
    `node scripts/build-hostinger.cjs` and publish `dist/` to the `hostinger` branch from a worktree
    (`git fetch origin hostinger && git worktree prune && git worktree add -B hostinger <scratchpad>/hostinger-wt origin/hostinger`;
    in it: `find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +`, `cp -a <repo>/dist/. .`, commit as
-   DEVSYNX, `git push origin hostinger`). Wait until the live site serves the new build, then check the
+   DEVSYNX, `git push origin hostinger`). Wait until the live site serves the new build (poll at most once a minute, 10 tries; the host
+   answers 429 when polled faster, as on 21 Dec 2026), then check the
    changed URLs return 200 with the new title.
 7. **Index.** Submit the changed URLs with `submit_indexnow_urls`.
 8. **Log.** Add a dated section at the top of "Daily sessions" in `docs/seo-worklog.md` (what changed, before

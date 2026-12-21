@@ -23,6 +23,7 @@ Search Console, 14 to 20 Dec against 7 to 13 Dec: 3,216 impressions against 3,51
 - /compare/autods-pricing: 3 new FAQs with matching FAQ schema ("Do I need to subscribe to AutoDS to use it?", "How long is the AutoDS trial period?", "Is there an AutoDS discount code?"). Answers reuse the prices and trial terms already checked on 1 Dec. Reason: 116 impressions in the week around position 18, with those exact questions showing at 17 to 31. No title or description change (new rule).
 - /blog/what-is-dtc-marketing: "Book a Brand Growth Audit" button added under "When to hire a DTC marketing agency". Reason: the guide jumped to 78 and 50 impressions on 19 and 20 Dec and shows for "dtc marketing agency" at position 16 and "dtc marketing services" at 20.4, with no booking link in the article. No wording changed.
 - Follow-up on the 20 Dec reverts: /blog/meta-ads-library 39.7 and /compare/omnisend-vs-klaviyo 24.5 on 20 Dec, the day the reverts went live. Too early to read; check again from 23 Dec.
+- Live check not completed on the day: the host returned 429 (rate limit) to the polling. The build is on the hostinger branch (94dbc25). First step of the next run: confirm both pages serve the new content.
 - Design check: 12 pages at 390px and 1366px, clean. Rotating pages: sitemap rows 19 of every 23.
 - Checks: build 338 pages, SEO audit 0 problems, structured data 0 errors, lint 0 errors, no duplicate titles, no broken links.
 
