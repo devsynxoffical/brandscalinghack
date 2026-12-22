@@ -5,7 +5,7 @@ Summary: Free ROI calculator. Enter what you invested and what came back to get 
 
 [Home](https://www.brandscalinghacks.com/) / [Free Tools](https://www.brandscalinghacks.com/tools) / Free Ecommerce Tool
 
-        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-01
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-22
 
         This ROI calculator works out return on investment from two numbers: what you put in and what came back. It returns ROI as a percentage, the net profit and the return multiple.
 ROI is the right number for decisions where money goes in and profit comes out: a new channel, an agency, a piece of software, a stock order. For marketing, the trap is using revenue as the return. Revenue is not profit, so an ad campaign can show a strong ROAS and still have a negative ROI once product and fulfilment costs are paid.
@@ -90,6 +90,9 @@ ROAS divides revenue by ad spend and is shown as a multiple. ROI divides net pro
 
 ### Should ROI include agency fees?
 Yes, if you are judging the whole investment in marketing. Add agency fees, creative production and tools to ad spend on the investment side. Leaving them out makes ROI look better than it is and makes it hard to compare running ads in-house with hiring an agency.
+
+### How do I calculate marketing ROI?
+Marketing ROI is the profit a campaign produced minus what it cost, divided by what it cost, times 100. Use contribution, not revenue, as the return: sales minus product cost, shipping, payment fees and returns. On the cost side count ad spend, agency fees, creative and tools. Enter those two totals in the calculator above to get the percentage.
 
 ### How do I calculate annualized ROI?
 Annualized ROI adjusts a return to a yearly rate so investments of different lengths can be compared. Divide the amount returned by the amount invested, raise the result to the power of 1 divided by the number of years, and subtract 1. For short marketing tests, plain ROI over the test period is usually enough.
