@@ -94,7 +94,7 @@ If the brand wants a 200% markup instead, the price is $20 x 3 = $60, and the ma
     kind: 'tool',
     tool: 'roi',
     published: '2026-12-01',
-    updated: '2026-12-01',
+    updated: '2026-12-22',
     primaryKeyword: 'roi calculator',
     secondaryKeywords: ['return on investment calculator', 'how to calculate roi', 'marketing roi calculator', 'roi vs roas'],
     titleTag: 'ROI Calculator: Return on Investment | Brand Scaling',
@@ -159,6 +159,7 @@ The same campaign has a ROAS of 3.63x ($36,250 / $10,000). That is why ROAS and 
       { question: 'Can ROI be negative?', answer: 'Yes. If the amount returned is less than the amount invested, ROI is negative. A $10,000 investment that returns $8,000 has an ROI of minus 20%. In advertising this is common when ROAS is judged on revenue and the product, shipping and fee costs are forgotten.' },
       { question: 'What is the difference between ROI and ROAS?', answer: 'ROAS divides revenue by ad spend and is shown as a multiple. ROI divides net profit by the investment and is shown as a percentage. A campaign can have a 3x ROAS and a negative ROI if margins are thin, which is why profit-based ROI is the better test of whether advertising pays.' },
       { question: 'Should ROI include agency fees?', answer: 'Yes, if you are judging the whole investment in marketing. Add agency fees, creative production and tools to ad spend on the investment side. Leaving them out makes ROI look better than it is and makes it hard to compare running ads in-house with hiring an agency.' },
+      { question: 'How do I calculate marketing ROI?', answer: 'Marketing ROI is the profit a campaign produced minus what it cost, divided by what it cost, times 100. Use contribution, not revenue, as the return: sales minus product cost, shipping, payment fees and returns. On the cost side count ad spend, agency fees, creative and tools. Enter those two totals in the calculator above to get the percentage.' },
       { question: 'How do I calculate annualized ROI?', answer: 'Annualized ROI adjusts a return to a yearly rate so investments of different lengths can be compared. Divide the amount returned by the amount invested, raise the result to the power of 1 divided by the number of years, and subtract 1. For short marketing tests, plain ROI over the test period is usually enough.' }
     ],
     related: ['/tools', '/roas-calculator', '/tools/roas-to-acos-calculator', '/tools/mer-calculator', '/blog/what-is-roas', '/ecommerce-ppc-agency'],

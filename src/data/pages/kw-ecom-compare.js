@@ -8,7 +8,7 @@ export default [
     path: '/compare/omnisend-pricing',
     kind: 'comparison',
     published: '2026-12-01',
-    updated: '2026-12-01',
+    updated: '2026-12-22',
     primaryKeyword: 'omnisend pricing',
     secondaryKeywords: [
       'omnisend cost',
@@ -92,7 +92,7 @@ In practice, a smaller US brand sending a few thousand texts a month should expe
           'Pro plan: unlimited email, with a fair use limit of up to 60 times your list size.',
           'Standard add-ons: personalized content and personalized sending time each start from $5 a month and scale with your contact list.',
           'Account expert: Omnisend says it provides one free to anyone paying at least $400 a month.',
-          'Promotions: on 1 December 2026 Omnisend offered 30% off for three months when paying three months upfront. Offers like this are temporary, so do not budget on them.',
+          'Promotions: on 22 December 2026 Omnisend\'s pricing page offered 30% off when you pay three months upfront. At 500 contacts on Standard that was $33.60 for the first three months in place of $48, then the normal monthly price. Offers like this are temporary, so do not budget on them.',
         ],
         sources: [
           { href: 'https://www.omnisend.com/pricing/', text: 'Omnisend pricing page, plan details and feature table, checked on 1 December 2026' },
@@ -172,6 +172,14 @@ How it fits a DTC ad workflow: paid social brings new visitors, and email and SM
       {
         question: 'Is Omnisend cheaper than Klaviyo?',
         answer: 'At the list sizes we checked on 1 December 2026, Omnisend Standard cost less than Klaviyo\'s Email plan, for example $81 against $100 at 5,000 contacts. The plans include different features and send limits, and SMS is extra on both. Compare total monthly cost for the features you will actually use.',
+      },
+      {
+        question: 'Is there an Omnisend discount?',
+        answer: 'On 22 December 2026, Omnisend\'s pricing page offered 30% off for paying three months upfront. At 500 contacts on the Standard plan that came to $33.60 for the first three months in place of $48, with normal monthly billing after that. The offer was shown on the pricing page itself, with no code needed. Offers change, so check the page before you pay.'
+      },
+      {
+        question: 'How can I pay for Omnisend?',
+        answer: 'Omnisend\'s pricing page says it accepts Visa, MasterCard and American Express cards, and that Discover, Diners Club, JCB and UnionPay are not supported. Prices can be shown in several currencies as estimates, but billing is in US dollars. The Free plan needs no credit card.'
       },
       {
         question: 'Does Brand Scaling manage Omnisend accounts?',

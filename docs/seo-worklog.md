@@ -18,6 +18,15 @@ Every "done" item was deployed to main and checked (build, seo:audit, lint, brow
 
 ## Daily sessions
 
+### 22 Dec 2026 (scheduled daily run)
+Search Console, 15 to 21 Dec against 8 to 14 Dec: 3,239 impressions against 3,711 (down 13%), 5 clicks against 1. Change log rows 72 and 73.
+- /compare/omnisend-pricing: FAQs "Is there an Omnisend discount?" and "How can I pay for Omnisend?" added. Facts read from omnisend.com/pricing on 22 Dec 2026: 30% off for paying three months upfront ($33.60 in place of $48 at 500 contacts on Standard), cards accepted, billing in USD, Free plan needs no card. Promotion bullet updated to the same check. `updated` set to 2026-12-22. No title or description change.
+- /tools/roi-calculator: FAQ "How do I calculate marketing ROI?" added. `updated` set to 2026-12-22. No title or description change.
+- Not done: /compare/winning-hunter-review still has no prices because winninghunter.com is not reachable from this environment (network rule).
+- Layout check clean on 12 pages at 2 widths: the 2 changed pages plus rotation K=20 (/blog/ecommerce-analytics, /blog/meta-ads-creative-testing, /blog/what-is-roas, /cases/dropshipping-case-study-99576-in-5-days, /cases/high-ticket-case-study-40669-in-7-days, /compare/pagefly-review, /for/health-wellness, /locations/austin, /locations/munich, /shopify-marketing-agency). Next K=21.
+- Checks: 338 pages built, seo:audit 0 problems, structured data 0 errors, lint 0 errors, sweep no broken links or duplicate titles.
+- Still to judge: reverted /blog/meta-ads-library (week average 28.3) and /compare/omnisend-vs-klaviyo (26.7); read daily positions from 23 Dec.
+
 ### 21 Dec 2026 (owner request: WhatsApp button and click counter)
 Change log rows 70 and 71.
 - New component src/components/WhatsAppCta.jsx (green "Chat on WhatsApp" button, page-specific opening message). Added to ContentPage (hero and closing banner, so all industry, country, city, service, comparison, glossary, tool and hub pages), ServicesPage, CaseNichePage, CaseStudyDetailPage and the blog closing banner.
