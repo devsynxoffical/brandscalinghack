@@ -55,6 +55,11 @@ Added by the owner on 23 Dec 2026 (the run moves to 10:45 Asia/Karachi from 24 D
   in the same run and check again. Anything waiting for approval stays unshipped.
 - Report each page as "live and checked" or say exactly what stopped it. Never call a page live without opening it.
 
+Two runs a day from 23 Dec 2026 (owner request): morning at 10:45 and evening at 22:45 Asia/Karachi, one
+schedule. The evening run plans from what the morning left open (`seo-ops/daily/YYYY-MM-DD-evening-prompt.md`).
+Daily limits and the 7-day rule count for both runs together. Each run is logged separately in `seo-ops/log.md`.
+If nothing useful is left that the rules allow, the run says so and stops.
+
 ## Each day
 
 1. **Sync.** `git fetch origin main claude/brave-faraday-9xzcl3`, work on branch
