@@ -36,7 +36,7 @@ How long winners have been running, how frequency and click-through are trending
 Whether prospecting, [retargeting](https://www.brandscalinghacks.com/blog/retargeting-for-dtc-brands) and lookalike or interest ad sets are bidding against each other for the same people, and whether exclusions are set correctly so existing customers are not counted as new ones.
 
 ### Bidding and budgets
-Whether lowest cost, cost caps or [bid caps](https://www.brandscalinghacks.com/cases/why-your-facebook-ads-aren-scaling-fix-these-manual-bidding) suit your margin and spend level, how budgets are being raised, and whether scaling steps are triggering cost spikes.
+Whether lowest cost, cost caps or [bid caps](https://www.brandscalinghacks.com/blog/how-to-scale-facebook-ads) suit your margin and spend level, how budgets are being raised, and whether scaling steps are triggering cost spikes.
 
 ### Landing pages
 Mobile speed, product page clarity, offer and bundle structure, and whether the page matches the promise in the ad. Paid traffic cannot convert better than the page it lands on.

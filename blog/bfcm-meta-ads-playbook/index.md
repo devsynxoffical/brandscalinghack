@@ -127,7 +127,7 @@ In our client [case studies](https://www.brandscalinghacks.com/case-studies), sc
 
         During peak Cyber Week, manual micro adjustments will kill ad delivery. Structure your ad account with two core engines:
 [Advantage+ Shopping](https://www.brandscalinghacks.com/glossary/meta-ads-metrics) Campaign (ASC): Allow Meta to dynamically allocate budget to your top 5 to 10 validated creative assets across broad demographics.
-Cost Controlled Scaling Campaign: Duplicate top performing ad sets with [bid caps](https://www.brandscalinghacks.com/cases/why-your-facebook-ads-aren-scaling-fix-these-manual-bidding) and cost caps set at your target break even CPA to absorb high intent volume without overspending.
+Cost Controlled Scaling Campaign: Duplicate top performing ad sets with [bid caps](https://www.brandscalinghacks.com/blog/how-to-scale-facebook-ads) and cost caps set at your target break even CPA to absorb high intent volume without overspending.
 In our client accounts, this combination allowed a women's [fashion brand](https://www.brandscalinghacks.com/case-studies/apparel-fashion) to scale $16,630 in spend into $59,241 in revenue (3.56x ROAS) during the 4 day peak.
 
         

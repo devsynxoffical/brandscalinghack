@@ -48,9 +48,9 @@ Adjusted bid caps daily to stay competitive and prevent overspending.
 
         
 ## Guides behind this result
+- [How to Scale Facebook Ads](https://www.brandscalinghacks.com/blog/how-to-scale-facebook-ads)
 - [What Is ROAS? Formula and Benchmarks](https://www.brandscalinghacks.com/blog/what-is-roas)
 - [How to Scale UGC Production](https://www.brandscalinghacks.com/blog/scale-ugc-production)
-- [Meta Ads Library: $376K Case Study](https://www.brandscalinghacks.com/blog/meta-ads-library)
 
         
 ## Related Fashion & Jewelry Case Studies

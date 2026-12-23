@@ -45,8 +45,8 @@ Let’s crush it!
         
 ## Guides behind this result
 - [What Is ROAS? Formula and Benchmarks](https://www.brandscalinghacks.com/blog/what-is-roas)
+- [How to Scale Facebook Ads](https://www.brandscalinghacks.com/blog/how-to-scale-facebook-ads)
 - [How to Scale UGC Production](https://www.brandscalinghacks.com/blog/scale-ugc-production)
-- [Meta Ads Library: $376K Case Study](https://www.brandscalinghacks.com/blog/meta-ads-library)
 
         
 ## Related Skincare & Beauty Case Studies

@@ -48,6 +48,12 @@ Evaluate live conversion rate [case studies](https://www.brandscalinghacks.com/c
 ### Do you migrate stores to Shopify?
 Yes. We move DTC stores to Shopify or Shopify Plus from WooCommerce and other platforms, keeping URLs, redirects, products, customers and order history intact so search rankings and ad tracking carry over. The ads keep running during the move.
 
+### Do you offer CRO, migration, web design and SEO for DTC Shopify stores?
+Yes, and each has its own page with the full scope. Conversion work for a DTC store is on our CRO agency page, moving from WooCommerce, Magento or BigCommerce is on the [Shopify migration agency](https://www.brandscalinghacks.com/shopify-migration-agency) page, new themes and redesigns are on the Shopify web design page, and organic search is handled by our SEO experts. Most DTC brands start with the store audit, which shows which of the four will add the most revenue per visitor first.
+
+### What makes a Shopify agency a DTC Shopify agency?
+A DTC Shopify agency builds the store for paid traffic and repeat orders, not only for looks. That means product pages that match the ads sending the visitor, mobile speed, bundles and upsells that raise average order value, and subscription and email capture that feed retention. We measure the store on revenue per visitor, conversion rate and average order value, the numbers that decide whether ad spend can scale.
+
 ### How long does a Shopify store rebuild take?
 Our diagnostic audit and rapid rebuild of core revenue pages (Homepage, Product Display Page, Cart Drawer, and Offer Bundles) are deployed within the first 7 to 14 days, followed by continuous monthly CRO sprints.
 

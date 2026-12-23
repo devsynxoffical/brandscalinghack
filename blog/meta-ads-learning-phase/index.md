@@ -53,7 +53,7 @@ When you hover over the status in Ads Manager, Meta usually suggests a cause. Th
 
         - Budget too low for the cost of the optimization event.
 - Audience too small, often from stacked interests, tight age or location limits or heavy exclusions.
-- A cost cap, [bid cap](https://www.brandscalinghacks.com/cases/why-your-facebook-ads-aren-scaling-fix-these-manual-bidding) or ROAS goal set so tight that Meta cannot win enough auctions.
+- A cost cap, [bid cap](https://www.brandscalinghacks.com/blog/how-to-scale-facebook-ads) or ROAS goal set so tight that Meta cannot win enough auctions.
 - Too many ad sets in the account competing for similar people, so each gets a thin slice of the results.
 - An optimization event that is too rare, such as purchases on a product that sells only a few times a week.
 

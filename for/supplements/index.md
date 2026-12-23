@@ -147,6 +147,15 @@ TikTok allows some supplement advertising with restrictions that are often stric
 ### How do you measure supplement marketing beyond ROAS?
 We track first-order ROAS, but also subscription take rate, 30 and 60 day retention, customer acquisition cost and blended MER across all channels. A supplement brand can look weak on in-platform ROAS and still be growing profitably if retention is strong, so the reporting has to show both sides of the math.
 
+### Do you handle conversion rate optimization for supplement stores?
+Yes. Store work is part of the same engagement as the ads. For a supplement store that usually means the product page (mechanism, ingredients, how to take it, reviews), the subscribe-and-save and bundle offer, mobile speed and the cart, because those decide whether the first order lands at break-even. We test changes against conversion rate, average order value and subscription take rate, not conversion rate alone.
+
+### Can you help launch a new supplement product?
+Yes, for brands that already sell online and have the budget to test. A launch follows the same order as an existing product: claims review against the label first, then several angles and hooks tested in small batches, one clear offer, and a retention flow ready before the first orders arrive. Partner brands typically spend at least $10,000 to $20,000 a month on ads, so a launch with no testing budget is not a fit.
+
+### Do you work with vitamin and supplement manufacturers?
+We work with manufacturers that sell under their own brand direct to consumers through their own store. Our work is consumer acquisition and retention: Meta and [TikTok ads](https://www.brandscalinghacks.com/tiktok-ads-agency), creative, the Shopify store and email and SMS flows. We do not run wholesale, distributor or private-label lead generation, so a manufacturer looking only for B2B buyers is better served by a B2B agency.
+
         
 ## Related
 - [Supplement Brand Meta Ads Case Studies](https://www.brandscalinghacks.com/case-studies/supplements-nutrition)

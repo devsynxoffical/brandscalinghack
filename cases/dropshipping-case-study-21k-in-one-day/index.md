@@ -42,8 +42,8 @@ Drop your questions below, I’ll answer!
         
 ## Guides behind this result
 - [Retargeting for DTC Brands](https://www.brandscalinghacks.com/blog/retargeting-for-dtc-brands)
+- [How to Scale Facebook Ads](https://www.brandscalinghacks.com/blog/how-to-scale-facebook-ads)
 - [What Is ROAS? Formula and Benchmarks](https://www.brandscalinghacks.com/blog/what-is-roas)
-- [Meta Ads Library: $376K Case Study](https://www.brandscalinghacks.com/blog/meta-ads-library)
 
         
 ## Related Dropshipping & DTC Stores Case Studies

@@ -105,13 +105,13 @@ Most pet brands scale on Meta first because emotional pet footage works across a
 Offer subscription on the first order, but make it a clear choice rather than a default the owner discovers later. A small subscribe and save discount, an obvious skip button and easy cancellation reduce churn and chargebacks. Some owners want to test a starter bag first, so keep a one-time option and follow up with a replenishment flow to convert them.
 
 ### Can pet supplement ads make health claims?
-Keep claims to what your product can substantiate, and avoid promising to treat or cure a condition. Meta and TikTok review health-related language closely, and regulators also look at pet supplement marketing. We write around support and comfort language, show real owner experiences without exaggeration, and keep any vet involvement genuine and accurately described in the ad.
+Keep claims to what your product can substantiate, and avoid promising to treat or cure a condition. Meta and TikTok review health-related language closely, and regulators also look at pet [supplement marketing](https://www.brandscalinghacks.com/for/supplements). We write around support and comfort language, show real owner experiences without exaggeration, and keep any vet involvement genuine and accurately described in the ad.
 
 ### Where does pet UGC come from?
 The best pet [UGC](https://www.brandscalinghacks.com/viral-creatives) comes from customers, pet creators and your own team's animals. We brief creators with shot lists built around the first two seconds, ask customers for videos in the post-purchase flow, and work with our sister studio SevenFigureStudio when a brand needs produced UGC at volume. Real pets on camera matter more than polished lighting.
 
 ### What ROAS should a pet brand aim for?
-There is no single target. A pet food brand with strong reorders can accept a lower first-order ROAS than a one-off toy brand. Work out your [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) from contribution margin, then decide how much repeat revenue you are willing to count. Across our 25 published [case studies](https://www.brandscalinghacks.com/case-studies) in other niches the median is 3.97x, which is context rather than a pet benchmark.
+There is no single target. A pet food brand with strong reorders can accept a lower first-order ROAS than a one-off toy brand. Work out your [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) from contribution margin, then decide how much repeat revenue you are willing to count. Across our 25 published case studies in other niches the median is 3.97x, which is context rather than a pet benchmark.
 
 ### Do you have pet brand case studies?
 Not yet. We have 150+ published case studies across other niches, including repeat-purchase supplement brands, but none in pet. We would rather say that plainly than borrow results. In the Brand Growth Audit we walk through the playbook on this page against your own account data and tell you where we think the growth will come from.

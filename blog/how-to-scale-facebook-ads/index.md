@@ -95,7 +95,7 @@ When you raise an Advantage campaign budget, the same 20 to 30% rule applies. An
         Bid strategyWhat it controlsUse it whenRiskHighest volumeNothing, spends the full budgetTesting and early scalingCPA drifts as spend risesCost per result goal (cost cap)Average CPA over timeYou know your target CPAUnder-delivery if the cap is too tightBid capMaximum bid in each auctionPeak periods and volatile CPMsVery low spend if set too lowROAS goalMinimum return on spendCatalogues with mixed pricesVolume drops when the goal is ambitious
         
 ### Manual bidding in practice
-Set the first cap near your break-even CPA, with a budget several times higher than you expect to spend, then loosen the cap in small steps if delivery is too slow. A [jewelry brand](https://www.brandscalinghacks.com/case-studies/apparel-fashion) we work with drove $54K in 7 days using [manual bidding](https://www.brandscalinghacks.com/cases/why-your-facebook-ads-aren-scaling-fix-these-manual-bidding) campaigns at 4.43x ROAS.
+Set the first cap near your break-even CPA, with a budget several times higher than you expect to spend, then loosen the cap in small steps if delivery is too slow. A [jewelry brand](https://www.brandscalinghacks.com/case-studies/apparel-fashion) we work with drove $54K in 7 days using manual bidding campaigns at 4.43x ROAS.
 
       
         

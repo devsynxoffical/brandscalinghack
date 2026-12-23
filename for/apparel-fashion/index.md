@@ -111,7 +111,7 @@ We also track sell-through by collection, so ad spend can move toward stock that
         
 ## Proof from real accounts
 - $59,241 Revenue at 3.56x ROAS during BFCM: Women's fashion brand, $16,630 spend ([see the proof](https://www.brandscalinghacks.com/cases/fashion-case-study-59241-bfcm-at-3-56x-roas))
-- $12,496 In one day from $2,210 ad spend: Fashion apparel brand ([see the proof](https://www.brandscalinghacks.com/cases/fashion-apparel-brand-cracked-code-2210-ad-spend-turned-into))
+- $12,496 In one day from $2,210 ad spend: Fashion apparel brand ([see the proof](https://www.brandscalinghacks.com/case-studies/apparel-fashion))
 - 30 to 50+ New creatives a month: Per partner brand, from a 45+ cell hook and angle matrix
 
         

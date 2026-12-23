@@ -48,9 +48,9 @@ Now, let’s hear it! Have you tried these strategies yet? What results have you
 
         
 ## Guides behind this result
+- [How to Scale Facebook Ads](https://www.brandscalinghacks.com/blog/how-to-scale-facebook-ads)
 - [What Is ROAS? Formula and Benchmarks](https://www.brandscalinghacks.com/blog/what-is-roas)
 - [Meta Ads Library: $376K Case Study](https://www.brandscalinghacks.com/blog/meta-ads-library)
-- [Facebook Ads for Shopify: The 2026 Setup](https://www.brandscalinghacks.com/blog/facebook-ads-for-shopify)
 
         
 ## Related Dropshipping & DTC Stores Case Studies

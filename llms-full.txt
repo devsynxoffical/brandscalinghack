@@ -2,7 +2,7 @@
 
 Brand Scaling (Brand Scaling Hacks LLC) is a DTC ecommerce performance marketing agency founded by Gaurav Kapoor: Meta and TikTok ads, direct-response creative, Shopify CRO. $50M+ in Meta ad spend managed, 150+ verified case studies, 30+ niches. New York, NY. Serves US, UK, Canada and Australia.
 Short index of every page: https://www.brandscalinghacks.com/llms.txt (industries, locations, glossary and all guides are listed there).
-Last generated: 2026-12-22
+Last generated: 2026-12-23
 
 ---
 
@@ -370,6 +370,12 @@ Evaluate live conversion rate [case studies](https://www.brandscalinghacks.com/c
 ### Do you migrate stores to Shopify?
 Yes. We move DTC stores to Shopify or Shopify Plus from WooCommerce and other platforms, keeping URLs, redirects, products, customers and order history intact so search rankings and ad tracking carry over. The ads keep running during the move.
 
+### Do you offer CRO, migration, web design and SEO for DTC Shopify stores?
+Yes, and each has its own page with the full scope. Conversion work for a DTC store is on our CRO agency page, moving from WooCommerce, Magento or BigCommerce is on the [Shopify migration agency](https://www.brandscalinghacks.com/shopify-migration-agency) page, new themes and redesigns are on the Shopify web design page, and organic search is handled by our SEO experts. Most DTC brands start with the store audit, which shows which of the four will add the most revenue per visitor first.
+
+### What makes a Shopify agency a DTC Shopify agency?
+A DTC Shopify agency builds the store for paid traffic and repeat orders, not only for looks. That means product pages that match the ads sending the visitor, mobile speed, bundles and upsells that raise average order value, and subscription and email capture that feed retention. We measure the store on revenue per visitor, conversion rate and average order value, the numbers that decide whether ad spend can scale.
+
 ### How long does a Shopify store rebuild take?
 Our diagnostic audit and rapid rebuild of core revenue pages (Homepage, Product Display Page, Cart Drawer, and Offer Bundles) are deployed within the first 7 to 14 days, followed by continuous monthly CRO sprints.
 
@@ -642,7 +648,7 @@ Shopify is the platform most of our clients use and the one our CRO team builds 
 - Economics: [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) and target cost per purchase set from your real margins.
 - Account structure: a small number of broad campaigns, with testing kept apart from scaling.
 - Creative: new hooks, angles and formats every week, and fatigued ads replaced before costs rise.
-- Bidding and budgets: lowest cost to learn, cost or [bid caps](https://www.brandscalinghacks.com/cases/why-your-facebook-ads-aren-scaling-fix-these-manual-bidding) to protect margin, budget raised in steps.
+- Bidding and budgets: lowest cost to learn, cost or [bid caps](https://www.brandscalinghacks.com/blog/how-to-scale-facebook-ads) to protect margin, budget raised in steps.
 - Reporting: Shopify revenue, blended [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) and new-customer CAC, not Meta-reported ROAS alone.
 
       
@@ -2791,7 +2797,7 @@ How long winners have been running, how frequency and click-through are trending
 Whether prospecting, [retargeting](https://www.brandscalinghacks.com/blog/retargeting-for-dtc-brands) and lookalike or interest ad sets are bidding against each other for the same people, and whether exclusions are set correctly so existing customers are not counted as new ones.
 
 ### Bidding and budgets
-Whether lowest cost, cost caps or [bid caps](https://www.brandscalinghacks.com/cases/why-your-facebook-ads-aren-scaling-fix-these-manual-bidding) suit your margin and spend level, how budgets are being raised, and whether scaling steps are triggering cost spikes.
+Whether lowest cost, cost caps or [bid caps](https://www.brandscalinghacks.com/blog/how-to-scale-facebook-ads) suit your margin and spend level, how budgets are being raised, and whether scaling steps are triggering cost spikes.
 
 ### Landing pages
 Mobile speed, product page clarity, offer and bundle structure, and whether the page matches the promise in the ad. Paid traffic cannot convert better than the page it lands on.
@@ -3169,7 +3175,7 @@ In the weeks before Black Friday, we run campaigns that grow your [email and SMS
 During the weekend itself we keep structure simple: a small number of campaigns with enough budget to stay out of learning, the strongest creative from the bank, and [retargeting](https://www.brandscalinghacks.com/blog/retargeting-for-dtc-brands) sized to the audience you built in October and November. Budgets are paced by day, not set and left.
 
 ### Cost controls
-CPMs rise across the auction during BFCM. Cost caps or [bid caps](https://www.brandscalinghacks.com/cases/why-your-facebook-ads-aren-scaling-fix-these-manual-bidding) on scaling campaigns, daily checks against break-even CPA and clear pause rules keep spend from chasing orders at a loss. Manual bidding has worked well in some of our accounts when automated bidding overspent.
+CPMs rise across the auction during BFCM. Cost caps or [bid caps](https://www.brandscalinghacks.com/blog/how-to-scale-facebook-ads) on scaling campaigns, daily checks against break-even CPA and clear pause rules keep spend from chasing orders at a loss. Manual bidding has worked well in some of our accounts when automated bidding overspent.
 
           
           
@@ -3272,7 +3278,7 @@ Summary: Ecommerce ROAS improvement agency for DTC brands: we find why ROAS is f
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / ROAS Improvement
 
-        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-19
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-23
 
         When ROAS drops, most brands cut budget or change bids. That rarely fixes it, because the cause is usually somewhere else: purchases Meta is not seeing, ads that have run too long, an offer that does not lift order value, or a product page that loses mobile visitors. We start with a [Brand Growth Audit](https://www.brandscalinghacks.com/book) to find which of these is costing you the most, then fix it with you.
 Every target we set starts from your [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator), the return at which an order stops losing money after product cost, shipping, fees and returns. Without that number, "[good ROAS](https://www.brandscalinghacks.com/blog/good-roas-for-ecommerce)" is guesswork.
@@ -3393,6 +3399,12 @@ No. ROAS ignores product cost and usually falls as you scale. More total profit 
 
 ### How much does ROAS improvement cost?
 The Brand Growth Audit is free. If you want us to run the work, we quote after the audit, because the scope depends on your spend, channels and creative needs. Partner brands typically spend at least $10,000 to $20,000 a month on ads.
+
+### Can an agency improve ROAS for ecommerce ads without a bigger budget?
+Yes. Most of the gain comes from the same spend working harder: purchases tracked correctly so Meta can optimize, fresh creative replacing fatigued ads, an offer that lifts average order value, and a faster product page. We set the target from your break-even ROAS first, so the work is judged on profit from the current budget before any increase is discussed.
+
+### Do you improve ROAS on TikTok and Google as well as Meta?
+Yes. The audit covers every paid channel you run, and we judge them together on MER, total revenue divided by total ad spend, because platform ROAS on one channel can rise while the business earns less. Meta is usually the first fix because it carries most DTC spend; TikTok and [Google Shopping](https://www.brandscalinghacks.com/google-shopping-ads-agency) follow the same order of tracking, creative and offer.
 
 ### What do you need from us to start?
 View access to your ad accounts and Shopify analytics, your product costs, shipping and fees so we can calculate break-even ROAS, and the last 90 days of spend and revenue. The audit call then walks through what is costing you the most.
@@ -8278,7 +8290,7 @@ Summary: Ecomhunt review: how the curated product research tool works, its Basic
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / Ecomhunt review
 
-        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-01
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-23
 
         Brand Scaling has not tested Ecomhunt first-hand for this review; it is based on Ecomhunt's own website and public documentation as of 1 December 2026.
 Ecomhunt takes a different approach from store trackers. Instead of asking you to enter a competitor's URL, it publishes a feed of products its team and tools pick each day, with the data you need to judge them attached. This page covers what Ecomhunt includes, every plan price it published on 1 December 2026, who it suits, its limits and how it compares with Koala Inspector and ShopHunter. Ecomhunt says it is a part of BLUEICON LTD. Prices change, so confirm them on its pricing page before you buy.
@@ -8383,6 +8395,12 @@ Here is how Ecomhunt compares with two other research tools, using what each pub
         
         
 ## Frequently asked questions
+
+### What plans does Ecomhunt have?
+Ecomhunt has three paid plans: Basic, Pro and Suite. Basic covers 2 years of the winning products database with product data and analytics. Pro adds all Ecomhunt features, a 1-on-1 ecommerce consultant and the Dropshipping Masterclass course of 70 video lessons. Suite adds the highest limits, including tracking for 100 Shopify stores and 500 AliExpress products. Every plan carries the 30-day money-back guarantee.
+
+### How much does Ecomhunt cost per year?
+On 23 December 2026 Ecomhunt's pricing page listed yearly billing at $279 for Basic, $468 for Pro and $588 for Suite, which works out to $23, $39 and $49 a month. Those are the same yearly prices it showed on 1 December 2026. The page labels the yearly saving as $69 on Basic, $120 on Pro and $240 on Suite against monthly billing.
 
 ### How much is Ecomhunt per month?
 On 1 December 2026, Ecomhunt listed Basic at $29, Pro at $49 and Suite at $69 a month on monthly billing. Yearly billing was $279, $468 and $588 a year, which Ecomhunt shows as $23, $39 and $49 a month. Check the Ecomhunt pricing page for current prices before you subscribe.
@@ -11078,7 +11096,7 @@ When you raise an Advantage campaign budget, the same 20 to 30% rule applies. An
         Bid strategyWhat it controlsUse it whenRiskHighest volumeNothing, spends the full budgetTesting and early scalingCPA drifts as spend risesCost per result goal (cost cap)Average CPA over timeYou know your target CPAUnder-delivery if the cap is too tightBid capMaximum bid in each auctionPeak periods and volatile CPMsVery low spend if set too lowROAS goalMinimum return on spendCatalogues with mixed pricesVolume drops when the goal is ambitious
         
 ### Manual bidding in practice
-Set the first cap near your break-even CPA, with a budget several times higher than you expect to spend, then loosen the cap in small steps if delivery is too slow. A [jewelry brand](https://www.brandscalinghacks.com/case-studies/apparel-fashion) we work with drove $54K in 7 days using [manual bidding](https://www.brandscalinghacks.com/cases/why-your-facebook-ads-aren-scaling-fix-these-manual-bidding) campaigns at 4.43x ROAS.
+Set the first cap near your break-even CPA, with a budget several times higher than you expect to spend, then loosen the cap in small steps if delivery is too slow. A [jewelry brand](https://www.brandscalinghacks.com/case-studies/apparel-fashion) we work with drove $54K in 7 days using manual bidding campaigns at 4.43x ROAS.
 
       
         
@@ -12043,7 +12061,7 @@ When you hover over the status in Ads Manager, Meta usually suggests a cause. Th
 
         - Budget too low for the cost of the optimization event.
 - Audience too small, often from stacked interests, tight age or location limits or heavy exclusions.
-- A cost cap, [bid cap](https://www.brandscalinghacks.com/cases/why-your-facebook-ads-aren-scaling-fix-these-manual-bidding) or ROAS goal set so tight that Meta cannot win enough auctions.
+- A cost cap, [bid cap](https://www.brandscalinghacks.com/blog/how-to-scale-facebook-ads) or ROAS goal set so tight that Meta cannot win enough auctions.
 - Too many ad sets in the account competing for similar people, so each gets a thin slice of the results.
 - An optimization event that is too rare, such as purchases on a product that sells only a few times a week.
 

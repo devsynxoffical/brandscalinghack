@@ -88,7 +88,7 @@ Write several primary texts and headlines that match the angles in your videos, 
         - Creative testing: a manual testing campaign gives each new ad a fair, readable share of spend before it graduates.
 - Low purchase volume: with few conversions a week, automation has too little data to learn from.
 - Specific audiences: launches to a waitlist, regional offers or a product meant for a narrow group.
-- Strict cost control: [bid caps](https://www.brandscalinghacks.com/cases/why-your-facebook-ads-aren-scaling-fix-these-manual-bidding) and cost caps on separate campaigns during peaks such as [BFCM](https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook).
+- Strict cost control: [bid caps](https://www.brandscalinghacks.com/blog/how-to-scale-facebook-ads) and cost caps on separate campaigns during peaks such as [BFCM](https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook).
 - New markets: when you want clean, separate reads on a new country.
 
         

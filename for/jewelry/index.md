@@ -57,7 +57,7 @@ Trust is built on the product page: materials stated plainly, real customer phot
           
         
           Bidding and seasonality
-          Gifting peaks compress demand into a few weeks, and costs rise as other brands crowd in. We plan creative weeks ahead, build warm audiences before each peak and control spend tightly once auction prices climb. For one jewelry brand we used [manual bidding](https://www.brandscalinghacks.com/cases/why-your-facebook-ads-aren-scaling-fix-these-manual-bidding) campaigns, with cost controls instead of pure automated bidding, and drove $54K in 7 days at 4.43x ROAS. Manual bidding is not right for every account, but in jewelry, where order values are high and peaks are short, it can stop the algorithm from overpaying during the busiest days.
+          Gifting peaks compress demand into a few weeks, and costs rise as other brands crowd in. We plan creative weeks ahead, build warm audiences before each peak and control spend tightly once auction prices climb. For one jewelry brand we used [manual bidding](https://www.brandscalinghacks.com/blog/how-to-scale-facebook-ads) campaigns, with cost controls instead of pure automated bidding, and drove $54K in 7 days at 4.43x ROAS. Manual bidding is not right for every account, but in jewelry, where order values are high and peaks are short, it can stop the algorithm from overpaying during the busiest days.
 
           
           

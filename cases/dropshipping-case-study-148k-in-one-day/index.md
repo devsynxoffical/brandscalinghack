@@ -43,9 +43,9 @@ Takeaways:
 
         
 ## Guides behind this result
+- [How to Scale Facebook Ads](https://www.brandscalinghacks.com/blog/how-to-scale-facebook-ads)
 - [Meta Ads Library: $376K Case Study](https://www.brandscalinghacks.com/blog/meta-ads-library)
 - [Facebook Ads for Shopify: The 2026 Setup](https://www.brandscalinghacks.com/blog/facebook-ads-for-shopify)
-- [Meta Ads Agency for Ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
 
         
 ## Related Dropshipping & DTC Stores Case Studies

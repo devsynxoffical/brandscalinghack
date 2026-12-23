@@ -27,7 +27,7 @@ In plain words: the first cut used to be rough and mostly driven by your targeti
 ## How Meta Andromeda works (retrieval, then ranking)
 
         Step 1: Retrieval narrows millions of ads to a short list per person. Andromeda looks at the person's signals and at embeddings of every eligible ad (what the creative shows and says, what people who engaged with it look like) and returns the candidates most likely to be relevant. If two of your ads are near duplicates, they land in the same place in that embedding space and effectively compete for one slot in the short list.
-Step 2: Ranking models pick the final ad and the price. The retrieved candidates are scored by Meta's ranking models for predicted action rate, combined with the advertiser's bid and the ad quality signals, and the auction decides the winner and the price. This is where cost caps, [bid caps](https://www.brandscalinghacks.com/cases/why-your-facebook-ads-aren-scaling-fix-these-manual-bidding) and your optimisation event matter.
+Step 2: Ranking models pick the final ad and the price. The retrieved candidates are scored by Meta's ranking models for predicted action rate, combined with the advertiser's bid and the ad quality signals, and the auction decides the winner and the price. This is where cost caps, [bid caps](https://www.brandscalinghacks.com/blog/how-to-scale-facebook-ads) and your optimisation event matter.
 The practical consequence: an ad that never makes it through retrieval never gets the chance to prove itself in ranking, no matter how good the offer. Getting through retrieval depends on being different enough from your own other ads and relevant enough to a real slice of people.
 
         

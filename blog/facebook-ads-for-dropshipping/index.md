@@ -42,7 +42,7 @@ Tracking has to be right. Install the Meta pixel and the [Conversions API](https
 ## How to set up the ad account
 
         Keep the structure simple. One testing campaign for new products and creatives, and one scaling campaign for proven winners, is enough for most stores. Too many campaigns and ad sets split a small budget so none of them gathers enough purchases to exit the learning phase.
-In the $148K-in-a-day store, the team launched with automatic bidding and broad targeting from the start, and used [manual bidding](https://www.brandscalinghacks.com/cases/why-your-facebook-ads-aren-scaling-fix-these-manual-bidding) only once an offer showed consistent results. Broad targeting lets Meta find buyers from the creative itself, which is why the creative matters more than interest stacks.
+In the $148K-in-a-day store, the team launched with automatic bidding and broad targeting from the start, and used [manual bidding](https://www.brandscalinghacks.com/blog/how-to-scale-facebook-ads) only once an offer showed consistent results. Broad targeting lets Meta find buyers from the creative itself, which is why the creative matters more than interest stacks.
 
         
         

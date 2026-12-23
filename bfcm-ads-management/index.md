@@ -64,7 +64,7 @@ In the weeks before Black Friday, we run campaigns that grow your [email and SMS
 During the weekend itself we keep structure simple: a small number of campaigns with enough budget to stay out of learning, the strongest creative from the bank, and [retargeting](https://www.brandscalinghacks.com/blog/retargeting-for-dtc-brands) sized to the audience you built in October and November. Budgets are paced by day, not set and left.
 
 ### Cost controls
-CPMs rise across the auction during BFCM. Cost caps or [bid caps](https://www.brandscalinghacks.com/cases/why-your-facebook-ads-aren-scaling-fix-these-manual-bidding) on scaling campaigns, daily checks against break-even CPA and clear pause rules keep spend from chasing orders at a loss. Manual bidding has worked well in some of our accounts when automated bidding overspent.
+CPMs rise across the auction during BFCM. Cost caps or [bid caps](https://www.brandscalinghacks.com/blog/how-to-scale-facebook-ads) on scaling campaigns, daily checks against break-even CPA and clear pause rules keep spend from chasing orders at a loss. Manual bidding has worked well in some of our accounts when automated bidding overspent.
 
           
           

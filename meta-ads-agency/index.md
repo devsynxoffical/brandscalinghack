@@ -101,7 +101,7 @@ Shopify is the platform most of our clients use and the one our CRO team builds 
 - Economics: [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) and target cost per purchase set from your real margins.
 - Account structure: a small number of broad campaigns, with testing kept apart from scaling.
 - Creative: new hooks, angles and formats every week, and fatigued ads replaced before costs rise.
-- Bidding and budgets: lowest cost to learn, cost or [bid caps](https://www.brandscalinghacks.com/cases/why-your-facebook-ads-aren-scaling-fix-these-manual-bidding) to protect margin, budget raised in steps.
+- Bidding and budgets: lowest cost to learn, cost or [bid caps](https://www.brandscalinghacks.com/blog/how-to-scale-facebook-ads) to protect margin, budget raised in steps.
 - Reporting: Shopify revenue, blended [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) and new-customer CAC, not Meta-reported ROAS alone.
 
       
