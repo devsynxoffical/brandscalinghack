@@ -478,7 +478,7 @@ Here is how it compares with two other research tools, using only what each publ
     path: '/compare/koala-inspector-review',
     kind: 'comparison',
     published: '2026-12-01',
-    updated: '2026-12-01',
+    updated: '2026-12-23',
     primaryKeyword: 'koala inspector',
     secondaryKeywords: ['koala inspector review', 'koala inspector pricing', 'koala inspector free', 'shopify spy chrome extension', 'koala inspector tokens'],
     titleTag: 'Koala Inspector Review: Pricing and Tokens | Brand Scaling',
@@ -513,7 +513,7 @@ Koala Inspector is one of the most common tools in a dropshipper's browser. You 
       {
         id: 'koala-pricing',
         h2: 'How much does Koala Inspector cost?',
-        content: `Koala Inspector has a free plan and one paid plan, plus optional token packs. These are the prices on Koala's pricing page on 1 December 2026. That day the page also ran a Black Friday offer, valid until 2 December, of $11 a month for the first 3 months of Premium, then $22 a month. We list the regular price below.`,
+        content: `Koala Inspector has a free plan and one paid plan, plus optional token packs. These are the prices on Koala's pricing page, re-read on 23 December 2026. Free and Premium are unchanged since 1 December 2026; the 100 token pack is now $15.99, up from $11.99.`,
         table: {
           headers: ['Plan or pack', 'Price', 'What it includes'],
           rows: [
@@ -521,7 +521,7 @@ Koala Inspector is one of the most common tools in a dropshipper's browser. You 
             ['Premium', '$22 a month (regular price)', 'Everything in Free, 220 renewing monthly tokens, track up to 50 shops, priority support'],
             ['10 token pack', '$3.99 one-time', 'Pack tokens never expire and stack on top of the monthly allowance'],
             ['25 token pack', '$6.99 one-time', 'As above'],
-            ['100 token pack', '$11.99 one-time', 'As above; labelled best value']
+            ['100 token pack', '$15.99 one-time ($0.16 a token)', 'As above; for heavy research months']
           ]
         },
         subsections: [
@@ -602,6 +602,14 @@ The table compares Koala with two other research tools on facts each published o
       }
     ],
     faqs: [
+      {
+        question: 'How much does Koala Inspector cost per month?',
+        answer: `Koala Inspector costs $0 a month on the Free plan and $22 a month on Premium, as listed on Koala's pricing page on 23 December 2026. Free includes 15 tokens a month. Premium includes 220 renewing monthly tokens, tracking for up to 50 shops and priority support. There is no annual plan on the pricing page.`
+      },
+      {
+        question: 'How much are Koala Inspector token packs?',
+        answer: `On 23 December 2026 Koala listed three one-time packs: 10 tokens for $3.99 ($0.40 a token), 25 tokens for $6.99 ($0.28 a token) and 100 tokens for $15.99 ($0.16 a token). Pack tokens never expire and stack on top of the monthly allowance. Premium works out cheaper per token, at $22 for 220 tokens, or $0.10 each.`
+      },
       {
         question: 'Is Koala Inspector free?',
         answer: `Yes, there is a free plan that Koala says never expires. It covers shop structure, app and theme detection, product browsing, best sellers and CSV export, with 15 tokens a month for deeper features such as traffic and ads. Premium was listed at $22 a month on 1 December 2026, with 220 tokens a month.`

@@ -10,7 +10,7 @@ export default [
     kind: 'tool',
     tool: 'markup',
     published: '2026-12-01',
-    updated: '2026-12-01',
+    updated: '2026-12-23',
     primaryKeyword: 'markup calculator',
     secondaryKeywords: ['markup vs margin', 'how to calculate markup', 'markup percentage calculator', 'price from markup'],
     titleTag: 'Markup Calculator: Markup, Margin and Price | Brand Scaling',
@@ -83,6 +83,8 @@ If the brand wants a 200% markup instead, the price is $20 x 3 = $60, and the ma
       { question: 'How do I convert margin to markup?', answer: 'Divide the margin by one minus the margin. A 40% margin is 0.40 / 0.60, which is a 66.7% markup. To go the other way, divide markup by one plus markup: a 100% markup is 1.00 / 2.00, a 50% margin. The table on this page lists common pairs.' },
       { question: 'What is a good markup for ecommerce?', answer: 'There is no single good markup. It has to cover product cost, shipping, payment fees, returns and the ad cost of each order, and still leave profit. Brands that buy customers through paid ads usually need a higher markup than marketplace sellers who rely on organic traffic. Work it out from your own costs.' },
       { question: 'Should markup include shipping costs?', answer: 'Calculate markup on landed product cost, then check that the price also covers outbound shipping, payment fees and returns. If you offer free shipping, add your average shipping cost per order to the product cost before you calculate, otherwise the markup will look healthier than it really is.' },
+      { question: 'How do I mark up a price by a percentage?', answer: 'Multiply the cost by 1 plus the markup as a decimal. A product that costs $20 with a 50% markup sells for $20 x 1.5 = $30. With a 150% markup it sells for $20 x 2.5 = $50. To work backwards from a price, subtract the cost, then divide by the cost: ($30 - $20) / $20 = 50% markup.' },
+      { question: 'What is the difference between markup and markdown?', answer: 'Markup is what you add to cost to set the selling price. Markdown is a reduction taken off the selling price, such as a sale discount. They are measured against different numbers, so they do not cancel out. A $20 product marked up 50% sells for $30. A 20% markdown takes it to $24, which leaves a markup of 20%, not 30%.' },
       { question: 'How does markup affect my ad budget?', answer: 'Markup sets your contribution margin, and contribution margin sets the most you can pay in ads per order. A higher markup raises your break-even CPA and lowers your break-even ROAS, which gives your ads more room to find customers. Use the break-even ROAS calculator once your price is set.' }
     ],
     related: ['/tools', '/tools/break-even-roas-calculator', '/tools/profit-margin-calculator', '/tools/break-even-cpa-calculator', '/glossary/shopify-terms', '/ecommerce-ppc-agency'],
