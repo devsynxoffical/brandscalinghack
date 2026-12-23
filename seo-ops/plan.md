@@ -135,3 +135,30 @@ Request indexing for these in Search Console, about 10 a day, money pages first.
 - [[TODO: owner input]] Confirm or remove the "0M+ ad spend managed" figure (about 35 places, including the /meta-ads-agency description).
 - [[TODO: owner input]] Mark generate_lead, whatsapp_click, email_click and book_click as key events in Google Analytics.
 - [[TODO: owner input]] Real links: Clutch, GoodFirms, DesignRush and Sortlist profiles, guest posts, journalist requests. Assets are in docs/backlinks-plan-2026-12. No more links from auto-generated .shop, .store or .xyz sites.
+
+## 9. Not indexed pages by template (requested 23 Dec)
+
+Search Console's own report counts 93 "Discovered or Crawled, not indexed" URLs; that list can only be exported from the Search Console screen. The 63 below are the indexable pages confirmed one by one with URL Inspection on 23 Dec. The other 30 or so in Google's count are expected to be the noindex case studies and old redirected URLs. [[TODO: owner input]] export the list from Search Console (Pages, Not indexed) into seo-ops/data to confirm.
+
+| Template | Discovered, not indexed | Unknown to Google | URLs |
+|---|---|---|---|
+| case-study | 13 | 7 | /cases/dropshipping-case-study-117k-in-one-month, /cases/dropshipping-case-study-80227-in-7-days, /cases/dropshipping-case-study-99576-in-5-days, /cases/dtc-case-study-128k-in-14-days, /cases/dtc-case-study-153163-in-one-month, /cases/dtc-case-study-165k-in-22-days, /cases/dtc-case-study-16k-in-one-day, /cases/dtc-case-study-53387-in-one-day, /cases/dtc-case-study-68510-in-one-day, /cases/high-ticket-case-study-100k-in-23-days, /cases/high-ticket-case-study-40669-in-7-days, /cases/skincare-case-study-1-6m-in-one-year, /cases/skincare-case-study-100k-in-one-month, /cases/118k-first-month-scaling-uk-skincare-brand, /cases/dropshipping-case-study-10809-in-24-hours, /cases/dropshipping-case-study-491798-in-one-month, /cases/drove-54k-7-days-using-manual-bidding-campaigns-jewelry, /cases/dtc-case-study-61960-in-one-day, /cases/dtc-case-study-64000-in-24-days, /cases/fitness-case-study-80k-in-24-hours |
+| blog | 10 | 7 | /blog/ecommerce-profit-margin, /blog/how-much-does-a-dtc-agency-cost, /blog/how-to-scale-a-dtc-brand, /blog/how-to-scale-facebook-ads, /blog/meta-ad-account-restricted, /blog/meta-ads-creative-testing, /blog/meta-ads-learning-phase, /blog/meta-advantage-plus-guide, /blog/scale-ugc-production, /blog/ugc-ads-for-dtc, /blog/black-friday-discount-strategy, /blog/dtc-affiliate-program, /blog/q4-ecommerce-ads-strategy, /blog/questions-to-ask-meta-ads-agency, /blog/retargeting-for-dtc-brands, /blog/shopify-conversion-rate-optimization, /blog/tiktok-shop-vs-shopify |
+| tool | 4 | 7 | /tools/break-even-cpa-calculator, /tools/ctr-calculator, /tools/fba-calculator, /tools/stripe-fee-calculator, /tools/break-even-roas-calculator, /tools/cac-calculator, /tools/cpc-calculator, /tools/etsy-fee-calculator, /tools/ltv-calculator, /tools/mer-calculator, /tools/tiktok-shop-break-even-roas-calculator |
+| core | 3 | 4 | /dropshipping, /google-shopping-ads-agency, /meta-ads-audit, /bfcm-ads-management, /book, /contact, /creative-strategy-agency |
+| industry | 2 | 2 | /for/baby-products, /for/pet-brands, /for/outdoor, /for/subscription-boxes |
+| case-niche | 0 | 2 | /case-studies/fitness-health, /case-studies/supplements-nutrition |
+| comparison | 0 | 1 | /compare/brand-scaling-hacks-alternatives |
+| glossary | 1 | 0 | /glossary/shopify-terms |
+
+## 10. Sitemap and internal link cleanup status (23 Dec)
+
+- Sitemap: 254 URLs, all return 200 and are indexable. It holds 0 noindex URLs and 0 redirected URLs, so the 22 noindex and 6 redirected URLs Search Console reports are not coming from the sitemap.
+- Internal links to redirected URLs: 0.
+- Internal links to noindex URLs: 0 outside the case study hubs (24 fixed on 23 Dec). The /case-studies hub and its 5 category hubs still list the 81 noindex case studies for visitors, by the 5 Nov design. Removing those listings would hide the case studies from visitors, so it waits for the owner's decision.
+
+## 11. Pages asked for on 23 Dec that the 7-day rule holds
+
+- /viral-creatives ("video ad creative scaling", 14.1): last changed 17 Dec, next edit 25 Dec. Top 20, so the title stays; work is direct answer and FAQs.
+- /compare/omnisend-vs-klaviyo (16.3): last changed 20 Dec (title reverted after a drop), next edit 28 Dec: side by side pricing and feature table from the official sites.
+- /glossary/cpg: already merged and redirected on 9 Dec, so it cannot take a noindex tag. The proposal in section 4 (remove the CPG term section) covers it.
