@@ -46,6 +46,15 @@ report positions for tracked keywords, clicks, impressions, CTR and indexed page
 Never link to or from the Vaishali sites. Missing facts are written as [[TODO: owner input]]. The title rule
 below still applies: rewrite titles only for pages below position 20.
 
+Added by the owner on 23 Dec 2026 (the run moves to 10:45 Asia/Karachi from 24 Dec):
+- First step each day: write `seo-ops/daily/YYYY-MM-DD-prompt.md` from fresh Search Console data, plan.md and
+  log.md. Per page: URL, main keyword, current position and impressions, exact changes, checks to pass. Then carry it out.
+- Nothing ships unless the build and every check pass. Deploy the same day, then open every changed page and
+  the homepage on the live site: status 200, right title and canonical, valid schema, no broken links, no
+  console errors, phone and desktop layout fine. If something is wrong, fix it or restore the previous version
+  in the same run and check again. Anything waiting for approval stays unshipped.
+- Report each page as "live and checked" or say exactly what stopped it. Never call a page live without opening it.
+
 ## Each day
 
 1. **Sync.** `git fetch origin main claude/brave-faraday-9xzcl3`, work on branch
