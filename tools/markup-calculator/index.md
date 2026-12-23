@@ -5,7 +5,7 @@ Summary: Free markup calculator. Enter cost and price to get markup, margin and 
 
 [Home](https://www.brandscalinghacks.com/) / [Free Tools](https://www.brandscalinghacks.com/tools) / Free Ecommerce Tool
 
-        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-01
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-23
 
         This markup calculator shows the markup, gross margin and profit on a product from its cost and selling price. It also works the other way: enter the markup you want and it returns the price to charge.
 Markup and margin are often mixed up, and the mix-up is expensive. A 50% markup is only a 33% margin, so a store that prices at "50% on top" and then plans its ad budget as if it keeps half of every sale will lose money. Use markup to set prices and margin to plan spend.
@@ -95,6 +95,12 @@ There is no single good markup. It has to cover product cost, shipping, payment 
 
 ### Should markup include shipping costs?
 Calculate markup on landed product cost, then check that the price also covers outbound shipping, payment fees and returns. If you offer free shipping, add your average shipping cost per order to the product cost before you calculate, otherwise the markup will look healthier than it really is.
+
+### How do I mark up a price by a percentage?
+Multiply the cost by 1 plus the markup as a decimal. A product that costs $20 with a 50% markup sells for $20 x 1.5 = $30. With a 150% markup it sells for $20 x 2.5 = $50. To work backwards from a price, subtract the cost, then divide by the cost: ($30 - $20) / $20 = 50% markup.
+
+### What is the difference between markup and markdown?
+Markup is what you add to cost to set the selling price. Markdown is a reduction taken off the selling price, such as a sale discount. They are measured against different numbers, so they do not cancel out. A $20 product marked up 50% sells for $30. A 20% markdown takes it to $24, which leaves a markup of 20%, not 30%.
 
 ### How does markup affect my ad budget?
 Markup sets your [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis), and contribution margin sets the most you can pay in ads per order. A higher markup raises your break-even CPA and lowers your break-even ROAS, which gives your ads more room to find customers. Use the break-even [ROAS calculator](https://www.brandscalinghacks.com/roas-calculator) once your price is set.
