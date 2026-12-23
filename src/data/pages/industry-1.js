@@ -275,6 +275,18 @@ One supplement brand we work with did $52,000 in 17 days at 4.51x ROAS on $11,58
       {
         question: 'How do you measure supplement marketing beyond ROAS?',
         answer: "We track first-order ROAS, but also subscription take rate, 30 and 60 day retention, customer acquisition cost and blended MER across all channels. A supplement brand can look weak on in-platform ROAS and still be growing profitably if retention is strong, so the reporting has to show both sides of the math."
+      },
+      {
+        question: 'Do you handle conversion rate optimization for supplement stores?',
+        answer: "Yes. Store work is part of the same engagement as the ads. For a supplement store that usually means the product page (mechanism, ingredients, how to take it, reviews), the subscribe-and-save and bundle offer, mobile speed and the cart, because those decide whether the first order lands at break-even. We test changes against conversion rate, average order value and subscription take rate, not conversion rate alone."
+      },
+      {
+        question: 'Can you help launch a new supplement product?',
+        answer: "Yes, for brands that already sell online and have the budget to test. A launch follows the same order as an existing product: claims review against the label first, then several angles and hooks tested in small batches, one clear offer, and a retention flow ready before the first orders arrive. Partner brands typically spend at least $10,000 to $20,000 a month on ads, so a launch with no testing budget is not a fit."
+      },
+      {
+        question: 'Do you work with vitamin and supplement manufacturers?',
+        answer: "We work with manufacturers that sell under their own brand direct to consumers through their own store. Our work is consumer acquisition and retention: Meta and TikTok ads, creative, the Shopify store and email and SMS flows. We do not run wholesale, distributor or private-label lead generation, so a manufacturer looking only for B2B buyers is better served by a B2B agency."
       }
     ],
     related: [
@@ -375,7 +387,7 @@ We also track sell-through by collection, so ad spend can move toward stock that
     ],
     proof: [
       { value: '$59,241', label: 'Revenue at 3.56x ROAS during BFCM', note: "Women's fashion brand, $16,630 spend", href: '/cases/fashion-case-study-59241-bfcm-at-3-56x-roas' },
-      { value: '$12,496', label: 'In one day from $2,210 ad spend', note: 'Fashion apparel brand', href: '/cases/fashion-apparel-brand-cracked-code-2210-ad-spend-turned-into' },
+      { value: '$12,496', label: 'In one day from $2,210 ad spend', note: 'Fashion apparel brand', href: '/case-studies/apparel-fashion' },
       { value: '30 to 50+', label: 'New creatives a month', note: 'Per partner brand, from a 45+ cell hook and angle matrix' }
     ],
     faqs: [

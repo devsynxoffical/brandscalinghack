@@ -462,7 +462,7 @@ Keep creative fresh, because tired ads see CTR fall and CPC rise. Use broad targ
     ],
     proof: [
       { value: '45+', label: 'Cell hook and angle matrix', note: '5 angles x 3 hook styles x 3 formats, used to find high-CTR ads' },
-      { value: '$12,496', label: 'Revenue in one day', note: 'From $2,210 ad spend, fashion apparel brand', href: '/cases/fashion-apparel-brand-cracked-code-2210-ad-spend-turned-into' },
+      { value: '$12,496', label: 'Revenue in one day', note: 'From $2,210 ad spend, fashion apparel brand', href: '/case-studies/apparel-fashion' },
       { value: '4.43x', label: 'ROAS with manual bidding', note: '$54K in 7 days, jewelry brand', href: '/cases/drove-54k-7-days-using-manual-bidding-campaigns-jewelry' },
     ],
     faqs: [
@@ -1020,7 +1020,7 @@ It also helps to keep a simple creative log. For every UGC video, record the cre
     proof: [
       { value: '30-50+', label: 'New ad creatives a month', note: 'Including UGC, for partner brands' },
       { value: '$80,000', label: 'Revenue in 24 hours', note: '862 orders, fitness brand', href: '/cases/fitness-case-study-80k-in-24-hours' },
-      { value: '$12,496', label: 'Revenue in one day', note: 'From $2,210 ad spend, fashion apparel brand', href: '/cases/fashion-apparel-brand-cracked-code-2210-ad-spend-turned-into' },
+      { value: '$12,496', label: 'Revenue in one day', note: 'From $2,210 ad spend, fashion apparel brand', href: '/case-studies/apparel-fashion' },
     ],
     faqs: [
       { question: 'What does UGC stand for?', answer: 'UGC stands for user-generated content. Originally it meant any content created by customers, such as reviews, photos and social posts. In DTC advertising, it now usually refers to videos made by creators, often paid, in a natural phone-filmed style for use in ads on Meta, TikTok and other social platforms.' },

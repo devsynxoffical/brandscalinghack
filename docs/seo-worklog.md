@@ -18,6 +18,12 @@ Every "done" item was deployed to main and checked (build, seo:audit, lint, brow
 
 ## Daily sessions
 
+### 23 Dec 2026
+- New process from the owner's recovery brief: seo-ops folder with plan, logs, sheets and data. Full report in seo-ops/daily/2026-12-23.md.
+- Changed: /for/supplements, /compare/ecomhunt-review, /roas-improvement-agency, /shopify-agency (FAQs with schema, no title or meta change). Cleanup: 24 links to noindex case studies repointed.
+- Index status: 191 of 254 indexable pages indexed, 33 discovered not indexed, 30 unknown to Google.
+- Checks: build, SEO audit, structured data, lint, sweep and layout (15 pages, rotation K=21) all clean. Next rotation K=22.
+
 ### 22 Dec 2026 (scheduled daily run)
 Search Console, 15 to 21 Dec against 8 to 14 Dec: 3,239 impressions against 3,711 (down 13%), 5 clicks against 1. Change log rows 72 and 73.
 - /compare/omnisend-pricing: FAQs "Is there an Omnisend discount?" and "How can I pay for Omnisend?" added. Facts read from omnisend.com/pricing on 22 Dec 2026: 30% off for paying three months upfront ($33.60 in place of $48 at 500 contacts on Standard), cards accepted, billing in USD, Free plan needs no card. Promotion bullet updated to the same check. `updated` set to 2026-12-22. No title or description change.

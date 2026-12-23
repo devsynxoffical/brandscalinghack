@@ -643,7 +643,7 @@ The table compares Koala with two other research tools on facts each published o
     path: '/compare/ecomhunt-review',
     kind: 'comparison',
     published: '2026-12-01',
-    updated: '2026-12-01',
+    updated: '2026-12-23',
     primaryKeyword: 'ecomhunt',
     secondaryKeywords: ['ecomhunt review', 'ecomhunt pricing', 'ecomhunt winning products', 'ecomhunt alternatives', 'is ecomhunt worth it'],
     titleTag: 'Ecomhunt Review: Pricing, Plans and Fit | Brand Scaling',
@@ -751,6 +751,14 @@ Here is how Ecomhunt compares with two other research tools, using what each pub
       }
     ],
     faqs: [
+      {
+        question: 'What plans does Ecomhunt have?',
+        answer: `Ecomhunt has three paid plans: Basic, Pro and Suite. Basic covers 2 years of the winning products database with product data and analytics. Pro adds all Ecomhunt features, a 1-on-1 ecommerce consultant and the Dropshipping Masterclass course of 70 video lessons. Suite adds the highest limits, including tracking for 100 Shopify stores and 500 AliExpress products. Every plan carries the 30-day money-back guarantee.`
+      },
+      {
+        question: 'How much does Ecomhunt cost per year?',
+        answer: `On 23 December 2026 Ecomhunt's pricing page listed yearly billing at $279 for Basic, $468 for Pro and $588 for Suite, which works out to $23, $39 and $49 a month. Those are the same yearly prices it showed on 1 December 2026. The page labels the yearly saving as $69 on Basic, $120 on Pro and $240 on Suite against monthly billing.`
+      },
       {
         question: 'How much is Ecomhunt per month?',
         answer: `On 1 December 2026, Ecomhunt listed Basic at $29, Pro at $49 and Suite at $69 a month on monthly billing. Yearly billing was $279, $468 and $588 a year, which Ecomhunt shows as $23, $39 and $49 a month. Check the Ecomhunt pricing page for current prices before you subscribe.`

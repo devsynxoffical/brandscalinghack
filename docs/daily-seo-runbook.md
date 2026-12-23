@@ -29,6 +29,23 @@ This file is the standing instruction for the scheduled daily run. Read it fully
 - Brand facts: Brand Scaling (Brand Scaling Hacks LLC), founder Gaurav Kapoor, only office 27 W 24th
   Street, Suite 702, New York, NY 10010, info@brandscalinghacks.com, WhatsApp +91 96256 95456.
 
+## SEO recovery process (owner brief, 23 Dec 2026)
+
+The owner's daily recovery brief now sets the order of work. Files live in `seo-ops/`: `plan.md` (approved and
+pending actions), `log.md` (one row per page change with the before position), `pages.csv` and `keywords.csv`,
+`data/` (Search Console exports and index status), `daily/YYYY-MM-DD.md` (the day's report).
+
+Daily order: (1) clean, up to 30 URLs: links to 404, redirect or noindex URLs, sitemap, approved plan.md
+actions; (2) push 3 striking distance pages (position 4 to 30, most impressions, not edited in 7 days): direct
+answer, missing subtopics, table, 4 to 6 FAQs with schema, 3 or more internal links in; (3) one intent fix on a
+DTC agency, Meta ads or Shopify page; (4) one new page only when 1 to 3 are done, the keyword has real volume,
+low difficulty, buyer intent and no existing page, and never a new templated location or industry page;
+(5) llms.txt and schema check; (6) write `seo-ops/daily/<date>.md` and add rows to `seo-ops/log.md`.
+Mondays: refresh `seo-ops/data` from Search Console, rerun `python3 seo-ops/inventory.py` after the build, and
+report positions for tracked keywords, clicks, impressions, CTR and indexed pages against last week.
+Never link to or from the Vaishali sites. Missing facts are written as [[TODO: owner input]]. The title rule
+below still applies: rewrite titles only for pages below position 20.
+
 ## Each day
 
 1. **Sync.** `git fetch origin main claude/brave-faraday-9xzcl3`, work on branch
