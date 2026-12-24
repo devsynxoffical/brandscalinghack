@@ -379,7 +379,7 @@ Choose Shopify if you want to build a brand, plan to run ads or influencer campa
     path: '/compare/shopify-vs-squarespace',
     kind: 'comparison',
     published: '2026-12-01',
-    updated: '2026-12-01',
+    updated: '2026-12-24',
     primaryKeyword: 'shopify vs squarespace',
     secondaryKeywords: ['squarespace vs shopify for ecommerce', 'squarespace or shopify', 'squarespace pricing', 'move from squarespace to shopify'],
     titleTag: 'Shopify vs Squarespace: Cost, Fees and Which to Pick',
@@ -478,6 +478,8 @@ Choose Shopify if selling products is the main job of the site, you plan to grow
     ],
     faqs: [
       { question: 'Is Squarespace cheaper than Shopify?', answer: `On entry price, yes. On 1 December 2026, Squarespace Basic was $25 a month paid monthly and Shopify Basic was $39. But Squarespace Basic added a 2% online store transaction fee, which Core removes at $39 a month. Compare plans at your expected sales volume, including card rates and apps.` },
+      { question: 'How much do Shopify and Squarespace cost per year?', answer: `On annual billing, as listed on both pricing pages on 24 December 2026, Squarespace Basic is $19 a month ($228 a year) and Shopify Basic is $29 a month ($348 a year). One step up, Squarespace Core is $29 a month ($348 a year) and Shopify Grow is $79 a month ($948 a year). Paid monthly, the entry plans are $25 and $39. Card fees and apps come on top of both.` },
+      { question: 'Is Squarespace or Shopify better for a store with only a few products?', answer: `If the site is mostly content, services or a portfolio and sells a handful of products, Squarespace is usually enough and costs less to start. Note that its Basic plan adds a 2% online store transaction fee, which Core removes. If selling products is the main goal, or you plan to run paid ads, Shopify is the better base even with a small catalog, because of its checkout, apps and ad tracking.` },
       { question: 'Does Squarespace charge transaction fees?', answer: `On the plans page we read on 1 December 2026, Squarespace's Basic plan carried a 2% online store transaction fee, while Core, Plus and Advanced showed 0%. Card processing fees through Squarespace Payments apply on every plan. Check Squarespace's pricing page for current terms before you choose.` },
       { question: 'Can Squarespace handle a large product catalog?', answer: `It can list many products, but its tools are lighter than Shopify's for managing large catalogs, variants, bundles and complex discounts, and its extension library is smaller. For a growing catalog that you plan to advertise, Shopify usually saves time as you scale. Test both with your real product data.` },
       { question: 'Is Shopify or Squarespace better for SEO?', answer: `Both handle the basics: editable titles and meta descriptions, clean URLs, mobile pages and SSL. Squarespace is strong for blogs and content pages. Shopify has more SEO apps and structured data options for products. For most stores, content quality and site speed matter more than which of the two you pick.` },

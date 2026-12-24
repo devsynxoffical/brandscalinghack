@@ -275,6 +275,10 @@ The other frequent issue is judging TikTok too early or by the wrong number. A c
     ],
     faqs: [
       {
+        question: 'TikTok Shop vs TikTok ads: what is the difference?',
+        answer: `TikTok ads are paid placements in the feed that send people to your own store, where they check out. TikTok Shop is a storefront inside TikTok: the product is listed there, creators can earn a commission for selling it, and the buyer checks out without leaving the app. Many brands use both, with ads driving traffic to TikTok Shop listings as well as to their Shopify store.`
+      },
+      {
         question: 'Should I start with Meta or TikTok ads for my Shopify store?',
         answer: `Most Shopify brands should start with Meta, because its purchase optimization and tracking are more mature and it reaches a wider age range. Start with TikTok first only if your product is highly visual, your buyers skew younger, and you can produce a steady flow of native creator-style video every week.`,
       },
