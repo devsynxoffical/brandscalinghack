@@ -5,7 +5,7 @@ Summary: Ecommerce agency vs in house media buyer: compare true cost, speed to r
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / Agency vs In-House
 
-        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-30
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-24
 
         The ecommerce agency vs in house question usually comes up at the same moment: ads are working, spend is climbing, and the founder can no longer run the account at night. You can hire a media buyer onto payroll, or you can bring in an agency. Both can work. The wrong choice is the one made on the headline cost alone.
 This page compares the two on the things that decide the outcome: total cost including tools, creative and your own time, how fast each gets to stable results, which skills you actually get, and when a hybrid makes more sense than either.
@@ -162,6 +162,12 @@ Yes, and it is common. Typical setups are an agency setting strategy while an in
 
 ### What should I check before hiring an ecommerce agency?
 Look for published results in brands like yours, a clear process with timelines, who will actually work on your account, how much creative they produce each month, and whether you keep ownership of the ad account and data. Ask how they report on blended results, not only platform ROAS.
+
+### Facebook ads agency or in-house media buyer: which is better?
+For Facebook and Instagram ads the deciding factor is creative volume, not who presses the buttons. One in-house buyer can manage the account but rarely produces enough new ads each week alone, so the role needs a creative budget on top of the salary. An agency includes creative, tracking and strategy in one fee. In the worked example on this page, in-house comes to about $16,750 a month with creative, against $7,000 for an agency at $40,000 monthly spend.
+
+### When should a brand move from an agency to an in-house media buyer?
+When spend is large and stable enough that a percentage fee costs more than a team. In the example above, the same agency fee reaches $18,000 a month at $150,000 in spend, which is where in-house starts to look cheaper. Many brands move in stages: hire the buyer first, keep the agency for creative and strategy, then bring those in as volume justifies it.
 
 ### Should I hire a freelancer instead of an agency or an in-house buyer?
 A freelance media buyer suits brands whose creative, store and tracking already work and who need a skilled person to run campaigns. If growth depends on new creative every week, landing pages and several channels, an agency or a fuller in-house team usually covers more ground.

@@ -79,6 +79,12 @@ The first 7 to 14 days are foundation work: tracking, offer, product page and th
 ### Do you only work with Shopify stores?
 Shopify is the platform most of our clients use and the one our CRO team builds on, but the media buying and creative systems work for any DTC store with a tracked checkout. The requirement is product-market fit and enough margin to scale, not a specific platform.
 
+### What ad spend do you need before hiring a Meta ads agency for ecommerce?
+An agency starts to pay for itself at around $10,000 a month in Meta ad spend. Below that, the fee takes too large a share of the budget and learning the basics yourself is usually cheaper. Above it, the gains from more creative, cleaner tracking and a tested account structure are larger than the fee, and they grow as the budget grows.
+
+### What should an ecommerce brand ask a Meta ads agency before hiring?
+Ask how many new creatives they produce a month, how they set the ROAS target from your margin, who works on the account day to day, what they report beyond platform ROAS, and how the contract ends if results do not come. Ask to see [case studies](https://www.brandscalinghacks.com/case-studies) with spend and revenue shown. Our guide to the [questions to ask a Meta ads agency](https://www.brandscalinghacks.com/blog/questions-to-ask-meta-ads-agency) lists them in full.
+
       
 ## Our Meta ads agency at a glance
 

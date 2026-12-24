@@ -3,7 +3,7 @@
 URL: https://www.brandscalinghacks.com/blog/performance-marketing-agency
 Summary: What a DTC performance marketing agency does: Meta, TikTok and Google ads, creative, CRO and margin-based reporting, plus how to choose one.
 
-By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-16
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-24
 
       Direct Answer: A DTC performance marketing agency runs paid acquisition for brands that sell direct to consumers and is paid to grow revenue, not impressions. More broadly, a performance marketing agency is a growth firm that drives direct, trackable commercial outcomes, such as verified revenue, ROAS, customer acquisition, and qualified leads, rather than abstract vanity metrics like impressions or follower counts. In modern DTC ecommerce, high tier performance agencies combine algorithmic media buying across Meta and TikTok with in house direct response creative production and Shopify conversion rate optimization.
 
@@ -169,6 +169,16 @@ So judge an agency on three things: who makes the ads and how many new ones laun
         
       
         
+## DTC marketing services: what a DTC marketing agency covers
+
+        A DTC marketing agency sells a set of services that only work together. Paid ads bring the visitor, creative earns the click, the store converts it and retention pays for the next order. When you compare agencies, ask which of these they run themselves and which they leave to you.
+
+        
+        
+        DTC marketing serviceWhat it coversSign you need itPaid social (Meta and TikTok ads)Account structure, budgets, bidding, weekly creative testingCPA rises every time you raise the budgetAd creativeHooks, angles, UGC and video edits produced every weekThe same two or three ads have carried the account for monthsGoogle Shopping and searchProduct feed, Shopping and Performance Max, branded and non-branded search splitPeople search for your product type and find competitorsShopify CROProduct pages, offers, bundles, mobile speed, checkoutTraffic is growing but conversion rate and order value are flatEmail and SMS retentionWelcome, abandoned cart and post-purchase flows, campaigns, list growthMost revenue comes from first ordersTracking and reportingPixel and Conversions API, blended MER, new-customer CAC, contribution marginAds Manager and Shopify disagree on what was sold
+        
+      
+        
 ## Hiring Brand Scaling as your DTC performance marketing agency
 
         Brand Scaling is a DTC marketing agency in New York that runs this whole system for ecommerce brands: media buying, ad creative, store conversion and retention under one team. If you are comparing agencies, this is what an engagement includes.
@@ -214,6 +224,12 @@ Live account proof, in-house creative volume of 30 or more new ads a month, will
 
 ### What capabilities should a Google Ads agency have for DTC ecommerce?
 A clean Merchant Center feed, brand and non-brand search separated, Performance Max with first-party audience signals, target ROAS set from your margins, and reporting on blended MER alongside Meta.
+
+### What is a DTC marketing agency?
+A DTC marketing agency grows brands that sell direct to consumers through their own online store. It runs paid ads, ad creative, store conversion and email and SMS as one system, and is judged on orders, customer acquisition cost and margin, not on leads or reach. A DTC performance marketing agency is the same thing with the paid side leading.
+
+### What DTC marketing services does an agency provide?
+The core DTC marketing services are paid social on Meta and TikTok, weekly ad creative, Google Shopping and search, Shopify conversion work, email and SMS retention, and tracking and reporting. Some agencies sell one of these; a full-service DTC agency runs all of them under one team so the ads, the store and the retention flows are planned together.
 
 ### Which Google Ads agencies are best for scaling DTC ecommerce brands?
 The best Google Ads agencies for DTC brands run Shopping and Performance Max from a clean product feed, split branded from non-branded search, and judge results on new-customer revenue and blended MER rather than Google-reported ROAS. Ask for DTC case studies with spend and revenue at your size before choosing one.
