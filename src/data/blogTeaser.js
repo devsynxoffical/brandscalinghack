@@ -7,7 +7,7 @@ export const BLOG_TEASER = [
     "readTime": "14 min read",
     "category": "Strategy & Scaling",
     "publishDate": "2026-10-26",
-    "updatedDate": "2026-12-16"
+    "updatedDate": "2026-12-24"
   },
   {
     "slug": "dtc-brands",

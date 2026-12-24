@@ -5,7 +5,7 @@ export default [
   // 1. Agency vs in-house media buyer
   {
     path: '/compare/agency-vs-in-house-media-buyer',
-    updated: '2026-11-30',
+    updated: '2026-12-24',
     kind: 'comparison',
     primaryKeyword: 'ecommerce agency vs in house',
     titleTag: 'Ecommerce Agency vs In House Media Buyer | Brand Scaling',
@@ -160,6 +160,8 @@ An agency spreads those skills across specialists. As a reference point, Brand S
         question: 'What should I check before hiring an ecommerce agency?',
         answer: `Look for published results in brands like yours, a clear process with timelines, who will actually work on your account, how much creative they produce each month, and whether you keep ownership of the ad account and data. Ask how they report on blended results, not only platform ROAS.`,
       },
+      { question: 'Facebook ads agency or in-house media buyer: which is better?', answer: 'For Facebook and Instagram ads the deciding factor is creative volume, not who presses the buttons. One in-house buyer can manage the account but rarely produces enough new ads each week alone, so the role needs a creative budget on top of the salary. An agency includes creative, tracking and strategy in one fee. In the worked example on this page, in-house comes to about $16,750 a month with creative, against $7,000 for an agency at $40,000 monthly spend.' },
+      { question: 'When should a brand move from an agency to an in-house media buyer?', answer: 'When spend is large and stable enough that a percentage fee costs more than a team. In the example above, the same agency fee reaches $18,000 a month at $150,000 in spend, which is where in-house starts to look cheaper. Many brands move in stages: hire the buyer first, keep the agency for creative and strategy, then bring those in as volume justifies it.' },
       { question: 'Should I hire a freelancer instead of an agency or an in-house buyer?', answer: 'A freelance media buyer suits brands whose creative, store and tracking already work and who need a skilled person to run campaigns. If growth depends on new creative every week, landing pages and several channels, an agency or a fuller in-house team usually covers more ground.' }
     ],
     related: ['/blog/how-much-does-a-dtc-agency-cost', '/blog/performance-marketing-agency', '/compare/brand-scaling-hacks-alternatives', '/meta-ads-agency', '/services', '/case-studies', '/compare/agency-vs-freelancer-media-buyer'],

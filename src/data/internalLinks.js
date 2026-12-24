@@ -10,6 +10,7 @@
 // sites owned by one operator look like a link network. One nofollow link remains on /viral-creatives.
 export const LINK_RULES = [
   // 7 Dec 2026 search services
+  { re: /\bquestions to ask a Meta ads agency\b/i, href: '/blog/questions-to-ask-meta-ads-agency', title: 'Questions to Ask a Meta Ads Agency' },
   { re: /\bSEO experts?\b|\becommerce SEO (agency|services)\b/i, href: '/seo-experts', title: 'SEO Experts for Ecommerce Brands' },
   { re: /\bAEO experts?\b|\banswer engine optimization\b/i, href: '/aeo-experts', title: 'AEO Experts: Answer Engine Optimization' },
   { re: /\bGEO experts?\b|\bgenerative engine optimization\b/i, href: '/geo-experts', title: 'GEO Experts: Generative Engine Optimization' },

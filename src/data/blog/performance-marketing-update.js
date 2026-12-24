@@ -41,6 +41,14 @@ Use five checks before you sign. They apply whether you are hiring for Meta, Tik
 
 const extraFaqs = [
   {
+    question: 'What is a DTC marketing agency?',
+    answer: 'A DTC marketing agency grows brands that sell direct to consumers through their own online store. It runs paid ads, ad creative, store conversion and email and SMS as one system, and is judged on orders, customer acquisition cost and margin, not on leads or reach. A DTC performance marketing agency is the same thing with the paid side leading.'
+  },
+  {
+    question: 'What DTC marketing services does an agency provide?',
+    answer: 'The core DTC marketing services are paid social on Meta and TikTok, weekly ad creative, Google Shopping and search, Shopify conversion work, email and SMS retention, and tracking and reporting. Some agencies sell one of these; a full-service DTC agency runs all of them under one team so the ads, the store and the retention flows are planned together.'
+  },
+  {
     question: 'Which Google Ads agencies are best for scaling DTC ecommerce brands?',
     answer: 'The best Google Ads agencies for DTC brands run Shopping and Performance Max from a clean product feed, split branded from non-branded search, and judge results on new-customer revenue and blended MER rather than Google-reported ROAS. Ask for DTC case studies with spend and revenue at your size before choosing one.'
   },
@@ -69,16 +77,35 @@ The first step is a Brand Growth Audit. It is a call where we look at your ad ac
   bookCta: 'Book a Brand Growth Audit'
 };
 
+// 24 Dec 2026: "dtc marketing agency" (474 impressions, position 31) and "dtc marketing services" (46, 41.9)
+// land here with no section naming the services. Plain service map, no new claims.
+const servicesSection = {
+  id: 'dtc-marketing-services',
+  h2: 'DTC marketing services: what a DTC marketing agency covers',
+  content: `A DTC marketing agency sells a set of services that only work together. Paid ads bring the visitor, creative earns the click, the store converts it and retention pays for the next order. When you compare agencies, ask which of these they run themselves and which they leave to you.`,
+  table: {
+    headers: ['DTC marketing service', 'What it covers', 'Sign you need it'],
+    rows: [
+      ['Paid social (Meta and TikTok ads)', 'Account structure, budgets, bidding, weekly creative testing', 'CPA rises every time you raise the budget'],
+      ['Ad creative', 'Hooks, angles, UGC and video edits produced every week', 'The same two or three ads have carried the account for months'],
+      ['Google Shopping and search', 'Product feed, Shopping and Performance Max, branded and non-branded search split', 'People search for your product type and find competitors'],
+      ['Shopify CRO', 'Product pages, offers, bundles, mobile speed, checkout', 'Traffic is growing but conversion rate and order value are flat'],
+      ['Email and SMS retention', 'Welcome, abandoned cart and post-purchase flows, campaigns, list growth', 'Most revenue comes from first orders'],
+      ['Tracking and reporting', 'Pixel and Conversions API, blended MER, new-customer CAC, contribution margin', 'Ads Manager and Shopify disagree on what was sold']
+    ]
+  }
+};
+
 export default (post) => {
   const sections = [...post.sections];
   const at = sections.findIndex((s) => s.id === 'what-is-performance-marketing') + 1;
   sections.splice(at, 0, dtcSection, roasSection, specialistSection);
-  sections.push(workWithUsSection);
+  sections.push(servicesSection, workWithUsSection);
   const toc = [...post.tableOfContents];
   const tAt = toc.findIndex((t) => t.id === 'what-is-performance-marketing') + 1;
   toc.splice(tAt, 0, { id: dtcSection.id, text: 'What is DTC performance marketing?' }, { id: roasSection.id, text: 'What a ROAS improvement agency changes' }, { id: specialistSection.id, text: 'Finding an agency that specializes in DTC' });
   const fAt = toc.findIndex((t) => /frequently asked/i.test(t.text));
-  toc.splice(fAt === -1 ? toc.length : fAt, 0, { id: workWithUsSection.id, text: 'Hiring Brand Scaling' });
+  toc.splice(fAt === -1 ? toc.length : fAt, 0, { id: servicesSection.id, text: 'DTC marketing services' }, { id: workWithUsSection.id, text: 'Hiring Brand Scaling' });
   return {
     sections,
     tableOfContents: toc,
@@ -86,6 +113,6 @@ export default (post) => {
     // 12 Nov: the post now appears at position 23 for "ecommerce performance marketing agency"
     metaDescription: 'What a DTC performance marketing agency does: Meta, TikTok and Google ads, creative, CRO and margin-based reporting, plus how to choose one.',
     secondaryKeywords: [...(post.secondaryKeywords || []), 'ecommerce performance marketing agency', 'dtc performance marketing agency'],
-    updatedDate: '2026-12-16'
+    updatedDate: '2026-12-24'
   };
 };
