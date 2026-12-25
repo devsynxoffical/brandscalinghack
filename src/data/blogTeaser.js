@@ -28,12 +28,12 @@ export const BLOG_TEASER = [
     "updatedDate": "2026-12-25"
   },
   {
-    "slug": "performance-marketing-agency",
-    "title": "DTC Performance Marketing Agency: What It Does and How to Choose One",
-    "metaDescription": "What a DTC performance marketing agency does: Meta, TikTok and Google ads, creative, CRO and margin-based reporting, plus how to choose one.",
-    "readTime": "14 min read",
-    "category": "Strategy & Scaling",
-    "publishDate": "2026-10-26",
-    "updatedDate": "2026-12-24"
+    "slug": "pinterest-ads",
+    "title": "Pinterest Ads for Ecommerce: Objectives, Formats, Costs and Setup",
+    "metaDescription": "Pinterest ads for ecommerce: campaign objectives, ad formats, how bidding and costs work, catalog and tag setup, and when Pinterest beats Meta.",
+    "readTime": "9 min read",
+    "category": "Growth Channels",
+    "publishDate": "2026-12-01",
+    "updatedDate": "2026-12-25"
   }
 ];

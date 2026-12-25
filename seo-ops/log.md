@@ -23,3 +23,6 @@ One row per page change. Older history (rows 1 to 73) is in docs/seo-change-log.
 | 2026-12-25 (owner request: dropped pages) | /blog/aliexpress-dropshipping | 2 FAQs with schema (AliExpress dropshipping software, dropshipping without an app). No title change | aliexpress dropshipping | 56.1 (was 50.8) |
 | 2026-12-25 (owner request: dropped pages) | /blog/ebay-dropshipping | 2 FAQs with schema (eBay policy in short, how not to get banned). No title change | ebay dropshipping | 45.2 |
 | 2026-12-25 (owner request: dropped pages) | /tools | 2 FAQs with schema (ACoS to ROAS, TikTok Shop break-even ROAS). No title change | ecommerce calculators | 40.8 (was 29.6) |
+| 2026-12-25 (evening) | /compare/dropship-io-review | Monthly prices re-read on dropship.io (unchanged); 1 FAQ with schema (price re-check, cost over a year on monthly billing). No title change | dropship io | 30.3 |
+| 2026-12-25 (evening) | /blog/pinterest-ads | 1 FAQ with schema (Pinterest catalog ads). No title change | pinterest ads | 22.9 |
+| 2026-12-25 (evening) | /blog/free-shopify-themes | 1 FAQ with schema (features the free themes include). No title change | free shopify themes | 21.6 |

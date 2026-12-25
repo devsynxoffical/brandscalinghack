@@ -616,7 +616,7 @@ There is also a cost question that applies to every research subscription. A too
     path: '/compare/dropship-io-review',
     kind: 'comparison',
     published: '2026-12-01',
-    updated: '2026-12-01',
+    updated: '2026-12-25',
     primaryKeyword: 'dropship io',
     secondaryKeywords: ['dropship.io review', 'dropship io pricing', 'dropship.io alternatives', 'dropship io sales tracker', 'dropship io ad library'],
     titleTag: 'Dropship IO Review: Features, Pricing and Alternatives',
@@ -726,6 +726,7 @@ Credits are split across many libraries, so heavy use of one tool does not draw 
     ],
     faqs: [
       { question: 'How much does Dropship.io cost?', answer: `On 1 December 2026 Dropship.io listed Basic at $39, Standard at $59 and Premium at $99 a month on monthly billing. Yearly billing worked out at $26, $34 and $49 a month, billed at $312, $408 and $588 a year. Each plan offered a free trial. Check the pricing page for current prices.` },
+      { question: 'Has Dropship.io changed its prices?', answer: `Not on monthly billing. We re-read the Dropship.io pricing page on 25 December 2026 and it still listed Basic at $39, Standard at $59 and Premium at $99 a month, the same as on 1 December. Kept for a full year on monthly billing that is $468, $708 and $1,188, which is why the yearly plans are worth a look once you know you will keep the tool.` },
       { question: 'Is Dropship IO the same as Dropship.io?', answer: `Yes. People often search for "dropship io", but the company and website are Dropship.io. It is a product research suite for online sellers, covering Shopify and TikTok Shop sales estimates, Facebook ad data and TikTok creators. Sign up through dropship.io itself to make sure you get the published plans and trial.` },
       { question: 'Does Dropship.io have a free trial?', answer: `Yes. Dropship.io's pricing page shows a free trial on each plan, and its FAQ says you can cancel at any time from account settings. Your plan stays active until the end of the trial or billing cycle. Use the trial on your own niche to check how useful the sales and ad data is.` },
       { question: 'How accurate is Dropship.io sales data?', answer: `Treat it as an estimate. Outside tools cannot see a store's real orders, refunds or margins, so revenue figures are modelled. They are most useful for comparing stores and spotting trends, such as a product whose sales are rising. Prove a product with your own ad test before you invest in stock or creative.` },

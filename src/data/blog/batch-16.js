@@ -73,7 +73,7 @@ export default [
     primaryKeyword: 'pinterest ads',
     secondaryKeywords: ['how much do pinterest ads cost', 'pinterest ads for shopify', 'pinterest shopping ads', 'pinterest ads vs facebook ads', 'pinterest ad formats'],
     publishDate: '2026-12-01',
-    updatedDate: '2026-12-01',
+    updatedDate: '2026-12-25',
     readTime: '9 min read',
     category: 'Growth Channels',
     relatedLinks: [
@@ -187,6 +187,7 @@ They are a weaker fit for brand-new stores with no proven product, very low-pric
       }
     ],
     faqs: [
+      { question: 'What are Pinterest catalog ads?', answer: 'Catalog ads are Pinterest shopping ads built from your product catalog instead of made one by one. Pinterest\'s help center names four types: standard shopping ads, video shopping ads, personalized collections ads and carousel shopping ads. For a Shopify store, the Pinterest app syncs products as Pins and keeps the catalog updated, so prices and stock in the ads follow the store.' },
       { question: 'Are Pinterest ads worth it for a small store?', answer: 'They can be, if your products are visual and people plan purchases in your category. Pinterest says its ads are available to any business, large or small. Start with a sales campaign on your best products, set a clear target CPA from your margins, and judge results only after enough clicks to be meaningful. If Meta is not yet profitable, fix that first.' },
       { question: 'Is there a minimum budget for Pinterest ads?', answer: 'Pinterest does not publish a single minimum on its advertising page. It says you control how much you spend and can set your own bids or use automatic bidding. Check the budget field in Ads Manager when you set up a campaign, because limits can differ by country and currency and may change over time.' },
       { question: 'Do I need the Pinterest tag to run ads?', answer: 'You can run some campaigns without it, but you should not. Pinterest says the tag lets you track and optimize conversions, measure performance, build audiences and become a verified merchant. It is also required before you add a retail catalog for shopping ads. Install it first and confirm events show in Ads Manager.' },
@@ -612,7 +613,7 @@ It matters less for low-priced, practical products, for stores still testing whi
     primaryKeyword: 'free shopify themes',
     secondaryKeywords: ['best free shopify themes', 'shopify free themes list', 'dawn theme shopify', 'horizon shopify theme', 'free vs paid shopify themes'],
     publishDate: '2026-12-01',
-    updatedDate: '2026-12-01',
+    updatedDate: '2026-12-25',
     readTime: '10 min read',
     category: 'Shopify & CRO',
     relatedLinks: [
@@ -735,6 +736,7 @@ Consider a paid theme or custom work when you need a feature the free themes lac
       }
     ],
     faqs: [
+      { question: 'What features do Shopify\'s free themes include?', answer: 'In the Theme Store feature filter, checked on 1 December 2026, all 24 free themes listed a mega menu and a sticky header, and 23 listed color swatches and swatch filters. A stock counter was on 13 and quick view on 11. So the basics are covered on almost every free theme; check the filter for the less common features before you choose.' },
       { question: 'How many free Shopify themes are there?', answer: 'When we checked the Shopify Theme Store on 1 December 2026, the free filter showed 24 themes, all designed by Shopify. The paid filter showed 1,371. Shopify adds and retires themes over time, so check the Theme Store with the price filter set to free for the current list before you decide.' },
       { question: 'What is the best free Shopify theme?', answer: 'It depends on your catalog and buyers. Horizon is the default for most new stores, Dawn is a clean minimalist option, Sense and Rise suit products that need detailed pages, and Trade is designed for wholesale. Judge any theme on mobile speed, product page clarity and how easily you can update it, not on demo photos.' },
       { question: 'Are free Shopify themes good enough for a serious brand?', answer: 'Yes, for most brands. They are designed and updated by Shopify, and every free theme lists features such as mega menu and sticky header, with color swatches on almost all of them. Conversion depends far more on images, copy, offer and speed. Pay for a theme only when you need a feature the free ones lack.' },
