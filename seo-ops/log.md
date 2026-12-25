@@ -19,3 +19,7 @@ One row per page change. Older history (rows 1 to 73) is in docs/seo-change-log.
 | 2026-12-25 (morning) | /viral-creatives | 2 FAQs with schema (creative testing vs creative scaling, hiring an agency to produce and test creative variations). No title change | video ad creative scaling | 13.2 |
 | 2026-12-25 (morning) | /compare/shopify-vs-etsy | 2 FAQs with schema (fees on a $50 order, orders a month before Shopify costs less), worked from the fees already on the page. No title change | shopify vs etsy | 24.3 for "shopify vs etsy fees & prices" |
 | 2026-12-25 (morning) | /growth | Intent fix: 2 FAQs with schema (what an ecommerce scaling agency is, when a brand is ready to hire one) | ecommerce growth agency | "ecom scaling agency" 26.7 |
+| 2026-12-25 (owner request: dropped pages) | /blog/is-dropshipping-legal | 2 FAQs with schema (branded products, sales tax), from facts already on the page. No title change | is dropshipping legal | 41.5 (was 30.6) |
+| 2026-12-25 (owner request: dropped pages) | /blog/aliexpress-dropshipping | 2 FAQs with schema (AliExpress dropshipping software, dropshipping without an app). No title change | aliexpress dropshipping | 56.1 (was 50.8) |
+| 2026-12-25 (owner request: dropped pages) | /blog/ebay-dropshipping | 2 FAQs with schema (eBay policy in short, how not to get banned). No title change | ebay dropshipping | 45.2 |
+| 2026-12-25 (owner request: dropped pages) | /tools | 2 FAQs with schema (ACoS to ROAS, TikTok Shop break-even ROAS). No title change | ecommerce calculators | 40.8 (was 29.6) |

@@ -89,3 +89,4 @@ The "after" column is filled in only from measured data.
 | 76 | 24 Dec 2026 (morning) | /blog/performance-marketing-agency: DTC marketing services section and 2 FAQs; /compare/agency-vs-in-house-media-buyer: 2 FAQs; /meta-ads-agency: 2 FAQs and link rule to the questions guide | Morning run of the recovery loop | See seo-ops/log.md |
 | 77 | 24 Dec 2026 (evening) | /compare/shopify-vs-squarespace: 2 FAQs, prices re-checked at source; /compare/meta-ads-vs-tiktok-ads: 1 FAQ | Evening run of the recovery loop | See seo-ops/log.md |
 | 78 | 25 Dec 2026 (morning) | /viral-creatives: 2 FAQs; /compare/shopify-vs-etsy: 2 FAQs with a worked fee example; /growth: 2 FAQs | Morning run of the recovery loop | See seo-ops/log.md |
+| 79 | 25 Dec 2026 (owner request) | Pages that dropped: 2 FAQs each on /blog/is-dropshipping-legal, /blog/aliexpress-dropshipping, /blog/ebay-dropshipping and /tools | Owner asked to work on pages whose positions fell | See seo-ops/log.md |

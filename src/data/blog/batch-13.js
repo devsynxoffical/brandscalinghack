@@ -24,7 +24,7 @@ export default [
     primaryKeyword: 'aliexpress dropshipping',
     secondaryKeywords: ['how to dropship from aliexpress', 'aliexpress dropshipping shopify', 'is aliexpress dropshipping worth it', 'aliexpress dropshipping suppliers', 'aliexpress dropshipping app'],
     publishDate: '2026-12-01',
-    updatedDate: '2026-12-01',
+    updatedDate: '2026-12-25',
     readTime: '9 min read',
     category: 'Strategy & Scaling',
     relatedLinks: [
@@ -156,6 +156,8 @@ Proven products can scale. One dropshipping store we manage reached $2.3M in sal
       }
     ],
     faqs: [
+      { question: 'What is AliExpress dropshipping software?', answer: `It is an app that connects AliExpress suppliers to your store. It imports products into Shopify, pushes each order to the supplier and syncs tracking numbers back, which removes the manual copying that causes errors as volume grows. DSers and AutoDS are two apps that list AliExpress support; check their current plans and reviews before installing.` },
+      { question: 'Can you dropship from AliExpress without an app?', answer: `Yes, at low volume. You can place each order on AliExpress by hand and paste the tracking number into your store. It becomes error-prone once you have more than a few orders a day, which is the point where an import and order app is worth adding.` },
       { question: 'Is AliExpress dropshipping legal?', answer: `Dropshipping as a business model is generally legal in the US. The risks are in how you sell: misleading ads, fake delivery promises, counterfeit or unsafe products and trademark use. You are the seller to your customer, so you carry those risks, not AliExpress. This is general information, not legal advice; read our guide on whether dropshipping is legal for more.` },
       { question: 'How long does AliExpress shipping take for dropshipping?', answer: `It depends on the seller, the shipping method and the destination, and it changes over time. We do not quote a figure here because we could not verify AliExpress's current shipping terms on 1 December 2026. Order samples to your own address, time them, and state honest delivery windows on your product page and shipping policy.` },
       { question: 'Can I remove AliExpress branding from packages?', answer: `Sometimes. Some sellers will leave out invoices or promotional inserts if you ask in a message before ordering, but there is no guarantee. If branded packaging, inserts or custom labels matter to your store, a sourcing agent or a supplier with branding services is usually the better route once a product proves it can sell.` },
@@ -172,7 +174,7 @@ Proven products can scale. One dropshipping store we manage reached $2.3M in sal
     primaryKeyword: 'is dropshipping legal',
     secondaryKeywords: ['is dropshipping legal in the us', 'dropshipping legal requirements', 'do you need a business license to dropship', 'is dropshipping allowed on ebay', 'dropshipping laws'],
     publishDate: '2026-12-01',
-    updatedDate: '2026-12-01',
+    updatedDate: '2026-12-25',
     readTime: '9 min read',
     category: 'Strategy & Scaling',
     relatedLinks: [
@@ -281,6 +283,8 @@ Dropshipping vs holding stock is not a legal choice: both models face the same c
       }
     ],
     faqs: [
+      { question: 'Is it legal to dropship branded products?', answer: `Only if you are authorized to sell them and the goods are genuine. Selling counterfeits, putting another brand's name in your listings, or using its photos without permission creates intellectual property risk. The safer route is unbranded or authorized products with your own photos and copy. This is general information, not legal advice.` },
+      { question: 'Do dropshippers have to collect sales tax?', answer: `Dropshipping does not remove tax duties. Not registering the business and not collecting sales tax where it is required are among the common legal risks for a dropshipping store. Where you must collect depends on the states you sell into, so ask a tax professional before you launch. This is general information, not tax advice.` },
       { question: 'Is dropshipping illegal anywhere?', answer: `Dropshipping as a fulfillment method is generally legal in most countries, including the US, UK, Canada and EU members. What is illegal is selling counterfeit or unsafe goods, deceptive advertising, ignoring consumer rights and skipping tax duties. Rules differ by country, so check local consumer and import law. This is general information, not legal advice.` },
       { question: 'Do I need a business license to dropship?', answer: `It depends on where you live and operate. Many US states and cities require a general business license or registration, and most states require a seller's permit if you must collect sales tax. Requirements change, so check with your state and city, or ask an accountant or business attorney. This is general information, not legal or tax advice.` },
       { question: 'Is dropshipping from AliExpress legal?', answer: `Buying from AliExpress sellers and having them ship to your customers is generally legal. The legal risk sits with the products and promises: counterfeit branded goods, unsafe electronics, unproven claims and unrealistic delivery times. You are the seller to your customer, so you are responsible. Vet products carefully and avoid anything branded you are not authorized to sell.` },
@@ -297,7 +301,7 @@ Dropshipping vs holding stock is not a legal choice: both models face the same c
     primaryKeyword: 'ebay dropshipping',
     secondaryKeywords: ['is dropshipping allowed on ebay', 'ebay dropshipping policy', 'how to dropship on ebay', 'ebay dropshipping suppliers', 'ebay vs shopify dropshipping'],
     publishDate: '2026-12-01',
-    updatedDate: '2026-12-01',
+    updatedDate: '2026-12-25',
     readTime: '9 min read',
     category: 'Growth Channels',
     relatedLinks: [
@@ -416,6 +420,8 @@ Some automation tools support eBay. AutoDS, for example, lists eBay tools on its
       }
     ],
     faqs: [
+      { question: 'What is eBay\'s dropshipping policy in short?', answer: `eBay's policy, checked on 1 December 2026, allows dropshipping when you fulfill orders directly from a wholesale supplier. It does not allow listing an item and then buying it from another retailer or marketplace that ships to your buyer. Either way you are responsible for delivery within your stated time frame and for the buyer's satisfaction.` },
+      { question: 'How do you dropship on eBay without getting banned?', answer: `Source only from wholesale suppliers, never from another retailer or marketplace. Set a handling time your supplier can actually meet, upload tracking, and sync stock so sold-out items do not turn into cancellations, because late shipments and cancellations count against your seller standards.` },
       { question: 'Can you get banned for dropshipping on eBay?', answer: `You can face action if you break eBay's dropshipping policy, for example by listing an item and then buying it from another retailer that ships to your buyer. eBay's policy says actions may include removing listings, warnings, restricted activity or account suspension. Poor performance from late or cancelled orders can also lead to selling limits.` },
       { question: 'Can I dropship from Amazon to eBay?', answer: `No. eBay's dropshipping policy, checked on 1 December 2026, says listing an item on eBay and then buying it from another retailer or marketplace that ships directly to your customer is not allowed. Amazon is a retailer and marketplace, so buying there to fill eBay orders falls under that ban. Use a wholesale supplier instead.` },
       { question: 'Can I dropship from AliExpress to eBay?', answer: `eBay's policy allows dropshipping from a wholesale supplier but bans buying from another retailer or marketplace that ships to your buyer. AliExpress is a marketplace, so sourcing eBay orders there carries real policy risk. If you use overseas suppliers, work with one that sells wholesale and offers dropshipping as a service, and read eBay's policy yourself first.` },
