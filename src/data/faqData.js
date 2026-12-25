@@ -178,6 +178,14 @@ export const growthFaqs = [
   {
     question: 'Which channels do you scale?',
     answer: 'Meta, TikTok, Google Shopping, TikTok Shop and Klaviyo email and SMS.'
+  },
+  {
+    question: 'What is an ecommerce scaling agency?',
+    answer: 'An ecommerce scaling agency takes a store that already sells and grows its ad spend without letting profit fall. It runs media buying, ad creative, store conversion and retention together, and reports on blended MER and new-customer CAC so that every budget increase is checked against margin, not platform ROAS alone.'
+  },
+  {
+    question: 'When is a brand ready to hire an ecommerce scaling agency?',
+    answer: 'When the product already sells and ad spend is the limit, not demand. Our partners usually spend $10,000 to $20,000 a month or more on ads. Below that, fixing the offer, the product page and tracking yourself tends to return more than an agency fee. The Brand Growth Audit tells you which stage you are in.'
   }
 ];
 

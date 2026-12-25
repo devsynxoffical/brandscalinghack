@@ -273,7 +273,7 @@ If you are moving between platforms, plan redirects, product data and tracking f
     path: '/compare/shopify-vs-etsy',
     kind: 'comparison',
     published: '2026-12-01',
-    updated: '2026-12-01',
+    updated: '2026-12-25',
     primaryKeyword: 'shopify vs etsy',
     secondaryKeywords: ['etsy vs shopify fees', 'should i sell on etsy or shopify', 'etsy or shopify for small business', 'selling on both etsy and shopify'],
     titleTag: 'Shopify vs Etsy: Fees, Control and Growth | Brand Scaling',
@@ -363,6 +363,8 @@ Choose Shopify if you want to build a brand, plan to run ads or influencer campa
     faqs: [
       { question: 'Is Etsy cheaper than Shopify?', answer: `At low sales volume, usually yes, because Etsy has no required monthly plan. As sales grow, Etsy's 6.5% transaction fee and processing fees add up, while Shopify's plan is mostly fixed. On 1 December 2026, Shopify Basic was $39 a month paid monthly. Run your own numbers at your expected order volume.` },
       { question: 'What are Etsy\'s fees in 2026?', answer: `When we checked Etsy's help center on 1 December 2026, it listed a $0.20 listing fee, a 6.5% transaction fee on the order total, payment processing of 3% + $0.25 for US sellers, and Offsite Ads fees of 15% or 12% capped at $100 per order. Fees vary by country; check Etsy's site.` },
+      { question: 'What are the fees on a $50 order on Etsy vs Shopify?', answer: `Using the US fees listed on this page: on Etsy a $50 order costs a $0.20 listing fee, $3.25 transaction fee (6.5%) and $1.75 payment processing (3% + $0.25), so $5.20 in total, before any Offsite Ads fee. On Shopify Basic the card fee on the same order is $1.75 (2.9% + 30 cents), plus the $39 monthly plan shared across all your orders.` },
+      { question: 'How many orders a month before Shopify costs less than Etsy?', answer: `In the $50 order example, Etsy takes $5.20 an order and Shopify Basic takes $1.75, a gap of $3.45. The $39 monthly plan is covered at 12 orders a month, so from there Shopify's platform fees are lower. This leaves out apps and, above all, the cost of bringing buyers to your own store, which Etsy's marketplace traffic partly covers.` },
       { question: 'Do I own my customers on Etsy?', answer: `Not in the way you do on your own store. Etsy controls the buyer relationship and has rules on how you can contact buyers. On Shopify, customers who opt in join your email and SMS lists, and you can market to them directly. That difference is the main reason brands move to their own store.` },
       { question: 'Can I move my Etsy shop to Shopify?', answer: `Yes. You can export your Etsy listings and import them into Shopify, or use apps that copy products across. Reviews and order history do not move in the same way, so plan how you will build social proof on the new store. Many sellers keep the Etsy shop running during the move.` },
       { question: 'Is Shopify or Etsy better for beginners?', answer: `Etsy is easier for most beginners selling handmade or vintage items, because setup is quick and buyers already visit. Shopify is better if you plan to build a brand and drive your own traffic. Shopify listed a free trial on 1 December 2026, so you can try its admin before paying.` }
