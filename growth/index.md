@@ -44,6 +44,12 @@ The first 14 days fix tracking, offers and landing pages. Weekly creative testin
 ### Which channels do you scale?
 Meta, TikTok, [Google Shopping](https://www.brandscalinghacks.com/google-shopping-ads-agency), [TikTok Shop](https://www.brandscalinghacks.com/tiktok-shop-agency) and [Klaviyo email](https://www.brandscalinghacks.com/klaviyo-agency) and SMS.
 
+### What is an ecommerce scaling agency?
+An ecommerce scaling agency takes a store that already sells and grows its ad spend without letting profit fall. It runs media buying, ad creative, store conversion and retention together, and reports on blended MER and new-customer CAC so that every budget increase is checked against margin, not platform ROAS alone.
+
+### When is a brand ready to hire an ecommerce scaling agency?
+When the product already sells and ad spend is the limit, not demand. Our partners usually spend $10,000 to $20,000 a month or more on ads. Below that, fixing the offer, the product page and tracking yourself tends to return more than an agency fee. The [Brand Growth Audit](https://www.brandscalinghacks.com/book) tells you which stage you are in.
+
       
 ## The ecommerce growth engine at a glance
 

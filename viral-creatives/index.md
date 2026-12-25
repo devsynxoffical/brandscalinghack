@@ -100,6 +100,12 @@ Brand Scaling writes the scripts, briefs and sources creators, edits the videos 
 ### Which metrics show a video creative is ready to scale?
 Look at hook rate (3-second views divided by impressions), hold rate, click-through rate and, above all, cost per purchase against your [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator). An ad with a strong hook but a CPA above target needs a new body or offer; an ad at target CPA after a few days of spend is a candidate for the scaling campaign.
 
+### What is the difference between creative testing and creative scaling?
+Creative testing finds out which hooks, angles and formats sell, on a small budget and with many ads at once. Creative scaling takes the winners from testing, moves them into the main campaign and rebuilds them with new hooks and formats so they keep working as spend rises. Testing without scaling wastes winners; scaling without testing runs out of them.
+
+### Where can I hire an agency to produce and test many ad creative variations?
+Look for an agency that both makes the ads and runs the ad account, so results feed straight back into the next brief. Brand Scaling does this for DTC stores: 30 to 50+ new creatives a month from a 45+ cell hook and angle matrix, tested weekly on Meta and TikTok. It starts with a Brand Growth Audit of your account, store and margins.
+
 ## Guides from the Brand Scaling playbook
 - [UGC Ads for DTC Brands: Formats, Hooks and Scripts That Sell](https://www.brandscalinghacks.com/blog/ugc-ads-for-dtc)
 - [Ad Creative Testing for Meta Ads: A Framework That Finds Winners](https://www.brandscalinghacks.com/blog/meta-ads-creative-testing)

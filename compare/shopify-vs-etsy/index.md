@@ -5,7 +5,7 @@ Summary: Shopify vs Etsy compared with fees from each company's own site: what y
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / Shopify vs Etsy
 
-        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-01
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-25
 
         Shopify and Etsy are not the same kind of product. Etsy is a marketplace: millions of shoppers visit Etsy, and your shop is one of many listings they see. Shopify is software for running your own store: no shoppers come with it, but everything about the store, the customer list and the brand is yours.
 This page compares the two on the things that decide most sellers' choice: fees, traffic, control and how each fits with paid ads. All Shopify and Etsy figures come from each company's own website, checked on 1 December 2026. Etsy's main fees page blocked automated access, so we used the fee articles in Etsy's own help center.
@@ -105,6 +105,12 @@ At low sales volume, usually yes, because Etsy has no required monthly plan. As 
 
 ### What are Etsy's fees in 2026?
 When we checked Etsy's help center on 1 December 2026, it listed a $0.20 listing fee, a 6.5% transaction fee on the order total, payment processing of 3% + $0.25 for US sellers, and Offsite Ads fees of 15% or 12% capped at $100 per order. Fees vary by country; check Etsy's site.
+
+### What are the fees on a $50 order on Etsy vs Shopify?
+Using the US fees listed on this page: on Etsy a $50 order costs a $0.20 listing fee, $3.25 transaction fee (6.5%) and $1.75 payment processing (3% + $0.25), so $5.20 in total, before any Offsite Ads fee. On Shopify Basic the card fee on the same order is $1.75 (2.9% + 30 cents), plus the $39 monthly plan shared across all your orders.
+
+### How many orders a month before Shopify costs less than Etsy?
+In the $50 order example, Etsy takes $5.20 an order and Shopify Basic takes $1.75, a gap of $3.45. The $39 monthly plan is covered at 12 orders a month, so from there Shopify's platform fees are lower. This leaves out apps and, above all, the cost of bringing buyers to your own store, which Etsy's marketplace traffic partly covers.
 
 ### Do I own my customers on Etsy?
 Not in the way you do on your own store. Etsy controls the buyer relationship and has rules on how you can contact buyers. On Shopify, customers who opt in join your [email and SMS](https://www.brandscalinghacks.com/klaviyo-agency) lists, and you can market to them directly. That difference is the main reason brands move to their own store.

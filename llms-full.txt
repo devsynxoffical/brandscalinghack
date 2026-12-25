@@ -2,7 +2,7 @@
 
 Brand Scaling (Brand Scaling Hacks LLC) is a DTC ecommerce performance marketing agency founded by Gaurav Kapoor: Meta and TikTok ads, direct-response creative, Shopify CRO. $50M+ in Meta ad spend managed, 150+ verified case studies, 30+ niches. New York, NY. Serves US, UK, Canada and Australia.
 Short index of every page: https://www.brandscalinghacks.com/llms.txt (industries, locations, glossary and all guides are listed there).
-Last generated: 2026-12-24
+Last generated: 2026-12-25
 
 ---
 
@@ -260,6 +260,12 @@ The first 14 days fix tracking, offers and landing pages. Weekly creative testin
 
 ### Which channels do you scale?
 Meta, TikTok, [Google Shopping](https://www.brandscalinghacks.com/google-shopping-ads-agency), [TikTok Shop](https://www.brandscalinghacks.com/tiktok-shop-agency) and [Klaviyo email](https://www.brandscalinghacks.com/klaviyo-agency) and SMS.
+
+### What is an ecommerce scaling agency?
+An ecommerce scaling agency takes a store that already sells and grows its ad spend without letting profit fall. It runs media buying, ad creative, store conversion and retention together, and reports on blended MER and new-customer CAC so that every budget increase is checked against margin, not platform ROAS alone.
+
+### When is a brand ready to hire an ecommerce scaling agency?
+When the product already sells and ad spend is the limit, not demand. Our partners usually spend $10,000 to $20,000 a month or more on ads. Below that, fixing the offer, the product page and tracking yourself tends to return more than an agency fee. The [Brand Growth Audit](https://www.brandscalinghacks.com/book) tells you which stage you are in.
 
       
 ## The ecommerce growth engine at a glance
@@ -851,6 +857,12 @@ Brand Scaling writes the scripts, briefs and sources creators, edits the videos 
 
 ### Which metrics show a video creative is ready to scale?
 Look at hook rate (3-second views divided by impressions), hold rate, click-through rate and, above all, cost per purchase against your [break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator). An ad with a strong hook but a CPA above target needs a new body or offer; an ad at target CPA after a few days of spend is a candidate for the scaling campaign.
+
+### What is the difference between creative testing and creative scaling?
+Creative testing finds out which hooks, angles and formats sell, on a small budget and with many ads at once. Creative scaling takes the winners from testing, moves them into the main campaign and rebuilds them with new hooks and formats so they keep working as spend rises. Testing without scaling wastes winners; scaling without testing runs out of them.
+
+### Where can I hire an agency to produce and test many ad creative variations?
+Look for an agency that both makes the ads and runs the ad account, so results feed straight back into the next brief. Brand Scaling does this for DTC stores: 30 to 50+ new creatives a month from a 45+ cell hook and angle matrix, tested weekly on Meta and TikTok. It starts with a Brand Growth Audit of your account, store and margins.
 
 ## Guides from the Brand Scaling playbook
 
@@ -8779,7 +8791,7 @@ Summary: Shopify vs Etsy compared with fees from each company's own site: what y
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / Shopify vs Etsy
 
-        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-01
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-25
 
         Shopify and Etsy are not the same kind of product. Etsy is a marketplace: millions of shoppers visit Etsy, and your shop is one of many listings they see. Shopify is software for running your own store: no shoppers come with it, but everything about the store, the customer list and the brand is yours.
 This page compares the two on the things that decide most sellers' choice: fees, traffic, control and how each fits with paid ads. All Shopify and Etsy figures come from each company's own website, checked on 1 December 2026. Etsy's main fees page blocked automated access, so we used the fee articles in Etsy's own help center.
@@ -8879,6 +8891,12 @@ At low sales volume, usually yes, because Etsy has no required monthly plan. As 
 
 ### What are Etsy's fees in 2026?
 When we checked Etsy's help center on 1 December 2026, it listed a $0.20 listing fee, a 6.5% transaction fee on the order total, payment processing of 3% + $0.25 for US sellers, and Offsite Ads fees of 15% or 12% capped at $100 per order. Fees vary by country; check Etsy's site.
+
+### What are the fees on a $50 order on Etsy vs Shopify?
+Using the US fees listed on this page: on Etsy a $50 order costs a $0.20 listing fee, $3.25 transaction fee (6.5%) and $1.75 payment processing (3% + $0.25), so $5.20 in total, before any Offsite Ads fee. On Shopify Basic the card fee on the same order is $1.75 (2.9% + 30 cents), plus the $39 monthly plan shared across all your orders.
+
+### How many orders a month before Shopify costs less than Etsy?
+In the $50 order example, Etsy takes $5.20 an order and Shopify Basic takes $1.75, a gap of $3.45. The $39 monthly plan is covered at 12 orders a month, so from there Shopify's platform fees are lower. This leaves out apps and, above all, the cost of bringing buyers to your own store, which Etsy's marketplace traffic partly covers.
 
 ### Do I own my customers on Etsy?
 Not in the way you do on your own store. Etsy controls the buyer relationship and has rules on how you can contact buyers. On Shopify, customers who opt in join your [email and SMS](https://www.brandscalinghacks.com/klaviyo-agency) lists, and you can market to them directly. That difference is the main reason brands move to their own store.
