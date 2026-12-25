@@ -3,7 +3,7 @@
 URL: https://www.brandscalinghacks.com/blog/free-shopify-themes
 Summary: Free Shopify themes compared: all 24 free themes in the Shopify Theme Store, what each is designed for, their shared features and when to pay instead.
 
-By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-01
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-25
 
       Direct Answer: The Shopify Theme Store listed 24 free themes when we checked on 1 December 2026, all designed by Shopify, including Horizon, Dawn, Spotlight, Sense and Refresh. Most new stores start on Horizon. Free themes cover mega menus, sticky headers and color swatches, so most stores can launch on one and pay only for specific features.
 
@@ -91,6 +91,9 @@ Consider a paid theme or custom work when you need a feature the free themes lac
       
       
 ## Frequently Asked Questions
+
+### What features do Shopify's free themes include?
+In the Theme Store feature filter, checked on 1 December 2026, all 24 free themes listed a mega menu and a sticky header, and 23 listed color swatches and swatch filters. A stock counter was on 13 and quick view on 11. So the basics are covered on almost every free theme; check the filter for the less common features before you choose.
 
 ### How many free Shopify themes are there?
 When we checked the Shopify Theme Store on 1 December 2026, the free filter showed 24 themes, all designed by Shopify. The paid filter showed 1,371. Shopify adds and retires themes over time, so check the Theme Store with the price filter set to free for the current list before you decide.

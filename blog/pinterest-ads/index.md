@@ -3,7 +3,7 @@
 URL: https://www.brandscalinghacks.com/blog/pinterest-ads
 Summary: Pinterest ads for ecommerce: campaign objectives, ad formats, how bidding and costs work, catalog and tag setup, and when Pinterest beats Meta.
 
-By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-01
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-25
 
       Direct Answer: Pinterest ads are paid Pins that reach people while they browse and search for ideas. You choose an objective (awareness, video completion, consideration, leads or sales), pick a format such as image, video, carousel or shopping ads, and set a budget and bid. Pinterest sets no fixed price; you control spend and bids.
 
@@ -102,6 +102,9 @@ They are a weaker fit for brand-new stores with no proven product, very low-pric
       
       
 ## Frequently Asked Questions
+
+### What are Pinterest catalog ads?
+Catalog ads are Pinterest shopping ads built from your product catalog instead of made one by one. Pinterest's help center names four types: standard shopping ads, video shopping ads, personalized collections ads and carousel shopping ads. For a Shopify store, the Pinterest app syncs products as Pins and keeps the catalog updated, so prices and stock in the ads follow the store.
 
 ### Are Pinterest ads worth it for a small store?
 They can be, if your products are visual and people plan purchases in your category. Pinterest says its ads are available to any business, large or small. Start with a sales campaign on your best products, set a clear target CPA from your margins, and judge results only after enough clicks to be meaningful. If Meta is not yet profitable, fix that first.

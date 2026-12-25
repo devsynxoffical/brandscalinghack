@@ -5,7 +5,7 @@ Summary: Dropship IO review: what Dropship.io tracks across Shopify, TikTok Shop
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / Tool review
 
-        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-01
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-25
 
         Brand Scaling has not tested Dropship.io first-hand for this review; it is based on Dropship.io's own website and public documentation as of 1 December 2026. We cover what the tool does, its published plans and limits, who it suits, its weak points and the closest alternatives.
 Dropship.io sits between the store-first and ad-first camps. It tracks Shopify stores and TikTok Shops for sales and revenue, and it has a [Facebook ad library](https://www.brandscalinghacks.com/blog/meta-ads-library) and advertiser tracker built around ad spend and reach. That mix makes it one of the broader research tools in this category.
@@ -112,6 +112,9 @@ Many sellers who find a product through tools like this later turn it into a bra
 
 ### How much does Dropship.io cost?
 On 1 December 2026 Dropship.io listed Basic at $39, Standard at $59 and Premium at $99 a month on monthly billing. Yearly billing worked out at $26, $34 and $49 a month, billed at $312, $408 and $588 a year. Each plan offered a free trial. Check the pricing page for current prices.
+
+### Has Dropship.io changed its prices?
+Not on monthly billing. We re-read the Dropship.io pricing page on 25 December 2026 and it still listed Basic at $39, Standard at $59 and Premium at $99 a month, the same as on 1 December. Kept for a full year on monthly billing that is $468, $708 and $1,188, which is why the yearly plans are worth a look once you know you will keep the tool.
 
 ### Is Dropship IO the same as Dropship.io?
 Yes. People often search for "dropship io", but the company and website are Dropship.io. It is a product research suite for online sellers, covering Shopify and TikTok Shop sales estimates, Facebook ad data and TikTok creators. Sign up through dropship.io itself to make sure you get the published plans and trial.
