@@ -3,7 +3,7 @@
 URL: https://www.brandscalinghacks.com/blog/aliexpress-dropshipping
 Summary: AliExpress dropshipping explained: how orders flow, how to vet suppliers, which apps connect to Shopify and how to price for real margins.
 
-By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-01
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-25
 
       Direct Answer: AliExpress dropshipping means listing AliExpress products in your own store, then buying each item on AliExpress after a customer pays, so the seller ships it straight to your customer. It is cheap to start, but you still own delivery times, product quality and refunds, so vet suppliers, order samples first and price for a real margin.
 
@@ -118,6 +118,12 @@ Proven products can scale. One [dropshipping store](https://www.brandscalinghack
       
       
 ## Frequently Asked Questions
+
+### What is AliExpress dropshipping software?
+It is an app that connects AliExpress suppliers to your store. It imports products into Shopify, pushes each order to the supplier and syncs tracking numbers back, which removes the manual copying that causes errors as volume grows. DSers and AutoDS are two apps that list AliExpress support; check their current plans and reviews before installing.
+
+### Can you dropship from AliExpress without an app?
+Yes, at low volume. You can place each order on AliExpress by hand and paste the tracking number into your store. It becomes error-prone once you have more than a few orders a day, which is the point where an import and order app is worth adding.
 
 ### Is AliExpress dropshipping legal?
 Dropshipping as a business model is generally legal in the US. The risks are in how you sell: misleading ads, fake delivery promises, counterfeit or unsafe products and trademark use. You are the seller to your customer, so you carry those risks, not AliExpress. This is general information, not legal advice; read our guide on whether dropshipping is legal for more.

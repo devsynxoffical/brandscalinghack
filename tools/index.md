@@ -61,11 +61,17 @@ Start with break-even ROAS, because it tells you the lowest return your ads can 
 ### How do I convert ROAS to ACoS?
 Divide 1 by ROAS. A ROAS of 4x is an ACoS of 25%, and a ROAS of 2.5x is an ACoS of 40%. To check whether either is profitable, compare ACoS with your [contribution margin](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) before ads, which is your break-even ACoS. The ROAS to ACoS calculator does all three at once.
 
+### How do I convert ACoS to ROAS?
+Divide 1 by ACoS written as a decimal. An ACoS of 25% is 1 / 0.25, a ROAS of 4x. An ACoS of 40% is a ROAS of 2.5x, and an ACoS of 20% is a ROAS of 5x. The ROAS to ACoS calculator on this page converts in both directions.
+
+### How do I work out break-even ROAS for TikTok Shop?
+[Break-even ROAS](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) is the selling price divided by the profit per order before ads. On [TikTok Shop](https://www.brandscalinghacks.com/tiktok-shop-agency), take the price and subtract product cost, shipping, the referral fee and any affiliate commission to get that profit. The [TikTok Shop break-even ROAS calculator](https://www.brandscalinghacks.com/tools/tiktok-shop-break-even-roas-calculator) does this from your own numbers and shows profit per order.
+
 ### Are these ecommerce calculators free?
 Yes. Every calculator on this page is free, runs in your browser and does not ask for an email. Nothing you type is stored or sent anywhere. They are built from the same formulas we use when we audit an ad account, and each page explains the maths so you can rebuild it in a spreadsheet.
 
 ### Which calculator should I use before scaling Meta ads?
-Use the [break-even ROAS calculator](https://www.brandscalinghacks.com/tools/break-even-roas-calculator) first, then the Meta ads budget calculator. Break-even ROAS tells you the floor your campaigns must stay above, and the budget calculator turns a revenue goal into the daily spend, target CPA and weekly purchases you need. Together they show whether a scaling plan is realistic.
+Use the break-even ROAS calculator first, then the Meta ads budget calculator. Break-even ROAS tells you the floor your campaigns must stay above, and the budget calculator turns a revenue goal into the daily spend, target CPA and weekly purchases you need. Together they show whether a scaling plan is realistic.
 
 ### What is the difference between ROAS and MER?
 ROAS measures revenue attributed to one channel or campaign divided by that channel's ad spend. MER divides total store revenue by total marketing spend across every channel, so it does not depend on attribution. We manage campaigns on ROAS and judge the business on MER, because platform attribution often over or under counts.

@@ -3,7 +3,7 @@
 URL: https://www.brandscalinghacks.com/blog/is-dropshipping-legal
 Summary: Is dropshipping legal? Yes in general, but ads, shipping promises, products and platform rules create risk. A plain-English checklist for US stores.
 
-By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-01
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-25
 
       Direct Answer: Yes, dropshipping is generally legal in the US and most countries. It is a fulfillment method, not a scheme. What creates legal risk is how you run it: misleading ads, delivery promises you cannot keep, unsafe or counterfeit products, using other brands' trademarks, skipping sales tax rules, and breaking marketplace policies. This is general information, not legal advice.
 
@@ -103,6 +103,12 @@ Dropshipping vs holding stock is not a legal choice: both models face the same c
       
       
 ## Frequently Asked Questions
+
+### Is it legal to dropship branded products?
+Only if you are authorized to sell them and the goods are genuine. Selling counterfeits, putting another brand's name in your listings, or using its photos without permission creates intellectual property risk. The safer route is unbranded or authorized products with your own photos and copy. This is general information, not legal advice.
+
+### Do dropshippers have to collect sales tax?
+Dropshipping does not remove tax duties. Not registering the business and not collecting sales tax where it is required are among the common legal risks for a dropshipping store. Where you must collect depends on the states you sell into, so ask a tax professional before you launch. This is general information, not tax advice.
 
 ### Is dropshipping illegal anywhere?
 Dropshipping as a fulfillment method is generally legal in most countries, including the US, UK, Canada and EU members. What is illegal is selling counterfeit or unsafe goods, deceptive advertising, ignoring consumer rights and skipping tax duties. Rules differ by country, so check local consumer and import law. This is general information, not legal advice.

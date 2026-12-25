@@ -121,11 +121,11 @@ A DTC marketing agency grows direct-to-consumer brands that sell online through 
 - [Meta ads vs TikTok ads](https://www.brandscalinghacks.com/compare/meta-ads-vs-tiktok-ads)
 
 ## Latest Ecommerce Scaling Playbooks
-- [DTC Performance Marketing Agency: What It Does and How to Choose One](https://www.brandscalinghacks.com/blog/performance-marketing-agency): What a DTC performance marketing agency does: Meta, TikTok and Google ads, creative, CRO and margin-based reporting, plus how to choose one.
-- [DTC Brands: What They Are, How They Grow and What They Measure](https://www.brandscalinghacks.com/blog/dtc-brands): DTC brand meaning: a company that sells its own products direct to shoppers through its own store. See examples, the numbers they run on and how they grow.
-- [How to Sell on TikTok Shop: Setup to First Sales](https://www.brandscalinghacks.com/blog/tiktok-shop-strategy): How to sell on TikTok Shop: set up listings and pricing, recruit affiliate creators with samples, sell on LIVE and scale with Spark Ads and GMV Max.
 - [AliExpress Dropshipping: How It Works and How to Do It Well](https://www.brandscalinghacks.com/blog/aliexpress-dropshipping): AliExpress dropshipping explained: how orders flow, how to vet suppliers, which apps connect to Shopify and how to price for real margins.
 - [Is Dropshipping Legal? What US Store Owners Should Know](https://www.brandscalinghacks.com/blog/is-dropshipping-legal): Is dropshipping legal? Yes in general, but ads, shipping promises, products and platform rules create risk. A plain-English checklist for US stores.
+- [eBay Dropshipping: What eBay Allows and How to Do It Right](https://www.brandscalinghacks.com/blog/ebay-dropshipping): eBay dropshipping explained from eBay's own policy: what is allowed, what is banned, seller standards, fees and how to set up a compliant store.
+- [DTC Performance Marketing Agency: What It Does and How to Choose One](https://www.brandscalinghacks.com/blog/performance-marketing-agency): What a DTC performance marketing agency does: Meta, TikTok and Google ads, creative, CRO and margin-based reporting, plus how to choose one.
+- [DTC Brands: What They Are, How They Grow and What They Measure](https://www.brandscalinghacks.com/blog/dtc-brands): DTC brand meaning: a company that sells its own products direct to shoppers through its own store. See examples, the numbers they run on and how they grow.
 
 ## Frequently Asked Questions
 
