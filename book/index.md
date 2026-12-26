@@ -5,7 +5,7 @@ Summary: Book a free 1-on-1 Brand Growth Audit with Gaurav Kapoor: we review you
 
 A free video call with Gaurav Kapoor. We review your ad account, creative, store and unit economics before the call, then show you the three biggest levers for profitable growth.
 
-        Choose a time in the booking calendar or message us on WhatsApp +91 96256 95456.
+        Choose a time in the booking calendar or message us on WhatsApp +1 929 706 3144.
 
         
 ## What we review
@@ -45,7 +45,7 @@ It fits DTC ecommerce brands, mostly on Shopify, doing about $20K to $2M+ a mont
 Have your store link ready and, if you can, view access to your Meta or TikTok ad account and Shopify analytics. Know your rough product cost, shipping and average order value. If you do not have numbers to hand, book anyway and bring what you know; we will work out break-even ROAS together.
 
 ### What if none of the times work for me?
-Message us on WhatsApp at +91 96256 95456 and we will find a slot that suits your time zone. We work with brands in the US, UK, Canada and Australia, so early and late calls are normal for us.
+Message us on WhatsApp at +1 929 706 3144 and we will find a slot that suits your time zone. We work with brands in the US, UK, Canada and Australia, so early and late calls are normal for us.
 
         [150+ verified case studies](https://www.brandscalinghacks.com/case-studies) | [Services](https://www.brandscalinghacks.com/services) | [Locations we serve](https://www.brandscalinghacks.com/locations) | [Contact](https://www.brandscalinghacks.com/contact)
 

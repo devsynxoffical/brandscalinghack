@@ -8,7 +8,7 @@ The fastest way to work with us is a Brand Growth Audit: a 1-on-1 review of your
         
 ## Book a Brand Growth Audit
 
-        Pick a time in our booking calendar, or message us on WhatsApp +91 96256 95456.
+        Pick a time in our booking calendar, or message us on WhatsApp +1 929 706 3144.
 
         
 ## Office
