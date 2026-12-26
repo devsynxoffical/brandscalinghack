@@ -5,7 +5,7 @@ Summary: AutoDS pricing as published today: monthly and annual plan prices, prod
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / AutoDS pricing
 
-        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-01
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-21
 
         Brand Scaling has not tested AutoDS first-hand for this review; it is based on AutoDS's own website and public documentation as of 1 December 2026.
 AutoDS is a dropshipping automation platform: it imports products from suppliers into your store, keeps prices and stock in sync, and can place orders for you. Its pricing looks simple at first, but the plan you need depends on how many products you list, and several useful features are paid add-ons. This page sets out every plan and add-on price published on autods.com when we checked on 1 December 2026, explains which plan fits which store, and shows how AutoDS compares with other dropshipping tools. Prices change often, including during sales, so confirm on the AutoDS pricing page before you subscribe.

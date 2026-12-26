@@ -3,7 +3,7 @@
 URL: https://www.brandscalinghacks.com/blog/dtc-brands
 Summary: DTC brand meaning: a company that sells its own products direct to shoppers through its own store. See examples, the numbers they run on and how they grow.
 
-By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-09
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-17
 
       Direct Answer: DTC brands, short for direct to consumer brands, sell their products straight to shoppers through their own online store instead of relying on retailers or marketplaces. They own the customer relationship, the data and the margin, and they grow mainly through paid social ads, their website, and email and SMS to bring customers back.
 

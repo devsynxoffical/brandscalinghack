@@ -3,7 +3,7 @@
 URL: https://www.brandscalinghacks.com/blog/meta-ads-library
 Summary: How to use the free Facebook Ad Library (Meta Ads Library): find long-running competitor ads, turn them into tests, and how one brand hit $376K in 25 days.
 
-By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-10-31
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-15
 
       Direct Answer: The Meta Ads Library is Meta's free, public database of every active ad on Facebook and Instagram. We use it to find competitor ads that have run for 2 weeks or more, because brands only keep paying for ads that make money. We study why those ads work, test our own versions at $20 per ad set, and move the winners into a CBO campaign. That process took a DTC skincare brand to $376,000 in revenue in 25 days.
 

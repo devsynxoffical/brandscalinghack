@@ -3,7 +3,7 @@
 URL: https://www.brandscalinghacks.com/blog/how-to-scale-facebook-ads
 Summary: How to scale Facebook ads: 20 to 30% budget steps, horizontal scaling, Advantage campaign budget, cost caps and the creative volume that keeps CPA stable.
 
-By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-05
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-23
 
       Direct Answer: How to scale Facebook ads profitably: raise budgets on proven campaigns in 20 to 30% steps every few days, expand winners into new audiences, placements and markets, and use cost caps or bid caps to protect CPA. The real lever is creative volume: a steady supply of new winning ads lets budget grow without efficiency collapsing.
 

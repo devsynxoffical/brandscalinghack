@@ -3,7 +3,7 @@
 URL: https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook
 Summary: BFCM ads for 26 to 30 Nov 2026: a last-minute Meta checklist, Black Friday and Cyber Monday budget plan, offers and creative from real client accounts.
 
-By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-22
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-23
 
       Direct Answer: BFCM stands for Black Friday Cyber Monday, the biggest sales weekend in ecommerce. In 2026 it runs from Thanksgiving on Thursday 26 November through Black Friday on 27 November to Cyber Monday on 30 November. For Meta ads, the brands that win build creative and audiences in early November, open early access offers mid month and scale with cost controls during the peak.
 

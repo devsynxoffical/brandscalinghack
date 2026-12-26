@@ -4333,7 +4333,7 @@ Summary: Meta ads vs TikTok ads for ecommerce: audience, creative style, buying 
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / Meta vs TikTok
 
-        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-05
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-24
 
         Choosing between Meta ads vs [TikTok ads](https://www.brandscalinghacks.com/tiktok-ads-agency) for ecommerce is less about which platform is better and more about which one suits your product, your creative capacity and your stage. Both sell physical products every day. They just do it in different ways.
 Below we compare the two on audience, creative style, buying intent, tracking, [TikTok Shop](https://www.brandscalinghacks.com/tiktok-shop-agency) and budget, then give a practical order for starting each and a way to split spend once both are running.
@@ -7260,7 +7260,7 @@ Summary: Omnisend vs Klaviyo compared on published pricing, features, send limit
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / Omnisend vs Klaviyo
 
-        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-01
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-15
 
         Omnisend and [Klaviyo](https://www.brandscalinghacks.com/klaviyo-agency) are both email and SMS platforms built for online stores, and both connect to Shopify. They differ in price, depth and how much of the customer relationship they try to cover. This page compares them on what each company published on its own website, checked on 1 December 2026.
 A note on bias: Brand Scaling runs Klaviyo email and SMS for our DTC clients. We have not run Omnisend accounts first-hand, so the Omnisend side of this comparison is based on Omnisend's own website and public documentation as of 1 December 2026. We have tried to be fair to both. Plenty of stores do well on Omnisend.
@@ -7872,7 +7872,7 @@ Summary: AutoDS pricing as published today: monthly and annual plan prices, prod
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / AutoDS pricing
 
-        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-01
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-21
 
         Brand Scaling has not tested AutoDS first-hand for this review; it is based on AutoDS's own website and public documentation as of 1 December 2026.
 AutoDS is a dropshipping automation platform: it imports products from suppliers into your store, keeps prices and stock in sync, and can place orders for you. Its pricing looks simple at first, but the plan you need depends on how many products you list, and several useful features are paid add-ons. This page sets out every plan and add-on price published on autods.com when we checked on 1 December 2026, explains which plan fits which store, and shows how AutoDS compares with other dropshipping tools. Prices change often, including during sales, so confirm on the AutoDS pricing page before you subscribe.
@@ -10649,7 +10649,7 @@ It plans around orders and margin instead of leads: creative testing every week,
 URL: https://www.brandscalinghacks.com/blog/meta-ads-library
 Summary: How to use the free Facebook Ad Library (Meta Ads Library): find long-running competitor ads, turn them into tests, and how one brand hit $376K in 25 days.
 
-By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-10-31
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-15
 
       Direct Answer: The Meta Ads Library is Meta's free, public database of every active ad on Facebook and Instagram. We use it to find competitor ads that have run for 2 weeks or more, because brands only keep paying for ads that make money. We study why those ads work, test our own versions at $20 per ad set, and move the winners into a CBO campaign. That process took a DTC skincare brand to $376,000 in revenue in 25 days.
 
@@ -11086,7 +11086,7 @@ Agencies make most sense once you have product-market fit and enough budget to t
 URL: https://www.brandscalinghacks.com/blog/how-to-scale-facebook-ads
 Summary: How to scale Facebook ads: 20 to 30% budget steps, horizontal scaling, Advantage campaign budget, cost caps and the creative volume that keeps CPA stable.
 
-By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-05
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-23
 
       Direct Answer: How to scale Facebook ads profitably: raise budgets on proven campaigns in 20 to 30% steps every few days, expand winners into new audiences, placements and markets, and use cost caps or bid caps to protect CPA. The real lever is creative volume: a steady supply of new winning ads lets budget grow without efficiency collapsing.
 
@@ -13018,7 +13018,7 @@ Yes. TikTok's help center says orders for the selected products during a Product
 URL: https://www.brandscalinghacks.com/blog/what-is-dtc-marketing
 Summary: What DTC marketing is, how it differs from retail, the channels and numbers that matter, and when a DTC brand should hire a DTC marketing agency.
 
-By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-29
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-21
 
       Direct Answer: DTC marketing (direct-to-consumer marketing) is how a brand sells its own products straight to customers, usually through its own online store, instead of through retailers or wholesalers. It combines paid ads on Meta, TikTok and Google, ad creative, a store that converts, and email and SMS that bring customers back. Because the brand owns the customer relationship and the data, DTC marketing is judged on profit per customer: new-customer CAC, contribution margin and lifetime value.
 
