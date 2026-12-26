@@ -93,4 +93,4 @@ The "after" column is filled in only from measured data.
 | 80 | 25 Dec 2026 (evening) | 1 FAQ each on /compare/dropship-io-review (prices re-checked), /blog/pinterest-ads and /blog/free-shopify-themes | Evening run of the recovery loop | See seo-ops/log.md |
 | 81 | 26 Dec 2026 (morning) | /cro-agency: 2 FAQs; /tiktok-shop-agency: 2 FAQs; /blog/facebook-ads-for-shopify: 1 FAQ | Morning run of the recovery loop | See seo-ops/log.md |
 | 82 | 26 Dec 2026 | WhatsApp number changed sitewide to +1 929 706 3144 (buttons, book and contact text, FAQ, llms.txt, schema telephone) | Owner request | Was +91 96256 95456 |
-| 83 | 26 Dec 2026 (evening) | Homepage: 6 text links to pages Google has not read; sitemap lastmod corrected on 15 URLs | Indexing fixes passed on by the owner | See seo-ops/log.md |
+| 83 | 26 Dec 2026 (evening) | Most searched menu (homepage HTML and sitewide navigation): 6 text links to pages Google has not read; sitemap lastmod corrected on 15 URLs | Indexing fixes passed on by the owner | See seo-ops/log.md |
