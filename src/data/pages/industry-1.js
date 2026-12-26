@@ -151,6 +151,7 @@ Foundation (days 1 to 14) fixes Conversions API tracking, the offer and the prod
   },
   {
     path: '/for/supplements',
+    updated: '2026-12-23',
     kind: 'industry',
     primaryKeyword: 'supplement marketing agency',
     secondaryKeywords: ['supplement brand marketing agency'],

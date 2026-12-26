@@ -298,7 +298,7 @@ When a store has a proven product and wants to scale it with paid ads, our drops
   }
 ];
 
-const HUB_UPDATED = { '/benchmarks': '2026-11-09', '/tools': '2026-12-01', '/dropshipping': '2026-12-01', '/locations': '2026-12-11', '/services': '2026-12-09', '/glossary': '2026-12-09' };
+const HUB_UPDATED = { '/benchmarks': '2026-11-09', '/tools': '2026-12-25', '/dropshipping': '2026-12-01', '/locations': '2026-12-11', '/services': '2026-12-09', '/glossary': '2026-12-09' };
 
 // Cards for the /dropshipping hub: dropshipping guides (blog) and tool review pages
 const DROPSHIP_GUIDES = [

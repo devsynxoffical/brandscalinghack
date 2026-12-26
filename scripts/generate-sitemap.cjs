@@ -10,15 +10,15 @@ const sitemapPath = path.join(__dirname, '..', 'public', 'sitemap.xml');
 // lastmod = the date the page content last materially changed. Bump by hand when
 // a page is rewritten; do not bump every build (Google ignores fake freshness).
 const staticRoutes = [
-  { loc: '/', lastmod: '2026-11-06', changefreq: 'weekly', priority: '1.0' },
-  { loc: '/meta-ads-agency', lastmod: '2026-11-12', changefreq: 'weekly', priority: '0.9' },
+  { loc: '/', lastmod: '2026-12-26', changefreq: 'weekly', priority: '1.0' },
+  { loc: '/meta-ads-agency', lastmod: '2026-12-24', changefreq: 'weekly', priority: '0.9' },
   { loc: '/tiktok-ads-agency', lastmod: '2026-11-12', changefreq: 'weekly', priority: '0.9' },
-  { loc: '/services', lastmod: '2026-11-12', changefreq: 'monthly', priority: '0.8' },
+  { loc: '/services', lastmod: '2026-12-09', changefreq: 'monthly', priority: '0.8' },
   { loc: '/book', lastmod: '2026-11-06', changefreq: 'monthly', priority: '0.9' },
   { loc: '/contact', lastmod: '2026-11-06', changefreq: 'yearly', priority: '0.6' },
-  { loc: '/growth', lastmod: '2026-11-10', changefreq: 'monthly', priority: '0.9' },
-  { loc: '/shopify-agency', lastmod: '2026-11-11', changefreq: 'weekly', priority: '0.9' },
-  { loc: '/viral-creatives', lastmod: '2026-11-05', changefreq: 'weekly', priority: '0.8' },
+  { loc: '/growth', lastmod: '2026-12-25', changefreq: 'monthly', priority: '0.9' },
+  { loc: '/shopify-agency', lastmod: '2026-12-23', changefreq: 'weekly', priority: '0.9' },
+  { loc: '/viral-creatives', lastmod: '2026-12-25', changefreq: 'weekly', priority: '0.8' },
   { loc: '/case-studies', lastmod: '2026-11-02', changefreq: 'weekly', priority: '0.9' },
   { loc: '/roas-calculator', lastmod: '2026-11-11', changefreq: 'monthly', priority: '0.8' },
   { loc: '/about', lastmod: '2026-11-09', changefreq: 'monthly', priority: '0.7' },

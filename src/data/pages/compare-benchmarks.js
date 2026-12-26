@@ -174,6 +174,7 @@ An agency spreads those skills across specialists. As a reference point, Brand S
   // 2. Meta ads vs TikTok ads
   {
     path: '/compare/meta-ads-vs-tiktok-ads',
+    updated: '2026-12-24',
     kind: 'comparison',
     primaryKeyword: 'meta ads vs tiktok ads for ecommerce',
     titleTag: 'Meta Ads vs TikTok Ads for Ecommerce | Brand Scaling',

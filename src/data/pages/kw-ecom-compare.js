@@ -207,7 +207,7 @@ How it fits a DTC ad workflow: paid social brings new visitors, and email and SM
     path: '/compare/omnisend-vs-klaviyo',
     kind: 'comparison',
     published: '2026-12-01',
-    updated: '2026-12-01',
+    updated: '2026-12-15',
     primaryKeyword: 'omnisend vs klaviyo',
     secondaryKeywords: [
       'klaviyo vs omnisend',

@@ -22,7 +22,7 @@ export default [
     primaryKeyword: 'dtc brands',
     secondaryKeywords: ['what is a dtc brand', 'dtc brand examples', 'direct to consumer brands', 'how dtc brands grow', 'dtc brand marketing', 'dtc vs retail'],
     publishDate: '2026-12-09',
-    updatedDate: '2026-12-09',
+    updatedDate: '2026-12-17',
     readTime: '8 min read',
     category: 'Strategy & Scaling',
     relatedLinks: [

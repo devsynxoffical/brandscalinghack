@@ -188,7 +188,7 @@ Whoever you talk to, ask for the quote in writing with the scope attached: chann
     primaryKeyword: 'how to scale facebook ads',
     secondaryKeywords: ['scaling facebook ads', 'vertical vs horizontal scaling', 'facebook ads cost cap', 'scale meta ads budget'],
     publishDate: '2026-11-05',
-    updatedDate: '2026-11-05',
+    updatedDate: '2026-11-23',
     readTime: '8 min read',
     category: 'Meta Ads',
     relatedLinks: [

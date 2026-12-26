@@ -173,7 +173,7 @@ As a Meta ads agency and DTC marketing agency, we report every account on Shopif
     path: '/compare/autods-pricing',
     kind: 'comparison',
     published: '2026-12-01',
-    updated: '2026-12-01',
+    updated: '2026-12-21',
     primaryKeyword: 'autods pricing',
     secondaryKeywords: ['autods plans', 'autods cost', 'autods free trial', 'autods add-ons', 'is autods worth it', 'autods alternatives'],
     titleTag: 'AutoDS Pricing: Plans, Add-ons and Trial | Brand Scaling',

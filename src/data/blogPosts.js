@@ -31,7 +31,7 @@ const corePosts = [
     primaryKeyword: 'bfcm',
     secondaryKeywords: ['bfcm ad strategy', 'bfcm ads', 'black friday ads', 'what is bfcm in marketing', 'bfcm dates 2026', 'best bfcm ads'],
     publishDate: '2026-10-22',
-    updatedDate: '2026-11-22',
+    updatedDate: '2026-11-23',
     readTime: "16 min read",
     relatedLinks: [
       { href: '/bfcm-ads-management', title: 'BFCM Ads Management', text: 'Hand the Black Friday and Cyber Monday account to us: structure, creative and daily budget checks.' },
@@ -881,7 +881,7 @@ First Time vs. Returning Customer Split: Ensuring that paid acquisition fuels su
     primaryKeyword: 'facebook ad library',
     secondaryKeywords: ['meta ads library', 'facebook ads library', 'how to find winning ads', 'meta ads case study', 'scale meta ads', 'cbo campaign', 'how to use meta ads library', 'is meta ads library free', 'meta ad library search by id'],
     publishDate: '2026-10-30',
-    updatedDate: '2026-10-31',
+    updatedDate: '2026-12-15',
     readTime: '16 min read',
     relatedLinks: [
       { href: '/meta-ads-agency', title: 'Meta Ads Agency for Ecommerce', text: 'Have us run this research, testing and CBO scaling for your brand.' },

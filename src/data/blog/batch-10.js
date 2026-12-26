@@ -24,7 +24,7 @@ export default [
     primaryKeyword: 'dtc marketing',
     secondaryKeywords: ['what is dtc marketing', 'direct to consumer marketing', 'dtc marketing strategy', 'dtc marketing agency', 'd2c marketing'],
     publishDate: '2026-11-29',
-    updatedDate: '2026-11-29',
+    updatedDate: '2026-12-21',
     readTime: '10 min read',
     category: 'Strategy & Scaling',
     relatedLinks: [
