@@ -3,7 +3,7 @@
 URL: https://www.brandscalinghacks.com/blog/facebook-ads-for-shopify
 Summary: Facebook ads for Shopify, set up right: connect the Facebook and Instagram app, pixel and Conversions API, first campaign, budget and creative plan.
 
-By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-02
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-26
 
       Direct Answer: To run Facebook ads for a Shopify store in 2026, connect Shopify's Facebook and Instagram app to your Meta Business account, turn on the pixel and Conversions API with maximum data sharing, verify your domain, then launch one Advantage+ sales campaign with 5 to 10 different creatives. Start with a daily budget you can hold for 7 days without touching it, and judge results on cost per purchase, not clicks.
 
@@ -144,6 +144,9 @@ For a fashion [apparel brand](https://www.brandscalinghacks.com/case-studies/app
       
       
 ## Frequently Asked Questions
+
+### How do Facebook dynamic product ads work with Shopify?
+They are built from your product catalog instead of made one by one. Shopify's Facebook and Instagram app syncs the catalog to Meta, and once the products show as approved you can run Advantage+ catalog ads, which show each shopper products from the catalog, and dynamic retargeting to people who viewed or added to cart. Check the sync before you launch.
 
 ### How do I connect Facebook ads to Shopify?
 Install the Facebook and Instagram app in Shopify, connect your Meta Business account, ad account, page and pixel, and set data sharing to maximum so the Conversions API sends purchase events from Shopify's servers.

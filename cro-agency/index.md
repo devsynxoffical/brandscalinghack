@@ -5,7 +5,7 @@ Summary: Ecommerce CRO agency for Shopify brands: research-led tests on product 
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / Ecommerce CRO Agency
 
-        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-30
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-26
 
         Brand Scaling is an ecommerce CRO agency for Shopify brands whose traffic mostly comes from paid social. When you pay for every click, conversion rate and order value decide how much you can afford to spend on ads. A store that converts at 3% instead of 2% can pay half as much again per click and keep the same margin.
 Our CRO work is built around the ads. We look at which angle a visitor saw on Meta or TikTok, then make sure the page they land on continues that story, loads fast on a phone and makes the offer obvious. For store builds and rebuilds, see our Shopify growth work at /shopify-agency. This page is about the ongoing testing and optimisation programme.
@@ -162,6 +162,12 @@ If you spend heavily on ads, yes. Every lift in conversion rate lowers your cost
 
 ### Do you do CRO for Shopify stores?
 Yes. Most of our CRO work is on Shopify and [Shopify Plus](https://www.brandscalinghacks.com/shopify-plus-agency).
+
+### What does a Shopify CRO agency test first?
+The pages paid traffic lands on. Typical first tests are the first screen of the product page, a bundle or quantity break against a single-unit discount, reviews and proof moved higher, heavy apps removed from top landing pages, and shipping cost shown before checkout. The order comes from research on your store, not from a template.
+
+### How do I choose an ecommerce CRO agency?
+Ask what research they do before changing anything, how they pick and rank tests, and how long each test runs. A good agency works from analytics, heatmaps and customer questions, tests one change at a time and reports conversion rate and order value, not design opinions. Ask for a real store result with the numbers shown.
 
         
 ## Related

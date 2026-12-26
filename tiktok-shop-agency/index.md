@@ -5,7 +5,7 @@ Summary: TikTok Shop agency for DTC brands in the USA. Creator outreach, 30 to 5
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / TikTok Shop Agency
 
-        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-30
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-26
 
         Brand Scaling works as a TikTok Shop agency for [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) that already sell on Shopify and want a second checkout inside the TikTok app. That means building the shop, writing listings that convert from a short video, recruiting affiliate creators who post about your product, running LIVE sessions, and putting ad budget behind the videos that already sell.
 This page covers the shop itself. If you want TikTok in-feed ads that send traffic to your own website, that is a different job, covered on our [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency) page at /tiktok-ads-agency. Many brands end up running both, but the setup, the metrics and the weekly work are not the same, so it helps to decide which problem you are solving first.
@@ -146,6 +146,12 @@ We run outreach and sample batches to affiliate creators who already sell in you
 
 ### Do you work with US TikTok Shops?
 Yes. Most of our TikTok Shop work is for US brands.
+
+### How do I choose the best TikTok Shop agency for a DTC brand?
+Pick the one that models your profit per order before building anything. Ask how they find and brief affiliate creators, how many new creatives they make a month, how they run GMV Max and Spark Ads, and whether they report profit after creator commissions and platform fees or only GMV. Ask to see real shop results.
+
+### Do I need a TikTok Shop agency or a TikTok ads agency?
+It depends on where the sale should happen. TikTok Shop lets people buy inside the app and suits visual, demo-friendly products under about $60. TikTok ads send people to your own store and often suit higher-ticket products better. Many DTC brands run both, which is why we manage the shop and the ads from one team.
 
         
 ## Related

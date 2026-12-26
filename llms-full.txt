@@ -2,7 +2,7 @@
 
 Brand Scaling (Brand Scaling Hacks LLC) is a DTC ecommerce performance marketing agency founded by Gaurav Kapoor: Meta and TikTok ads, direct-response creative, Shopify CRO. $50M+ in Meta ad spend managed, 150+ verified case studies, 30+ niches. New York, NY. Serves US, UK, Canada and Australia.
 Short index of every page: https://www.brandscalinghacks.com/llms.txt (industries, locations, glossary and all guides are listed there).
-Last generated: 2026-12-25
+Last generated: 2026-12-26
 
 ---
 
@@ -104,11 +104,11 @@ A DTC marketing agency grows direct-to-consumer brands that sell online through 
 ## Most searched
 
 ## Latest Ecommerce Scaling Playbooks
+- [Facebook Ads for Shopify: The 2026 Setup](https://www.brandscalinghacks.com/blog/facebook-ads-for-shopify): Facebook ads for Shopify, set up right: connect the Facebook and Instagram app, pixel and Conversions API, first campaign, budget and creative plan.
 - [AliExpress Dropshipping: How It Works and How to Do It Well](https://www.brandscalinghacks.com/blog/aliexpress-dropshipping): AliExpress dropshipping explained: how orders flow, how to vet suppliers, which apps connect to Shopify and how to price for real margins.
 - [Is Dropshipping Legal? What US Store Owners Should Know](https://www.brandscalinghacks.com/blog/is-dropshipping-legal): Is dropshipping legal? Yes in general, but ads, shipping promises, products and platform rules create risk. A plain-English checklist for US stores.
 - [eBay Dropshipping: What eBay Allows and How to Do It Right](https://www.brandscalinghacks.com/blog/ebay-dropshipping): eBay dropshipping explained from eBay's own policy: what is allowed, what is banned, seller standards, fees and how to set up a compliant store.
 - [Pinterest Ads for Ecommerce: Objectives, Formats, Costs and Setup](https://www.brandscalinghacks.com/blog/pinterest-ads): Pinterest ads for ecommerce: campaign objectives, ad formats, how bidding and costs work, catalog and tag setup, and when Pinterest beats Meta.
-- [Free Shopify Themes: Every Free Theme in the Theme Store and How to Choose](https://www.brandscalinghacks.com/blog/free-shopify-themes): Free Shopify themes compared: all 24 free themes in the Shopify Theme Store, what each is designed for, their shared features and when to pay instead.
 
 ## Frequently Asked Questions
 
@@ -1541,7 +1541,7 @@ Summary: TikTok Shop agency for DTC brands in the USA. Creator outreach, 30 to 5
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / TikTok Shop Agency
 
-        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-30
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-26
 
         Brand Scaling works as a TikTok Shop agency for [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) that already sell on Shopify and want a second checkout inside the TikTok app. That means building the shop, writing listings that convert from a short video, recruiting affiliate creators who post about your product, running LIVE sessions, and putting ad budget behind the videos that already sell.
 This page covers the shop itself. If you want TikTok in-feed ads that send traffic to your own website, that is a different job, covered on our [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency) page at /tiktok-ads-agency. Many brands end up running both, but the setup, the metrics and the weekly work are not the same, so it helps to decide which problem you are solving first.
@@ -1682,6 +1682,12 @@ We run outreach and sample batches to affiliate creators who already sell in you
 
 ### Do you work with US TikTok Shops?
 Yes. Most of our TikTok Shop work is for US brands.
+
+### How do I choose the best TikTok Shop agency for a DTC brand?
+Pick the one that models your profit per order before building anything. Ask how they find and brief affiliate creators, how many new creatives they make a month, how they run GMV Max and Spark Ads, and whether they report profit after creator commissions and platform fees or only GMV. Ask to see real shop results.
+
+### Do I need a TikTok Shop agency or a TikTok ads agency?
+It depends on where the sale should happen. TikTok Shop lets people buy inside the app and suits visual, demo-friendly products under about $60. TikTok ads send people to your own store and often suit higher-ticket products better. Many DTC brands run both, which is why we manage the shop and the ads from one team.
 
         
 ## Related
@@ -1911,7 +1917,7 @@ Summary: Ecommerce CRO agency for Shopify brands: research-led tests on product 
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / Ecommerce CRO Agency
 
-        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-11-30
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-26
 
         Brand Scaling is an ecommerce CRO agency for Shopify brands whose traffic mostly comes from paid social. When you pay for every click, conversion rate and order value decide how much you can afford to spend on ads. A store that converts at 3% instead of 2% can pay half as much again per click and keep the same margin.
 Our CRO work is built around the ads. We look at which angle a visitor saw on Meta or TikTok, then make sure the page they land on continues that story, loads fast on a phone and makes the offer obvious. For store builds and rebuilds, see our Shopify growth work at /shopify-agency. This page is about the ongoing testing and optimisation programme.
@@ -2068,6 +2074,12 @@ If you spend heavily on ads, yes. Every lift in conversion rate lowers your cost
 
 ### Do you do CRO for Shopify stores?
 Yes. Most of our CRO work is on Shopify and [Shopify Plus](https://www.brandscalinghacks.com/shopify-plus-agency).
+
+### What does a Shopify CRO agency test first?
+The pages paid traffic lands on. Typical first tests are the first screen of the product page, a bundle or quantity break against a single-unit discount, reviews and proof moved higher, heavy apps removed from top landing pages, and shipping cost shown before checkout. The order comes from research on your store, not from a template.
+
+### How do I choose an ecommerce CRO agency?
+Ask what research they do before changing anything, how they pick and rank tests, and how long each test runs. A good agency works from analytics, heatmaps and customer questions, tests one change at a time and reports conversion rate and order value, not design opinions. Ask for a real store result with the numbers shown.
 
         
 ## Related
