@@ -92,3 +92,4 @@ The "after" column is filled in only from measured data.
 | 79 | 25 Dec 2026 (owner request) | Pages that dropped: 2 FAQs each on /blog/is-dropshipping-legal, /blog/aliexpress-dropshipping, /blog/ebay-dropshipping and /tools | Owner asked to work on pages whose positions fell | See seo-ops/log.md |
 | 80 | 25 Dec 2026 (evening) | 1 FAQ each on /compare/dropship-io-review (prices re-checked), /blog/pinterest-ads and /blog/free-shopify-themes | Evening run of the recovery loop | See seo-ops/log.md |
 | 81 | 26 Dec 2026 (morning) | /cro-agency: 2 FAQs; /tiktok-shop-agency: 2 FAQs; /blog/facebook-ads-for-shopify: 1 FAQ | Morning run of the recovery loop | See seo-ops/log.md |
+| 82 | 26 Dec 2026 | WhatsApp number changed sitewide to +1 929 706 3144 (buttons, book and contact text, FAQ, llms.txt, schema telephone) | Owner request | Was +91 96256 95456 |

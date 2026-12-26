@@ -27,7 +27,7 @@ This file is the standing instruction for the scheduled daily run. Read it fully
 - Commits as DEVSYNX (`git -c user.name=DEVSYNX -c user.email=devsynxoffical@users.noreply.github.com`),
   with no Co-Authored-By or Claude lines. No pull requests unless asked. Never print or commit keys.
 - Brand facts: Brand Scaling (Brand Scaling Hacks LLC), founder Gaurav Kapoor, only office 27 W 24th
-  Street, Suite 702, New York, NY 10010, info@brandscalinghacks.com, WhatsApp +91 96256 95456.
+  Street, Suite 702, New York, NY 10010, info@brandscalinghacks.com, WhatsApp +1 929 706 3144.
 
 ## SEO recovery process (owner brief, 23 Dec 2026)
 

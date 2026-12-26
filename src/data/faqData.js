@@ -235,7 +235,7 @@ export const bookFaqs = [
   },
   {
     question: 'What if none of the times work for me?',
-    answer: 'Message us on WhatsApp at +91 96256 95456 and we will find a slot that suits your time zone. We work with brands in the US, UK, Canada and Australia, so early and late calls are normal for us.'
+    answer: 'Message us on WhatsApp at +1 929 706 3144 and we will find a slot that suits your time zone. We work with brands in the US, UK, Canada and Australia, so early and late calls are normal for us.'
   }
 ];
 
