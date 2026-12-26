@@ -1409,7 +1409,7 @@ If your account was built in 2022 and has not been restructured since, the faste
     primaryKeyword: 'facebook ads for shopify',
     secondaryKeywords: ['how to run facebook ads for shopify store', 'how to set up facebook ads for shopify', 'how to connect facebook ads to shopify', 'facebook ads pixel shopify', 'how much are facebook ads for shopify', 'facebook ads library shopify'],
     publishDate: '2026-11-02',
-    updatedDate: '2026-11-02',
+    updatedDate: '2026-12-26',
     readTime: '12 min read',
     relatedLinks: [
       { href: '/shopify-agency', title: 'Shopify Agency & CRO', text: 'Product pages, bundles and checkout built for paid Meta traffic.' },
@@ -1585,6 +1585,10 @@ That is the aim, not the minimum. The honest minimum for testing is a daily budg
       }
     ],
     faqs: [
+      {
+        question: 'How do Facebook dynamic product ads work with Shopify?',
+        answer: 'They are built from your product catalog instead of made one by one. Shopify\'s Facebook and Instagram app syncs the catalog to Meta, and once the products show as approved you can run Advantage+ catalog ads, which show each shopper products from the catalog, and dynamic retargeting to people who viewed or added to cart. Check the sync before you launch.'
+      },
       {
         question: 'How do I connect Facebook ads to Shopify?',
         answer: 'Install the Facebook and Instagram app in Shopify, connect your Meta Business account, ad account, page and pixel, and set data sharing to maximum so the Conversions API sends purchase events from Shopify\'s servers.'

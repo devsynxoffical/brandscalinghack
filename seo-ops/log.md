@@ -26,3 +26,6 @@ One row per page change. Older history (rows 1 to 73) is in docs/seo-change-log.
 | 2026-12-25 (evening) | /compare/dropship-io-review | Monthly prices re-read on dropship.io (unchanged); 1 FAQ with schema (price re-check, cost over a year on monthly billing). No title change | dropship io | 30.3 |
 | 2026-12-25 (evening) | /blog/pinterest-ads | 1 FAQ with schema (Pinterest catalog ads). No title change | pinterest ads | 22.9 |
 | 2026-12-25 (evening) | /blog/free-shopify-themes | 1 FAQ with schema (features the free themes include). No title change | free shopify themes | 21.6 |
+| 2026-12-26 (morning) | /cro-agency | 2 FAQs with schema (what a Shopify CRO agency tests first, how to choose an ecommerce CRO agency). No title change | ecommerce cro agency | 65.5 |
+| 2026-12-26 (morning) | /tiktok-shop-agency | 2 FAQs with schema (choosing a TikTok Shop agency for a DTC brand, TikTok Shop agency or TikTok ads agency). No title change | tiktok shop agency | 56.6 for "best tiktok shop agency for dtc brands" |
+| 2026-12-26 (morning) | /blog/facebook-ads-for-shopify | Intent fix: 1 FAQ with schema (Facebook dynamic product ads with Shopify) | facebook ads for shopify | 57.9 |

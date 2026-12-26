@@ -5,7 +5,7 @@ export default [
     primaryKeyword: 'tiktok shop agency',
     secondaryKeywords: ['tiktok shop scaling services', 'tiktok shop management'],
     titleTag: 'TikTok Shop Agency and Scaling Services | Brand Scaling',
-    updated: '2026-11-30',
+    updated: '2026-12-26',
     metaDescription: 'TikTok Shop agency for DTC brands in the USA. Creator outreach, 30 to 50+ new creatives a month, GMV Max and Spark Ads managed for profit.',
     h1: 'TikTok Shop Agency for DTC Brands That Want In-App Sales',
     eyebrow: 'TikTok Shop Agency',
@@ -113,7 +113,9 @@ We quote after a Brand Growth Audit, a 1-on-1 review with Gaurav of your margins
       { question: 'What is a TikTok Shop agency partner?', answer: 'It is an agency approved by TikTok to manage shops for brands. Ask any agency to show its partner status and real shop results before you sign.' },
       { question: 'Is TikTok Shop worth it for my brand?', answer: 'It works best for visual, demo-friendly products under about $60. If your product needs a long explanation, start with TikTok ads to your site.' },
       { question: 'How do you find creators for TikTok Shop?', answer: 'We run outreach and sample batches to affiliate creators who already sell in your category, then brief them with tested hooks.' },
-      { question: 'Do you work with US TikTok Shops?', answer: 'Yes. Most of our TikTok Shop work is for US brands.' }
+      { question: 'Do you work with US TikTok Shops?', answer: 'Yes. Most of our TikTok Shop work is for US brands.' },
+      { question: 'How do I choose the best TikTok Shop agency for a DTC brand?', answer: 'Pick the one that models your profit per order before building anything. Ask how they find and brief affiliate creators, how many new creatives they make a month, how they run GMV Max and Spark Ads, and whether they report profit after creator commissions and platform fees or only GMV. Ask to see real shop results.' },
+      { question: 'Do I need a TikTok Shop agency or a TikTok ads agency?', answer: 'It depends on where the sale should happen. TikTok Shop lets people buy inside the app and suits visual, demo-friendly products under about $60. TikTok ads send people to your own store and often suit higher-ticket products better. Many DTC brands run both, which is why we manage the shop and the ads from one team.' }
     ],
     related: ['/tiktok-ads-agency', '/blog/tiktok-shop-strategy', '/tools/tiktok-shop-break-even-roas-calculator', '/dtc-affiliate-program-management', '/compare/meta-ads-vs-tiktok-ads', '/viral-creatives', '/services'],
     cta: {
@@ -284,7 +286,7 @@ We have not published Google Shopping case studies, so we will not promise you a
     primaryKeyword: 'ecommerce cro agency',
     secondaryKeywords: ['shopify cro agency', 'dtc cro'],
     titleTag: 'Ecommerce CRO Agency for Shopify Brands | Brand Scaling',
-    updated: '2026-11-30',
+    updated: '2026-12-26',
     metaDescription: 'Ecommerce CRO agency for Shopify brands: research-led tests on product pages, offers and checkout. One clinical skincare store reached 5.25% conversion.',
     h1: 'Ecommerce CRO Agency for Shopify Stores Running Paid Ads',
     eyebrow: 'Ecommerce CRO Agency',
@@ -390,7 +392,9 @@ CRO agencies usually charge a monthly retainer, a fixed project fee for an audit
       { question: 'What is included in an ecommerce CRO audit?', answer: 'Analytics review, funnel drop-off analysis, speed checks, product page and checkout review, and a ranked list of tests by expected impact.' },
       { question: 'How long does CRO take to show results?', answer: 'Quick fixes like speed and checkout friction can show within weeks. A/B tests need enough traffic to reach a clear result, usually two to four weeks each.' },
       { question: 'Do I need a CRO agency if I run ads?', answer: 'If you spend heavily on ads, yes. Every lift in conversion rate lowers your cost per purchase on all traffic at once.' },
-      { question: 'Do you do CRO for Shopify stores?', answer: 'Yes. Most of our CRO work is on Shopify and Shopify Plus.' }
+      { question: 'Do you do CRO for Shopify stores?', answer: 'Yes. Most of our CRO work is on Shopify and Shopify Plus.' },
+      { question: 'What does a Shopify CRO agency test first?', answer: 'The pages paid traffic lands on. Typical first tests are the first screen of the product page, a bundle or quantity break against a single-unit discount, reviews and proof moved higher, heavy apps removed from top landing pages, and shipping cost shown before checkout. The order comes from research on your store, not from a template.' },
+      { question: 'How do I choose an ecommerce CRO agency?', answer: 'Ask what research they do before changing anything, how they pick and rank tests, and how long each test runs. A good agency works from analytics, heatmaps and customer questions, tests one change at a time and reports conversion rate and order value, not design opinions. Ask for a real store result with the numbers shown.' }
     ],
     related: ['/shopify-agency', '/shopify-marketing-agency', '/tools/conversion-rate-calculator', '/blog/shopify-conversion-rate-optimization', '/tools/aov-calculator', '/services'],
     cta: {
