@@ -4,6 +4,7 @@ export default [
   {
     path: '/locations/london',
     kind: 'location',
+    updated: '2026-12-27',
     primaryKeyword: 'ecommerce marketing agency london',
     location: { city: 'London', region: 'England', country: 'GB' },
     titleTag: 'Ecommerce Marketing Agency London | Brand Scaling',
@@ -85,6 +86,14 @@ Pricing is quoted after the audit. Agencies usually charge a monthly retainer, a
       {
         question: 'Do you plan Boxing Day campaigns as well as Black Friday?',
         answer: 'Yes. UK brands get a BFCM plan that starts in October, then a separate Boxing Day and January plan with its own offer and creative. Many accounts treat 26 December as an afterthought, but UK shoppers expect sales that week, so we brief the creative in advance and keep budgets ready instead of pausing after Christmas.'
+      },
+      {
+        question: 'Is Brand Scaling an ecommerce growth agency for UK brands?',
+        answer: 'We work with UK DTC brands, but we are not a UK agency. Paid growth on Meta and TikTok, Shopify conversion work and ad creative for UK brands are all run from our only office in New York, with live calls in the London afternoon. If you need a team in the UK for in-person meetings, we are not the right fit.'
+      },
+      {
+        question: 'Do you work with UK skincare and beauty brands?',
+        answer: 'Yes. Our published UK result is a skincare brand that did €118,000 in its first month with us, and the full case study is on the site. Skincare and beauty also has its own industry page on this site. We do not have other published UK beauty results, so we will not quote any.'
       }
     ],
     related: ['/locations', '/locations/new-york', '/locations/toronto', '/cases/118k-first-month-scaling-uk-skincare-brand', '/glossary/attribution', '/bfcm-ads-management'],

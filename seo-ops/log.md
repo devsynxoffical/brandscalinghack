@@ -31,3 +31,6 @@ One row per page change. Older history (rows 1 to 73) is in docs/seo-change-log.
 | 2026-12-26 (morning) | /blog/facebook-ads-for-shopify | Intent fix: 1 FAQ with schema (Facebook dynamic product ads with Shopify) | facebook ads for shopify | 57.9 |
 | 2026-12-26 (evening) | / | 6 text links added to the Most searched menu, which is in the navigation of every page as well as the homepage HTML (creative strategy agency, BFCM ads management, pet brands, CAC and LTV calculators, questions to ask a Meta ads agency guide). No title change | performance marketing agency | not ranking on the head term |
 | 2026-12-26 (evening) | sitemap | Cleanup: lastmod of 15 URLs set to their last logged content change; homepage 26 Dec. Date correction only, does not start the 7-day clock | n/a | n/a |
+| 2026-12-27 (morning) | /locations/new-york | 2 FAQs with schema (ecommerce agency in NYC, Shopify SEO for New York brands). No title change | shopify agency new york | 72.4 (page 61.7) |
+| 2026-12-27 (morning) | /locations/london | 2 FAQs with schema (ecommerce growth agency for UK brands, UK skincare and beauty brands). No title change | ecommerce marketing agency london | page 63.5 |
+| 2026-12-27 (morning) | /services | Intent fix: 1 FAQ with schema (TikTok ads and TikTok Shop for DTC brands) | ecommerce marketing agency services | page 46.4 |

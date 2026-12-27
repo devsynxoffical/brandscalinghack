@@ -10,7 +10,7 @@ export default [
   {
     path: '/locations/new-york',
     kind: 'location',
-    updated: '2026-11-25',
+    updated: '2026-12-27',
     primaryKeyword: 'shopify agency new york',
     secondaryKeywords: ['ecommerce agency new york', 'ecommerce marketing agency nyc', 'facebook ads agency new york'],
     location: { city: 'New York', region: 'New York', country: 'US' },
@@ -82,7 +82,9 @@ Founders often prefer this because the ad account, the Shopify admin and the mar
       { question: 'Can I meet you in person before signing?', answer: 'Yes. You can ask for your Brand Growth Audit to take place at the Manhattan office by appointment. Day-to-day work after that runs through calls and a shared dashboard.' },
       { question: 'Do you build Shopify stores for NYC brands?', answer: 'We rebuild product pages, landing pages and offers for conversion and handle store builds for paid traffic. For heavy custom app development we work alongside your developer.' },
       { question: 'Do you run Facebook ads for New York brands?', answer: 'Yes. Meta (Facebook and Instagram) is usually the main acquisition channel, run on broad and Advantage+ campaigns with weekly creative testing and tracking checked against Shopify orders.' },
-      { question: 'How much does a Shopify agency in New York cost?', answer: 'Fees are usually a monthly retainer, a share of ad spend, a performance fee or a mix. We quote after the free audit; partners typically spend at least $10,000 to $20,000 a month on ads.' }
+      { question: 'How much does a Shopify agency in New York cost?', answer: 'Fees are usually a monthly retainer, a share of ad spend, a performance fee or a mix. We quote after the free audit; partners typically spend at least $10,000 to $20,000 a month on ads.' },
+      { question: 'Is Brand Scaling an ecommerce agency in NYC?', answer: 'Yes. Brand Scaling is an ecommerce marketing agency with its only office at 27 W 24th Street, Suite 702, in Manhattan. From there we run Meta and TikTok ads, Shopify conversion work and ad creative for DTC brands. New York brands can ask for the Brand Growth Audit at the office by appointment.' },
+      { question: 'Do you offer Shopify SEO for New York brands?', answer: 'Yes. SEO for ecommerce and DTC brands is one of our services, and most of our clients run Shopify. Common Shopify SEO work includes product URLs that sit under several collections, filter and tag pages that create duplicates, slow app scripts and thin collection copy. Our published case studies cover paid media, mainly Meta ads, so we do not quote SEO results we cannot show.' }
     ],
     related: ['/locations', '/shopify-agency', '/locations/miami', '/locations/los-angeles', '/for/apparel-fashion', '/for/skincare-beauty'],
     cta: {

@@ -94,3 +94,4 @@ The "after" column is filled in only from measured data.
 | 81 | 26 Dec 2026 (morning) | /cro-agency: 2 FAQs; /tiktok-shop-agency: 2 FAQs; /blog/facebook-ads-for-shopify: 1 FAQ | Morning run of the recovery loop | See seo-ops/log.md |
 | 82 | 26 Dec 2026 | WhatsApp number changed sitewide to +1 929 706 3144 (buttons, book and contact text, FAQ, llms.txt, schema telephone) | Owner request | Was +91 96256 95456 |
 | 83 | 26 Dec 2026 (evening) | Most searched menu (homepage HTML and sitewide navigation): 6 text links to pages Google has not read; sitemap lastmod corrected on 15 URLs | Indexing fixes passed on by the owner | See seo-ops/log.md |
+| 84 | 27 Dec 2026 (morning) | /locations/new-york: 2 FAQs; /locations/london: 2 FAQs; /services: 1 FAQ | Morning run of the recovery loop | See seo-ops/log.md |
