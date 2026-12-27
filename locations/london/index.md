@@ -107,6 +107,12 @@ Usually yes, once UK sales are meaningful. VAT-inclusive GBP pricing, different 
 ### Do you plan Boxing Day campaigns as well as Black Friday?
 Yes. UK brands get a BFCM plan that starts in October, then a separate Boxing Day and January plan with its own offer and creative. Many accounts treat 26 December as an afterthought, but UK shoppers expect sales that week, so we brief the creative in advance and keep budgets ready instead of pausing after Christmas.
 
+### Is Brand Scaling an ecommerce growth agency for UK brands?
+We work with UK [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands), but we are not a UK agency. Paid growth on Meta and TikTok, Shopify conversion work and ad creative for UK brands are all run from our only office in New York, with live calls in the London afternoon. If you need a team in the UK for in-person meetings, we are not the right fit.
+
+### Do you work with UK skincare and beauty brands?
+Yes. Our published UK result is a skincare brand that did €118,000 in its first month with us, and the full case study is on the site. Skincare and beauty also has its own industry page on this site. We do not have other published UK beauty results, so we will not quote any.
+
         
 ## Related
 - [Ecommerce Marketing Agency Locations](https://www.brandscalinghacks.com/locations)

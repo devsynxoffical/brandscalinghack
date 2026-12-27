@@ -263,6 +263,9 @@ Start where the biggest constraint is. If tracking is broken, every other decisi
 ### Can I hire Brand Scaling for one channel only?
 Yes. Some brands start with Meta ads or a Shopify rebuild alone. We will tell you during the audit if another part of the system is likely to cap results, for example a product page that cannot convert more traffic, but the scope is your decision. Many partners add services once the first channel is working and the next constraint shows up.
 
+### Do you run TikTok ads and TikTok Shop for DTC brands?
+Yes, as two services that often run together. TikTok ads covers native creator ads, Spark Ads and in-feed campaigns, built on the same creative engine as our Meta work. TikTok Shop covers creator outreach, GMV Max and Spark Ads managed for profit. Brands that sell through their own Shopify store usually start with ads; brands that want sales inside the app add the shop.
+
 ## Guides from the Brand Scaling playbook
 - [Ecommerce Marketing Agency Cost: Pricing Models and Real Value](https://www.brandscalinghacks.com/blog/how-much-does-a-dtc-agency-cost)
 - [DTC Performance Marketing Agency: What It Does and How to Choose One](https://www.brandscalinghacks.com/blog/performance-marketing-agency)

@@ -117,6 +117,12 @@ Yes. Meta (Facebook and Instagram) is usually the main acquisition channel, run 
 ### How much does a Shopify agency in New York cost?
 Fees are usually a monthly retainer, a share of ad spend, a performance fee or a mix. We quote after the free audit; partners typically spend at least $10,000 to $20,000 a month on ads.
 
+### Is Brand Scaling an ecommerce agency in NYC?
+Yes. Brand Scaling is an ecommerce marketing agency with its only office at 27 W 24th Street, Suite 702, in Manhattan. From there we run Meta and TikTok ads, Shopify conversion work and ad creative for DTC brands. New York brands can ask for the Brand Growth Audit at the office by appointment.
+
+### Do you offer Shopify SEO for New York brands?
+Yes. SEO for ecommerce and DTC brands is one of our services, and most of our clients run Shopify. Common Shopify SEO work includes product URLs that sit under several collections, filter and tag pages that create duplicates, slow app scripts and thin collection copy. Our published case studies cover paid media, mainly Meta ads, so we do not quote SEO results we cannot show.
+
         
 ## Related
 - [Ecommerce Marketing Agency Locations](https://www.brandscalinghacks.com/locations)
