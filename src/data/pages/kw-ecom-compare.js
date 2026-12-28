@@ -207,7 +207,7 @@ How it fits a DTC ad workflow: paid social brings new visitors, and email and SM
     path: '/compare/omnisend-vs-klaviyo',
     kind: 'comparison',
     published: '2026-12-01',
-    updated: '2026-12-15',
+    updated: '2026-12-28',
     primaryKeyword: 'omnisend vs klaviyo',
     secondaryKeywords: [
       'klaviyo vs omnisend',
@@ -351,6 +351,10 @@ Brand Scaling runs Klaviyo email and SMS because our work leans on segmentation 
       {
         question: 'Why does Brand Scaling use Klaviyo?',
         answer: 'We run Klaviyo email and SMS for clients because our retention work depends on detailed segments tied to paid social offers, and on syncing customer data back to ad platforms. That suits our process. It does not mean Omnisend is a poor choice, and we have not tested Omnisend first-hand.',
+      },
+      {
+        question: 'Are there Omnisend or Klaviyo discounts right now?',
+        answer: 'When we re-read both pricing pages on 28 December 2026, each showed one offer. Omnisend takes 30% off if you pay three months upfront: at up to 500 contacts, Standard came to $33.60 for the three months instead of $48, and Pro to $123.90 instead of $177, with regular monthly billing after that. Klaviyo showed a limited-time offer of the first month of an eligible Marketing plan for $1, for up to 5,000 active profiles. The regular prices at 500 contacts were unchanged: Omnisend Standard $16 and Pro $59 a month, Klaviyo Email $20 and Marketing $25 a month. Offers change, so check both pages before you decide.'
       },
     ],
     related: [

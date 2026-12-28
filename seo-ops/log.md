@@ -34,3 +34,4 @@ One row per page change. Older history (rows 1 to 73) is in docs/seo-change-log.
 | 2026-12-27 (morning) | /locations/new-york | 2 FAQs with schema (ecommerce agency in NYC, Shopify SEO for New York brands). No title change | shopify agency new york | 72.4 (page 61.7) |
 | 2026-12-27 (morning) | /locations/london | 2 FAQs with schema (ecommerce growth agency for UK brands, UK skincare and beauty brands). No title change | ecommerce marketing agency london | page 63.5 |
 | 2026-12-27 (morning) | /services | Intent fix: 1 FAQ with schema (TikTok ads and TikTok Shop for DTC brands) | ecommerce marketing agency services | page 46.4 |
+| 2026-12-28 (morning) | /compare/omnisend-vs-klaviyo | 1 FAQ with schema (current offers on both official pricing pages, re-read 28 Dec; regular prices at 500 contacts confirmed). No title change | omnisend vs klaviyo | 49.5 this week (20.8 over 90 days) |
