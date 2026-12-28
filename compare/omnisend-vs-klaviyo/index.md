@@ -5,7 +5,7 @@ Summary: Omnisend vs Klaviyo compared on published pricing, features, send limit
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / Omnisend vs Klaviyo
 
-        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-15
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-28
 
         Omnisend and [Klaviyo](https://www.brandscalinghacks.com/klaviyo-agency) are both email and SMS platforms built for online stores, and both connect to Shopify. They differ in price, depth and how much of the customer relationship they try to cover. This page compares them on what each company published on its own website, checked on 1 December 2026.
 A note on bias: Brand Scaling runs Klaviyo email and SMS for our DTC clients. We have not run Omnisend accounts first-hand, so the Omnisend side of this comparison is based on Omnisend's own website and public documentation as of 1 December 2026. We have tried to be fair to both. Plenty of stores do well on Omnisend.
@@ -132,6 +132,9 @@ Yes. On 1 December 2026 both free plans covered 250 contacts or active profiles 
 
 ### Why does Brand Scaling use Klaviyo?
 We run Klaviyo email and SMS for clients because our retention work depends on detailed segments tied to paid social offers, and on syncing customer data back to ad platforms. That suits our process. It does not mean Omnisend is a poor choice, and we have not tested Omnisend first-hand.
+
+### Are there Omnisend or Klaviyo discounts right now?
+When we re-read both pricing pages on 28 December 2026, each showed one offer. Omnisend takes 30% off if you pay three months upfront: at up to 500 contacts, Standard came to $33.60 for the three months instead of $48, and Pro to $123.90 instead of $177, with regular monthly billing after that. Klaviyo showed a limited-time offer of the first month of an eligible Marketing plan for $1, for up to 5,000 active profiles. The regular prices at 500 contacts were unchanged: Omnisend Standard $16 and Pro $59 a month, Klaviyo Email $20 and Marketing $25 a month. Offers change, so check both pages before you decide.
 
         
 ## Related
