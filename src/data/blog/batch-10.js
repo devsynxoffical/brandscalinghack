@@ -24,7 +24,7 @@ export default [
     primaryKeyword: 'dtc marketing',
     secondaryKeywords: ['what is dtc marketing', 'direct to consumer marketing', 'dtc marketing strategy', 'dtc marketing agency', 'd2c marketing'],
     publishDate: '2026-11-29',
-    updatedDate: '2026-12-21',
+    updatedDate: '2026-12-29',
     readTime: '10 min read',
     category: 'Strategy & Scaling',
     relatedLinks: [
@@ -149,7 +149,8 @@ Before that point, the best money is usually spent finding the offer and the pro
       { question: 'What is the difference between DTC and ecommerce?', answer: 'Ecommerce is any selling online, including marketplaces and retailers\' websites. DTC is a business model: the brand that makes the product sells it directly. Most DTC brands sell through ecommerce, but not all ecommerce is DTC.' },
       { question: 'What is a DTC marketing agency?', answer: 'An agency that grows direct-to-consumer brands across paid ads, ad creative, the store and retention, judged on revenue and profit per customer. Brand Scaling is a DTC marketing agency in New York for brands doing $20K to $2M+ a month.' },
       { question: 'Which channel is best for DTC marketing?', answer: 'For most DTC brands the first scalable channel is Meta (Facebook and Instagram) ads, because it finds buyers who were not searching. TikTok suits visual products and creator content, and Google Shopping captures existing demand. Email and SMS then bring customers back.' },
-      { question: 'How much should a DTC brand spend on marketing?', answer: 'Work back from margin rather than a percentage of revenue. Your break-even ROAS sets the most you can pay for each order; spend can rise as long as new-customer CAC stays below what a customer is worth to you over time.' }
+      { question: 'How much should a DTC brand spend on marketing?', answer: 'Work back from margin rather than a percentage of revenue. Your break-even ROAS sets the most you can pay for each order; spend can rise as long as new-customer CAC stays below what a customer is worth to you over time.' },
+      { question: 'What is the DTC business model?', answer: 'In the DTC (direct-to-consumer) business model a brand sells its own products straight to the end customer, usually through its own online store, instead of through retailers or wholesalers. DTC sales are the orders that come through those owned channels. The brand keeps the retail margin and the customer data, and in return pays for its own customer acquisition, fulfilment and support.' }
     ]
   },
   {

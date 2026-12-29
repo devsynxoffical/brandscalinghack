@@ -173,7 +173,7 @@ As a Meta ads agency and DTC marketing agency, we report every account on Shopif
     path: '/compare/autods-pricing',
     kind: 'comparison',
     published: '2026-12-01',
-    updated: '2026-12-21',
+    updated: '2026-12-29',
     primaryKeyword: 'autods pricing',
     secondaryKeywords: ['autods plans', 'autods cost', 'autods free trial', 'autods add-ons', 'is autods worth it', 'autods alternatives'],
     titleTag: 'AutoDS Pricing: Plans, Add-ons and Trial | Brand Scaling',
@@ -309,7 +309,7 @@ When a product starts to sell steadily, many brands move from pure dropshipping 
       },
       {
         question: 'Is there an AutoDS discount code?',
-        answer: `We do not publish discount codes. The saving shown on the AutoDS pricing page itself on 1 December 2026 was the annual billing toggle, labelled 25% off, which showed $84, $120 and $204 a year off Import, Starter and Advanced. AutoDS also runs sales, so check its pricing page for the current offer.`
+        answer: `We do not publish discount codes. The saving shown on the AutoDS pricing page itself on 1 December 2026 was the annual billing toggle, labelled 25% off, which showed $84, $120 and $204 a year off Import, Starter and Advanced. We re-read the page on 29 December 2026: the 25% off annual toggle, the 3-day trial for $0.99 and the add-on prices ($9.90 a month for auto ordering, $14.97 a month each for VA Access and the Product finding hub) were unchanged, and no coupon code was shown. AutoDS also runs sales, so check its pricing page for the current offer.`
       },
       {
         question: 'Is the AutoDS annual plan worth it?',
