@@ -127,11 +127,11 @@ A DTC marketing agency grows direct-to-consumer brands that sell online through 
 - [Meta ads vs TikTok ads](https://www.brandscalinghacks.com/compare/meta-ads-vs-tiktok-ads)
 
 ## Latest Ecommerce Scaling Playbooks
+- [What Is DTC Marketing? How Direct-to-Consumer Brands Grow](https://www.brandscalinghacks.com/blog/what-is-dtc-marketing): What DTC marketing is, how it differs from retail, the channels and numbers that matter, and when a DTC brand should hire a DTC marketing agency.
 - [Facebook Ads for Shopify: The 2026 Setup](https://www.brandscalinghacks.com/blog/facebook-ads-for-shopify): Facebook ads for Shopify, set up right: connect the Facebook and Instagram app, pixel and Conversions API, first campaign, budget and creative plan.
 - [AliExpress Dropshipping: How It Works and How to Do It Well](https://www.brandscalinghacks.com/blog/aliexpress-dropshipping): AliExpress dropshipping explained: how orders flow, how to vet suppliers, which apps connect to Shopify and how to price for real margins.
 - [Is Dropshipping Legal? What US Store Owners Should Know](https://www.brandscalinghacks.com/blog/is-dropshipping-legal): Is dropshipping legal? Yes in general, but ads, shipping promises, products and platform rules create risk. A plain-English checklist for US stores.
 - [eBay Dropshipping: What eBay Allows and How to Do It Right](https://www.brandscalinghacks.com/blog/ebay-dropshipping): eBay dropshipping explained from eBay's own policy: what is allowed, what is banned, seller standards, fees and how to set up a compliant store.
-- [Pinterest Ads for Ecommerce: Objectives, Formats, Costs and Setup](https://www.brandscalinghacks.com/blog/pinterest-ads): Pinterest ads for ecommerce: campaign objectives, ad formats, how bidding and costs work, catalog and tag setup, and when Pinterest beats Meta.
 
 ## Frequently Asked Questions
 

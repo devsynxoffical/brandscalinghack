@@ -5,7 +5,7 @@ Summary: AutoDS pricing as published today: monthly and annual plan prices, prod
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / AutoDS pricing
 
-        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-21
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-29
 
         Brand Scaling has not tested AutoDS first-hand for this review; it is based on AutoDS's own website and public documentation as of 1 December 2026.
 AutoDS is a dropshipping automation platform: it imports products from suppliers into your store, keeps prices and stock in sync, and can place orders for you. Its pricing looks simple at first, but the plan you need depends on how many products you list, and several useful features are paid add-ons. This page sets out every plan and add-on price published on autods.com when we checked on 1 December 2026, explains which plan fits which store, and shows how AutoDS compares with other dropshipping tools. Prices change often, including during sales, so confirm on the AutoDS pricing page before you subscribe.
@@ -127,7 +127,7 @@ Yes, for the platform itself. No free plan was listed on the AutoDS pricing page
 Three days. On 1 December 2026, the AutoDS pricing page offered a 3-day trial for $0.99 and said you can cancel any time. A paid plan applies after the trial, so set a reminder before the third day if you do not plan to continue.
 
 ### Is there an AutoDS discount code?
-We do not publish discount codes. The saving shown on the AutoDS pricing page itself on 1 December 2026 was the annual billing toggle, labelled 25% off, which showed $84, $120 and $204 a year off Import, Starter and Advanced. AutoDS also runs sales, so check its pricing page for the current offer.
+We do not publish discount codes. The saving shown on the AutoDS pricing page itself on 1 December 2026 was the annual billing toggle, labelled 25% off, which showed $84, $120 and $204 a year off Import, Starter and Advanced. We re-read the page on 29 December 2026: the 25% off annual toggle, the 3-day trial for $0.99 and the add-on prices ($9.90 a month for auto ordering, $14.97 a month each for VA Access and the Product finding hub) were unchanged, and no coupon code was shown. AutoDS also runs sales, so check its pricing page for the current offer.
 
 ### Is the AutoDS annual plan worth it?
 Only once you know you will keep using it. The annual toggle is labelled 25% off, and the page showed savings of $84, $120 and $204 a year on Import, Starter and Advanced. That is a real saving, but paying a year up front before a product sells ties up cash you may need for ad testing.

@@ -3,7 +3,7 @@
 URL: https://www.brandscalinghacks.com/blog/what-is-dtc-marketing
 Summary: What DTC marketing is, how it differs from retail, the channels and numbers that matter, and when a DTC brand should hire a DTC marketing agency.
 
-By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-21
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-29
 
       Direct Answer: DTC marketing (direct-to-consumer marketing) is how a brand sells its own products straight to customers, usually through its own online store, instead of through retailers or wholesalers. It combines paid ads on Meta, TikTok and Google, ad creative, a store that converts, and email and SMS that bring customers back. Because the brand owns the customer relationship and the data, DTC marketing is judged on profit per customer: new-customer CAC, contribution margin and lifetime value.
 
@@ -138,6 +138,9 @@ For most DTC brands the first scalable channel is Meta (Facebook and Instagram) 
 
 ### How much should a DTC brand spend on marketing?
 Work back from margin rather than a percentage of revenue. Your break-even ROAS sets the most you can pay for each order; spend can rise as long as new-customer CAC stays below what a customer is worth to you over time.
+
+### What is the DTC business model?
+In the DTC (direct-to-consumer) business model a brand sells its own products straight to the end customer, usually through its own online store, instead of through retailers or wholesalers. DTC sales are the orders that come through those owned channels. The brand keeps the retail margin and the customer data, and in return pays for its own customer acquisition, fulfilment and support.
 
       
       
