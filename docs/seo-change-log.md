@@ -98,3 +98,4 @@ The "after" column is filled in only from measured data.
 | 85 | 28 Dec 2026 (morning) | /compare/omnisend-vs-klaviyo: 1 FAQ on current offers, prices re-read 28 Dec; weekly data refresh | Monday run of the recovery loop | See seo-ops/log.md |
 | 86 | 28 Dec 2026 | WhatsApp number restored sitewide to +91 96256 95456; +1 929 706 3144 removed (buttons, book and contact text, FAQ, llms.txt, schema telephone) | Owner request | Was +1 929 706 3144 |
 | 87 | 29 Dec 2026 (morning) | /compare/autods-pricing: pricing re-check added to discount code FAQ; /blog/what-is-dtc-marketing: 1 FAQ on the DTC business model | Daily recovery loop | See seo-ops/log.md |
+| 88 | 30 Dec 2026 (morning) | /compare/ecomhunt-review and /compare/koala-inspector-review: official pricing re-read and re-check added to the price FAQs | Daily recovery loop | See seo-ops/log.md |

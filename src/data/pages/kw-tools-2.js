@@ -478,7 +478,7 @@ Here is how it compares with two other research tools, using only what each publ
     path: '/compare/koala-inspector-review',
     kind: 'comparison',
     published: '2026-12-01',
-    updated: '2026-12-23',
+    updated: '2026-12-30',
     primaryKeyword: 'koala inspector',
     secondaryKeywords: ['koala inspector review', 'koala inspector pricing', 'koala inspector free', 'shopify spy chrome extension', 'koala inspector tokens'],
     titleTag: 'Koala Inspector Review: Pricing and Tokens | Brand Scaling',
@@ -604,7 +604,7 @@ The table compares Koala with two other research tools on facts each published o
     faqs: [
       {
         question: 'How much does Koala Inspector cost per month?',
-        answer: `Koala Inspector costs $0 a month on the Free plan and $22 a month on Premium, as listed on Koala's pricing page on 23 December 2026. Free includes 15 tokens a month. Premium includes 220 renewing monthly tokens, tracking for up to 50 shops and priority support. There is no annual plan on the pricing page.`
+        answer: `Koala Inspector costs $0 a month on the Free plan and $22 a month on Premium, as listed on Koala's pricing page on 23 December 2026. Free includes 15 tokens a month. Premium includes 220 renewing monthly tokens, tracking for up to 50 shops and priority support. There is no annual plan on the pricing page. We re-read the page on 30 December 2026: Premium was still $22 a month and the token packs were still $3.99 for 10, $6.99 for 25 and $15.99 for 100.`
       },
       {
         question: 'How much are Koala Inspector token packs?',
@@ -651,7 +651,7 @@ The table compares Koala with two other research tools on facts each published o
     path: '/compare/ecomhunt-review',
     kind: 'comparison',
     published: '2026-12-01',
-    updated: '2026-12-23',
+    updated: '2026-12-30',
     primaryKeyword: 'ecomhunt',
     secondaryKeywords: ['ecomhunt review', 'ecomhunt pricing', 'ecomhunt winning products', 'ecomhunt alternatives', 'is ecomhunt worth it'],
     titleTag: 'Ecomhunt Review: Pricing, Plans and Fit | Brand Scaling',
@@ -769,7 +769,7 @@ Here is how Ecomhunt compares with two other research tools, using what each pub
       },
       {
         question: 'How much is Ecomhunt per month?',
-        answer: `On 1 December 2026, Ecomhunt listed Basic at $29, Pro at $49 and Suite at $69 a month on monthly billing. Yearly billing was $279, $468 and $588 a year, which Ecomhunt shows as $23, $39 and $49 a month. Check the Ecomhunt pricing page for current prices before you subscribe.`
+        answer: `On 1 December 2026, Ecomhunt listed Basic at $29, Pro at $49 and Suite at $69 a month on monthly billing. Yearly billing was $279, $468 and $588 a year, which Ecomhunt shows as $23, $39 and $49 a month. We re-read the pricing page on 30 December 2026: the yearly prices ($279, $468 and $588) and the 30 day money-back guarantee were unchanged. Check the Ecomhunt pricing page for current prices before you subscribe.`
       },
       {
         question: 'Does Ecomhunt have a free trial or refund?',
