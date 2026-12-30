@@ -5,7 +5,7 @@ Summary: Ecomhunt review: how the curated product research tool works, its Basic
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / Ecomhunt review
 
-        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-23
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-30
 
         Brand Scaling has not tested Ecomhunt first-hand for this review; it is based on Ecomhunt's own website and public documentation as of 1 December 2026.
 Ecomhunt takes a different approach from store trackers. Instead of asking you to enter a competitor's URL, it publishes a feed of products its team and tools pick each day, with the data you need to judge them attached. This page covers what Ecomhunt includes, every plan price it published on 1 December 2026, who it suits, its limits and how it compares with Koala Inspector and ShopHunter. Ecomhunt says it is a part of BLUEICON LTD. Prices change, so confirm them on its pricing page before you buy.
@@ -118,7 +118,7 @@ Ecomhunt has three paid plans: Basic, Pro and Suite. Basic covers 2 years of the
 On 23 December 2026 Ecomhunt's pricing page listed yearly billing at $279 for Basic, $468 for Pro and $588 for Suite, which works out to $23, $39 and $49 a month. Those are the same yearly prices it showed on 1 December 2026. The page labels the yearly saving as $69 on Basic, $120 on Pro and $240 on Suite against monthly billing.
 
 ### How much is Ecomhunt per month?
-On 1 December 2026, Ecomhunt listed Basic at $29, Pro at $49 and Suite at $69 a month on monthly billing. Yearly billing was $279, $468 and $588 a year, which Ecomhunt shows as $23, $39 and $49 a month. Check the Ecomhunt pricing page for current prices before you subscribe.
+On 1 December 2026, Ecomhunt listed Basic at $29, Pro at $49 and Suite at $69 a month on monthly billing. Yearly billing was $279, $468 and $588 a year, which Ecomhunt shows as $23, $39 and $49 a month. We re-read the pricing page on 30 December 2026: the yearly prices ($279, $468 and $588) and the 30 day money-back guarantee were unchanged. Check the Ecomhunt pricing page for current prices before you subscribe.
 
 ### Does Ecomhunt have a free trial or refund?
 The Ecomhunt homepage showed a "Start your Free Trial" button on 1 December 2026, and its pricing page offered a 30-day money-back guarantee. The FAQ says you can get your money back within 30 days for any reason. Check the trial terms on sign-up, because the length was not stated on the pages we read.

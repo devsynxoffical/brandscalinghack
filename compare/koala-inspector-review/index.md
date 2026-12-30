@@ -5,7 +5,7 @@ Summary: Koala Inspector review: what the Shopify spy extension shows, its free 
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / Koala Inspector review
 
-        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-23
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-30
 
         Brand Scaling has not tested Koala Inspector first-hand for this review; it is based on Koala Inspector's own website and public documentation as of 1 December 2026.
 Koala Inspector is one of the most common tools in a dropshipper's browser. You open a Shopify store, click the Koala icon, and see what the store sells and how it is built. This page explains what the extension shows, how its free plan, Premium plan and token system work, who it suits, and its limits. All facts come from koala-apps.io, checked on 1 December 2026. We could not reach its Chrome Web Store listing that day, so nothing here is taken from that page. Prices change, so confirm them on Koala's pricing page.
@@ -113,7 +113,7 @@ The table compares Koala with two other research tools on facts each published o
 ## Frequently asked questions
 
 ### How much does Koala Inspector cost per month?
-Koala Inspector costs $0 a month on the Free plan and $22 a month on Premium, as listed on Koala's pricing page on 23 December 2026. Free includes 15 tokens a month. Premium includes 220 renewing monthly tokens, tracking for up to 50 shops and priority support. There is no annual plan on the pricing page.
+Koala Inspector costs $0 a month on the Free plan and $22 a month on Premium, as listed on Koala's pricing page on 23 December 2026. Free includes 15 tokens a month. Premium includes 220 renewing monthly tokens, tracking for up to 50 shops and priority support. There is no annual plan on the pricing page. We re-read the page on 30 December 2026: Premium was still $22 a month and the token packs were still $3.99 for 10, $6.99 for 25 and $15.99 for 100.
 
 ### How much are Koala Inspector token packs?
 On 23 December 2026 Koala listed three one-time packs: 10 tokens for $3.99 ($0.40 a token), 25 tokens for $6.99 ($0.28 a token) and 100 tokens for $15.99 ($0.16 a token). Pack tokens never expire and stack on top of the monthly allowance. Premium works out cheaper per token, at $22 for 220 tokens, or $0.10 each.
