@@ -70,7 +70,7 @@ If nothing useful is left that the rules allow, the run says so and stops.
    - pages with many impressions and no clicks (title or description not earning the click);
    - queries where the wrong page shows (cannibalisation);
    - new queries with no matching page.
-   Also read lead events in analytics (`generate_lead`, `whatsapp_click`, `email_click`, `book_click`)
+   Also read lead events in analytics (`generate_lead` for form sends, `click_whatsapp`, `click_email`, `click_phone`, `book_click`)
    once they report, to see which pages bring leads.
 3. **Pick today's work** (2 to 4 items, all allowed by the 7-day rule), in this order of preference:
    - design or rendering bug found by the layout check (always fix);
@@ -112,7 +112,7 @@ If nothing useful is left that the rules allow, the run says so and stops.
 
 ## Open items for the owner (keep this list current)
 
-- Google Analytics: mark `generate_lead`, `whatsapp_click`, `email_click` and `book_click` as key events
+- Google Analytics: mark `generate_lead`, `click_whatsapp`, `click_email`, `click_phone` and `book_click` as key events
   (Admin, Events). Added to the site on 14 Dec 2026.
 - Backlink plan (`docs/reports/brandscalinghacks-backlink-plan-2026-12-11.pdf`): the listings and
   partner directories need the owner's accounts.
