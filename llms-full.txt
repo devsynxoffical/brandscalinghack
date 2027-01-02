@@ -7084,7 +7084,7 @@ Summary: Dropship IO review: what Dropship.io tracks across Shopify, TikTok Shop
 
 [Home](https://www.brandscalinghacks.com/) / [Services](https://www.brandscalinghacks.com/services) / Tool review
 
-        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-25
+        By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2027-01-02
 
         Brand Scaling has not tested Dropship.io first-hand for this review; it is based on Dropship.io's own website and public documentation as of 1 December 2026. We cover what the tool does, its published plans and limits, who it suits, its weak points and the closest alternatives.
 Dropship.io sits between the store-first and ad-first camps. It tracks Shopify stores and TikTok Shops for sales and revenue, and it has a [Facebook ad library](https://www.brandscalinghacks.com/blog/meta-ads-library) and advertiser tracker built around ad spend and reach. That mix makes it one of the broader research tools in this category.
@@ -7199,7 +7199,10 @@ Not on monthly billing. We re-read the Dropship.io pricing page on 25 December 2
 Yes. People often search for "dropship io", but the company and website are Dropship.io. It is a product research suite for online sellers, covering Shopify and TikTok Shop sales estimates, Facebook ad data and TikTok creators. Sign up through dropship.io itself to make sure you get the published plans and trial.
 
 ### Does Dropship.io have a free trial?
-Yes. Dropship.io's pricing page shows a free trial on each plan, and its FAQ says you can cancel at any time from account settings. Your plan stays active until the end of the trial or billing cycle. Use the trial on your own niche to check how useful the sales and ad data is.
+Yes. Dropship.io's pricing page, read again on 2 January 2027, shows a 3-day free trial on each plan, and its FAQ says you can cancel at any time from account settings. Your plan stays active until the end of the trial or billing cycle. Use the trial on your own niche to check how useful the sales and ad data is.
+
+### Is Dropship.io free?
+No. On 2 January 2027 the Dropship.io pricing page listed no free plan, only a 3-day free trial on each of its three paid plans. After the trial, monthly billing was $39 for Basic, $59 for Standard and $99 for Premium, the same prices as on 1 and 25 December 2026. The page also offers quarterly and yearly billing.
 
 ### How accurate is Dropship.io sales data?
 Treat it as an estimate. Outside tools cannot see a store's real orders, refunds or margins, so revenue figures are modelled. They are most useful for comparing stores and spotting trends, such as a product whose sales are rising. Prove a product with your own ad test before you invest in stock or creative.
