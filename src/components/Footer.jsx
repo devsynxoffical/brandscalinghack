@@ -96,6 +96,7 @@ export default function Footer({ onNavigate, onOpenBooking }) {
                 ['/glossary', 'glossary', 'Ecommerce Glossary'],
                 ['/benchmarks', 'benchmarks', 'ROAS Benchmarks'],
                 ['/locations', 'locations', 'Locations We Serve'],
+                ['/dtc-marketing-agency', 'dtc-marketing-agency', 'DTC Marketing Agency'],
                 ['/meta-ads-audit', 'meta-ads-audit', 'Meta Ads Audit'],
                 ['/roas-improvement-agency', 'roas-improvement-agency', 'ROAS Improvement'],
                 ['/shopify-marketing-agency', 'shopify-marketing-agency', 'Shopify Marketing Agency'],

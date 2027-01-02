@@ -5,6 +5,7 @@ export const MOST_SEARCHED_GROUPS = [
     id: 'services',
     title: 'Services',
     links: [
+      { href: '/dtc-marketing-agency', label: 'DTC marketing agency' },
       { href: '/meta-ads-agency', label: 'Meta ads agency' },
       { href: '/tiktok-shop-agency', label: 'TikTok Shop agency' },
       { href: '/cro-agency', label: 'Ecommerce CRO agency' },

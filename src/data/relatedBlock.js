@@ -52,6 +52,7 @@ const PRIORITY_SERVICES = [
   { href: '/cro-agency', label: 'Ecommerce CRO agency' },
   { href: '/tiktok-shop-agency', label: 'TikTok Shop agency' },
   { href: '/google-shopping-ads-agency', label: 'Google Shopping ads agency' },
+  { href: '/dtc-marketing-agency', label: 'DTC marketing agency' },
   { href: '/roas-improvement-agency', label: 'ROAS improvement agency' },
   { href: '/shopify-marketing-agency', label: 'Shopify marketing agency' },
   { href: '/ecommerce-ppc-agency', label: 'Ecommerce PPC agency' },
