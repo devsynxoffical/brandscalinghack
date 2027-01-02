@@ -145,8 +145,8 @@ Book a Brand Growth Audit. We review your ad account, creative and store togethe
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
+- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
 - [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
-- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
 
 ### Guides
 - [How to Scale Facebook Ads Profitably](https://www.brandscalinghacks.com/blog/how-to-scale-facebook-ads)

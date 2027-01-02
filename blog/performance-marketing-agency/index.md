@@ -3,7 +3,7 @@
 URL: https://www.brandscalinghacks.com/blog/performance-marketing-agency
 Summary: What a DTC performance marketing agency does: Meta, TikTok and Google ads, creative, CRO and margin-based reporting, plus how to choose one.
 
-By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-24
+By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2027-01-02
 
       Direct Answer: A DTC performance marketing agency runs paid acquisition for brands that sell direct to consumers and is paid to grow revenue, not impressions. More broadly, a performance marketing agency is a growth firm that drives direct, trackable commercial outcomes, such as verified revenue, ROAS, customer acquisition, and qualified leads, rather than abstract vanity metrics like impressions or follower counts. In modern DTC ecommerce, high tier performance agencies combine algorithmic media buying across Meta and TikTok with in house direct response creative production and Shopify conversion rate optimization.
 
@@ -14,7 +14,7 @@ By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scal
         
 ## What does a performance marketing agency actually do?
 
-        Looking for a [DTC marketing agency](https://www.brandscalinghacks.com/) rather than a guide? See how Brand Scaling runs ads, creative, the store and email for [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) as one team. The rest of this guide explains what any performance marketing agency should do for you.
+        Looking for a [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency) rather than a guide? See how Brand Scaling runs ads, creative, the store and email for [DTC brands](https://www.brandscalinghacks.com/blog/dtc-brands) as one team. The rest of this guide explains what any [performance marketing agency](https://www.brandscalinghacks.com/) should do for you.
 Unlike traditional branding agencies that focus on awareness campaigns, billboards, and social media aesthetic grids, a performance marketing agency is engineered around one singular objective: predictable, profitable customer acquisition.
 Every dollar invested into paid ad channels (Meta, TikTok, Google Search, and YouTube) is mapped directly to conversions, [customer acquisition cost](https://www.brandscalinghacks.com/glossary/ecommerce-kpis) (CPA), and net contribution margin.
 At Brand Scaling, managing over $50M in paid advertising across 150+ Shopify stores has proven that media buying alone no longer scales brands. Modern performance marketing is a tightly integrated triad:
@@ -161,28 +161,18 @@ So judge an agency on three things: who makes the ads and how many new ones laun
         
 ## What capabilities should a Google Ads agency have for DTC ecommerce?
 
-        If Google is part of the mix, the agency should be able to: run a clean Merchant Center feed with optimised titles and images; separate brand search from non-brand so brand traffic does not inflate results; run [Performance Max](https://www.brandscalinghacks.com/google-shopping-ads-agency) with audience signals from your customer lists; set target ROAS from your margins rather than a default; and report Google alongside Meta on blended MER so the two channels are not both claiming the same sale. For most DTC brands Google captures demand that Meta and TikTok create, so the agency should plan them together.
+        If Google is part of the mix, the agency should be able to: run a clean Merchant Center feed with optimised titles and images; separate brand search from non-brand so brand traffic does not inflate results; run Performance Max with audience signals from your customer lists; set target ROAS from your margins rather than a default; and report Google alongside Meta on blended MER so the two channels are not both claiming the same sale. For most DTC brands Google captures demand that Meta and TikTok create, so the agency should plan them together.
 
         
         
         
-        
-      
-        
-## DTC marketing services: what a DTC marketing agency covers
-
-        A DTC marketing agency sells a set of services that only work together. Paid ads bring the visitor, creative earns the click, the store converts it and retention pays for the next order. When you compare agencies, ask which of these they run themselves and which they leave to you.
-
-        
-        
-        DTC marketing serviceWhat it coversSign you need itPaid social (Meta and TikTok ads)Account structure, budgets, bidding, weekly creative testingCPA rises every time you raise the budgetAd creativeHooks, angles, UGC and video edits produced every weekThe same two or three ads have carried the account for monthsGoogle Shopping and searchProduct feed, Shopping and Performance Max, branded and non-branded search splitPeople search for your product type and find competitorsShopify CROProduct pages, offers, bundles, mobile speed, checkoutTraffic is growing but conversion rate and order value are flatEmail and SMS retentionWelcome, abandoned cart and post-purchase flows, campaigns, list growthMost revenue comes from first ordersTracking and reportingPixel and Conversions API, blended MER, new-customer CAC, contribution marginAds Manager and Shopify disagree on what was sold
         
       
         
 ## Hiring Brand Scaling as your DTC performance marketing agency
 
         Brand Scaling is a DTC marketing agency in New York that runs this whole system for ecommerce brands: media buying, ad creative, store conversion and retention under one team. If you are comparing agencies, this is what an engagement includes.
-The first step is a Brand Growth Audit. It is a call where we look at your ad account, store and margins and tell you what we would change first. You can also message the team on WhatsApp from any page.
+The full service list, pricing model and published results are on the DTC marketing agency page. The first step is a Brand Growth Audit. It is a call where we look at your ad account, store and margins and tell you what we would change first. You can also message the team on WhatsApp from any page.
 
         - Channels: Meta ads, TikTok ads and TikTok Shop, Google Shopping, Shopify CRO and store builds, Klaviyo email and SMS.
 - Creative: 30 to 50+ new ad creatives a month, briefed from a 45+ cell hook and angle matrix.
@@ -225,12 +215,6 @@ Live account proof, in-house creative volume of 30 or more new ads a month, will
 ### What capabilities should a Google Ads agency have for DTC ecommerce?
 A clean Merchant Center feed, brand and non-brand search separated, Performance Max with first-party audience signals, target ROAS set from your margins, and reporting on blended MER alongside Meta.
 
-### What is a DTC marketing agency?
-A DTC marketing agency grows brands that sell direct to consumers through their own online store. It runs paid ads, ad creative, store conversion and email and SMS as one system, and is judged on orders, customer acquisition cost and margin, not on leads or reach. A DTC performance marketing agency is the same thing with the paid side leading.
-
-### What DTC marketing services does an agency provide?
-The core DTC marketing services are paid social on Meta and TikTok, weekly ad creative, Google Shopping and search, Shopify conversion work, email and SMS retention, and tracking and reporting. Some agencies sell one of these; a full-service DTC agency runs all of them under one team so the ads, the store and the retention flows are planned together.
-
 ### Which Google Ads agencies are best for scaling DTC ecommerce brands?
 The best Google Ads agencies for DTC brands run Shopping and Performance Max from a clean product feed, split branded from non-branded search, and judge results on new-customer revenue and blended MER rather than Google-reported ROAS. Ask for DTC case studies with spend and revenue at your size before choosing one.
 
@@ -260,9 +244,9 @@ It plans around orders and margin instead of leads: creative testing every week,
 - [How to Scale a DTC Affiliate Program in 2026](https://www.brandscalinghacks.com/blog/dtc-affiliate-program)
 
 ### Services
+- [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
 - [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
 - [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
-- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 
 ### Industries
 - [Marketing for apparel and fashion](https://www.brandscalinghacks.com/for/apparel-fashion)

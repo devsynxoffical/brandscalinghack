@@ -155,9 +155,9 @@ Meet Gaurav on a video call at 8pm or 9pm your time. We review your ad account, 
 - [Marketing for luxury and premium](https://www.brandscalinghacks.com/for/luxury)
 
 ### Services
-- [Ecommerce PPC](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
-- [Shopify Migration](https://www.brandscalinghacks.com/shopify-migration-agency)
-- [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency)
+- [ROAS Improvement](https://www.brandscalinghacks.com/roas-improvement-agency)
+- [Shopify Plus](https://www.brandscalinghacks.com/shopify-plus-agency)
+- [Shopify Marketing](https://www.brandscalinghacks.com/shopify-marketing-agency)
 
 ### Guides
 - [Is Dropshipping Legal? Rules to Know](https://www.brandscalinghacks.com/blog/is-dropshipping-legal)

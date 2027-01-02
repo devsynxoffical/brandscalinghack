@@ -153,7 +153,7 @@ When a product sells steadily and you can forecast demand, holding inventory or 
 - [How to Start an Ecommerce Business](https://www.brandscalinghacks.com/blog/how-to-start-an-ecommerce-business)
 
 ### Services
-- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
+- [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
 - [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
 - [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
 

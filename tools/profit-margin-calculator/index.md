@@ -140,8 +140,8 @@ Book a Brand Growth Audit. Gaurav walks through your ad account, store and unit 
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
-- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
-- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
+- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
 
 ### Guides
 - [Meta Ad Account Restricted? How to Fix It](https://www.brandscalinghacks.com/blog/meta-ad-account-restricted)

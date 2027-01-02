@@ -165,9 +165,9 @@ For most DTC brands on Meta and TikTok, UGC is the better starting point because
 - [Choosing a Google Ads Agency for DTC Brands](https://www.brandscalinghacks.com/blog/choose-google-ads-agency-dtc)
 
 ### Services
-- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
-- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
-- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
+- [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
+- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
+- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
 
 ### Industries
 - [Marketing for apparel and fashion](https://www.brandscalinghacks.com/for/apparel-fashion)

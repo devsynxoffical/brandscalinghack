@@ -158,9 +158,9 @@ Book a Brand Growth Audit and we will review your offers, shipping economics, cr
 - [Ecommerce marketing in Vancouver and British Columbia](https://www.brandscalinghacks.com/locations/vancouver)
 
 ### Services
+- [DTC Marketing Agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
 - [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency)
 - [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer)
-- [Shopify Web Design](https://www.brandscalinghacks.com/shopify-web-design)
 
 ### Guides
 - [Choosing a Google Ads Agency for DTC Brands](https://www.brandscalinghacks.com/blog/choose-google-ads-agency-dtc)

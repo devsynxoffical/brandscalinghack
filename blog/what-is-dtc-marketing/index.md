@@ -96,7 +96,7 @@ Creators make content that works as ads and send their own audience. Affiliate p
         
 ## When to hire a DTC marketing agency
 
-        A [DTC marketing agency](https://www.brandscalinghacks.com/) makes sense once the product sells and the problem becomes doing more of everything at once: more creative, more channels, a store that converts colder traffic, and retention. In practice that is usually a brand doing roughly $20K to $2M+ a month, spending or ready to spend $10K to $20K+ a month on ads.
+        A [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency) makes sense once the product sells and the problem becomes doing more of everything at once: more creative, more channels, a store that converts colder traffic, and retention. In practice that is usually a brand doing roughly $20K to $2M+ a month, spending or ready to spend $10K to $20K+ a month on ads.
 Before that point, the best money is usually spent finding the offer and the product that sell, and a retainer rarely pays back. When you do hire, look for one team that owns ads, creative and the store together and reports on Shopify revenue and margin rather than platform ROAS. Brand Scaling is a DTC marketing agency in New York that works this way, and every engagement starts with a free [Brand Growth Audit](https://www.brandscalinghacks.com/book).
 
         
@@ -162,9 +162,9 @@ In the DTC (direct-to-consumer) business model a brand sells its own products st
 - [Shopify Sales Dropped? Diagnostic Checklist](https://www.brandscalinghacks.com/blog/shopify-sales-dropped)
 
 ### Services
-- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
-- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
-- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
+- [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
+- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
+- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
 
 ### Industries
 - [Marketing for apparel and fashion](https://www.brandscalinghacks.com/for/apparel-fashion)

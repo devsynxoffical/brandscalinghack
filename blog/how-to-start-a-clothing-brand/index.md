@@ -102,7 +102,7 @@ Paid social works for apparel once you have a product people buy without a push 
 ## Who should start a clothing brand, and when should you get help?
 
         A clothing brand suits founders who know a specific customer well, can create a steady flow of content and are willing to sell through several small drops before anything takes off. It is a harder fit if you want passive income, because fashion needs constant new product, photos and marketing.
-You do not need an agency to launch. Many founders build the first store themselves. Bring in a [Shopify agency](https://www.brandscalinghacks.com/shopify-agency) when the store is holding sales back, for example when product pages convert poorly on mobile. Bring in a [DTC marketing agency](https://www.brandscalinghacks.com/) once you have product market fit and want to scale paid social. Brand Scaling works with brands doing about $20K to $2M+ a month, and our free [Brand Growth Audit](https://www.brandscalinghacks.com/book) shows where growth is stuck.
+You do not need an agency to launch. Many founders build the first store themselves. Bring in a [Shopify agency](https://www.brandscalinghacks.com/shopify-agency) when the store is holding sales back, for example when product pages convert poorly on mobile. Bring in a [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency) once you have product market fit and want to scale paid social. Brand Scaling works with brands doing about $20K to $2M+ a month, and our free [Brand Growth Audit](https://www.brandscalinghacks.com/book) shows where growth is stuck.
 
         
         

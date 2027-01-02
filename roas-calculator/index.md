@@ -162,8 +162,8 @@ That is the difference between a dashboard number and a decision. A 3x ROAS can 
 - [Stripe Fee Calculator](https://www.brandscalinghacks.com/tools/stripe-fee-calculator)
 
 ### Services
-- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
-- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
+- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
+- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
 
 ### Guides
 - [DTC Performance Marketing Agency Explained](https://www.brandscalinghacks.com/blog/performance-marketing-agency)

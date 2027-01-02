@@ -95,7 +95,7 @@ For most consumer products that is content on TikTok, Instagram and short video,
 ## Who should start an ecommerce business, and when should you get help?
 
         Ecommerce suits people who like testing, are comfortable with numbers and can live with slow early months. It is less suited to anyone expecting quick, passive income: the work is in finding the product, making content and fixing what the data shows.
-Many founders build the first store alone. A [Shopify agency](https://www.brandscalinghacks.com/shopify-agency) helps when the store itself is the bottleneck, for example slow mobile pages or a weak product page. A [DTC marketing agency](https://www.brandscalinghacks.com/) helps once a product sells and you want to scale paid traffic with more creative. Brand Scaling works with brands doing about $20K to $2M+ a month. If that is you, start with our free [Brand Growth Audit](https://www.brandscalinghacks.com/book).
+Many founders build the first store alone. A [Shopify agency](https://www.brandscalinghacks.com/shopify-agency) helps when the store itself is the bottleneck, for example slow mobile pages or a weak product page. A [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency) helps once a product sells and you want to scale paid traffic with more creative. Brand Scaling works with brands doing about $20K to $2M+ a month. If that is you, start with our free [Brand Growth Audit](https://www.brandscalinghacks.com/book).
 
         
         
@@ -149,7 +149,7 @@ Look for a product with a clear customer, a problem it solves, room for a health
 ### Services
 - [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 - [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
-- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
+- [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
 
 ### Industries
 - [Marketing for supplements and nutrition](https://www.brandscalinghacks.com/for/supplements)

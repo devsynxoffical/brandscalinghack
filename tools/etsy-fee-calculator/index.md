@@ -134,8 +134,8 @@ Book a free Brand Growth Audit. We work through your margins, fees and ad number
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
-- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
-- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
+- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
+- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 
 ### Guides
 - [How to Start an Online Boutique](https://www.brandscalinghacks.com/blog/how-to-start-an-online-boutique)

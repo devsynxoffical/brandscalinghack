@@ -74,6 +74,7 @@ Field-tested growth insights, algorithmic teardowns, and unit economics benchmar
 - [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
 - [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 - [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
+- [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
 - [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
 - [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
 - [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)

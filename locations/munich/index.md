@@ -145,9 +145,9 @@ Meet Gaurav on a video call, in English, from 3pm your time. We review your ad a
 - [Marketing for consumer electronics](https://www.brandscalinghacks.com/for/electronics)
 
 ### Services
-- [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
-- [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
-- [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
+- [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
+- [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
+- [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
 
 ### Guides
 - [How to Start a Candle Business](https://www.brandscalinghacks.com/blog/how-to-start-a-candle-business)

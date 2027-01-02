@@ -133,8 +133,8 @@ Book a free Brand Growth Audit. We work through your margins, fees and ad number
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
-- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
-- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
+- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
+- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
 
 ### Guides
 - [How to Start a Clothing Brand in 10 Steps](https://www.brandscalinghacks.com/blog/how-to-start-a-clothing-brand)

@@ -155,8 +155,8 @@ Book a Brand Growth Audit. Gaurav reviews your shop, fees, creator commission an
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
-- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
-- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
+- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
+- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
 
 ### Guides
 - [Facebook Ads for Dropshipping: 2026 Guide](https://www.brandscalinghacks.com/blog/facebook-ads-for-dropshipping)

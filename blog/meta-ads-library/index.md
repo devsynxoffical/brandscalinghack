@@ -269,9 +269,9 @@ CBO (campaign budget optimization, now called Advantage campaign budget) sets on
 - [How to Scale UGC Production for DTC Brands](https://www.brandscalinghacks.com/blog/scale-ugc-production)
 
 ### Services
+- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
 - [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 - [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
-- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
 
 ### Industries
 - [Marketing for fitness brands](https://www.brandscalinghacks.com/for/fitness)

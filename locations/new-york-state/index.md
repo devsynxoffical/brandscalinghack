@@ -161,9 +161,9 @@ Meet Gaurav on a video call. We review your ad account, creative, store and marg
 - [Marketing for skincare and beauty](https://www.brandscalinghacks.com/for/skincare-beauty)
 
 ### Services
+- [Affiliate Program Management](https://www.brandscalinghacks.com/dtc-affiliate-program-management)
+- [Influencer Marketing](https://www.brandscalinghacks.com/influencer-marketing-agency)
 - [Creative Strategy](https://www.brandscalinghacks.com/creative-strategy-agency)
-- [Meta Ads Audit](https://www.brandscalinghacks.com/meta-ads-audit)
-- [Retention Marketing](https://www.brandscalinghacks.com/retention-marketing-agency)
 
 ### Guides
 - [Facebook Ads for Shopify: The 2026 Setup](https://www.brandscalinghacks.com/blog/facebook-ads-for-shopify)

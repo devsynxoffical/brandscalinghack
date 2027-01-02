@@ -159,9 +159,9 @@ Meet Gaurav on a video call. We review your ad account, creative, store and marg
 - [Marketing for baby products](https://www.brandscalinghacks.com/for/baby-products)
 
 ### Services
+- [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
+- [Direct-response creatives and UGC](https://www.brandscalinghacks.com/viral-creatives)
 - [TikTok Shop Agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
-- [Google Shopping Ads](https://www.brandscalinghacks.com/google-shopping-ads-agency)
-- [Ecommerce CRO Agency](https://www.brandscalinghacks.com/cro-agency)
 
 ### Guides
 - [DTC Brands: Meaning, Examples and How They Grow](https://www.brandscalinghacks.com/blog/dtc-brands)

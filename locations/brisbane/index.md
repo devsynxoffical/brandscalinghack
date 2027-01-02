@@ -154,9 +154,9 @@ Meet Gaurav on a video call at 7am or 8am your time. We review your ad account, 
 - [Marketing for dropshipping stores](https://www.brandscalinghacks.com/for/dropshipping)
 
 ### Services
-- [ROAS Improvement](https://www.brandscalinghacks.com/roas-improvement-agency)
-- [Shopify Plus](https://www.brandscalinghacks.com/shopify-plus-agency)
-- [Shopify Marketing](https://www.brandscalinghacks.com/shopify-marketing-agency)
+- [Meta Ads Audit](https://www.brandscalinghacks.com/meta-ads-audit)
+- [Retention Marketing](https://www.brandscalinghacks.com/retention-marketing-agency)
+- [BFCM Ads Management](https://www.brandscalinghacks.com/bfcm-ads-management)
 
 ### Guides
 - [How Long Do Facebook Ads Take to Work?](https://www.brandscalinghacks.com/blog/how-long-do-facebook-ads-take-to-work)

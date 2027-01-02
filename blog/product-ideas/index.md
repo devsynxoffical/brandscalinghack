@@ -85,7 +85,7 @@ Trend products can sell fast, but demand can fade quickly and copycats arrive ea
 ## Who is this guide for, and what should you do next?
 
         This guide is for founders choosing a first product, dropshippers looking for a next test and brands adding a new product line. In each case the process is the same: shortlist ideas from evidence, check margin with real costs, then test with real buyers.
-Once a product is selling, the store and the creative decide how far it scales. A [Shopify agency](https://www.brandscalinghacks.com/shopify-agency) can build product pages that convert paid traffic, and a [DTC marketing agency](https://www.brandscalinghacks.com/) can produce and test the 30 to 50+ new ad creatives a month that scaling usually needs. That is the work Brand Scaling does, and the free [Brand Growth Audit](https://www.brandscalinghacks.com/book) is where we start.
+Once a product is selling, the store and the creative decide how far it scales. A [Shopify agency](https://www.brandscalinghacks.com/shopify-agency) can build product pages that convert paid traffic, and a [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency) can produce and test the 30 to 50+ new ad creatives a month that scaling usually needs. That is the work Brand Scaling does, and the free [Brand Growth Audit](https://www.brandscalinghacks.com/book) is where we start.
 
         
         
@@ -136,9 +136,9 @@ A product idea is an untested guess. A winning product has been tested and shown
 - [Ecommerce Packaging Guide for DTC Brands](https://www.brandscalinghacks.com/blog/ecommerce-packaging)
 
 ### Services
+- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
 - [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
 - [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
-- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 
 ### Industries
 - [Marketing for dropshipping stores](https://www.brandscalinghacks.com/for/dropshipping)

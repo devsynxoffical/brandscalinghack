@@ -143,12 +143,12 @@ Book a free Brand Growth Audit. We review your ads, creative and margins, set yo
 ## Explore more
 
 ### Related services
+- [DTC Marketing Agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
 - [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency)
 - [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer)
 - [Shopify Web Design](https://www.brandscalinghacks.com/shopify-web-design)
 - [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
 - [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
-- [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
 
 ### Industries we scale
 - [Marketing for home goods](https://www.brandscalinghacks.com/for/home-goods)

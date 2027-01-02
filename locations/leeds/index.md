@@ -152,9 +152,9 @@ Meet Gaurav on a video call in your afternoon. We review your ad account, creati
 - [Marketing for fitness brands](https://www.brandscalinghacks.com/for/fitness)
 
 ### Services
-- [Meta Ads Audit](https://www.brandscalinghacks.com/meta-ads-audit)
-- [Retention Marketing](https://www.brandscalinghacks.com/retention-marketing-agency)
-- [BFCM Ads Management](https://www.brandscalinghacks.com/bfcm-ads-management)
+- [Affiliate Program Management](https://www.brandscalinghacks.com/dtc-affiliate-program-management)
+- [Influencer Marketing](https://www.brandscalinghacks.com/influencer-marketing-agency)
+- [Creative Strategy](https://www.brandscalinghacks.com/creative-strategy-agency)
 
 ### Guides
 - [What Is DTC Marketing? A Practical Guide](https://www.brandscalinghacks.com/blog/what-is-dtc-marketing)

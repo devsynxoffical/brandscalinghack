@@ -132,8 +132,8 @@ Book a free Brand Growth Audit. We work through your margins, fees and ad number
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
-- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
-- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
+- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 
 ### Guides
 - [Ecommerce Packaging Guide for DTC Brands](https://www.brandscalinghacks.com/blog/ecommerce-packaging)

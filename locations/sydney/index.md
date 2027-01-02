@@ -136,9 +136,9 @@ Meet Gaurav on a video call in your early morning or late evening. We review you
 - [Marketing for apparel and fashion](https://www.brandscalinghacks.com/for/apparel-fashion)
 
 ### Services
+- [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency)
 - [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer)
 - [Shopify Web Design](https://www.brandscalinghacks.com/shopify-web-design)
-- [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
 
 ### Guides
 - [Choosing a Google Ads Agency for DTC Brands](https://www.brandscalinghacks.com/blog/choose-google-ads-agency-dtc)

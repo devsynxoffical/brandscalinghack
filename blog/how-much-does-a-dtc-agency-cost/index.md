@@ -158,9 +158,9 @@ Agencies make most sense once you have product-market fit and enough budget to t
 - [Ad Creative Testing Framework for Meta Ads](https://www.brandscalinghacks.com/blog/meta-ads-creative-testing)
 
 ### Services
+- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 - [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
-- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
-- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
 
 ### Industries
 - [Marketing for pet brands](https://www.brandscalinghacks.com/for/pet-brands)

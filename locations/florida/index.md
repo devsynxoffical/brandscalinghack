@@ -157,9 +157,9 @@ Meet Gaurav on a video call. We review your ad account, creative, store and marg
 - [Marketing for consumer electronics](https://www.brandscalinghacks.com/for/electronics)
 
 ### Services
+- [Google Shopping Ads](https://www.brandscalinghacks.com/google-shopping-ads-agency)
+- [Ecommerce CRO Agency](https://www.brandscalinghacks.com/cro-agency)
 - [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-agency)
-- [Affiliate Program Management](https://www.brandscalinghacks.com/dtc-affiliate-program-management)
-- [Influencer Marketing](https://www.brandscalinghacks.com/influencer-marketing-agency)
 
 ### Guides
 - [DTC Performance Marketing Agency Explained](https://www.brandscalinghacks.com/blog/performance-marketing-agency)

@@ -8,7 +8,7 @@ Summary: Shopify free trial terms as published today: trial length, the $1 offer
         By [Gaurav Kapoor](https://www.brandscalinghacks.com/about), Founder, Brand Scaling · Updated 2026-12-01
 
         The Shopify free trial is short, so the brands that get the most from it plan the days before they sign up. This page sets out the trial terms exactly as Shopify published them when we checked on 1 December 2026, what the plans cost after the trial, what happens to your store when the trial ends, and a setup order that gets a store close to launch inside the window.
-Brand Scaling is a [Shopify agency](https://www.brandscalinghacks.com/shopify-agency) and [DTC marketing agency](https://www.brandscalinghacks.com/) in New York. We are not a Shopify affiliate and there are no affiliate links on this page. Shopify changes its trial offers and prices from time to time, and its help center says they can vary by store location, so treat the figures below as a snapshot and confirm them on shopify.com on the day you sign up.
+Brand Scaling is a [Shopify agency](https://www.brandscalinghacks.com/shopify-agency) and [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency) in New York. We are not a Shopify affiliate and there are no affiliate links on this page. Shopify changes its trial offers and prices from time to time, and its help center says they can vary by store location, so treat the figures below as a snapshot and confirm them on shopify.com on the day you sign up.
 
         
 ## How long is the Shopify free trial?
@@ -161,10 +161,10 @@ Book a free Brand Growth Audit. We check your store, tracking and offer before y
 ## Explore more
 
 ### Services
+- [DTC Marketing Agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
 - [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency)
 - [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer)
 - [Shopify Web Design](https://www.brandscalinghacks.com/shopify-web-design)
-- [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
 
 ### Free tools
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)

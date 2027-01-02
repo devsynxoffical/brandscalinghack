@@ -131,8 +131,8 @@ Book a free Brand Growth Audit. We work through your margins, fees and ad number
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
-- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
-- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
+- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
 
 ### Guides
 - [DTC Brands: Meaning, Examples and How They Grow](https://www.brandscalinghacks.com/blog/dtc-brands)

@@ -222,11 +222,11 @@ Book a free Brand Growth Audit. We review your ads, creative, store and margins,
 
 ### Related services
 - [Shopify Migration](https://www.brandscalinghacks.com/shopify-migration-agency)
+- [DTC Marketing Agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
 - [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency)
 - [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer)
 - [Shopify Web Design](https://www.brandscalinghacks.com/shopify-web-design)
 - [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
-- [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
 
 ### Industries we scale
 - [Marketing for health and wellness](https://www.brandscalinghacks.com/for/health-wellness)

@@ -147,9 +147,9 @@ Meet Gaurav on a video call before lunch your time. We review your ad account, c
 - [Marketing for baby products](https://www.brandscalinghacks.com/for/baby-products)
 
 ### Services
-- [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
-- [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
-- [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
+- [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency)
+- [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer)
+- [Shopify Web Design](https://www.brandscalinghacks.com/shopify-web-design)
 
 ### Guides
 - [TikTok Dropshipping: Ads and TikTok Shop](https://www.brandscalinghacks.com/blog/tiktok-dropshipping)

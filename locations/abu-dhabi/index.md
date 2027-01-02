@@ -148,9 +148,9 @@ Meet Gaurav on a video call at 5pm or 6pm Abu Dhabi time. We review your ad acco
 - [Marketing for apparel and fashion](https://www.brandscalinghacks.com/for/apparel-fashion)
 
 ### Services
-- [Ecommerce CRO Agency](https://www.brandscalinghacks.com/cro-agency)
-- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-agency)
-- [Affiliate Program Management](https://www.brandscalinghacks.com/dtc-affiliate-program-management)
+- [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
+- [Direct-response creatives and UGC](https://www.brandscalinghacks.com/viral-creatives)
+- [TikTok Shop Agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 
 ### Guides
 - [Ecommerce Customer Service Guide](https://www.brandscalinghacks.com/blog/ecommerce-customer-service)

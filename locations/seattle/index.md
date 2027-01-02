@@ -159,9 +159,9 @@ Book a video audit with Gaurav in the Seattle morning, between 9am and 12 noon P
 - [Marketing for food and beverage](https://www.brandscalinghacks.com/for/food-beverage)
 
 ### Services
-- [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
-- [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
-- [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
+- [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
+- [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
+- [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
 
 ### Guides
 - [How to Scale a DTC Brand: Stage by Stage](https://www.brandscalinghacks.com/blog/how-to-scale-a-dtc-brand)

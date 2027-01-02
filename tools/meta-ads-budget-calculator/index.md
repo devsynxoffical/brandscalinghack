@@ -143,8 +143,8 @@ Book a Brand Growth Audit. Gaurav reviews your account, creative and unit econom
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
+- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 - [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
-- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
 
 ### Guides
 - [Advantage Plus Shopping Campaigns Guide](https://www.brandscalinghacks.com/blog/meta-advantage-plus-guide)

@@ -156,9 +156,9 @@ Book a Brand Growth Audit and we will review your creative, claims, store and ec
 - [Ecommerce marketing in Germany](https://www.brandscalinghacks.com/locations/germany)
 
 ### Services
+- [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer)
 - [Shopify Web Design](https://www.brandscalinghacks.com/shopify-web-design)
 - [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
-- [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
 
 ### Guides
 - [Ecommerce Profit Margin per Order](https://www.brandscalinghacks.com/blog/ecommerce-profit-margin)

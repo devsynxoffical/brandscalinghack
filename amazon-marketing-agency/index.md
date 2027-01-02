@@ -137,24 +137,24 @@ Book a free Brand Growth Audit. We map profit per product across both channels a
 - [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
 
 ### Industries we scale
-- [Marketing for skincare and beauty](https://www.brandscalinghacks.com/for/skincare-beauty)
-- [Marketing for supplements and nutrition](https://www.brandscalinghacks.com/for/supplements)
-- [Marketing for apparel and fashion](https://www.brandscalinghacks.com/for/apparel-fashion)
 - [Marketing for fitness brands](https://www.brandscalinghacks.com/for/fitness)
+- [Marketing for jewelry brands](https://www.brandscalinghacks.com/for/jewelry)
+- [Marketing for dropshipping stores](https://www.brandscalinghacks.com/for/dropshipping)
+- [Marketing for health and wellness](https://www.brandscalinghacks.com/for/health-wellness)
 
 ### Markets we serve
-- [Ecommerce marketing in Florida](https://www.brandscalinghacks.com/locations/florida)
 - [Ecommerce marketing in New York State](https://www.brandscalinghacks.com/locations/new-york-state)
 - [Ecommerce marketing in Illinois](https://www.brandscalinghacks.com/locations/illinois)
 - [Ecommerce marketing in San Francisco](https://www.brandscalinghacks.com/locations/san-francisco)
+- [Ecommerce marketing in San Diego](https://www.brandscalinghacks.com/locations/san-diego)
 
 ### Free tools
-- [Break-Even ROAS Calculator](https://www.brandscalinghacks.com/tools/break-even-roas-calculator)
 - [MER Calculator](https://www.brandscalinghacks.com/tools/mer-calculator)
+- [CAC Calculator](https://www.brandscalinghacks.com/tools/cac-calculator)
 
 ### Compare and research
-- [Ecomhunt Review: Pricing, Plans and Fit](https://www.brandscalinghacks.com/compare/ecomhunt-review)
 - [Shopify Free Trial: Length, Pricing, Setup](https://www.brandscalinghacks.com/shopify-free-trial)
+- [Shopify Alternatives for DTC Brands](https://www.brandscalinghacks.com/compare/shopify-alternatives)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

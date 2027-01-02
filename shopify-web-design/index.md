@@ -129,24 +129,24 @@ Book a free Brand Growth Audit. We review your store and ads and show which page
 - [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
 
 ### Industries we scale
-- [Marketing for health and wellness](https://www.brandscalinghacks.com/for/health-wellness)
-- [Marketing for luxury and premium](https://www.brandscalinghacks.com/for/luxury)
-- [Marketing for pet brands](https://www.brandscalinghacks.com/for/pet-brands)
 - [Marketing for home goods](https://www.brandscalinghacks.com/for/home-goods)
+- [Marketing for food and beverage](https://www.brandscalinghacks.com/for/food-beverage)
+- [Marketing for baby products](https://www.brandscalinghacks.com/for/baby-products)
+- [Marketing for outdoor brands](https://www.brandscalinghacks.com/for/outdoor)
 
 ### Markets we serve
-- [Ecommerce marketing in Illinois](https://www.brandscalinghacks.com/locations/illinois)
 - [Ecommerce marketing in San Francisco](https://www.brandscalinghacks.com/locations/san-francisco)
 - [Ecommerce marketing in San Diego](https://www.brandscalinghacks.com/locations/san-diego)
 - [Ecommerce marketing in Chicago](https://www.brandscalinghacks.com/locations/chicago)
+- [Ecommerce marketing in Seattle](https://www.brandscalinghacks.com/locations/seattle)
 
 ### Free tools
-- [CAC Calculator](https://www.brandscalinghacks.com/tools/cac-calculator)
 - [LTV Calculator](https://www.brandscalinghacks.com/tools/ltv-calculator)
+- [AOV Calculator](https://www.brandscalinghacks.com/tools/aov-calculator)
 
 ### Compare and research
-- [Shopify Alternatives for DTC Brands](https://www.brandscalinghacks.com/compare/shopify-alternatives)
 - [Shopify vs Etsy: Fees, Control and Growth](https://www.brandscalinghacks.com/compare/shopify-vs-etsy)
+- [Shopify vs Squarespace: Cost, Fees and Which to Pick](https://www.brandscalinghacks.com/compare/shopify-vs-squarespace)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

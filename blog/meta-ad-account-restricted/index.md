@@ -169,9 +169,9 @@ No. Opening new ad accounts, profiles or business portfolios to keep advertising
 - [How to Find Winning Products in 2026](https://www.brandscalinghacks.com/blog/how-to-find-winning-products)
 
 ### Services
-- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
-- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
-- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
+- [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
+- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
+- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
 
 ### Industries
 - [Marketing for outdoor brands](https://www.brandscalinghacks.com/for/outdoor)

@@ -130,9 +130,9 @@ An in-house creative strategist, a freelancer or a performance creative agency. 
 - [Is Dropshipping Legal? Rules to Know](https://www.brandscalinghacks.com/blog/is-dropshipping-legal)
 
 ### Services
-- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
-- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 - [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
+- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
+- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
 
 ### Industries
 - [Marketing for jewelry brands](https://www.brandscalinghacks.com/for/jewelry)

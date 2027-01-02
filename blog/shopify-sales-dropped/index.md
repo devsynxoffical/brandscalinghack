@@ -109,9 +109,9 @@ No. Conversion rate also falls when traffic quality changes, for example when ad
 - [Best Dropshipping Suppliers: How to Choose](https://www.brandscalinghacks.com/blog/best-dropshipping-suppliers)
 
 ### Services
-- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
-- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
 - [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
+- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
+- [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
 
 ### Industries
 - [Marketing for health and wellness](https://www.brandscalinghacks.com/for/health-wellness)

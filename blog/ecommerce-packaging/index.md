@@ -144,9 +144,9 @@ Switch once your product is proven, order volume is steady enough to meet suppli
 - [BFCM Ads 2026: Black Friday Meta Playbook](https://www.brandscalinghacks.com/blog/bfcm-meta-ads-playbook)
 
 ### Services
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
+- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
 - [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
-- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
-- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 
 ### Industries
 - [Marketing for home goods](https://www.brandscalinghacks.com/for/home-goods)

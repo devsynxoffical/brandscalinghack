@@ -154,9 +154,9 @@ Meet Gaurav on a video call at 2pm UK time or later. We review your ad account, 
 - [Marketing for supplements and nutrition](https://www.brandscalinghacks.com/for/supplements)
 
 ### Services
-- [Affiliate Program Management](https://www.brandscalinghacks.com/dtc-affiliate-program-management)
-- [Influencer Marketing](https://www.brandscalinghacks.com/influencer-marketing-agency)
-- [Creative Strategy](https://www.brandscalinghacks.com/creative-strategy-agency)
+- [Google Shopping Ads](https://www.brandscalinghacks.com/google-shopping-ads-agency)
+- [Ecommerce CRO Agency](https://www.brandscalinghacks.com/cro-agency)
+- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-agency)
 
 ### Guides
 - [TikTok Shop Affiliate Commission Rate Guide](https://www.brandscalinghacks.com/blog/tiktok-shop-affiliate-commission)

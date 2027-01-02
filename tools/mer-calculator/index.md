@@ -153,8 +153,8 @@ Start with a Brand Growth Audit. We review your spend, attribution and unit econ
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
+- [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
 - [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
-- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
 
 ### Guides
 - [How to Scale a DTC Affiliate Program in 2026](https://www.brandscalinghacks.com/blog/dtc-affiliate-program)

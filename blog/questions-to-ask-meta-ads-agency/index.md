@@ -194,9 +194,9 @@ Most charge a percentage of ad spend, a flat monthly retainer, a performance fee
 - [Facebook Ads for Dropshipping: 2026 Guide](https://www.brandscalinghacks.com/blog/facebook-ads-for-dropshipping)
 
 ### Services
-- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
-- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
-- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
+- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
+- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
+- [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
 
 ### Industries
 - [Marketing for baby products](https://www.brandscalinghacks.com/for/baby-products)

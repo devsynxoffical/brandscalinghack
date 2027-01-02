@@ -154,9 +154,9 @@ Book a Brand Growth Audit and we will review your creative, feed, return rates a
 - [Ecommerce marketing in United Arab Emirates](https://www.brandscalinghacks.com/locations/united-arab-emirates)
 
 ### Services
+- [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
 - [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
 - [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
-- [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
 
 ### Guides
 - [Meta Ad Account Restricted? How to Fix It](https://www.brandscalinghacks.com/blog/meta-ad-account-restricted)

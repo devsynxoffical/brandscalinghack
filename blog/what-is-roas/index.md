@@ -174,7 +174,7 @@ ROAS compares revenue to ad spend only. ROI compares profit to all costs, includ
 ### Services
 - [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 - [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
-- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
+- [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
 
 ### Industries
 - [Marketing for supplements and nutrition](https://www.brandscalinghacks.com/for/supplements)

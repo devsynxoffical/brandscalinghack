@@ -154,9 +154,9 @@ Book a video audit with Gaurav during the Eastern working day. We review your Sh
 - [Marketing for subscription boxes](https://www.brandscalinghacks.com/for/subscription-boxes)
 
 ### Services
-- [Google Shopping Ads](https://www.brandscalinghacks.com/google-shopping-ads-agency)
-- [Ecommerce CRO Agency](https://www.brandscalinghacks.com/cro-agency)
-- [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-agency)
+- [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
+- [Direct-response creatives and UGC](https://www.brandscalinghacks.com/viral-creatives)
+- [TikTok Shop Agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 
 ### Guides
 - [Questions to Ask a Meta Ads Agency](https://www.brandscalinghacks.com/blog/questions-to-ask-meta-ads-agency)

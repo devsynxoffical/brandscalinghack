@@ -156,9 +156,9 @@ It can be for sellers with good wholesale prices, products buyers search for, an
 - [Dropshipping Suppliers USA: How to Choose](https://www.brandscalinghacks.com/blog/dropshipping-suppliers-usa)
 
 ### Services
-- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 - [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
 - [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
+- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
 
 ### Industries
 - [Marketing for home goods](https://www.brandscalinghacks.com/for/home-goods)

@@ -158,9 +158,9 @@ Meet Gaurav on a video call in your morning. We review your ad account, creative
 - [Marketing for home goods](https://www.brandscalinghacks.com/for/home-goods)
 
 ### Services
+- [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
+- [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
 - [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
-- [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
-- [Direct-response creatives and UGC](https://www.brandscalinghacks.com/viral-creatives)
 
 ### Guides
 - [Ecommerce Packaging Guide for DTC Brands](https://www.brandscalinghacks.com/blog/ecommerce-packaging)

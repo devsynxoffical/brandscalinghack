@@ -124,12 +124,12 @@ Book a free Brand Growth Audit. We review your store, traffic and tracking and t
 ## Explore more
 
 ### Related services
+- [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency)
 - [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer)
 - [Shopify Web Design](https://www.brandscalinghacks.com/shopify-web-design)
 - [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
 - [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
 - [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
-- [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
 
 ### Industries we scale
 - [Marketing for outdoor brands](https://www.brandscalinghacks.com/for/outdoor)

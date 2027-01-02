@@ -96,7 +96,7 @@ The table above shows the plan prices and online card rates Shopify listed on 1 
 ## Who should start an online boutique, and when should you get help?
 
         An online boutique suits people with a strong eye for style, a clear customer in mind and the energy to post content and add new products often. It is a harder fit if you want to set up once and walk away, because boutiques depend on fresh arrivals.
-When the store grows past what you can manage alone, a [DTC marketing agency](https://www.brandscalinghacks.com/) can take on paid social and creative while you focus on buying. Our apparel and fashion page shows how we approach fashion stores. Brand Scaling works with brands doing about $20K to $2M+ a month, and the free [Brand Growth Audit](https://www.brandscalinghacks.com/book) is the first step.
+When the store grows past what you can manage alone, a [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency) can take on paid social and creative while you focus on buying. Our apparel and fashion page shows how we approach fashion stores. Brand Scaling works with brands doing about $20K to $2M+ a month, and the free [Brand Growth Audit](https://www.brandscalinghacks.com/book) is the first step.
 
         
         
@@ -148,9 +148,9 @@ A boutique curates products from other brands and suppliers, so its edge is tast
 - [Ecommerce Analytics: Metrics and Tools](https://www.brandscalinghacks.com/blog/ecommerce-analytics)
 
 ### Services
+- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
 - [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 - [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
-- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
 
 ### Industries
 - [Marketing for fitness brands](https://www.brandscalinghacks.com/for/fitness)

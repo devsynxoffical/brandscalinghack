@@ -159,9 +159,9 @@ With low traffic, a formal A/B test can take too long to reach a reliable answer
 - [UGC Ads for DTC: Formats, Hooks and Scripts](https://www.brandscalinghacks.com/blog/ugc-ads-for-dtc)
 
 ### Services
-- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
-- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
-- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
+- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
 
 ### Industries
 - [Marketing for consumer electronics](https://www.brandscalinghacks.com/for/electronics)

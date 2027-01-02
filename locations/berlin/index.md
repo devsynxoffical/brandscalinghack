@@ -153,9 +153,9 @@ Meet Gaurav on a video call, in English, between 3pm and 6pm your time. We revie
 - [Marketing for fitness brands](https://www.brandscalinghacks.com/for/fitness)
 
 ### Services
+- [Ecommerce PPC](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 - [Shopify Migration](https://www.brandscalinghacks.com/shopify-migration-agency)
-- [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency)
-- [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer)
+- [DTC Marketing Agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
 
 ### Guides
 - [How to Start a Clothing Brand in 10 Steps](https://www.brandscalinghacks.com/blog/how-to-start-a-clothing-brand)

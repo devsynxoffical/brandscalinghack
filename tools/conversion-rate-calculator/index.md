@@ -158,8 +158,8 @@ Book a Brand Growth Audit. We review your product pages, checkout and ads togeth
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
-- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
-- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
+- [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
+- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
 
 ### Guides
 - [Choosing a Google Ads Agency for DTC Brands](https://www.brandscalinghacks.com/blog/choose-google-ads-agency-dtc)

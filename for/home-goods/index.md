@@ -160,7 +160,7 @@ Book a Brand Growth Audit and we will review your creative, feed, bundles and ma
 ### Services
 - [Ecommerce PPC](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 - [Shopify Migration](https://www.brandscalinghacks.com/shopify-migration-agency)
-- [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency)
+- [DTC Marketing Agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
 
 ### Guides
 - [Retargeting for DTC Brands: 2026 Guide](https://www.brandscalinghacks.com/blog/retargeting-for-dtc-brands)

@@ -132,8 +132,8 @@ Book a free Brand Growth Audit. We work through your margins, fees and ad number
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
-- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
-- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
+- [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
+- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
 
 ### Guides
 - [Pinterest Ads for Ecommerce Brands](https://www.brandscalinghacks.com/blog/pinterest-ads)

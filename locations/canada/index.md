@@ -154,9 +154,9 @@ Meet Gaurav on a video call. We review your ad account, creative, store and pre-
 - [Marketing for outdoor brands](https://www.brandscalinghacks.com/for/outdoor)
 
 ### Services
+- [Affiliate Program Management](https://www.brandscalinghacks.com/dtc-affiliate-program-management)
 - [Influencer Marketing](https://www.brandscalinghacks.com/influencer-marketing-agency)
 - [Creative Strategy](https://www.brandscalinghacks.com/creative-strategy-agency)
-- [Meta Ads Audit](https://www.brandscalinghacks.com/meta-ads-audit)
 
 ### Guides
 - [Shopify Sales Dropped? Diagnostic Checklist](https://www.brandscalinghacks.com/blog/shopify-sales-dropped)

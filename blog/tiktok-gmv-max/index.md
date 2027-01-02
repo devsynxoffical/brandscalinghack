@@ -160,9 +160,9 @@ Yes. TikTok's help center says orders for the selected products during a Product
 - [What Is DTC Marketing? A Practical Guide](https://www.brandscalinghacks.com/blog/what-is-dtc-marketing)
 
 ### Services
-- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
-- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
-- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
+- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
 
 ### Industries
 - [Marketing for consumer electronics](https://www.brandscalinghacks.com/for/electronics)

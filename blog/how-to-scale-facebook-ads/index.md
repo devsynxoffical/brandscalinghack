@@ -189,9 +189,9 @@ Duplicating can help when you want to test a different bid strategy or budget, b
 - [Shopify CRO Tips: A 10-Point Checklist](https://www.brandscalinghacks.com/blog/shopify-conversion-rate-optimization)
 
 ### Services
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
+- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
 - [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
-- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
-- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 
 ### Industries
 - [Marketing for home goods](https://www.brandscalinghacks.com/for/home-goods)

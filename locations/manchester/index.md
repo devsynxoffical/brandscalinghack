@@ -157,9 +157,9 @@ Meet Gaurav on a video call at 2pm your time or later. We review your ad account
 - [Marketing for health and wellness](https://www.brandscalinghacks.com/for/health-wellness)
 
 ### Services
+- [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
 - [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
 - [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
-- [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
 
 ### Guides
 - [Meta Ad Account Restricted? How to Fix It](https://www.brandscalinghacks.com/blog/meta-ad-account-restricted)

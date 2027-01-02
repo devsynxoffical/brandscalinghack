@@ -97,7 +97,7 @@ Our typical partners already do about $20K to $2M+ a month in revenue with produ
 
         
           How TikTok Shop agency pricing works
-          Pricing is a monthly fee quoted after a free audit, plus your ad spend and creator commissions. Typical partners already do about $20K to $2M+ a month in revenue. Creator programs outside the Shop run through our [influencer marketing](https://www.brandscalinghacks.com/influencer-marketing-agency) team, and brands that want ads, creative and CRO together work with us as a [DTC marketing agency](https://www.brandscalinghacks.com/).
+          Pricing is a monthly fee quoted after a free audit, plus your ad spend and creator commissions. Typical partners already do about $20K to $2M+ a month in revenue. Creator programs outside the Shop run through our [influencer marketing](https://www.brandscalinghacks.com/influencer-marketing-agency) team, and brands that want ads, creative and CRO together work with us as a [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency).
 We quote after a [Brand Growth Audit](https://www.brandscalinghacks.com/book), a 1-on-1 review with Gaurav of your margins, creative, current channels and store. You see the plan and the expected cost structure before any fee is agreed. We have not published TikTok Shop [case studies](https://www.brandscalinghacks.com/case-studies) yet, so we will not quote you shop-specific results. What we can show you is how the same creative system performs across our paid social accounts in our case studies.
 
           

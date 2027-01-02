@@ -153,9 +153,9 @@ Meta, Google and other platforms each claim sales using their own attribution wi
 - [Q4 Ad Strategy for Ecommerce Brands](https://www.brandscalinghacks.com/blog/q4-ecommerce-ads-strategy)
 
 ### Services
-- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
-- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
-- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
+- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
+- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
+- [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
 
 ### Industries
 - [Marketing for baby products](https://www.brandscalinghacks.com/for/baby-products)

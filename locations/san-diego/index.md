@@ -142,9 +142,9 @@ Pick a video slot between 9am and 3pm Pacific. Gaurav reviews your ad account, c
 - [Marketing for health and wellness](https://www.brandscalinghacks.com/for/health-wellness)
 
 ### Services
-- [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency)
-- [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer)
-- [Shopify Web Design](https://www.brandscalinghacks.com/shopify-web-design)
+- [Ecommerce PPC](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
+- [Shopify Migration](https://www.brandscalinghacks.com/shopify-migration-agency)
+- [DTC Marketing Agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
 
 ### Guides
 - [Ecommerce Email Flows: The Klaviyo Setup](https://www.brandscalinghacks.com/blog/ecommerce-email-flows)

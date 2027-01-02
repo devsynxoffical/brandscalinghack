@@ -154,9 +154,9 @@ Book a video audit with Gaurav at a time inside the 9am to 3pm Pacific window. W
 - [Marketing for jewelry brands](https://www.brandscalinghacks.com/for/jewelry)
 
 ### Services
+- [ROAS Improvement](https://www.brandscalinghacks.com/roas-improvement-agency)
+- [Shopify Plus](https://www.brandscalinghacks.com/shopify-plus-agency)
 - [Shopify Marketing](https://www.brandscalinghacks.com/shopify-marketing-agency)
-- [Ecommerce PPC](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
-- [Shopify Migration](https://www.brandscalinghacks.com/shopify-migration-agency)
 
 ### Guides
 - [What Is a Good ROAS for Ecommerce?](https://www.brandscalinghacks.com/blog/good-roas-for-ecommerce)

@@ -88,7 +88,7 @@ In the US, the Federal Trade Commission publishes guides on how jewelry and prec
 ## How do you sell jewelry online, and who is this for?
 
         Jewelry sells on detail and emotion. Show every piece close up and on a person, and use short videos that catch the light and show scale. Gifting is a large part of jewelry demand, so add gift wrap, gift notes and gift guides, and plan launches around holidays.
-A jewelry business suits founders with a clear design point of view who are willing to invest in photography and content. Our jewelry page shows how we approach paid social for jewelry brands. When your store needs better product pages, a [Shopify agency](https://www.brandscalinghacks.com/shopify-agency) can help. When a collection sells and you want to scale, a [DTC marketing agency](https://www.brandscalinghacks.com/) can add creative volume and paid media. Brand Scaling's free [Brand Growth Audit](https://www.brandscalinghacks.com/book) shows where to start.
+A jewelry business suits founders with a clear design point of view who are willing to invest in photography and content. Our jewelry page shows how we approach paid social for jewelry brands. When your store needs better product pages, a [Shopify agency](https://www.brandscalinghacks.com/shopify-agency) can help. When a collection sells and you want to scale, a [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency) can add creative volume and paid media. Brand Scaling's free [Brand Growth Audit](https://www.brandscalinghacks.com/book) shows where to start.
 
         
         
@@ -139,9 +139,9 @@ No. Many founders design pieces and work with a manufacturer, focusing on brand,
 - [Ecommerce Customer Service Guide](https://www.brandscalinghacks.com/blog/ecommerce-customer-service)
 
 ### Services
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
 - [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
 - [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
-- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
 
 ### Industries
 - [Marketing for jewelry brands](https://www.brandscalinghacks.com/for/jewelry)

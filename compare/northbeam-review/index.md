@@ -103,7 +103,7 @@ It is a weaker fit for a new [dropshipping store](https://www.brandscalinghacks.
         
           How does Northbeam fit a DTC ad workflow?
           In a healthy setup, each layer has one job. The ad platforms use pixel and Conversions API data to find buyers. The attribution tool helps decide where the next dollar goes between channels and creatives. MER and new-customer CAC tell the founder whether the whole system is profitable.
-As a [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) and [DTC marketing agency](https://www.brandscalinghacks.com/), we report every account on Shopify revenue and blended MER first, then use platform or third-party attribution to choose between campaigns and creatives. If you are weighing a tool like Northbeam, a free [Brand Growth Audit](https://www.brandscalinghacks.com/book) is a good place to check whether your tracking and spend level justify it yet.
+As a [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) and [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency), we report every account on Shopify revenue and blended MER first, then use platform or third-party attribution to choose between campaigns and creatives. If you are weighing a tool like Northbeam, a free [Brand Growth Audit](https://www.brandscalinghacks.com/book) is a good place to check whether your tracking and spend level justify it yet.
 
           
           
@@ -166,10 +166,10 @@ Book a free Brand Growth Audit. We check your pixel, Conversions API and blended
 ## Explore more
 
 ### Services
+- [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
 - [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
 - [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
 - [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
-- [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
 
 ### Free tools
 - [Facebook Ads Budget Calculator](https://www.brandscalinghacks.com/tools/meta-ads-budget-calculator)

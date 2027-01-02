@@ -155,9 +155,9 @@ Book a video audit with Gaurav at any time in the Eastern working day. We go thr
 - [Marketing for outdoor brands](https://www.brandscalinghacks.com/for/outdoor)
 
 ### Services
-- [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
-- [Direct-response creatives and UGC](https://www.brandscalinghacks.com/viral-creatives)
-- [TikTok Shop Agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
+- [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
+- [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
+- [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
 
 ### Guides
 - [Ecommerce Profit Margin per Order](https://www.brandscalinghacks.com/blog/ecommerce-profit-margin)

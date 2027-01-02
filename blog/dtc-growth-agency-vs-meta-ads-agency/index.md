@@ -115,9 +115,9 @@ Shopify revenue, blended MER, new-customer CAC, contribution margin after ad spe
 - [AliExpress Dropshipping Guide for 2026](https://www.brandscalinghacks.com/blog/aliexpress-dropshipping)
 
 ### Services
-- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
-- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
 - [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
 
 ### Industries
 - [Marketing for fitness brands](https://www.brandscalinghacks.com/for/fitness)

@@ -89,7 +89,7 @@ Here is how it compares with Zendrop, another dropshipping platform, on figures 
         
           How does AutoDS fit a store that runs paid ads?
           Automation tools save time, but profit in dropshipping comes from margin and ad efficiency. Before you scale spend, check that the product price covers supplier cost, shipping, fees, refunds and your target cost per purchase. Then track [blended ROAS](https://www.brandscalinghacks.com/glossary/attribution) and [MER](https://www.brandscalinghacks.com/glossary/ecommerce-kpis), not only the ROAS Meta reports.
-When a product starts to sell steadily, many brands move from pure dropshipping toward their own branding, packaging and creative. That is the point where a [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) or [DTC marketing agency](https://www.brandscalinghacks.com/) adds more than another tool. A free [Brand Growth Audit](https://www.brandscalinghacks.com/book) will tell you whether your store is ready to scale.
+When a product starts to sell steadily, many brands move from pure dropshipping toward their own branding, packaging and creative. That is the point where a [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) or [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency) adds more than another tool. A free [Brand Growth Audit](https://www.brandscalinghacks.com/book) will tell you whether your store is ready to scale.
 
           
           
@@ -160,10 +160,10 @@ Book a free Brand Growth Audit. We review your margins, ads and store and show y
 ## Explore more
 
 ### Services
+- [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
 - [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
 - [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
 - [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
-- [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
 
 ### Free tools
 - [LTV Calculator](https://www.brandscalinghacks.com/tools/ltv-calculator)

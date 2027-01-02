@@ -158,9 +158,9 @@ Meet Gaurav on a video call during your working day. We review your ad account, 
 - [Marketing for home goods](https://www.brandscalinghacks.com/for/home-goods)
 
 ### Services
-- [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer)
-- [Shopify Web Design](https://www.brandscalinghacks.com/shopify-web-design)
-- [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
+- [Ecommerce PPC](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
+- [Shopify Migration](https://www.brandscalinghacks.com/shopify-migration-agency)
+- [DTC Marketing Agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
 
 ### Guides
 - [How to Start Dropshipping for Free](https://www.brandscalinghacks.com/blog/how-to-start-dropshipping-for-free)

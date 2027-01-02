@@ -161,9 +161,9 @@ Meet Gaurav on a video call in your morning. We review your ad account, creative
 - [Marketing for pet brands](https://www.brandscalinghacks.com/for/pet-brands)
 
 ### Services
+- [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
 - [Direct-response creatives and UGC](https://www.brandscalinghacks.com/viral-creatives)
 - [TikTok Shop Agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
-- [Google Shopping Ads](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 
 ### Guides
 - [Facebook Ads for Dropshipping: 2026 Guide](https://www.brandscalinghacks.com/blog/facebook-ads-for-dropshipping)

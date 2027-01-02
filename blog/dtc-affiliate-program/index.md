@@ -183,9 +183,9 @@ Yes. Paying for usage rights and running winning affiliate videos as Meta partne
 - [How to Sell on TikTok Shop: Setup to First Sales](https://www.brandscalinghacks.com/blog/tiktok-shop-strategy)
 
 ### Services
+- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 - [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
-- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
-- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
+- [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
 
 ### Industries
 - [Marketing for health and wellness](https://www.brandscalinghacks.com/for/health-wellness)

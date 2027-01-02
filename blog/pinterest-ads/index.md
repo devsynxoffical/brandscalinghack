@@ -93,7 +93,7 @@ The two work well together. Use Meta to find which angles and products sell, the
 ## Who are Pinterest ads for?
 
         Pinterest ads suit stores whose products are easy to show in a picture and that people plan ahead for: home decor, furniture, kitchen, fashion, jewelry, beauty, wedding, baby, food and seasonal gifting. They also suit brands with a clean, catalog-ready feed and good product photography.
-They are a weaker fit for brand-new stores with no proven product, very low-priced impulse items, and products that need a demonstration or a strong claim to sell. If that is you, a [DTC marketing agency](https://www.brandscalinghacks.com/) would usually start on Meta or TikTok and add Pinterest once there is a proven winner.
+They are a weaker fit for brand-new stores with no proven product, very low-priced impulse items, and products that need a demonstration or a strong claim to sell. If that is you, a [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency) would usually start on Meta or TikTok and add Pinterest once there is a proven winner.
 
         
         
@@ -152,9 +152,9 @@ Performance+ is the option where Pinterest manages bidding for you. Its help cen
 - [Free Shopify Themes: All 24 Compared](https://www.brandscalinghacks.com/blog/free-shopify-themes)
 
 ### Services
+- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 - [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
-- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
-- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
+- [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
 
 ### Industries
 - [Marketing for health and wellness](https://www.brandscalinghacks.com/for/health-wellness)

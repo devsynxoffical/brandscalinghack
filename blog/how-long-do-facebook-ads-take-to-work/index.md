@@ -119,9 +119,9 @@ An experienced Meta ads agency for ecommerce can avoid common setup mistakes, fi
 - [eBay Dropshipping: Rules, Risks and Setup](https://www.brandscalinghacks.com/blog/ebay-dropshipping)
 
 ### Services
-- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
-- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
 - [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
+- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
+- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 
 ### Industries
 - [Marketing for dropshipping stores](https://www.brandscalinghacks.com/for/dropshipping)

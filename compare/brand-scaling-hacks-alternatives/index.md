@@ -146,10 +146,10 @@ Book a Brand Growth Audit. If we think a freelancer, studio or coach would serve
 ## Explore more
 
 ### Services
+- [ROAS Improvement](https://www.brandscalinghacks.com/roas-improvement-agency)
 - [Shopify Plus](https://www.brandscalinghacks.com/shopify-plus-agency)
 - [Shopify Marketing](https://www.brandscalinghacks.com/shopify-marketing-agency)
 - [Ecommerce PPC](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
-- [Shopify Migration](https://www.brandscalinghacks.com/shopify-migration-agency)
 
 ### Free tools
 - [MER Calculator](https://www.brandscalinghacks.com/tools/mer-calculator)

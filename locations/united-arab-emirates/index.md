@@ -160,9 +160,9 @@ Meet Gaurav on a video call at the end of your working day. We review your ad ac
 - [Marketing for dropshipping stores](https://www.brandscalinghacks.com/for/dropshipping)
 
 ### Services
+- [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency)
+- [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer)
 - [Shopify Web Design](https://www.brandscalinghacks.com/shopify-web-design)
-- [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
-- [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
 
 ### Guides
 - [How to Start an Online Boutique](https://www.brandscalinghacks.com/blog/how-to-start-an-online-boutique)

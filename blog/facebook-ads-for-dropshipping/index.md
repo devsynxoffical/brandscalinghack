@@ -163,9 +163,9 @@ Until it has spent roughly one to two times your break-even cost per purchase, u
 - [Meta Andromeda Creative Strategy](https://www.brandscalinghacks.com/blog/meta-andromeda-creative-strategy)
 
 ### Services
-- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
-- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
-- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
+- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
+- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
+- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 
 ### Industries
 - [Marketing for skincare and beauty](https://www.brandscalinghacks.com/for/skincare-beauty)

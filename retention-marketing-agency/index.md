@@ -156,7 +156,7 @@ Book a Brand Growth Audit and we will look at your cohorts, flows and unit econo
 - [Shopify Marketing](https://www.brandscalinghacks.com/shopify-marketing-agency)
 - [Ecommerce PPC](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 - [Shopify Migration](https://www.brandscalinghacks.com/shopify-migration-agency)
-- [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency)
+- [DTC Marketing Agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
 
 ### Industries we scale
 - [Marketing for home goods](https://www.brandscalinghacks.com/for/home-goods)

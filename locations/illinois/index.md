@@ -159,9 +159,9 @@ Meet Gaurav on a video call. We review your ad account, creative, store and marg
 - [Marketing for apparel and fashion](https://www.brandscalinghacks.com/for/apparel-fashion)
 
 ### Services
+- [Meta Ads Audit](https://www.brandscalinghacks.com/meta-ads-audit)
+- [Retention Marketing](https://www.brandscalinghacks.com/retention-marketing-agency)
 - [BFCM Ads Management](https://www.brandscalinghacks.com/bfcm-ads-management)
-- [ROAS Improvement](https://www.brandscalinghacks.com/roas-improvement-agency)
-- [Shopify Plus](https://www.brandscalinghacks.com/shopify-plus-agency)
 
 ### Guides
 - [Ecommerce Marketing Agency Cost Explained](https://www.brandscalinghacks.com/blog/how-much-does-a-dtc-agency-cost)

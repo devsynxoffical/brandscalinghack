@@ -148,8 +148,8 @@ Book a Brand Growth Audit. Gaurav reviews your offer, unit economics and ad acco
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
-- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
-- [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
+- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
+- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 
 ### Guides
 - [Meta Ads Learning Phase: How to Exit It](https://www.brandscalinghacks.com/blog/meta-ads-learning-phase)

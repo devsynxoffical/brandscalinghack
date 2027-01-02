@@ -142,8 +142,8 @@ Book a Brand Growth Audit. We review your offer, product pages and checkout and 
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
+- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
 - [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
-- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 
 ### Guides
 - [Q4 Ad Strategy for Ecommerce Brands](https://www.brandscalinghacks.com/blog/q4-ecommerce-ads-strategy)

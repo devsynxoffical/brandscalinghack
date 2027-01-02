@@ -157,9 +157,9 @@ Meet Gaurav on a video call in the Melbourne morning. We review your ad account,
 - [Marketing for food and beverage](https://www.brandscalinghacks.com/for/food-beverage)
 
 ### Services
+- [Google Shopping Ads](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 - [Ecommerce CRO Agency](https://www.brandscalinghacks.com/cro-agency)
 - [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-agency)
-- [Affiliate Program Management](https://www.brandscalinghacks.com/dtc-affiliate-program-management)
 
 ### Guides
 - [DTC Growth Agency vs Meta Ads Agency](https://www.brandscalinghacks.com/blog/dtc-growth-agency-vs-meta-ads-agency)

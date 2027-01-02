@@ -188,24 +188,24 @@ Book a free Brand Growth Audit. We check the questions your customers ask, who g
 - [TikTok Shop Agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 
 ### Industries we scale
-- [Marketing for outdoor brands](https://www.brandscalinghacks.com/for/outdoor)
-- [Marketing for consumer electronics](https://www.brandscalinghacks.com/for/electronics)
-- [Marketing for subscription boxes](https://www.brandscalinghacks.com/for/subscription-boxes)
 - [Marketing for skincare and beauty](https://www.brandscalinghacks.com/for/skincare-beauty)
+- [Marketing for supplements and nutrition](https://www.brandscalinghacks.com/for/supplements)
+- [Marketing for apparel and fashion](https://www.brandscalinghacks.com/for/apparel-fashion)
+- [Marketing for fitness brands](https://www.brandscalinghacks.com/for/fitness)
 
 ### Markets we serve
-- [Ecommerce marketing in San Diego](https://www.brandscalinghacks.com/locations/san-diego)
 - [Ecommerce marketing in Chicago](https://www.brandscalinghacks.com/locations/chicago)
 - [Ecommerce marketing in Seattle](https://www.brandscalinghacks.com/locations/seattle)
 - [Ecommerce marketing in Boston](https://www.brandscalinghacks.com/locations/boston)
+- [Ecommerce marketing in Atlanta](https://www.brandscalinghacks.com/locations/atlanta)
 
 ### Free tools
-- [AOV Calculator](https://www.brandscalinghacks.com/tools/aov-calculator)
 - [Facebook Ads Budget Calculator](https://www.brandscalinghacks.com/tools/meta-ads-budget-calculator)
+- [Ecommerce Conversion Rate Calculator](https://www.brandscalinghacks.com/tools/conversion-rate-calculator)
 
 ### Compare and research
-- [Shopify vs Squarespace: Cost, Fees and Which to Pick](https://www.brandscalinghacks.com/compare/shopify-vs-squarespace)
 - [Etsy Alternatives for Sellers](https://www.brandscalinghacks.com/compare/etsy-alternatives)
+- [PageFly Review: Pricing, Features and Limits](https://www.brandscalinghacks.com/compare/pagefly-review)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

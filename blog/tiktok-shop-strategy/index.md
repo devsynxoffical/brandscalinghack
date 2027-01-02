@@ -158,9 +158,9 @@ Some customers who would have bought on Shopify will buy in-app instead, but Tik
 - [Ecommerce Email Flows: The Klaviyo Setup](https://www.brandscalinghacks.com/blog/ecommerce-email-flows)
 
 ### Services
+- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
+- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
 - [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
-- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
-- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
 
 ### Industries
 - [Marketing for food and beverage](https://www.brandscalinghacks.com/for/food-beverage)

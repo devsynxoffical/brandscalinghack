@@ -65,7 +65,7 @@ Ecomhunt's pricing FAQ says it offers a 30-day, 100% money-back guarantee, has n
         
           Who is Ecomhunt for?
           Ecomhunt suits beginners and early dropshippers who want [product ideas](https://www.brandscalinghacks.com/blog/product-ideas) served to them, with the data and ad examples in one place. The Pro and Suite plans add courses and a consultant, which points at the same audience. Its FAQ says it does not limit the number of stores or the platforms you sell on, and that products from Ecomhunt Classic can be imported to Shopify with one button.
-It suits brands less. A brand with a proven product needs creative volume, conversion work and retention far more than new product ideas. That is where a [DTC marketing agency](https://www.brandscalinghacks.com/) or [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) fits.
+It suits brands less. A brand with a proven product needs creative volume, conversion work and retention far more than new product ideas. That is where a [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency) or [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency) fits.
 
           
           
@@ -154,10 +154,10 @@ Book a free Brand Growth Audit. We look at your product, margins, ads and store,
 ## Explore more
 
 ### Services
+- [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
 - [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
 - [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
 - [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
-- [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
 
 ### Free tools
 - [AOV Calculator](https://www.brandscalinghacks.com/tools/aov-calculator)

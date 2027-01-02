@@ -140,10 +140,10 @@ Book a free Brand Growth Audit. We look at your product, offer, store and ads an
 ## Explore more
 
 ### Services
+- [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
 - [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
 - [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
 - [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
-- [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
 
 ### Free tools
 - [LTV Calculator](https://www.brandscalinghacks.com/tools/ltv-calculator)

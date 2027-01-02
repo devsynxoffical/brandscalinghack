@@ -160,9 +160,9 @@ Yes. Agree in writing how long and where you can run the content as paid ads, an
 - [What Is a Good ROAS for Ecommerce?](https://www.brandscalinghacks.com/blog/good-roas-for-ecommerce)
 
 ### Services
+- [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
+- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
 - [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
-- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
-- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
 
 ### Industries
 - [Marketing for luxury and premium](https://www.brandscalinghacks.com/for/luxury)

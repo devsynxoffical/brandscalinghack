@@ -97,7 +97,7 @@ Usually not below a few hundred thousand dollars a month in spend across several
 ## Who needs more than the built-in reports?
 
         A new store doing its first few hundred orders needs Shopify's reports, a clean pixel setup and a weekly sheet. That is enough.
-Brands spending heavily across several channels, selling on more than one storefront, or running subscriptions need more: cohort views of repeat purchase, contribution margin by channel, and often a dedicated attribution tool. If your conversion rate is the weak point, an [ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency) can turn the analytics into tests. If paid acquisition is the weak point, a [DTC marketing agency](https://www.brandscalinghacks.com/) that reports on MER and contribution margin, not just platform ROAS, will give you a truer picture.
+Brands spending heavily across several channels, selling on more than one storefront, or running subscriptions need more: cohort views of repeat purchase, contribution margin by channel, and often a dedicated attribution tool. If your conversion rate is the weak point, an [ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency) can turn the analytics into tests. If paid acquisition is the weak point, a [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency) that reports on MER and contribution margin, not just platform ROAS, will give you a truer picture.
 
         
         
@@ -151,9 +151,9 @@ Not at first. A founder or marketer can run a weekly review with Shopify reports
 - [Shopify Dropshipping Apps Compared](https://www.brandscalinghacks.com/blog/shopify-dropshipping-apps)
 
 ### Services
+- [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
+- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
 - [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
-- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
-- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
 
 ### Industries
 - [Marketing for luxury and premium](https://www.brandscalinghacks.com/for/luxury)

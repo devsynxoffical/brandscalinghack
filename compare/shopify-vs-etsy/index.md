@@ -75,7 +75,7 @@ Keep the two honest with each other. Check Etsy's rules on directing buyers off 
         
           Who should choose Etsy, and who should choose Shopify?
           Choose Etsy if you make handmade, vintage or craft items, have no audience yet and want sales without running ads. It is the lower-risk way to test products.
-Choose Shopify if you want to build a brand, plan to run ads or influencer campaigns, need full control over pricing and customer data, or sell products outside Etsy's categories. A [Shopify agency](https://www.brandscalinghacks.com/shopify-agency) or [DTC marketing agency](https://www.brandscalinghacks.com/) can help with the store and the traffic once you get there.
+Choose Shopify if you want to build a brand, plan to run ads or influencer campaigns, need full control over pricing and customer data, or sell products outside Etsy's categories. A [Shopify agency](https://www.brandscalinghacks.com/shopify-agency) or [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency) can help with the store and the traffic once you get there.
 
           
           
@@ -138,10 +138,10 @@ Book a free Brand Growth Audit. We look at your products, margins and audience a
 ## Explore more
 
 ### Services
+- [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
 - [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
 - [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
 - [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
-- [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
 
 ### Free tools
 - [AOV Calculator](https://www.brandscalinghacks.com/tools/aov-calculator)

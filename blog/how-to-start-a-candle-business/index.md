@@ -90,7 +90,7 @@ Candles are heavy and fragile for their price, so shipping often decides whether
 ## Where should you sell candles online, and who is this for?
 
         Most candle brands combine their own store with local markets, gift shops and creator content. Your own Shopify store lets you sell bundles, build an email list and run seasonal drops, which suit candles well because gifting peaks around holidays. Short video works for candles: the pour, the first light, the melt pool and the room it suits.
-A candle business suits makers who enjoy product testing and can build a recognizable look. It is harder for anyone who wants to compete only on price. When you are ready to grow, a [Shopify agency](https://www.brandscalinghacks.com/shopify-agency) can improve product pages and bundles, and a [DTC marketing agency](https://www.brandscalinghacks.com/) can scale paid social once you have proven sellers. Brand Scaling's free [Brand Growth Audit](https://www.brandscalinghacks.com/book) is a good place to start.
+A candle business suits makers who enjoy product testing and can build a recognizable look. It is harder for anyone who wants to compete only on price. When you are ready to grow, a [Shopify agency](https://www.brandscalinghacks.com/shopify-agency) can improve product pages and bundles, and a [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency) can scale paid social once you have proven sellers. Brand Scaling's free [Brand Growth Audit](https://www.brandscalinghacks.com/book) is a good place to start.
 
         
         
@@ -141,9 +141,9 @@ Common options include local markets and craft fairs, gift and home shops buying
 - [Pinterest Ads for Ecommerce Brands](https://www.brandscalinghacks.com/blog/pinterest-ads)
 
 ### Services
+- [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
 - [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
 - [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
-- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 
 ### Industries
 - [Marketing for apparel and fashion](https://www.brandscalinghacks.com/for/apparel-fashion)

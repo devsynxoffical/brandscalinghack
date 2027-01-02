@@ -126,8 +126,8 @@ Book a free Brand Growth Audit. We set your break-even ROAS from your real margi
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
-- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
-- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
+- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
+- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 
 ### Guides
 - [DTC Growth Agency vs Meta Ads Agency](https://www.brandscalinghacks.com/blog/dtc-growth-agency-vs-meta-ads-agency)

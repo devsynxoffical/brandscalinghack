@@ -149,9 +149,9 @@ Often yes. Many large advertisers pull back after the holidays, so auctions are 
 - [Retargeting for DTC Brands: 2026 Guide](https://www.brandscalinghacks.com/blog/retargeting-for-dtc-brands)
 
 ### Services
-- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
-- [ROAS improvement agency](https://www.brandscalinghacks.com/roas-improvement-agency)
-- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
+- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
+- [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
+- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 
 ### Industries
 - [Marketing for skincare and beauty](https://www.brandscalinghacks.com/for/skincare-beauty)

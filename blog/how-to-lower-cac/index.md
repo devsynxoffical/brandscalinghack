@@ -153,9 +153,9 @@ Common causes are creative fatigue, seasonal auction costs such as Q4, tracking 
 - [How to Scale a DTC Brand: Stage by Stage](https://www.brandscalinghacks.com/blog/how-to-scale-a-dtc-brand)
 
 ### Services
-- [Shopify marketing agency](https://www.brandscalinghacks.com/shopify-marketing-agency)
-- [Ecommerce PPC agency](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
-- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
+- [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
+- [Google Shopping ads agency](https://www.brandscalinghacks.com/google-shopping-ads-agency)
+- [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
 
 ### Industries
 - [Marketing for supplements and nutrition](https://www.brandscalinghacks.com/for/supplements)

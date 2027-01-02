@@ -152,10 +152,10 @@ In a Brand Growth Audit we look at your Meta and Google accounts together, check
 ## Explore more
 
 ### Services
+- [TikTok Shop Agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 - [Google Shopping Ads](https://www.brandscalinghacks.com/google-shopping-ads-agency)
 - [Ecommerce CRO Agency](https://www.brandscalinghacks.com/cro-agency)
 - [Klaviyo Email and SMS](https://www.brandscalinghacks.com/klaviyo-agency)
-- [Affiliate Program Management](https://www.brandscalinghacks.com/dtc-affiliate-program-management)
 
 ### Free tools
 - [Break Even CPA Calculator](https://www.brandscalinghacks.com/tools/break-even-cpa-calculator)

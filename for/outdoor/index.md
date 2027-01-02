@@ -156,9 +156,9 @@ Book a Brand Growth Audit and we will review your account, creative and seasonal
 - [Ecommerce marketing in Berlin](https://www.brandscalinghacks.com/locations/berlin)
 
 ### Services
+- [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
 - [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
 - [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
-- [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
 
 ### Guides
 - [TikTok Shop vs Shopify for DTC Brands](https://www.brandscalinghacks.com/blog/tiktok-shop-vs-shopify)

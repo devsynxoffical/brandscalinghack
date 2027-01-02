@@ -95,6 +95,7 @@ A DTC marketing agency grows direct-to-consumer brands that sell online through 
 
     
 ## Most searched
+- [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
 - [Meta ads agency](https://www.brandscalinghacks.com/meta-ads-agency)
 - [TikTok Shop agency](https://www.brandscalinghacks.com/tiktok-shop-agency)
 - [Ecommerce CRO agency](https://www.brandscalinghacks.com/cro-agency)
@@ -127,11 +128,11 @@ A DTC marketing agency grows direct-to-consumer brands that sell online through 
 - [Meta ads vs TikTok ads](https://www.brandscalinghacks.com/compare/meta-ads-vs-tiktok-ads)
 
 ## Latest Ecommerce Scaling Playbooks
+- [DTC Performance Marketing Agency: What It Does and How to Choose One](https://www.brandscalinghacks.com/blog/performance-marketing-agency): What a DTC performance marketing agency does: Meta, TikTok and Google ads, creative, CRO and margin-based reporting, plus how to choose one.
 - [What Is DTC Marketing? How Direct-to-Consumer Brands Grow](https://www.brandscalinghacks.com/blog/what-is-dtc-marketing): What DTC marketing is, how it differs from retail, the channels and numbers that matter, and when a DTC brand should hire a DTC marketing agency.
 - [Facebook Ads for Shopify: The 2026 Setup](https://www.brandscalinghacks.com/blog/facebook-ads-for-shopify): Facebook ads for Shopify, set up right: connect the Facebook and Instagram app, pixel and Conversions API, first campaign, budget and creative plan.
 - [AliExpress Dropshipping: How It Works and How to Do It Well](https://www.brandscalinghacks.com/blog/aliexpress-dropshipping): AliExpress dropshipping explained: how orders flow, how to vet suppliers, which apps connect to Shopify and how to price for real margins.
 - [Is Dropshipping Legal? What US Store Owners Should Know](https://www.brandscalinghacks.com/blog/is-dropshipping-legal): Is dropshipping legal? Yes in general, but ads, shipping promises, products and platform rules create risk. A plain-English checklist for US stores.
-- [eBay Dropshipping: What eBay Allows and How to Do It Right](https://www.brandscalinghacks.com/blog/ebay-dropshipping): eBay dropshipping explained from eBay's own policy: what is allowed, what is banned, seller standards, fees and how to set up a compliant store.
 
 ## Frequently Asked Questions
 
@@ -223,7 +224,7 @@ Yes. Published results include a UK [skincare brand](https://www.brandscalinghac
       
 ## DTC marketing agency, ecommerce growth agency or performance marketing agency?
 
-      The three names overlap, and agencies use them loosely. What matters is what each one is paid to own. A performance marketing agency usually runs paid media only. An ecommerce growth agency owns the result across ads, creative, the store and retention. A DTC marketing agency is the same idea for brands that sell direct to consumers, with the store and the customer data as their own. Brand Scaling works as the second and third: one team for ads, creative, CRO and email.
+      The three names overlap, and agencies use them loosely. What matters is what each one is paid to own. A performance marketing agency usually runs paid media only. An ecommerce growth agency owns the result across ads, creative, the store and retention. A [DTC marketing agency](https://www.brandscalinghacks.com/dtc-marketing-agency) is the same idea for brands that sell direct to consumers, with the store and the customer data as their own. Brand Scaling works as the second and third: one team for ads, creative, CRO and email.
 
       
       Performance marketing agencyEcommerce growth agency (DTC)OwnsPaid campaigns on one or more ad platformsRevenue and profit across ads, creative, store and retentionCreativeOften supplied by the brandMade in-house and tested every weekStore and CROUsually out of scopeProduct pages, offers and checkout are part of the workJudged onROAS and CPA inside the ad platformShopify revenue, blended MER, new-customer CAC and marginBest forBrands with a strong store and creative teamBrands that want one team accountable for growth

@@ -147,24 +147,24 @@ Book a free Brand Growth Audit. We review your store and ads and scope the devel
 - [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
 
 ### Industries we scale
-- [Marketing for fitness brands](https://www.brandscalinghacks.com/for/fitness)
-- [Marketing for jewelry brands](https://www.brandscalinghacks.com/for/jewelry)
-- [Marketing for dropshipping stores](https://www.brandscalinghacks.com/for/dropshipping)
 - [Marketing for health and wellness](https://www.brandscalinghacks.com/for/health-wellness)
+- [Marketing for luxury and premium](https://www.brandscalinghacks.com/for/luxury)
+- [Marketing for pet brands](https://www.brandscalinghacks.com/for/pet-brands)
+- [Marketing for home goods](https://www.brandscalinghacks.com/for/home-goods)
 
 ### Markets we serve
-- [Ecommerce marketing in New York State](https://www.brandscalinghacks.com/locations/new-york-state)
 - [Ecommerce marketing in Illinois](https://www.brandscalinghacks.com/locations/illinois)
 - [Ecommerce marketing in San Francisco](https://www.brandscalinghacks.com/locations/san-francisco)
 - [Ecommerce marketing in San Diego](https://www.brandscalinghacks.com/locations/san-diego)
+- [Ecommerce marketing in Chicago](https://www.brandscalinghacks.com/locations/chicago)
 
 ### Free tools
-- [MER Calculator](https://www.brandscalinghacks.com/tools/mer-calculator)
 - [CAC Calculator](https://www.brandscalinghacks.com/tools/cac-calculator)
+- [LTV Calculator](https://www.brandscalinghacks.com/tools/ltv-calculator)
 
 ### Compare and research
-- [Shopify Free Trial: Length, Pricing, Setup](https://www.brandscalinghacks.com/shopify-free-trial)
 - [Shopify Alternatives for DTC Brands](https://www.brandscalinghacks.com/compare/shopify-alternatives)
+- [Shopify vs Etsy: Fees, Control and Growth](https://www.brandscalinghacks.com/compare/shopify-vs-etsy)
 
 ---
 Brand Scaling (Brand Scaling Hacks LLC), 27 W 24th Street, Suite 702, New York, NY 10010. Email: info@brandscalinghacks.com. Book a free Brand Growth Audit: https://www.brandscalinghacks.com/book

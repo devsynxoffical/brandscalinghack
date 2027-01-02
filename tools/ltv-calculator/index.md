@@ -148,8 +148,8 @@ Book a Brand Growth Audit. We look at acquisition and retention together so your
 - [ROAS calculator with profit model](https://www.brandscalinghacks.com/roas-calculator)
 
 ### Services
+- [Klaviyo agency](https://www.brandscalinghacks.com/klaviyo-agency)
 - [BFCM ads management](https://www.brandscalinghacks.com/bfcm-ads-management)
-- [Meta ads audit](https://www.brandscalinghacks.com/meta-ads-audit)
 
 ### Guides
 - [Ad Creative Testing Framework for Meta Ads](https://www.brandscalinghacks.com/blog/meta-ads-creative-testing)

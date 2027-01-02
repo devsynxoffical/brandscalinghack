@@ -158,9 +158,9 @@ Book a Brand Growth Audit and we will review your offer, cohorts, churn and acqu
 - [Ecommerce marketing in Dubai, United Arab Emirates](https://www.brandscalinghacks.com/locations/dubai)
 
 ### Services
+- [TikTok ads agency](https://www.brandscalinghacks.com/tiktok-ads-agency)
 - [DTC Shopify agency](https://www.brandscalinghacks.com/shopify-agency)
 - [Ecommerce growth engine](https://www.brandscalinghacks.com/growth)
-- [Direct-response creatives and UGC](https://www.brandscalinghacks.com/viral-creatives)
 
 ### Guides
 - [TikTok Shop Affiliate Commission Rate Guide](https://www.brandscalinghacks.com/blog/tiktok-shop-affiliate-commission)

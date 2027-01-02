@@ -153,9 +153,9 @@ Book a video audit with Gaurav at a time that suits Central time. We look at you
 - [Marketing for pet brands](https://www.brandscalinghacks.com/for/pet-brands)
 
 ### Services
-- [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
-- [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
-- [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
+- [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency)
+- [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer)
+- [Shopify Web Design](https://www.brandscalinghacks.com/shopify-web-design)
 
 ### Guides
 - [UGC Ads for DTC: Formats, Hooks and Scripts](https://www.brandscalinghacks.com/blog/ugc-ads-for-dtc)

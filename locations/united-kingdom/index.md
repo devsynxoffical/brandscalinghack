@@ -159,9 +159,9 @@ Meet Gaurav on a video call in your afternoon. We review your ad account, creati
 - [Marketing for jewelry brands](https://www.brandscalinghacks.com/for/jewelry)
 
 ### Services
+- [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
 - [Answer Engine Optimization](https://www.brandscalinghacks.com/aeo-experts)
 - [Generative Engine Optimization](https://www.brandscalinghacks.com/geo-experts)
-- [Meta ads agency for ecommerce](https://www.brandscalinghacks.com/meta-ads-agency)
 
 ### Guides
 - [Meta Ads Learning Phase: How to Exit It](https://www.brandscalinghacks.com/blog/meta-ads-learning-phase)

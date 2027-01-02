@@ -160,8 +160,8 @@ Book a Brand Growth Audit and we will review your margin, creative and account, 
 - [Shopify Marketing](https://www.brandscalinghacks.com/shopify-marketing-agency)
 - [Ecommerce PPC](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 - [Shopify Migration](https://www.brandscalinghacks.com/shopify-migration-agency)
+- [DTC Marketing Agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
 - [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency)
-- [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer)
 
 ### Industries we scale
 - [Marketing for outdoor brands](https://www.brandscalinghacks.com/for/outdoor)

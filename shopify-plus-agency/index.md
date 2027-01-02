@@ -165,10 +165,10 @@ Book a free audit with Gaurav. We review your ad account, creative, Shopify Plus
 ### Related services
 - [Ecommerce PPC](https://www.brandscalinghacks.com/ecommerce-ppc-agency)
 - [Shopify Migration](https://www.brandscalinghacks.com/shopify-migration-agency)
+- [DTC Marketing Agency](https://www.brandscalinghacks.com/dtc-marketing-agency)
 - [Amazon Marketing](https://www.brandscalinghacks.com/amazon-marketing-agency)
 - [Shopify Development](https://www.brandscalinghacks.com/hire-shopify-developer)
 - [Shopify Web Design](https://www.brandscalinghacks.com/shopify-web-design)
-- [SEO Experts](https://www.brandscalinghacks.com/seo-experts)
 
 ### Industries we scale
 - [Marketing for fitness brands](https://www.brandscalinghacks.com/for/fitness)
