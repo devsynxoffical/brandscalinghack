@@ -121,6 +121,14 @@ export const CONTENT_INDEX = [
     "eyebrow": "Shopify Migration"
   },
   {
+    "path": "/dtc-marketing-agency",
+    "kind": "service",
+    "titleTag": "DTC Marketing Agency: Services, Pricing, Results",
+    "metaDescription": "DTC marketing agency in New York for brands doing $20K to $2M+ a month: ads, creative, Shopify CRO and retention in one team. 128 case studies. Book an audit.",
+    "h1": "DTC Marketing Agency for Ecommerce Brands",
+    "eyebrow": "DTC Marketing Agency"
+  },
+  {
     "path": "/for/skincare-beauty",
     "kind": "industry",
     "titleTag": "Skincare Brand Marketing Agency | Brand Scaling",

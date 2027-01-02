@@ -426,5 +426,123 @@ We run Shopify migrations for DTC brands as a revenue project. The same team tha
     related: ['/shopify-agency', '/shopify-plus-agency', '/cro-agency', '/tools/conversion-rate-calculator', '/shopify-marketing-agency'],
     cta: { heading: 'Plan your Shopify migration', text: 'Book a free Brand Growth Audit. We review your store, traffic and tracking and tell you what a move to Shopify needs to protect.' },
     serviceType: 'Shopify migration for DTC brands'
+  },
+  {
+    path: '/dtc-marketing-agency',
+    kind: 'service',
+    updated: '2027-01-02',
+    primaryKeyword: 'dtc marketing agency',
+    secondaryKeywords: ['dtc agency', 'dtc growth agency', 'dtc brand agency', 'dtc marketing services', 'dtc ecommerce agency', 'direct to consumer marketing agency'],
+    titleTag: 'DTC Marketing Agency: Services, Pricing, Results',
+    metaDescription: 'DTC marketing agency in New York for brands doing $20K to $2M+ a month: ads, creative, Shopify CRO and retention in one team. 128 case studies. Book an audit.',
+    h1: 'DTC Marketing Agency for Ecommerce Brands',
+    eyebrow: 'DTC Marketing Agency',
+    quickAnswer: {
+      question: 'What is a DTC marketing agency?',
+      answer: `A DTC marketing agency is a team that grows direct-to-consumer brands, for founders who sell through their own online store, by running paid ads, ad creative, store conversion and email retention together. Brand Scaling is a DTC marketing agency in New York for brands doing about $20K to $2M+ a month.`
+    },
+    intro: `Most DTC brands do not have an ads problem or a store problem. They have a joined-up problem: the ad promises one thing, the product page sells another, and nobody owns the number in between. Brand Scaling runs media buying, ad creative, Shopify conversion and retention as one team, and reports on what the business keeps, not on what Ads Manager claims.
+
+Last updated: 2 January 2027. Every figure on this page comes from the case studies published on this site.`,
+    sections: [
+      {
+        id: 'dtc-marketing-services',
+        h2: 'DTC marketing services we run',
+        content: `These services only work together. Paid ads bring the visitor, creative earns the click, the store converts it and retention pays for the next order. One team runs all six, so a weak step is fixed instead of blamed on another supplier.`,
+        table: {
+          headers: ['DTC marketing service', 'What it covers', 'Sign you need it'],
+          rows: [
+            ['Paid social (Meta and TikTok ads)', 'Account structure, budgets, bidding, weekly creative testing', 'CPA rises every time you raise the budget'],
+            ['Ad creative', 'Hooks, angles, UGC and video edits produced every week', 'The same two or three ads have carried the account for months'],
+            ['Google Shopping and search', 'Product feed, Shopping and Performance Max, branded and non-branded search split', 'People search for your product type and find competitors'],
+            ['Shopify CRO', 'Product pages, offers, bundles, mobile speed, checkout', 'Traffic is growing but conversion rate and order value are flat'],
+            ['Email and SMS retention', 'Welcome, abandoned cart and post-purchase flows, campaigns, list growth', 'Most revenue comes from first orders'],
+            ['Tracking and reporting', 'Pixel and Conversions API, blended MER, new-customer CAC, contribution margin', 'Ads Manager and Shopify disagree on what was sold']
+          ]
+        }
+      },
+      {
+        id: 'who-it-is-for',
+        h2: 'Who this DTC agency is for',
+        content: `We are a fit for a narrow group of brands, and we say so on the audit call when a brand is outside it.`,
+        list: [
+          'DTC and Shopify brands doing about $20K to $2M+ a month with proven demand for the product.',
+          'Brands spending, or ready to spend, $10,000 to $20,000+ a month on ads.',
+          'Founders who want one team accountable for revenue and margin, not separate ads, creative and store suppliers.',
+          'Brands in the US, UK, Canada and Australia. The team works from New York.'
+        ]
+      },
+      {
+        id: 'how-we-work',
+        h2: 'How an engagement runs',
+        content: `The order matters. Scaling spend before tracking and the offer are right means paying more for the same thin margin.`,
+        table: {
+          headers: ['Stage', 'What happens'],
+          rows: [
+            ['Brand Growth Audit (free)', 'A call where we review your ad account, store and margins and say what we would change first'],
+            ['First 14 days', 'Tracking, offers and landing pages are fixed first'],
+            ['First month', 'Weekly creative testing starts, briefed from a 45+ cell hook and angle matrix'],
+            ['Every month', '30 to 50+ new ad creatives, with spend moved to the winners'],
+            ['Reporting', 'Shopify revenue, blended MER, new-customer CAC and contribution margin, not platform ROAS alone']
+          ]
+        }
+      },
+      {
+        id: 'dtc-agency-pricing',
+        h2: 'DTC marketing agency pricing',
+        content: `Brand Scaling charges a monthly fee that is quoted after the free Brand Growth Audit, plus your own ad spend, which you pay to the platforms directly. There is no fixed public price list, because scope differs by brand: the number of channels, how much creative is needed and whether store work is included.
+
+For the pricing models agencies use and what each one includes, read the guide to how much a DTC agency costs.`
+      },
+      {
+        id: 'dtc-agency-results',
+        h2: 'Results from published case studies',
+        content: `These are results from client accounts published on this site, with the spend or time frame shown. They are examples, not a promise for every brand. Across the 25 case studies that publish a ROAS, the median is 3.97x.`,
+        table: {
+          headers: ['Brand type', 'Published result'],
+          rows: [
+            ['DTC brand, full year', '$2.3M in sales at 11.6x ROAS on $200K Meta spend'],
+            ['DTC ecommerce brand', '$376,000 in 25 days'],
+            ['Fitness brand', '$307,950 in 30 days, 2,053 units'],
+            ['Skincare brand', '$146,184 in 27 days at 3.64x ROAS, 957 orders'],
+            ['Supplement brand', '$137,620 in one month at 3.89x ROAS']
+          ]
+        }
+      },
+      {
+        id: 'dtc-vs-performance-agency',
+        h2: 'DTC marketing agency or performance marketing agency?',
+        content: `A performance marketing agency usually owns the paid campaigns and is judged on ROAS and CPA inside the ad platform. A DTC marketing agency owns revenue and profit across ads, creative, store and retention. If your store and creative team are already strong, a media buying partner may be enough. If you want one team accountable for growth, you need the wider remit.`,
+        table: {
+          headers: ['', 'Performance marketing agency', 'DTC marketing agency'],
+          rows: [
+            ['Owns', 'Paid campaigns on one or more ad platforms', 'Revenue and profit across ads, creative, store and retention'],
+            ['Creative', 'Often supplied by the brand', 'Made in-house and tested every week'],
+            ['Store and CRO', 'Usually out of scope', 'Product pages, offers and checkout are part of the work'],
+            ['Judged on', 'ROAS and CPA inside the ad platform', 'Shopify revenue, blended MER, new-customer CAC and margin']
+          ]
+        }
+      }
+    ],
+    proof: [
+      { value: '11.6x', label: 'ROAS on $2.3M in sales', note: 'DTC brand, one year, $200K Meta spend', href: '/cases/dtc-case-study-2-3m-sales-at-11-6x-roas' },
+      { value: '$376,000', label: 'in 25 days', note: 'DTC ecommerce brand, Meta ads', href: '/cases/376000-25-days-dtc-client-meta-ads' },
+      { value: '$146,184', label: 'in 27 days at 3.64x ROAS', note: 'Skincare brand, 957 orders', href: '/cases/skincare-case-study-146184-in-27-days' },
+      { value: '3.97x', label: 'Median ROAS', note: 'Across 25 published case studies', href: '/benchmarks/ecommerce-roas' }
+    ],
+    faqs: [
+      { question: 'What does a DTC marketing agency do?', answer: `It runs the paid ads, makes the ad creative, improves the store's conversion rate and builds email and SMS retention for a brand that sells direct to consumers. It is judged on revenue, new-customer cost and profit, not on reach or clicks.` },
+      { question: 'What DTC marketing services does Brand Scaling provide?', answer: `Meta ads, TikTok ads and TikTok Shop, Google Shopping, direct-response ad creative, Shopify CRO and store builds, and Klaviyo email and SMS, with tracking and reporting across all of them.` },
+      { question: 'How much does a DTC marketing agency cost?', answer: `Brand Scaling quotes a monthly fee after a free Brand Growth Audit, plus your own ad spend. There is no fixed public price list because scope differs by brand. Partner brands typically spend at least $10,000 to $20,000 a month on ads.` },
+      { question: 'What is the difference between a DTC growth agency and a Meta ads agency?', answer: `A Meta ads agency manages campaigns on Facebook and Instagram. A DTC growth agency also owns the creative, the store's conversion rate and retention, and reports on Shopify revenue and margin instead of platform ROAS alone.` },
+      { question: 'How big does a brand need to be to work with a DTC agency?', answer: `Brand Scaling works with DTC and Shopify brands doing about $20K to $2M+ a month that have proven demand and are spending, or ready to spend, $10,000 to $20,000+ a month on ads.` },
+      { question: 'How soon will we see results?', answer: `Tracking, offers and landing pages are fixed in the first 14 days, and weekly creative testing starts in the first month. Most brands see measurable change in CPA, AOV and ROAS within 2 to 4 weeks of the first creative wave.` }
+    ],
+    related: ['/meta-ads-agency', '/tiktok-shop-agency', '/cro-agency', '/shopify-marketing-agency', '/blog/performance-marketing-agency', '/blog/what-is-dtc-marketing', '/blog/how-much-does-a-dtc-agency-cost', '/case-studies'],
+    cta: {
+      heading: 'Talk to a DTC marketing agency that shows its numbers',
+      text: 'Book a free Brand Growth Audit. We review your ad account, store and margins and tell you what we would change first.'
+    },
+    serviceType: 'DTC marketing agency services for ecommerce brands'
   }
 ];
