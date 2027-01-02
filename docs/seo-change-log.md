@@ -99,3 +99,5 @@ The "after" column is filled in only from measured data.
 | 86 | 28 Dec 2026 | WhatsApp number restored sitewide to +91 96256 95456; +1 929 706 3144 removed (buttons, book and contact text, FAQ, llms.txt, schema telephone) | Owner request | Was +1 929 706 3144 |
 | 87 | 29 Dec 2026 (morning) | /compare/autods-pricing: pricing re-check added to discount code FAQ; /blog/what-is-dtc-marketing: 1 FAQ on the DTC business model | Daily recovery loop | See seo-ops/log.md |
 | 88 | 30 Dec 2026 (morning) | /compare/ecomhunt-review and /compare/koala-inspector-review: official pricing re-read and re-check added to the price FAQs | Daily recovery loop | See seo-ops/log.md |
+| 89 | 1 Jan 2027 | GA4 lead events: one event per click; generate_lead only on a successful lead form send | Owner request via the tracking session | index.html, src/App.jsx |
+| 90 | 2 Jan 2027 (morning) | New page /dtc-marketing-agency; /blog/performance-marketing-agency hands over the DTC marketing services section and 2 FAQs; sitewide links to the new page | Owner's SEO recovery prompt version 2 (2 Jan 2027), section 7.3 | See seo-ops/log.md |

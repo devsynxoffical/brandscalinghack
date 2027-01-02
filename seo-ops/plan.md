@@ -78,7 +78,7 @@ Title rule kept from 20 Dec: a page already in the top 20 for its main query kee
 
 ## 6. New page candidates (needs owner approval before building)
 
-- /dtc-marketing-agency for "dtc marketing agency" (533 impressions at 34.8, buyer intent). Today the query lands on the blog guide /blog/performance-marketing-agency, not a service page. Risk: two pages competing for one keyword, so the guide would be retargeted to "dtc performance marketing" if this is built. Volume and difficulty: [[TODO: keyword tool]].
+- DONE 2 Jan 2027 (owner prompt version 2, section 7.3). - /dtc-marketing-agency for "dtc marketing agency" (533 impressions at 34.8, buyer intent). Today the query lands on the blog guide /blog/performance-marketing-agency, not a service page. Risk: two pages competing for one keyword, so the guide would be retargeted to "dtc performance marketing" if this is built. Volume and difficulty: [[TODO: keyword tool]].
 
 ## 7. Pages Google has not indexed (owner action in Search Console)
 
